@@ -20,9 +20,9 @@ An independent German language academy — structured learning from Pre-A1 to B2
 
 German Pocket Teacher brings vocabulary, grammar, pronunciation, practical communication and assessment together in one independent learning environment. The academy is designed for purposeful study, from the first German sounds to advanced communication.
 
-| Learning resource | Release candidate inventory |
+| Learning resource | Archived academy inventory |
 | :--- | ---: |
-| Distinct normalized German–English vocabulary candidates | 20,000 |
+| Distinct normalized German–English study entries | 20,000 |
 | Interactive bilingual flashcards | 12,000 |
 | Foundation and guided lessons | 119 |
 | Practical learning domains | 36 |
@@ -58,11 +58,23 @@ flowchart TD
 
 The V20.9 release baseline recorded 45/45 regression checks and 14/14 in-memory Chromium checks. German and English bundled audio reached playback completion in browser tests. These results describe the archived build, not a live GitHub Pages deployment.
 
-The 20,000 inventory consists of distinct normalized study candidates, not independently certified dictionary lemmas. Imported translations and CEFR classifications need editorial review. Exams are unofficial practice resources. Synthetic audio requires real-device verification.
+The archived inventory contains 20,000 distinct normalized study entries; this count does not establish independent linguistic validation or a dictionary lemma count. Imported translations and CEFR classifications require editorial review before inclusion in the final learning library. Learner-facing vocabulary should use neutral labels and only include entries supported by source and meaning checks. Exams are unofficial practice resources. Synthetic audio requires real-device verification.
+
+## External learning resources
+
+Original provider pages, checked on 28 November 2026. Some activities may require free registration. Resources are linked, not republished; each provider retains its rights.
+
+- [Goethe-Institut — free practice](https://www.goethe.de/en/spr/ueb.html)
+- [deutsch.info — courses](https://deutsch.info/courses?hl=en)
+- [vhs-Lernportal — courses](https://www.vhs-lernportal.de/wws/home.php)
+- [Goethe-Zertifikat A1 practice](https://www.goethe.de/en/spr/prf/ueb/pa1.html)
+- [Goethe-Zertifikat A2 practice](https://www.goethe.de/en/spr/prf/ueb/pa2.html)
+- [Goethe-Zertifikat B1 practice](https://www.goethe.de/en/spr/prf/ueb/pb1.html)
+- [Goethe-Zertifikat B2 practice](https://www.goethe.de/en/spr/prf/ueb/pb2.html)
 
 ## Deployment
 
-**Portfolio preview:** [Open German Pocket Teacher](https://tahdaikhhui.github.io/German-Pocket-Teacher/) — the dedicated `gh-pages` branch was successfully deployed. [Deployment run](https://github.com/Tahdaikhhui/German-Pocket-Teacher/actions/runs/46119480762). This is a small portfolio demonstrator with 12 sample cards, not the complete academy. Public URL verification and full academy import remain outstanding.
+**Portfolio preview:** [Open German Pocket Teacher](https://tahdaikhhui.github.io/German-Pocket-Teacher/) — the dedicated `gh-pages` branch was successfully deployed. [Deployment run](https://github.com/Tahdaikhhui/German-Pocket-Teacher/actions/runs/46119480762). This is a small portfolio demonstrator with 12 sample cards and a curated external resources section, not the complete academy. Public URL verification and full academy import remain outstanding.
 
 **Status:** portfolio documentation and screenshots published; repository-subpath build prepared and statically audited. Complete site import and live Pages activation pending. See [Deployment guide](DEPLOYMENT.md).
 
