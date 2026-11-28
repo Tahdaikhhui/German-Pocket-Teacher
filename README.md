@@ -62,6 +62,8 @@ The 20,000 inventory consists of distinct normalized study candidates, not indep
 
 ## Deployment
 
+**Portfolio preview:** [Open German Pocket Teacher](https://tahdaikhhui.github.io/German-Pocket-Teacher/) — the dedicated `gh-pages` branch was successfully deployed. [Deployment run](https://github.com/Tahdaikhhui/German-Pocket-Teacher/actions/runs/46119480762). This is a small portfolio demonstrator with 12 sample cards, not the complete academy. Public URL verification and full academy import remain outstanding.
+
 **Status:** portfolio documentation and screenshots published; repository-subpath build prepared and statically audited. Complete site import and live Pages activation pending. See [Deployment guide](DEPLOYMENT.md).
 
 The original complete release includes 955 files and 416 bundled MP3 sprites. A repository-based Pages deployment requires adapting root-relative asset and navigation paths.
