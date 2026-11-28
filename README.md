@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="portfolio/logo.png" width="124" alt="German Pocket Teacher logo">
+
 # German Pocket Teacher
 
 ### Learn German. Build confidence. Make every word count.
@@ -11,6 +13,8 @@ An independent German language academy — structured learning from Pre-A1 to B2
 [Learning experience](#learning-experience) · [Architecture](#architecture) · [Quality assurance](#quality-assurance) · [Deployment](#deployment)
 
 </div>
+
+![German Pocket Teacher desktop interface](portfolio/desktop.png)
 
 ## Learning experience
 
@@ -32,6 +36,8 @@ German Pocket Teacher brings vocabulary, grammar, pronunciation, practical commu
 - **Four integrated skills** — reading, writing, speaking and listening.
 - **Pronunciation** — compatible device voices plus bundled synthetic MP3 fallback, slow playback and stop controls.
 - **Personal study desk** — persistent local progress, backup and restore, dark/light modes and responsive learning controls.
+
+<div align="center"><img src="portfolio/mobile.png" width="280" alt="Mobile Mastery Studio"></div>
 
 ## Architecture
 
@@ -56,7 +62,7 @@ The 20,000 inventory consists of distinct normalized study candidates, not indep
 
 ## Deployment
 
-**Status:** repository documentation initialized; complete site import and live Pages testing pending.
+**Status:** portfolio documentation and screenshots published; repository-subpath build prepared and statically audited. Complete site import and live Pages activation pending. See [Deployment guide](DEPLOYMENT.md).
 
 The original complete release includes 955 files and 416 bundled MP3 sprites. A repository-based Pages deployment requires adapting root-relative asset and navigation paths.
 
