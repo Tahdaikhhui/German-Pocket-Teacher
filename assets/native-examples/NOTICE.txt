@@ -1,0 +1,26 @@
+German Pocket Teacher: human-recorded German example words
+Source: Wikimedia Commons. Recordings converted to mono MP3 for device compatibility; each converted clip retains the listed source licence. Speaker and recording style vary. These examples are separate from device voices.
+
+native-00.mp3 — Computer — joni — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:De-Computer.ogg
+native-01.mp3 — ich — joni — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:De-ich.ogg
+native-02.mp3 — mein — joni — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:De-mein.ogg
+native-03.mp3 — Junge — joni — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:De-Junge.ogg
+native-04.mp3 — ja — MiER — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:De-ja.ogg
+native-05.mp3 — Liebe — Pill — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:De-Liebe.ogg
+native-06.mp3 — Wasser — Tosca — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:De-Wasser.ogg
+native-07.mp3 — Buch — User:Tosca — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:De-Buch.ogg
+native-08.mp3 — Bach — Hans-Joachim Fröde; alias Acf; native speaker — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) — https://commons.wikimedia.org/wiki/File:De-Bach.ogg
+native-09.mp3 — Dorf — T.Voekler — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:De-Dorf.ogg
+native-10.mp3 — Vater — Jeuwre — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:De-Vater.ogg
+native-11.mp3 — groß — Kampy — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:De-gro%C3%9F.ogg
+native-12.mp3 — Lampe — Kampy — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:De-Lampe.ogg
+native-13.mp3 — Apfel — Kampy — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:De-Apfel.ogg
+native-14.mp3 — Fisch — Kampy — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:De-Fisch.ogg
+native-15.mp3 — Haus — Kampy — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:De-Haus.ogg
+native-16.mp3 — Häuser — Kampy — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:De-H%C3%A4user.ogg
+native-17.mp3 — Straße — Kampy — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:De-Stra%C3%9Fe.ogg
+native-20.mp3 — Maus — Kampy — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:De-Maus.ogg
+native-21.mp3 — heute — Kampy — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:De-heute.ogg
+native-22.mp3 — spielen — Kampy — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:De-spielen.ogg
+external link — Schule — Jeuwre — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:De-Schule.ogg
+external link — Zeit — Dinock90 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:De-Zeit.ogg
