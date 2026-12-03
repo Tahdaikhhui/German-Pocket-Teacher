@@ -1,5 +1,5 @@
 import {isNaturalDeviceVoice} from './natural-voice.js';
-import {bundledSupported,prepareBundled,stopBundled,playBundled} from './bundled-speech.js';
+import {hasStudyClip,playStudyClip,stopStudyAudio} from './study-audio.js';
 // V19.2: single automatic German female voice, inspired by the Nihongo Now behavior. Voice names are heuristics, not gender/quality metadata.
 let generation=0, active=null, pending=null, watchdog=null;
 const male=v=>/\b(male|männlich|conrad|stefan|markus|hans|daniel|martin|ralf|michael|thorsten|yannick|hannes|jonas|klaus|peter|thomas|alexander|microsoft hans)\b/i.test(v.name||'');
@@ -26,7 +26,7 @@ export function chooseGermanVoice(voices,selected='auto'){
  return allowed.find(v=>v.voiceURI===selected)||allowed[0]||null;
 }
 export const audioGeneration=()=>generation;
-export function stopGerman(){stopBundled();generation++;active=null;if(pending){pending();pending=null}if(watchdog){clearTimeout(watchdog);watchdog=null}try{const api=globalThis.speechSynthesis;if(api?.speaking||api?.pending)api.cancel();if(api?.paused)api.resume()}catch{}}
+export function stopGerman(){stopStudyAudio();generation++;active=null;if(pending){pending();pending=null}if(watchdog){clearTimeout(watchdog);watchdog=null}try{const api=globalThis.speechSynthesis;if(api?.speaking||api?.pending)api.cancel();if(api?.paused)api.resume()}catch{}}
 export function splitSpeech(text){const src=String(text??'').trim();if(!src)return [];return src.split(/(?<=[!?])\s+|(?<=[\p{L}]\.)\s+(?=[A-ZÄÖÜ])/u).map(x=>x.trim()).filter(Boolean)}
 function speakGermanDevice(text,{slow=false,voiceId='auto',previewVoice=null,onStatus=()=>{},onDone=()=>{}}={}){
  const api=globalThis.speechSynthesis;
@@ -58,12 +58,11 @@ function speakGermanDevice(text,{slow=false,voiceId='auto',previewVoice=null,onS
  onStatus('Loading German female voice…','loading');return true
 }
 export function speakGerman(text,options={}){
- const {slow=false,voiceId='auto',previewVoice=null,onStatus=()=>{},onDone=()=>{},forceBundled=false}=options;let preferBundled=false;try{preferBundled=JSON.parse(localStorage.getItem('pocket2:audio-bundled')||'false')===true}catch{};
- if(!bundledSupported()||previewVoice)return speakGermanDevice(text,options);
- stopGerman();prepareBundled();
- if(forceBundled||preferBundled||!chooseGermanVoice(germanVoices(),voiceId)){playBundled(text,'de',{slow,onStatus,onDone});return true}
- let requested;
- const ok=speakGermanDevice(text,{...options,onStatus:(msg,state)=>{if(!['error','unavailable'].includes(state))onStatus(msg,state)},onDone:success=>{if(success){onDone(true);return}Promise.resolve().then(()=>{if(requested!==generation)return;playBundled(text,'de',{slow,onStatus,onDone})})}});requested=generation;return ok;
+ const {previewVoice=null,voiceId='auto'}=options;
+ if(!previewVoice&&!chooseGermanVoice(germanVoices(),voiceId)&&hasStudyClip(text,'de')){
+  stopGerman();return playStudyClip(text,'de',options);
+ }
+ return speakGermanDevice(text,options);
 }
 export function mountVoiceChoice(root){
  if(!root)return()=>{};
@@ -77,7 +76,6 @@ export function mountVoiceChoice(root){
   if(test)test.textContent=candidate?'▶ Test available German voice':'▶ Test voice';
   status(best?'Automatic German female voice: '+best.name+(approved(best)&&!female(best)?' (confirmed by you).':'. Tap Listen or Test voice.'):candidate?'A German voice is available but its gender is not labelled: '+candidate.name+'. Test the sample, then confirm only if it is a clear female voice.':voiceHelpText)
  }
- const preference=root.querySelector('[data-bundled-preference]');if(preference){try{preference.checked=JSON.parse(localStorage.getItem('pocket2:audio-bundled')||'false')===true}catch{};preference.onchange=()=>{stopGerman();try{localStorage.setItem('pocket2:audio-bundled',JSON.stringify(preference.checked))}catch{};status(preference.checked?'Bundled German audio selected.':'Natural device voice preferred.')}} const bundledTest=root.querySelector('[data-bundled-test]');if(bundledTest)bundledTest.onclick=()=>speakGerman('Guten Tag! Ich lerne Deutsch. Eins, zwei, drei. Viel Erfolg!',{forceBundled:true,onStatus:status});
  if(stop)stop.onclick=()=>{stopGerman();previewed=null;if(confirm)confirm.hidden=true;status('Playback stopped.')};
  if(test)test.onclick=()=>{
   previewed=null;if(confirm)confirm.hidden=true;
@@ -89,7 +87,7 @@ export function mountVoiceChoice(root){
  globalThis.speechSynthesis?.addEventListener?.('voiceschanged',refresh);globalThis.addEventListener?.('gpt-voice-change',refresh);refresh();const ready=setTimeout(()=>{if(!previewed)refresh()},700);
  return ()=>{clearTimeout(ready);globalThis.speechSynthesis?.removeEventListener?.('voiceschanged',refresh);globalThis.removeEventListener?.('gpt-voice-change',refresh)};
 }
-export function voicePanelHTML(){return `<section class="cp-panel voice-v191-panel" aria-label="German female pronunciation"><h3>German pronunciation</h3><p>Listen uses a higher-quality German device voice (such as Natural, Enhanced or Premium). If the voice’s gender is not labelled, test it and confirm only if it sounds female. Basic voices are not played.</p><button type="button" class="cp-button secondary" data-voice-test>▶ Test voice</button>  <button type="button" class="cp-button secondary" data-voice-stop>Stop</button><button type="button" class="cp-button secondary" data-voice-confirm hidden>Use this female voice</button><button type="button" class="cp-button secondary" data-voice-forget hidden>Clear confirmed voice</button><p role="status" aria-live="polite" data-voice-status></p><details><summary>Voice unavailable? Help</summary><p>Enable a German female voice labelled Natural, Enhanced or Premium in your device’s speech or accessibility settings. On Windows, look under Time & language → Speech. On Apple devices, look under Accessibility → Read & Speak or Spoken Content. On Android, look under Text-to-speech output. Restart the browser after installation. Voice availability and quality vary by device.</p><p>Without a compatible voice, try <a href="https://www.goethe.de/de/m/spr/ueb/ast.html" target="_blank" rel="noopener noreferrer">Goethe-Institut’s pronunciation trainer</a> (opens a new tab).</p></details></section>`}
+export function voicePanelHTML(){return `<section class="cp-panel voice-v191-panel" aria-label="German female pronunciation"><h3>German pronunciation</h3><p>Listen uses a higher-quality German device voice (such as Natural, Enhanced or Premium). If the voice’s gender is not labelled, test it and confirm only if it sounds female. Selected lessons have generated study audio when no eligible device voice is present. Basic voices are not played.</p><button type="button" class="cp-button secondary" data-voice-test>▶ Test voice</button>  <button type="button" class="cp-button secondary" data-voice-stop>Stop</button><button type="button" class="cp-button secondary" data-voice-confirm hidden>Use this female voice</button><button type="button" class="cp-button secondary" data-voice-forget hidden>Clear confirmed voice</button><p role="status" aria-live="polite" data-voice-status></p><details><summary>Voice unavailable? Help</summary><p>Enable a German female voice labelled Natural, Enhanced or Premium in your device’s speech or accessibility settings. On Windows, look under Time & language → Speech. On Apple devices, look under Accessibility → Read & Speak or Spoken Content. On Android, look under Text-to-speech output. Restart the browser after installation. Voice availability and quality vary by device.</p><p>Without a compatible voice, try <a href="https://www.goethe.de/de/m/spr/ueb/ast.html" target="_blank" rel="noopener noreferrer">Goethe-Institut’s pronunciation trainer</a> (opens a new tab).</p></details></section>`}
 export function bindVoicePlayers(root,tracks,{practice=false}={}){
  if(!root)return;
  const stop=()=>{stopGerman();root.querySelectorAll('audio').forEach(a=>a.pause())};

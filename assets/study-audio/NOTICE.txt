@@ -1,0 +1,11 @@
+German Pocket Teacher study audio
+
+These clips are generated from the academy's published learning scripts. They are
+not human recordings and not official examination audio.
+
+German: Piper de_DE-kerstin-medium. The voice dataset is listed as CC0 in the
+model card: https://huggingface.co/rhasspy/piper-voices/blob/main/de/de_DE/kerstin/medium/MODEL_CARD
+English: Piper en_US-ljspeech-high. The model card lists the LJ Speech dataset
+as public domain: https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/high/MODEL_CARD
+
+Training model credit: Piper voice contributors. No model files are shipped here.
