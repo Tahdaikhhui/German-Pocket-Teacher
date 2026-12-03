@@ -16,7 +16,8 @@ export async function academyHome(){
  const courseDone=units.filter(u=>finished(u.id)).length;
  const pinned=get('last:'+l,null), guided=active.find(u=>u.id===pinned&&!finished(u.id))||active.find(u=>!finished(u.id));
  const foundationPin=get('foundation:last-unit',null);
- const nextFoundation=found.find(u=>u.id===foundationPin&&!get('foundation:done:'+u.id,false))||found.find(u=>!get('foundation:done:'+u.id,false));
+ const pinnedFoundation=found.find(u=>u.id===foundationPin&&!get('foundation:done:'+u.id,false));
+ const nextFoundation=pinnedFoundation||found.find(u=>!get('foundation:done:'+u.id,false));
  const foundationHref=nextFoundation?'/German-Pocket-Teacher/pre-a1/?unit='+encodeURIComponent(nextFoundation.id):'/German-Pocket-Teacher/pre-a1/';
  const useCourse=Boolean(pinned||courseDone||preDone===found.length);
  const next=useCourse?{label:guided?(pinned===guided.id?'Resume lesson':'Continue '+l):'Review '+l,title:guided?.title||levelNames[l],detail:guided?.goal||'You have completed this level on this device.',href:guided?lessonURL(guided.id):'/German-Pocket-Teacher/courses/'+l+'/',stage:l}:{label:foundationPin||preDone?'Resume foundations':'Start from zero',title:nextFoundation?.title||'German foundations',detail:'Start with letters, sounds, numbers, and your first German phrases.',href:foundationHref,stage:'Pre-A1'};
