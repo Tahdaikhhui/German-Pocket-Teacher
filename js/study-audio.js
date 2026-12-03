@@ -5,6 +5,28 @@ const assetRoot=new URL('../assets/study-audio/',import.meta.url);
 const Context=()=>globalThis.AudioContext||globalThis.webkitAudioContext;
 const cueFor=(text,lang)=>{const bank=clips[lang],key=String(text??'').trim();return bank&&Object.hasOwn(bank,key)?bank[key]:null};
 export function hasStudyClip(text,lang='de'){return Boolean(Context()&&cueFor(text,lang));}
+// Verify actual bundled media without playing or exposing the listening content.
+export async function checkStudyClips(texts,lang='de'){
+ const Ctx=Context(),cues=texts.map(text=>cueFor(text,lang));
+ if(!Ctx||!cues.length||cues.some(cue=>!cue))return false;
+ let checker,timer;const controller=new AbortController();
+ try{
+  checker=new Ctx();
+  const checks=Promise.all([...new Set(cues.map(([file])=>file))].map(async file=>{
+   const response=await fetch(new URL(file,assetRoot),{signal:controller.signal});
+   if(!response.ok)throw new Error('Study clip not available');
+   return [file,(await checker.decodeAudioData(await response.arrayBuffer())).duration];
+  })).then(rows=>{
+   const lengths=new Map(rows);
+   return cues.every(([file,offset,length])=>Number.isFinite(offset)&&offset>=0&&
+       Number.isFinite(length)&&length>0&&offset+length<=lengths.get(file)+0.12);
+  }).catch(()=>false);
+  return await Promise.race([checks,new Promise(resolve=>{
+   timer=setTimeout(()=>{controller.abort();resolve(false)},7500);
+  })]);
+ }catch{return false}
+ finally{clearTimeout(timer);controller.abort();if(checker&&checker.state!=='closed')void checker.close().catch(()=>{});}
+}
 export function stopStudyAudio(){
  generation++;
  if(player){try{player.stop()}catch{}player=null;}

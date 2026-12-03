@@ -1,4 +1,4 @@
-import {hasStudyClip} from '/German-Pocket-Teacher/js/study-audio.js';
+import {hasStudyClip,checkStudyClips} from '/German-Pocket-Teacher/js/study-audio.js?v=audio-check';
 import {pagesFetch} from '../../js/pages-data.js';
 import {voicePanelHTML,mountVoiceChoice,bindVoicePlayers,stopGerman,germanVoices,chooseGermanVoice,getVoicePreference} from '/German-Pocket-Teacher/js/voice-v182.js';
 import {attemptKey} from './revision.js';
@@ -28,7 +28,44 @@ function startScreen(){disposeVoiceChoice();stopGerman();let minutes=durationMin
  if(practice){app.querySelector('.cp-hero p:last-of-type').textContent='Untimed study mode. Work at your own pace and submit when ready.';app.querySelector('#cpBegin').textContent='Begin untimed practice';app.querySelector('.cp-stats span').textContent='No time limit';app.querySelector('.cp-panel').querySelectorAll('p').forEach(p=>{if(p.textContent.includes('On expiry'))p.textContent='Answers and writing are saved on this device. Submit when ready; writing and speaking require human or learner review.';if(p.textContent.includes('continuous timer'))p.textContent='Official time budgets are provided for reference only in this untimed mode.'});app.querySelector('.cp-panel').insertAdjacentHTML('afterbegin','<p class="cp-callout">No countdown. Slow audio and transcripts are available for study.</p>')}
  app.querySelector('.cp-panel').insertAdjacentHTML('beforebegin',voicePanelHTML());disposeVoiceChoice=mountVoiceChoice(app.querySelector('.voice-v191-panel'));
  let legacyExists=false;try{legacyExists=!!(localStorage.getItem(legacyKey)||localStorage.getItem(attemptKey(id,practice,'v182')))}catch{}if(legacyExists){const n=document.createElement('p');n.className='cp-callout';n.textContent='Your earlier attempt is preserved. The reading questions and keys have been revised; start a fresh attempt. Open your exam dashboard to view archived scores against their original keys.';app.querySelector('#cpBegin').closest('p').before(n)}
- document.querySelector('#cpBegin').addEventListener('click',()=>{if(!practice&&!chooseGermanVoice(germanVoices())&&!mock.hoer_tracks.every(t=>hasStudyClip(t.s,'de'))){const out=app.querySelector('[data-voice-status]');out.textContent='A compatible higher-quality German female device voice is needed. No timer has started. Test your device voice or open untimed study for the transcript.';out.scrollIntoView({block:'center'});return}stopGerman();disposeVoiceChoice();const start=now();state={version:1,id,status:'running',startedAt:start,deadline:practice?null:start+minutes*60000,endedAt:null,answers:{},writing:['',''],selfScores:{writing:null,speaking:null},flags:[]};if(!save()){state=null;alert('Browser storage is unavailable. Enable local storage before starting.');return}renderExam()})
+ const begin=document.querySelector('#cpBegin');
+ const texts=mock.hoer_tracks.map(track=>track.s);
+ let checkButton,readinessStatus;
+ if(!practice){
+  const controls=document.createElement('div');
+  controls.className='cp-callout';
+  controls.innerHTML=`<h3>Check listening before you start</h3><p>This check looks for an eligible device voice or opens the bundled audio files silently. Use Test voice above to check your speaker volume. The check below does not start the timer.</p><p class="cp-row"><button type="button" class="cp-button secondary" id="cpCheckAudio">Check listening audio</button><a class="cp-button secondary" href="?level=${level}&amp;test=${test}&amp;mode=practice">Open untimed practice</a></p><p id="cpAudioReadiness" role="status" aria-live="polite"></p>`;
+  begin.closest('p').before(controls);
+  checkButton=controls.querySelector('#cpCheckAudio');readinessStatus=controls.querySelector('#cpAudioReadiness');
+ }
+ const waitForAudio=async()=>{
+  if(globalThis.SpeechSynthesisUtterance&&chooseGermanVoice(germanVoices())){
+   readinessStatus.textContent='An eligible German device voice is available. Test speaker volume above.';
+   return true;
+  }
+  if(!texts.length||!texts.every(text=>hasStudyClip(text,'de'))){
+   readinessStatus.textContent='This paper needs an eligible German device voice. The timer has not started. Use untimed practice for transcripts.';
+   return false;
+  }
+  readinessStatus.textContent='Checking bundled listening clips…';
+  const ok=await checkStudyClips(texts);
+  readinessStatus.textContent=ok
+   ?`All ${texts.length} bundled clips loaded and decoded. These clips use generated study audio, not human recordings.`
+   :'Bundled audio did not load. The timer has not started. Try again or open untimed practice for transcripts.';
+  return ok;
+ };
+ const setBusy=busy=>{begin.disabled=busy;if(checkButton)checkButton.disabled=busy};
+ if(checkButton)checkButton.onclick=async()=>{setBusy(true);try{await waitForAudio()}finally{setBusy(false)}};
+ begin.addEventListener('click',async()=>{
+  setBusy(true);
+  try{
+   if(!practice&&!(await waitForAudio()))return;
+   stopGerman();disposeVoiceChoice();const start=now();
+   state={version:1,id,status:'running',startedAt:start,deadline:practice?null:start+minutes*60000,endedAt:null,answers:{},writing:['',''],selfScores:{writing:null,speaking:null},flags:[]};
+   if(!save()){state=null;alert('Browser storage is unavailable. Enable local storage before starting.');return}
+   renderExam();
+  }finally{setBusy(false)}
+ });
 }
 function questionGroup(questions,prefix){return `<div class="cp-questions">${questions.map((q,i)=>{const qid=prefix+'-'+i;return `<fieldset class="cp-question" data-question="${qid}"><legend>${i+1}. ${esc(q[0])}</legend>${q[1].map((opt,j)=>`<label class="cp-option"><input type="radio" name="${qid}" value="${j}" data-answer="${qid}" ${state.answers[qid]===j?'checked':''}><span>${esc(opt)}</span></label>`).join('')}</fieldset>`}).join('')}</div>`}
 function readingHTML(){return readingParts(mock).map(([title,passage,qs],i)=>`<section class="cp-panel cp-paper cp-reading-group" id="read-${i}"><h2>${esc(title)}</h2><p class="cp-source" lang="de">${esc(passage)}</p>${questionGroup(qs,'r-'+i)}</section>`).join('')}
