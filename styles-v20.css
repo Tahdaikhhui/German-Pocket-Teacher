@@ -23,3 +23,78 @@ body{font-feature-settings:"kern" 1;line-height:1.62}header:not(.cp-head){border
 /* Mastery refinement */
 :where(button,a,input,select,textarea,summary):focus-visible{outline:3px solid #b37c20!important;outline-offset:3px!important} [data-theme=dark] :where(button,a,input,select,textarea,summary):focus-visible{outline-color:#f2d494!important}
 .mastery-filters{border-radius:20px;padding:clamp(1rem,2vw,1.5rem)}.mastery-filters label{min-width:0}.mastery-filters select,.mastery-filters input{width:100%;min-width:0;min-height:44px}.mastery-card button,.mastery-rate,.mastery-nav button,.vocab-path{min-height:44px}.mastery-card-center h2{hyphens:auto;max-width:100%;text-wrap:balance}.mastery-card-top>span{min-width:0;overflow-wrap:anywhere}.mastery-card-top button{flex-shrink:0}.mastery-keyboard{text-align:center;margin:.85rem 0 .25rem}.mastery-session-head{gap:1rem;flex-wrap:wrap}.mastery-rate:active{transform:translateY(1px)}.mastery-card .mastery-reveal:hover{background:#f9ebc8;color:#17362e}.mastery-empty{background:var(--paper);border-color:var(--line)}.mastery-intro .v20-overline{color:#d1e7e4!important}.mastery-card .mastery-language{color:#d7ebe6}.mastery-card .listen:focus-visible{outline-color:#f2d494!important}.v20-mastery-banner a.button:not(.primary){color:#fff!important;border-color:#b7d4cb;background:transparent}.v20-mastery-banner a.button:not(.primary):hover{background:#ffffff1a}.mastery-card .mastery-answer p[lang]{line-height:1.55}@media(max-width:650px){.mastery-keyboard{display:none}.mastery-filters .toolbar{gap:.7rem}.mastery-card-top{font-size:.78rem}.mastery-card .mastery-reveal{min-height:48px}.mastery-nav button{flex:1}.mastery-metrics div{padding:.85rem .25rem}.mastery-metrics strong{font-size:1.4rem}}
+
+/* Dimensional study surfaces. Depth never changes layout or obscures controls. */
+:root{--desk-face:#fffefa;--desk-tint:#edf6ee;--desk-border:#b9cec2;--desk-edge:#c3d8ca;--desk-shadow:#183c2d1c;--desk-focus:#176a52;--desk-mint:#155741;--desk-highlight:#f7dc9d}
+:root[data-theme=dark]{--desk-face:#192c25;--desk-tint:#243d32;--desk-border:#526d61;--desk-edge:#385348;--desk-shadow:#050e0bbb;--desk-focus:#a0e9c4;--desk-mint:#b9ebcd;--desk-highlight:#d8af65}
+#app .premium-hero-shell,#app .fz-course-entry,#app .fz-unit-intro{
+ position:relative;isolation:isolate;border:1px solid var(--desk-border);border-radius:24px;
+ box-shadow:0 5px 0 var(--desk-edge),0 18px 34px var(--desk-shadow);
+}
+#app .premium-hero-shell:before,#app .fz-unit-intro:before{
+ content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;
+ background:repeating-radial-gradient(ellipse at 100% 100%, transparent 0 22px, var(--desk-shadow) 23px 24px, transparent 25px 42px);
+ mask-image:linear-gradient(110deg,transparent 48%,#000);
+}
+#app .premium-hero-art{filter:drop-shadow(0 13px 12px var(--desk-shadow))}
+#app .course-card,#app .fz-paper,#app .fz-pattern,#app .fz-letter,#app .vocab-path,#app .entry,#app .paper.atlas-shell{
+ min-width:0;border:1px solid var(--desk-border);border-radius:16px!important;
+ box-shadow:0 3px 0 var(--desk-edge),0 10px 22px var(--desk-shadow)!important;
+}
+#app .course-card,#app .fz-pattern,#app .vocab-path,#app .entry{
+ background:linear-gradient(148deg,var(--desk-face) 25%,var(--desk-tint));
+}
+#app .course-card:hover,#app .vocab-path:hover,#app .course-list .lesson-row:hover{
+ border-color:var(--desk-focus);
+}
+#app .course-card .levelnum,#app .course-list .num,#app .fz-unit-n,#app .fz-letter-heading strong{
+ text-shadow:0 1px color-mix(in srgb,currentColor 22%,transparent);
+}
+#app .course-list .lesson-row{min-height:54px;border-color:var(--desk-border);border-radius:13px}
+#app .fz-pattern-grid{gap:clamp(14px,2vw,23px)}
+#app .fz-recorded,#app .fz-playback,#app .gpt-sentence-pace{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem}
+#app .fz-recorded .fz-play,#app .fz-playback .fz-play,#app .gpt-sentence-pace button{
+ min-height:44px;min-width:66px;white-space:normal;border-radius:10px;
+}
+#app :is(.fz-recorded,.fz-playback) [role=status]:empty{display:none}
+#app :is(.fz-recorded,.fz-playback) [role=status]:not(:empty){flex-basis:100%;margin:0;overflow-wrap:anywhere}
+#app .fz-letter-heading{min-width:0}
+#app .learncol :is(.hero,.lesson-head,.pagehead){border-radius:20px}
+#app :is(a,button,input,select,textarea,summary):focus-visible,
+#cpApp :is(a,button,input,select,textarea,summary):focus-visible{
+ outline:3px solid var(--desk-focus);outline-offset:3px;
+}
+#cpApp .cp-hero{
+ border-radius:24px;border:1px solid var(--desk-border);
+ box-shadow:0 5px 0 var(--desk-edge),0 18px 34px var(--desk-shadow);
+}
+#cpApp :is(.cp-panel,.online-card){
+ border-radius:16px;border-color:var(--desk-border);
+ box-shadow:0 3px 0 var(--desk-edge),0 8px 23px var(--desk-shadow);
+}
+#cpApp :is(.cp-row,.cp-filterrow){row-gap:.55rem}
+#cpApp :is(.cp-button,.button){min-height:44px}
+@media(max-width:540px){
+ #app :is(.premium-hero-shell,.fz-course-entry,.fz-unit-intro),#cpApp .cp-hero{border-radius:18px}
+ #app :is(.fz-recorded,.fz-playback) .fz-play{padding-inline:.64rem}
+ #cpApp :is(.cp-panel,.online-card){padding-inline:clamp(.65rem,3.6vw,1rem)}
+}
+@media(prefers-reduced-motion:reduce){
+ #app :is(.premium-hero-art,.course-card,.lesson-row,.vocab-path,.fz-pattern,.fz-play),
+ #cpApp :is(.cp-panel,.cp-button,.online-card){animation:none!important;transition:none!important;}
+}
+#app .learncol>.pagehead{
+ padding:clamp(15px,3vw,30px);border:1px solid var(--desk-border);
+ background:radial-gradient(ellipse at 100% 100%,var(--desk-edge),transparent 56%),var(--desk-tint);
+ box-shadow:0 4px var(--desk-edge),0 12px 26px var(--desk-shadow);
+}
+#app .learncol>.pagehead h1{color:var(--ink)}
+#app .learncol>.paper{border-color:var(--desk-border);box-shadow:0 3px var(--desk-edge),0 8px 18px var(--desk-shadow)!important}
+#app .learncol>.fine{display:block;margin-top:1.1rem}
+#app .fz-device-settings{margin:1.4rem 0 2rem;border:1px solid var(--desk-border);border-radius:14px;background:var(--desk-tint)}
+#app .fz-device-settings > summary{min-height:44px;padding:.75rem 1rem;font-weight:700;cursor:pointer}
+#app .fz-device-settings .voice-v191-panel{margin:0;border-radius:0 0 14px 14px}
+@media(max-width:420px){
+ a.brand small{display:none}
+ a.brand strong{line-height:1.1}
+}

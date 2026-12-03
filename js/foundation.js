@@ -25,7 +25,7 @@ function stopRecording(message='Playback stopped.'){
 function recordedButtons(word){
  const clip=nativeWords[word];
  if(!clip)return '';
- return `<div class="fz-actions fz-recorded" role="group" aria-label="Recorded pronunciation: ${E(word)}"><button type="button" class="fz-play" data-fz-recording="${E(word)}" data-rate="1" aria-label="Hear recording: ${E(word)}">${icon('volume',16)} Recording</button><button type="button" class="fz-play" data-fz-recording="${E(word)}" data-rate=".82" aria-label="Hear recording slowly: ${E(word)}">Slow</button><p class="fz-hint" role="status" data-recording-status></p>${clip.external?`<a class="fz-hint" href="${E(clip.source)}" target="_blank" rel="noopener noreferrer">Open recording source</a>`:""}</div>`;
+ return `<div class="fz-actions fz-recorded" role="group" aria-label="Recorded pronunciation: ${E(word)}"><button type="button" class="fz-play" data-fz-recording="${E(word)}" data-rate="1" aria-label="Hear recording at normal speed: ${E(word)}">${icon('volume',16)} Normal</button><button type="button" class="fz-play" data-fz-recording="${E(word)}" data-rate=".82" aria-label="Hear recording slowly: ${E(word)}">Slow</button><p class="fz-hint" role="status" data-recording-status></p>${clip.external?`<a class="fz-hint" href="${E(clip.source)}" target="_blank" rel="noopener noreferrer">Open recording source</a>`:""}</div>`;
 }
 function recordPlayback(button){
  const config=nativeWords[button.dataset.fzRecording];if(!config)return;
@@ -76,7 +76,7 @@ function describeUnit(u,i){
  const listened=u.listening.de;
  const examples=u.examples.map((s,j)=>`<article class="fz-sentence"><div class="fz-sentence-row"><span class="fz-line-num">${String(j+1).padStart(2,'0')}</span><strong lang="de">${linkGermanWords(s.de)}</strong></div><p>${E(s.en)}</p>${playbackPair(s.de)}</article>`).join('');
  const words=u.vocab.map(v=>`<div class="fz-word"><span><a lang="de" href="/German-Pocket-Teacher/library/?q=${encodeURIComponent(v.de)}" title="Look up German expression">${E(v.de)}</a><small>${E(v.en)}</small></span>${playButton(v.de,'Hear')}</div>`).join('');
- const special=i===0?`<section class="fz-paper"><h2>Alphabet A–M</h2><p>Click the audio button for every letter and repeat aloud.</p>${lettersSection(curriculum.letters.slice(0,13))}</section>`:
+ const special=i===0?`<section class="fz-paper"><h2>Alphabet A–M</h2><p>Use Normal or Slow for each example word. Hear letter name is separate and uses a compatible German device voice.</p>${lettersSection(curriculum.letters.slice(0,13))}</section>`:
  i===1?`<section class="fz-paper"><h2>Alphabet N–Z plus special characters</h2>${lettersSection(curriculum.letters.slice(13))}</section>`:
  i===2?`<section class="fz-paper"><h2>German sound patterns</h2>${patternsSection()}</section>`:
  i===3||i===4?numberTrainer():'';
@@ -118,6 +118,9 @@ export async function foundation(){
  const current=query.get('unit');const lab=query.get('lab');
  if(current){const i=curriculum.units.findIndex(u=>u.id===current);if(i>=0)describeUnit(curriculum.units[i],i);else{app.innerHTML=`<div class="fz-shell">${header()}<div class="fz-paper"><h1>Unit not found</h1><p>Choose one of the 16 beginner units.</p><a class="fz-primary" href="/German-Pocket-Teacher/pre-a1/">Browse Start from Zero →</a></div></div>`;}}
  else if(lab==='alphabet')alphabetLab();else if(lab==='numbers')numbersLab();else overview();
- const panel=document.createElement('div');panel.innerHTML=voicePanelHTML();app.prepend(panel);const dispose=mountVoiceChoice(panel.firstElementChild);listenDelegates();document.querySelector('.v20-voice-stop')?.addEventListener('click',()=>stopRecording());window.addEventListener('pagehide',()=>{stopRecording();stopGerman();dispose();disposeRecorder()},{once:true});
+ const panel=document.createElement('details');panel.className='fz-device-settings';
+ const summary=document.createElement('summary');summary.textContent='Device voice settings (not needed for recordings)';
+ panel.append(summary);const device=document.createElement('div');device.innerHTML=voicePanelHTML();panel.append(device);
+ app.append(panel);const dispose=mountVoiceChoice(device.firstElementChild);listenDelegates();document.querySelector('.v20-voice-stop')?.addEventListener('click',()=>stopRecording());window.addEventListener('pagehide',()=>{stopRecording();stopGerman();dispose();disposeRecorder()},{once:true});
  }catch(err){console.error('Pre-A1 could not load:',err);app.innerHTML=`<div class="fz-shell"><section class="fz-paper"><h1>Start from Zero is temporarily unavailable</h1><p>One of the packaged learning files could not load. Try refreshing; if it persists, reinstall the complete website archive.</p><button onclick="location.reload()">Try again</button><a class="fz-outline" href="/German-Pocket-Teacher/courses/A1/">Open A1</a></section></div>`;}
 }

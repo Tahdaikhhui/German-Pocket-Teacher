@@ -7,3 +7,20 @@
 
 /* V19.2: automatic German female voice */
 .voice-v191-panel{border:1px solid var(--line,#a7b8b0);border-radius:16px;padding:clamp(16px,3vw,28px);margin:0 0 20px;background:var(--panel,#f1f7f3);color:var(--ink,#17342c);max-width:100%;overflow-wrap:anywhere}.voice-v191-panel h3{margin-top:0}.voice-v191-panel select{display:block;max-width:100%;width:min(100%,36rem);margin:.4rem 0 1rem;padding:.7rem}.voice-v191-panel [data-voice-status]{font-weight:600;line-height:1.5}.voice-v191-panel button{margin:.25rem .25rem .25rem 0}.voice-v191-panel details{margin-top:.6rem}.fz-letter .fz-actions{display:flex;flex-wrap:wrap;gap:6px}.fz-letter .fz-play{white-space:normal;max-width:100%}.voice-v191-panel [data-voice-status]:empty{display:none}
+
+/* Links, papers and checkpoints use the same study desk visual language. */
+body :is(.prep-wrap,.readiness,.cp-main)>.cp-hero{
+ background:radial-gradient(ellipse at 98% 100%,#2a5d51,transparent 58%),linear-gradient(128deg,#132b27,#1f493e);
+ border:1px solid #587f70;border-radius:24px;box-shadow:0 5px #bed4c9,0 16px 30px #25463923;
+}
+body :is(.prep-wrap,.readiness,.cp-main)>.cp-hero :is(p,.cp-eyebrow,.eyebrow){color:#e2f0e6}
+body :is(.prep-wrap,.readiness,.cp-main)>.cp-hero a{color:#fbe8ab}
+body :is(.prep-wrap,.readiness,.cp-main)>.cp-hero h1{font-family:Georgia,serif;font-weight:600;text-wrap:balance}
+body :is(.prep-wrap,.readiness,.cp-main) .cp-panel{
+ border-color:#bdd2c5;border-radius:17px;box-shadow:0 3px #c8ded1,0 11px 25px #25463913;
+}
+body :is(.prep-wrap,.readiness) nav{line-height:1.65}
+body :is(.prep-wrap,.readiness) nav a{display:inline-flex;align-items:center;min-height:44px}
+body :is(.prep-wrap,.readiness,.cp-main) :is(a,button,input,select,summary):focus-visible{outline:3px solid #1a795e;outline-offset:3px}
+body :is(.prep-wrap,.readiness,.cp-main) .cp-hero a:focus-visible{outline-color:#fbe8ab}
+@media(max-width:540px){body :is(.prep-wrap,.readiness,.cp-main)>.cp-hero{border-radius:18px}}

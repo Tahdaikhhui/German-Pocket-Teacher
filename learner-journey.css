@@ -33,3 +33,18 @@
 @media(max-width:760px){.gpt-welcome,.gpt-next,.gpt-explore{grid-template-columns:minmax(0,1fr)}.gpt-welcome{gap:20px;padding:20px 20px 24px}.gpt-stage-face,.gpt-stage-depth{transform:none}.gpt-stage-depth{right:-7px;bottom:-7px}.gpt-stage img{aspect-ratio:16/9;max-height:230px}.gpt-course-grid,.gpt-skill-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,148px),1fr))}}
 @media(max-width:345px){.gpt-course-grid,.gpt-skill-grid{grid-template-columns:1fr}.gpt-stage-chip{padding:5px 7px;font-size:.66rem}}
 @media(prefers-reduced-motion:reduce){.gpt-step,.gpt-skill{transition:none}.gpt-step:hover,.gpt-skill:hover{transform:none}.gpt-stage-face,.gpt-stage-depth{transform:none}}
+
+/* The four stops share one tactile, keyboard-safe visual language. */
+#app :is(.gpt-next,.gpt-step,.gpt-skill,.gpt-explore>div){
+ border-color:var(--journey-border);box-shadow:0 4px var(--journey-border),0 13px 25px var(--journey-shadow);
+}
+#app .gpt-section{margin-block:clamp(32px,5vw,62px)}
+#app .gpt-section header{max-width:68ch}
+#app .gpt-explore>div:last-child{background:linear-gradient(150deg,var(--journey-surface),var(--journey-warm))}
+#app .gpt-explore a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;margin:0 .3rem .25rem 0}
+#app :is(.gpt-welcome,.gpt-section,.gpt-next,.gpt-tools) a:focus-visible{
+ outline:3px solid var(--desk-focus,#176a52);outline-offset:3px;
+}
+@media(prefers-reduced-motion:reduce){
+ #app :is(.gpt-stage-face,.gpt-stage-depth,.gpt-step,.gpt-skill){animation:none!important;transition:none!important}
+}
