@@ -22,5 +22,9 @@ native-17.mp3 — Straße — Kampy — CC BY-SA 3.0 (https://creativecommons.or
 native-20.mp3 — Maus — Kampy — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:De-Maus.ogg
 native-21.mp3 — heute — Kampy — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:De-heute.ogg
 native-22.mp3 — spielen — Kampy — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:De-spielen.ogg
-external link — Schule — Jeuwre — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:De-Schule.ogg
-external link — Zeit — Dinock90 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:De-Zeit.ogg
+human-schule.mp3 — Schule — Jeuwre — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:De-Schule.ogg
+human-zeit.mp3 — Zeit — Dinock90 — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:De-Zeit.ogg
+human-elefant.mp3 — Elefant — Kampy — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:De-Elefant.ogg
+human-katze.mp3 — Katze — Kampy — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) — https://commons.wikimedia.org/wiki/File:De-Katze.ogg
+human-garten.mp3 — Garten — Jeuwre — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:De-Garten.ogg
+human-igel.mp3 — Igel — Jeuwre — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — https://commons.wikimedia.org/wiki/File:De-Igel.ogg
