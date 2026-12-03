@@ -1,0 +1,746 @@
+{
+  "version": "16.4",
+  "status": "short-form_unofficial_module_training",
+  "officialSources": {
+    "B1": "https://www.goethe.de/ins/de/en/prf/gzb1.cfm",
+    "B2": "https://www.goethe.de/ins/de/en/prf/gzb2.cfm"
+  },
+  "sets": [
+    {
+      "level": "B1",
+      "title": "Ein neuer Treffpunkt im Viertel",
+      "reading": "In einem alten Ladenlokal in der Rosenstraße ist ein Nachbarschaftstreff entstanden. Früher stand das Gebäude zwei Jahre lang leer. Seit April organisieren Freiwillige dort Sprachcafés, einen Reparaturnachmittag und Hilfe bei Bewerbungen. Besonders beliebt ist das Sprachcafé am Mittwoch: Menschen aus verschiedenen Ländern sprechen eine Stunde Deutsch und lernen dabei ihre Nachbarn kennen. Das Angebot ist kostenlos, doch für die Reparaturwerkstatt müssen Besucher Ersatzteile selbst bezahlen. Die Stadt unterstützt das Projekt mit einem kleinen Zuschuss. Trotzdem reicht das Geld noch nicht für eine Heizung im zweiten Raum. Deshalb sucht das Team weitere Spenden. Projektleiterin Frau König betont, dass man nicht perfekt Deutsch sprechen müsse, um mitzumachen. Wer helfen möchte, kann sich direkt im Treff melden oder an einem offenen Planungstreffen teilnehmen. Dieses findet an jedem ersten Montag im Monat um 18 Uhr statt. Die nächste große Aktion ist ein gemeinsames Abendessen, bei dem alle Gäste ein Gericht mitbringen.",
+      "readingQuestions": [
+        {
+          "prompt": "Warum wurde der Nachbarschaftstreff gegründet?",
+          "options": [
+            "Weil die Stadt eine neue Bibliothek brauchte.",
+            "Weil ein leer stehender Ort gemeinsam genutzt werden sollte.",
+            "Weil das Sprachcafé Eintritt verlangen wollte."
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Was müssen Besucher der Reparaturwerkstatt selbst bezahlen?",
+          "options": [
+            "Die Ersatzteile.",
+            "Den Unterricht.",
+            "Die Raummiete."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Wann findet das offene Planungstreffen statt?",
+          "options": [
+            "Jeden Mittwoch um 18 Uhr.",
+            "Am ersten Freitag im Monat.",
+            "Am ersten Montag im Monat."
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Wofür werden zusätzliche Spenden gebraucht?",
+          "options": [
+            "Für eine Heizung im zweiten Raum.",
+            "Für eine Reise der Freiwilligen.",
+            "Für neue Parkplätze."
+          ],
+          "answer": 0
+        }
+      ],
+      "listening": "Frau König: Hallo Ben, kannst du am Mittwoch beim Sprachcafé helfen? Ben: Am Mittwoch habe ich bis sechs Uhr einen Kurs. Wann beginnt das Café? Frau König: Schon um fünf. Aber du könntest ab halb sieben die Tische für das Abendessen vorbereiten. Ben: Das geht. Sollen die Gäste etwas mitbringen? Frau König: Ja, alle bringen ein Gericht mit. Getränke besorgen wir. Ben: Und wo treffen wir uns? Frau König: Direkt im Nachbarschaftstreff in der Rosenstraße. Ben: Gut, dann komme ich um halb sieben.",
+      "listeningQuestions": [
+        {
+          "prompt": "Warum kann Ben nicht gleich zu Beginn helfen?",
+          "options": [
+            "Er arbeitet im Supermarkt.",
+            "Er besucht einen Kurs.",
+            "Er ist im Urlaub."
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Welche Aufgabe übernimmt Ben?",
+          "options": [
+            "Er bereitet Tische vor.",
+            "Er holt Getränke aus dem Bahnhof.",
+            "Er leitet das Sprachcafé."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Was sollen die Gäste zum Abendessen mitbringen?",
+          "options": [
+            "Einen Stuhl.",
+            "Geld für den Eintritt.",
+            "Ein Gericht."
+          ],
+          "answer": 2
+        }
+      ],
+      "writing": "Schreiben Sie eine E-Mail an den Nachbarschaftstreff (ca. 80–100 Wörter). Erklären Sie, warum Sie mithelfen möchten, nennen Sie Ihre verfügbaren Zeiten und fragen Sie nach einer konkreten Aufgabe. Achten Sie auf Anrede, Anlass und Schluss.",
+      "speaking": "Planen Sie mit einem Lernpartner ein gemeinsames Stadtteilfest. Besprechen Sie Ort, Termin, Aufgaben und mögliche Schwierigkeiten. Geben Sie anschließend eine kurze persönliche Begründung, warum ehrenamtliche Arbeit sinnvoll sein kann.",
+      "focus": "Ehrenamt, Nachbarschaft, Absprachen",
+      "id": "b1-1",
+      "number": 1,
+      "origin": "original_generated_for_gpt_training_v16_4",
+      "review": "author_draft_not_externally_proofread",
+      "moduleDurations": {
+        "reading": 65,
+        "listening": 40,
+        "writing": 60,
+        "speaking": 15
+      },
+      "practiceDurations": {
+        "reading": 15,
+        "listening": 12,
+        "writing": 25,
+        "speaking": 10
+      }
+    },
+    {
+      "level": "B1",
+      "title": "Ein Kurs neben der Arbeit",
+      "reading": "Viele Menschen möchten sich beruflich weiterbilden, haben aber nach der Arbeit wenig Zeit. Die Volkshochschule West bietet deshalb einen neuen Kurs an: „Digitale Werkzeuge im Büro“. Der Unterricht findet dienstags online und samstags im Kursraum statt. Wer nicht jeden Samstag teilnehmen kann, erhält die wichtigsten Unterlagen am folgenden Montag. Eine Abschlussprüfung gibt es nicht; am Ende bearbeiten die Teilnehmenden ein kleines gemeinsames Projekt. Die Kursgebühr beträgt 120 Euro. Arbeitsuchende können einen ermäßigten Preis beantragen, müssen dafür aber einen Nachweis einreichen. Die Kursleiterin, Frau Baum, rät allen Interessierten, vor der Anmeldung ihre technischen Geräte zu prüfen. Ein Smartphone reicht für einige Aufgaben nicht aus. Wer keinen Laptop hat, darf während des Unterrichts einen Computer der Schule benutzen. Die Teilnehmerzahl ist auf zwölf Personen begrenzt. Bei mehr Anmeldungen entscheidet nicht die Reihenfolge, sondern ein kurzes Beratungsgespräch.",
+      "readingQuestions": [
+        {
+          "prompt": "Wie findet der Kurs statt?",
+          "options": [
+            "Nur am Samstag online.",
+            "Dienstags online und samstags vor Ort.",
+            "Jeden Tag im Büro."
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Was machen die Teilnehmenden am Ende?",
+          "options": [
+            "Sie schreiben eine große Prüfung.",
+            "Sie halten eine öffentliche Rede.",
+            "Sie bearbeiten ein gemeinsames Projekt."
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Was ist für den günstigeren Preis erforderlich?",
+          "options": [
+            "Ein Nachweis der Arbeitslosigkeit.",
+            "Ein eigenes Auto.",
+            "Eine Empfehlung des Arbeitgebers."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Wie werden Plätze bei zu vielen Anmeldungen vergeben?",
+          "options": [
+            "Nur nach Anmeldedatum.",
+            "Durch ein Beratungsgespräch.",
+            "Durch eine Lotterie."
+          ],
+          "answer": 1
+        }
+      ],
+      "listening": "Anrufer: Guten Tag, ich interessiere mich für Ihren Bürokurs. Brauche ich einen eigenen Laptop? Mitarbeiterin: Nicht unbedingt. Im Kursraum haben wir Computer, aber für den Online-Unterricht zu Hause ist ein Laptop sehr hilfreich. Anrufer: Ich arbeite oft samstags. Kann ich trotzdem teilnehmen? Mitarbeiterin: Sie bekommen die Unterlagen, aber Sie sollten möglichst an den gemeinsamen Projektterminen dabei sein. Anrufer: Bis wann muss ich mich anmelden? Mitarbeiterin: Bis zum zwanzigsten September. Danach melden wir uns wegen eines kurzen Gesprächs.",
+      "listeningQuestions": [
+        {
+          "prompt": "Welche Technik ist für das Lernen zu Hause besonders hilfreich?",
+          "options": [
+            "Ein Laptop.",
+            "Ein Drucker.",
+            "Eine Kamera für Filme."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Was gilt für die gemeinsamen Projekttermine?",
+          "options": [
+            "Sie fallen grundsätzlich aus.",
+            "Die Teilnahme ist möglichst wichtig.",
+            "Sie sind nur für die Kursleitung."
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Was passiert nach der Anmeldung?",
+          "options": [
+            "Die Prüfung beginnt sofort.",
+            "Der Kurs wird abgesagt.",
+            "Ein Beratungsgespräch wird vereinbart."
+          ],
+          "answer": 2
+        }
+      ],
+      "writing": "Schreiben Sie einer Kollegin oder einem Kollegen (ca. 80–100 Wörter) über einen Weiterbildungskurs. Erklären Sie Ihren Lernwunsch, die Vorteile des Kurses und ein mögliches Zeitproblem. Bitten Sie um einen Rat.",
+      "speaking": "Erklären Sie kurz, welche Fähigkeiten Sie für Ihren Beruf oder Ihre Ausbildung lernen möchten. Planen Sie danach mit einem Partner einen gemeinsamen Wochenlernplan und reagieren Sie auf einen Terminkonflikt.",
+      "focus": "Weiterbildung, Arbeitsalltag, Ratschläge",
+      "id": "b1-2",
+      "number": 2,
+      "origin": "original_generated_for_gpt_training_v16_4",
+      "review": "author_draft_not_externally_proofread",
+      "moduleDurations": {
+        "reading": 65,
+        "listening": 40,
+        "writing": 60,
+        "speaking": 15
+      },
+      "practiceDurations": {
+        "reading": 15,
+        "listening": 12,
+        "writing": 25,
+        "speaking": 10
+      }
+    },
+    {
+      "level": "B1",
+      "title": "Bus, Fahrrad oder Auto?",
+      "reading": "Die Stadt Lindenfeld möchte den Verkehr im Zentrum verändern. Ab dem nächsten Frühjahr soll es mehr Fahrradwege und breitere Gehwege geben. Dafür werden einige Parkplätze wegfallen. Die Stadtverwaltung erklärt, dass viele kurze Fahrten heute noch mit dem Auto gemacht werden, obwohl sie auch mit dem Fahrrad möglich wären. Eine Befragung zeigte jedoch, dass sich viele Menschen auf den bisherigen Radwegen unsicher fühlen. Der örtliche Einzelhandel sieht die Pläne unterschiedlich. Ein Buchhändler hofft auf mehr Kunden, die zu Fuß vorbeikommen. Eine Möbelhändlerin befürchtet dagegen, dass größere Einkäufe schwieriger werden. Für ältere Menschen und Personen mit eingeschränkter Mobilität sollen zusätzliche Haltezonen eingerichtet werden. Die Entscheidung fällt im Stadtrat im Dezember. Bis dahin können Bewohner ihre Meinung online oder bei einer Bürgerversammlung äußern. Eine endgültige Finanzierung gibt es noch nicht.",
+      "readingQuestions": [
+        {
+          "prompt": "Warum plant die Stadt neue Fahrradwege?",
+          "options": [
+            "Weil sich viele Menschen auf vorhandenen Wegen unsicher fühlen.",
+            "Weil alle Autos verboten werden sollen.",
+            "Weil der Busverkehr eingestellt wurde."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Wie reagiert der Einzelhandel?",
+          "options": [
+            "Alle Geschäfte lehnen die Pläne ab.",
+            "Die Meinungen sind unterschiedlich.",
+            "Alle Geschäfte sind begeistert."
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Was soll Personen mit eingeschränkter Mobilität helfen?",
+          "options": [
+            "Kostenlose Flugtickets.",
+            "Neue Unterführungen nur für Fahrräder.",
+            "Zusätzliche Haltezonen."
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Wann fällt die Entscheidung?",
+          "options": [
+            "Im Dezember.",
+            "Im Mai.",
+            "Im nächsten Sommer."
+          ],
+          "answer": 0
+        }
+      ],
+      "listening": "Moderator: Wie kommen Sie normalerweise zur Arbeit, Frau Lenz? Frau Lenz: Meistens fahre ich mit dem Bus. Das dauert zwar zwanzig Minuten länger als mit dem Auto, aber ich kann unterwegs lesen. Moderator: Und warum fahren Sie nicht mit dem Fahrrad? Frau Lenz: Der Weg ist im Moment zu gefährlich. Wenn es neue Radwege gibt, möchte ich es versuchen. Moderator: Was halten Sie von weniger Parkplätzen? Frau Lenz: Für Menschen, die wirklich ein Auto brauchen, muss die Stadt Lösungen anbieten. Für alle anderen wäre weniger Verkehr schön.",
+      "listeningQuestions": [
+        {
+          "prompt": "Welches Verkehrsmittel benutzt Frau Lenz meistens?",
+          "options": [
+            "Das Fahrrad.",
+            "Den Bus.",
+            "Das Taxi."
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Warum fährt Frau Lenz bislang nicht mit dem Rad?",
+          "options": [
+            "Sie besitzt kein Fahrrad.",
+            "Sie kann nicht Fahrrad fahren.",
+            "Sie findet den Weg gefährlich."
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Was fordert sie für Menschen, die auf ein Auto angewiesen sind?",
+          "options": [
+            "Praktische Lösungen.",
+            "Höhere Preise.",
+            "Weniger Informationen."
+          ],
+          "answer": 0
+        }
+      ],
+      "writing": "Schreiben Sie einen Forumsbeitrag (ca. 80–100 Wörter) zur Frage „Mehr Fahrradwege oder mehr Parkplätze?“. Nennen Sie Ihre Meinung, mindestens einen Vorteil und einen Nachteil und ein Beispiel aus Ihrem Alltag.",
+      "speaking": "Besprechen Sie mit einer anderen Person, wie Sie einen gemeinsamen Ausflug organisieren möchten. Vergleichen Sie Bus, Bahn und Fahrrad. Einigen Sie sich auf ein Verkehrsmittel und begründen Sie Ihre Entscheidung.",
+      "focus": "Mobilität, Pro/Contra, Einigung",
+      "id": "b1-3",
+      "number": 3,
+      "origin": "original_generated_for_gpt_training_v16_4",
+      "review": "author_draft_not_externally_proofread",
+      "moduleDurations": {
+        "reading": 65,
+        "listening": 40,
+        "writing": 60,
+        "speaking": 15
+      },
+      "practiceDurations": {
+        "reading": 15,
+        "listening": 12,
+        "writing": 25,
+        "speaking": 10
+      }
+    },
+    {
+      "level": "B1",
+      "title": "Gesund bleiben bei der Arbeit",
+      "reading": "In der Firma Sonnenblick arbeiten viele Beschäftigte stundenlang am Bildschirm. Die Geschäftsleitung hat deshalb ein Gesundheitsprogramm begonnen. Einmal pro Woche gibt es eine kurze Bewegungspause mit einer Trainerin; außerdem dürfen Mitarbeitende ihre Arbeitsplätze ergonomisch einrichten. Die Teilnahme ist freiwillig. Einige Beschäftigte begrüßen das Angebot, weil sie nachmittags häufig Rückenschmerzen haben. Andere wünschen sich vor allem weniger Termine und klarere Pausenregeln. Der Betriebsrat hat eine Umfrage durchgeführt. Dabei zeigte sich, dass viele zwar gesund arbeiten möchten, aber in stressigen Wochen kaum eine Pause machen. Die Geschäftsleitung will deshalb die Arbeitsabläufe überprüfen. Im kommenden Monat startet außerdem ein Pilotprojekt: Zwei Teams dürfen ihre Pausenzeiten selbst planen. Nach drei Monaten wird gemeinsam ausgewertet, ob das Modell die Zufriedenheit verbessert. Das Unternehmen betont, dass persönliche Gesundheitsdaten nicht gesammelt werden.",
+      "readingQuestions": [
+        {
+          "prompt": "Ist die Teilnahme am Gesundheitsprogramm verpflichtend?",
+          "options": [
+            "Ja, für alle.",
+            "Nein, sie ist freiwillig.",
+            "Nur für neue Mitarbeitende."
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Welches Problem zeigt die Umfrage?",
+          "options": [
+            "Viele machen in stressigen Wochen kaum Pausen.",
+            "Die Räume sind zu kalt.",
+            "Niemand benutzt einen Bildschirm."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Was dürfen zwei Teams im Pilotprojekt selbst planen?",
+          "options": [
+            "Ihre Gehälter.",
+            "Die Urlaubstage aller.",
+            "Ihre Pausenzeiten."
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Welche Daten möchte die Firma nicht sammeln?",
+          "options": [
+            "Persönliche Gesundheitsdaten.",
+            "Die Abteilungsnamen.",
+            "Informationen zu Arbeitsabläufen."
+          ],
+          "answer": 0
+        }
+      ],
+      "listening": "Mitarbeiter: Frau Meier, ich habe eine Frage zum neuen Pausenmodell. Gilt es schon für alle Abteilungen? Frau Meier: Nein, zunächst nur für zwei Teams. Mitarbeiter: Müssen wir an der Bewegungspause teilnehmen? Frau Meier: Nein, das bleibt freiwillig. Mitarbeiter: Wer entscheidet nach drei Monaten über die Zukunft des Projekts? Frau Meier: Die Leitung und der Betriebsrat werten die Ergebnisse gemeinsam aus. Mitarbeiter: Gut, ich hoffe, dass wir dann weniger Stress haben.",
+      "listeningQuestions": [
+        {
+          "prompt": "Für wen gilt das neue Pausenmodell zunächst?",
+          "options": [
+            "Für zwei Teams.",
+            "Für alle Abteilungen.",
+            "Nur für die Geschäftsleitung."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Wie ist die Bewegungspause organisiert?",
+          "options": [
+            "Sie ist verpflichtend.",
+            "Sie ist freiwillig.",
+            "Sie findet nur am Wochenende statt."
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Wer wertet das Projekt aus?",
+          "options": [
+            "Nur die Trainerin.",
+            "Nur die Beschäftigten.",
+            "Geschäftsleitung und Betriebsrat."
+          ],
+          "answer": 2
+        }
+      ],
+      "writing": "Schreiben Sie eine formelle E-Mail an Ihre Teamleitung (ca. 80–100 Wörter). Schildern Sie ein Problem mit Arbeits- und Pausenzeiten, machen Sie einen konkreten Vorschlag und bitten Sie um Rückmeldung.",
+      "speaking": "Halten Sie einen kurzen Vortrag über gesunde Gewohnheiten im Alltag. Planen Sie danach mit einem Partner drei Verbesserungen für Ihren Arbeitsplatz. Reagieren Sie höflich auf einen anderen Vorschlag.",
+      "focus": "Gesundheit, Arbeitsorganisation, höfliche Vorschläge",
+      "id": "b1-4",
+      "number": 4,
+      "origin": "original_generated_for_gpt_training_v16_4",
+      "review": "author_draft_not_externally_proofread",
+      "moduleDurations": {
+        "reading": 65,
+        "listening": 40,
+        "writing": 60,
+        "speaking": 15
+      },
+      "practiceDurations": {
+        "reading": 15,
+        "listening": 12,
+        "writing": 25,
+        "speaking": 10
+      }
+    },
+    {
+      "level": "B2",
+      "title": "Künstliche Intelligenz im Unterricht",
+      "reading": "An vielen Schulen wird inzwischen darüber diskutiert, wie künstliche Intelligenz sinnvoll eingesetzt werden kann. Befürworter argumentieren, dass Lernprogramme schwierige Inhalte unterschiedlich erklären und Lehrkräfte bei Routineaufgaben entlasten können. Besonders Schülerinnen und Schüler mit sehr verschiedenen Vorkenntnissen könnten davon profitieren. Kritiker warnen allerdings davor, dass automatisch erzeugte Antworten überzeugend klingen können, obwohl sie Fehler enthalten. Hinzu kommt die Sorge, dass Lernende Aufgaben nur noch abgeben, ohne die zugrunde liegenden Zusammenhänge zu verstehen. Eine Arbeitsgruppe aus Lehrkräften, Eltern und Jugendlichen schlägt deshalb einen Mittelweg vor: KI-Werkzeuge sollen im Unterricht erprobt, ihre Grenzen aber ausdrücklich besprochen werden. Hausarbeiten könnten künftig neben dem Ergebnis auch eine kurze Dokumentation des Arbeitsprozesses verlangen. Wichtig wäre außerdem, dass niemand gezwungen wird, private Daten an unbekannte Anbieter zu übermitteln. Die Debatte zeigt: Nicht allein die technische Leistungsfähigkeit entscheidet über den Bildungswert, sondern die Regeln, unter denen die Technik eingesetzt wird.",
+      "readingQuestions": [
+        {
+          "prompt": "Welche mögliche Stärke von KI-Programmen wird genannt?",
+          "options": [
+            "Sie ersetzen vollständig den Unterricht.",
+            "Sie können Inhalte unterschiedlich erklären.",
+            "Sie überprüfen automatisch jede Quelle fehlerfrei."
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Wovor warnen Kritiker ausdrücklich?",
+          "options": [
+            "Vor überzeugend klingenden, aber falschen Antworten.",
+            "Vor zu wenig digitaler Ausstattung in allen Schulen.",
+            "Vor sinkenden Strompreisen."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Was könnte bei Hausarbeiten zusätzlich verlangt werden?",
+          "options": [
+            "Ein kostenpflichtiges Abonnement.",
+            "Eine längere Einleitung ohne Quellen.",
+            "Eine Dokumentation des Arbeitsprozesses."
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Was gilt dem Text zufolge als entscheidend?",
+          "options": [
+            "Allein die Geschwindigkeit der Software.",
+            "Auch Regeln für ihren Einsatz.",
+            "Eine Pflicht zur Nutzung privater Konten."
+          ],
+          "answer": 1
+        }
+      ],
+      "listening": "Moderatorin: Im Schulversuch dürfen die Klassen KI-Werkzeuge verwenden. Wie verhindert man, dass Aufgaben einfach kopiert werden? Lehrerin: Wir lassen die Jugendlichen erklären, wie sie zu ihren Ergebnissen gekommen sind. Außerdem vergleichen sie Antworten mit verlässlichen Quellen. Moderatorin: Was passiert, wenn eine Familie der Datennutzung widerspricht? Lehrerin: Dann bieten wir gleichwertige Alternativen ohne Registrierung an. Moderatorin: Gibt es schon Belege für bessere Noten? Lehrerin: Dafür ist der Versuch zu kurz. Zunächst beobachten wir, ob die Schülerinnen und Schüler besser begründen und selbstständiger arbeiten.",
+      "listeningQuestions": [
+        {
+          "prompt": "Wie sollen Lernende den Arbeitsprozess sichtbar machen?",
+          "options": [
+            "Indem sie ihre Entscheidungen erklären.",
+            "Indem sie die Antworten geheim halten.",
+            "Indem sie längere Passwörter verwenden."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Was gibt es bei Datenschutzbedenken?",
+          "options": [
+            "Eine verpflichtende Registrierung.",
+            "Gleichwertige Alternativen.",
+            "Den Ausschluss vom Unterricht."
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Warum werden noch keine besseren Noten behauptet?",
+          "options": [
+            "Weil es keinen Unterricht gibt.",
+            "Weil alle Ergebnisse verloren sind.",
+            "Weil der Versuch zu kurz läuft."
+          ],
+          "answer": 2
+        }
+      ],
+      "writing": "Verfassen Sie einen argumentativen Forumsbeitrag (ca. 150–180 Wörter): Soll KI bei Hausarbeiten erlaubt sein? Nehmen Sie eine differenzierte Position ein, erläutern Sie zwei Argumente und einen möglichen Einwand und schließen Sie mit einer begründeten Empfehlung.",
+      "speaking": "Bereiten Sie einen strukturierten Kurzvortrag zu digitalem Lernen vor. Diskutieren Sie anschließend mit einem Partner die Grenzen automatisierter Bewertung und reagieren Sie auf ein Gegenargument. Verwenden Sie differenzierende Redemittel.",
+      "focus": "Argumentation, Medienkompetenz, Datenschutz",
+      "id": "b2-1",
+      "number": 1,
+      "origin": "original_generated_for_gpt_training_v16_4",
+      "review": "author_draft_not_externally_proofread",
+      "moduleDurations": {
+        "reading": 65,
+        "listening": 40,
+        "writing": 75,
+        "speaking": 15
+      },
+      "practiceDurations": {
+        "reading": 15,
+        "listening": 12,
+        "writing": 30,
+        "speaking": 10
+      }
+    },
+    {
+      "level": "B2",
+      "title": "Die Vier-Tage-Woche auf dem Prüfstand",
+      "reading": "Ein mittelständisches Unternehmen testet seit einem halben Jahr eine Vier-Tage-Woche bei unverändertem Monatsgehalt. Die Beschäftigten arbeiten insgesamt etwas weniger, müssen ihre Aufgaben jedoch sorgfältiger koordinieren. Laut einer internen Befragung berichten viele über bessere Erholung und weniger Fehlzeiten. Die Geschäftsführung verweist allerdings darauf, dass die bisherigen Zahlen noch keinen eindeutigen Schluss über die Produktivität zulassen. Während sich einige Teams gut auf kürzere Besprechungen und feste Konzentrationszeiten eingestellt haben, entstehen im Kundendienst weiterhin Engpässe am Freitagnachmittag. Auch die Frage, ob Teilzeitkräfte im gleichen Umfang profitieren, ist noch offen. Ein unabhängiges Forschungsinstitut begleitet das Projekt und will die Entwicklung über ein volles Jahr beobachten. Der Betriebsrat unterstützt die Fortsetzung, verlangt aber transparente Kriterien: Neben Umsatz und Bearbeitungszeit sollen Arbeitsbelastung, Kundenzufriedenheit und Gesundheit berücksichtigt werden. Erst danach soll entschieden werden, ob die Regelung dauerhaft eingeführt wird.",
+      "readingQuestions": [
+        {
+          "prompt": "Was ist bislang über die Produktivität bekannt?",
+          "options": [
+            "Eine dauerhafte Steigerung ist bewiesen.",
+            "Es liegen noch keine eindeutigen Schlüsse vor.",
+            "Sie wurde gar nicht beobachtet."
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Wo entstehen weiterhin Probleme?",
+          "options": [
+            "Im Kundendienst am Freitagnachmittag.",
+            "Nur bei der Gehaltsabrechnung.",
+            "Bei allen Besprechungen am Montag."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Was fordert der Betriebsrat für die Bewertung?",
+          "options": [
+            "Nur den Umsatz als Kriterium.",
+            "Eine sofortige endgültige Entscheidung.",
+            "Mehrere transparente Kriterien."
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Warum wird das Projekt weiter beobachtet?",
+          "options": [
+            "Um eine fundierte Entscheidung zu ermöglichen.",
+            "Um Urlaubsansprüche abzuschaffen.",
+            "Um die Arbeitszeit täglich zu erhöhen."
+          ],
+          "answer": 0
+        }
+      ],
+      "listening": "Moderator: Sie haben die Vier-Tage-Woche ausprobiert. Welche Bilanz ziehen Sie? Teamleiterin: Die Mitarbeitenden sind motiviert, aber wir haben die Abläufe stärker geändert als erwartet. Moderator: Liegt das nur an der kürzeren Arbeitszeit? Teamleiterin: Nein. Wir haben zum Beispiel unnötige Besprechungen gestrichen. Moderator: Können andere Betriebe Ihr Modell übernehmen? Teamleiterin: Nicht unverändert. Ein Krankenhaus muss anders planen als ein Softwareunternehmen. Moderator: Wann entscheiden Sie über die Fortsetzung? Teamleiterin: Nach Abschluss der unabhängigen Auswertung im Frühjahr.",
+      "listeningQuestions": [
+        {
+          "prompt": "Welche Maßnahme wurde zusätzlich zur Arbeitszeitänderung eingeführt?",
+          "options": [
+            "Unnötige Besprechungen wurden gestrichen.",
+            "Die Bezahlung wurde abgeschafft.",
+            "Alle Arbeitsplätze wurden geschlossen."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Wie bewertet die Teamleiterin die Übertragbarkeit?",
+          "options": [
+            "Das Modell passt überall unverändert.",
+            "Es hängt von der jeweiligen Branche ab.",
+            "Nur staatliche Einrichtungen dürfen es nutzen."
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Wann fällt eine Entscheidung?",
+          "options": [
+            "Noch am selben Tag.",
+            "Vor Beginn des Versuchs.",
+            "Nach der unabhängigen Auswertung."
+          ],
+          "answer": 2
+        }
+      ],
+      "writing": "Verfassen Sie einen differenzierten Kommentar (ca. 150–180 Wörter): Sollte die Vier-Tage-Woche zum Standard werden? Unterscheiden Sie zwischen Branchen, wägen Sie Chancen und Risiken ab und formulieren Sie ein begründetes Fazit.",
+      "speaking": "Halten Sie einen kurzen Vortrag über neue Arbeitszeitmodelle und diskutieren Sie mit einem Partner, welche Bewertungskriterien fair wären. Gehen Sie auf einen Einwand zur Kundenerreichbarkeit ein.",
+      "focus": "Arbeitswelt, Evidenz, Abwägung",
+      "id": "b2-2",
+      "number": 2,
+      "origin": "original_generated_for_gpt_training_v16_4",
+      "review": "author_draft_not_externally_proofread",
+      "moduleDurations": {
+        "reading": 65,
+        "listening": 40,
+        "writing": 75,
+        "speaking": 15
+      },
+      "practiceDurations": {
+        "reading": 15,
+        "listening": 12,
+        "writing": 30,
+        "speaking": 10
+      }
+    },
+    {
+      "level": "B2",
+      "title": "Wohnraum und gerechte Stadtentwicklung",
+      "reading": "In einer schnell wachsenden Stadt steigen die Mieten seit Jahren deutlich. Die Verwaltung plant deshalb, auf einem ehemaligen Industriegrundstück neue Wohnungen zu errichten. Ein Teil soll zu langfristig begrenzten Mieten angeboten werden, ein anderer Teil zu marktüblichen Preisen. Damit möchte die Stadt den Bau finanzierbar halten. Bürgerinitiativen begrüßen grundsätzlich zusätzlichen Wohnraum, kritisieren jedoch, dass das Viertel bisher wenig Grünflächen besitzt. Sie schlagen vor, die geplanten Parkplätze zu reduzieren und stattdessen einen öffentlichen Park anzulegen. Bauunternehmen warnen wiederum, dass strengere Vorgaben die Kosten erhöhen könnten. In einer Anhörung betonte die Bürgermeisterin, dass nicht jede Forderung gleichzeitig erfüllt werden könne. Sie kündigte an, verschiedene Varianten mit ihren finanziellen und sozialen Folgen öffentlich vergleichen zu lassen. Noch ist weder die Zahl der Wohnungen endgültig festgelegt noch die Verkehrsanbindung geklärt. Die nächsten Monate werden daher zeigen, ob aus den unterschiedlichen Interessen ein tragfähiger Kompromiss entstehen kann.",
+      "readingQuestions": [
+        {
+          "prompt": "Warum sind zwei Mietmodelle vorgesehen?",
+          "options": [
+            "Weil die Finanzierung berücksichtigt werden soll.",
+            "Weil es keine Sozialwohnungen geben darf.",
+            "Weil alle Gebäude verkauft werden müssen."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Welche Alternative schlagen Bürgerinitiativen vor?",
+          "options": [
+            "Mehr Parkplätze statt Wohnungen.",
+            "Weniger Parkplätze und einen öffentlichen Park.",
+            "Den vollständigen Abriss des Viertels."
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Welche Frage ist noch offen?",
+          "options": [
+            "Der Name der Bürgermeisterin.",
+            "Die Lage des Industriegrundstücks.",
+            "Die Verkehrsanbindung."
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Welches Ziel hat der angekündigte Vergleich der Varianten?",
+          "options": [
+            "Die Folgen transparent zu machen.",
+            "Die Bürgerbeteiligung abzuschaffen.",
+            "Nur die Bauzeit zu verkürzen."
+          ],
+          "answer": 0
+        }
+      ],
+      "listening": "Stadtplanerin: Unser Entwurf sieht Wohnungen, eine Kita und neue Wege vor. Vertreterin der Initiative: Uns fehlt eine ausreichend große Grünfläche. Wo sollen Kinder spielen? Stadtplanerin: Wir prüfen, ob wir eine Parkgarage kleiner planen können. Vertreterin: Wichtig wäre auch eine gute Busverbindung, damit nicht alle ein Auto brauchen. Stadtplanerin: Darüber sprechen wir bereits mit dem Verkehrsunternehmen. Vertreterin: Wann können Bürgerinnen und Bürger die Varianten vergleichen? Stadtplanerin: Die Pläne sollen im Oktober öffentlich vorgestellt werden. Danach gibt es eine weitere Diskussionsrunde.",
+      "listeningQuestions": [
+        {
+          "prompt": "Welche Einrichtung gehört bereits zum Entwurf?",
+          "options": [
+            "Eine Kita.",
+            "Ein Einkaufszentrum.",
+            "Ein Fußballstadion."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Was wird hinsichtlich des Parkens geprüft?",
+          "options": [
+            "Ob alle Parkplätze kostenlos werden.",
+            "Ob die Parkgarage kleiner sein kann.",
+            "Ob eine neue Autobahn nötig ist."
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Wann werden die Varianten öffentlich gezeigt?",
+          "options": [
+            "Im Januar.",
+            "Im Mai.",
+            "Im Oktober."
+          ],
+          "answer": 2
+        }
+      ],
+      "writing": "Verfassen Sie einen argumentativen Leserbrief (ca. 150–180 Wörter) zur Frage „Wie soll ein neues Stadtviertel geplant werden?“. Beziehen Sie Wohnen, Verkehr und Grünflächen ein, nennen Sie mögliche Zielkonflikte und schlagen Sie einen Kompromiss vor.",
+      "speaking": "Präsentieren Sie zwei unterschiedliche Konzepte für ein neues Stadtviertel. Vergleichen Sie deren soziale und ökologische Folgen. Diskutieren Sie anschließend mit einem Partner, welchen Kompromiss Sie unterstützen.",
+      "focus": "Stadtentwicklung, soziale Gerechtigkeit, Kompromisse",
+      "id": "b2-3",
+      "number": 3,
+      "origin": "original_generated_for_gpt_training_v16_4",
+      "review": "author_draft_not_externally_proofread",
+      "moduleDurations": {
+        "reading": 65,
+        "listening": 40,
+        "writing": 75,
+        "speaking": 15
+      },
+      "practiceDurations": {
+        "reading": 15,
+        "listening": 12,
+        "writing": 30,
+        "speaking": 10
+      }
+    },
+    {
+      "level": "B2",
+      "title": "Digitale Verwaltung und Vertrauen",
+      "reading": "Immer mehr Behörden bieten Anträge und Termine online an. Befürworter erhoffen sich kürzere Wartezeiten, weniger Papier und einen besseren Überblick über den Bearbeitungsstand. Zugleich zeigt eine Bürgerbefragung, dass digitale Angebote nicht für alle Menschen gleichermaßen zugänglich sind. Ältere Personen, Menschen mit Behinderungen und Personen mit geringen Deutschkenntnissen stoßen teilweise auf zusätzliche Hürden. Die Stadtverwaltung plant daher, digitale Formulare verständlicher zu gestalten und persönliche Beratung weiterhin anzubieten. Eine Datenschutzbeauftragte weist darauf hin, dass nicht nur die technische Sicherheit zählt: Bürgerinnen und Bürger müssen auch nachvollziehen können, welche Daten zu welchem Zweck gespeichert werden. Kritisch sieht sie besonders die automatische Verknüpfung von Informationen aus verschiedenen Ämtern, wenn dafür keine klare Rechtsgrundlage besteht. Ein neues Pilotprojekt setzt deshalb auf transparente Hinweise, sparsame Datenerhebung und freiwillige Nutzertests. Ob dadurch tatsächlich mehr Vertrauen entsteht, soll eine unabhängige Evaluation zeigen.",
+      "readingQuestions": [
+        {
+          "prompt": "Was versprechen sich Befürworter digitaler Behördenangebote?",
+          "options": [
+            "Kürzere Wartezeiten und weniger Papier.",
+            "Die Abschaffung aller persönlichen Gespräche.",
+            "Die automatische Weitergabe privater Daten."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Welches Problem wurde in der Bürgerbefragung sichtbar?",
+          "options": [
+            "Zu viele freie Termine.",
+            "Unterschiedlicher Zugang zu digitalen Angeboten.",
+            "Ein vollständiges Verbot von Onlineformularen."
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Was bewertet die Datenschutzbeauftragte besonders kritisch?",
+          "options": [
+            "Leicht verständliche Formulare.",
+            "Freiwillige Nutzertests.",
+            "Datenverknüpfung ohne klare Rechtsgrundlage."
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Wie soll die Wirkung des Pilotprojekts geprüft werden?",
+          "options": [
+            "Durch eine unabhängige Evaluation.",
+            "Nur anhand von Werbekampagnen.",
+            "Ausschließlich durch die Anzahl der Computer."
+          ],
+          "answer": 0
+        }
+      ],
+      "listening": "Journalistin: Warum können Bürgerinnen und Bürger ihre Daten nicht einfach einmal eingeben und für alle Ämter nutzen? Datenschutzbeauftragter: Technisch wäre manches möglich. Aber die rechtlichen Grenzen und der konkrete Zweck müssen klar sein. Journalistin: Viele empfinden die Formulare als kompliziert. Datenschutzbeauftragter: Deshalb testen wir neue Versionen mit unterschiedlichen Nutzergruppen. Journalistin: Wird es künftig noch Beratung am Schalter geben? Datenschutzbeauftragter: Ja. Digitale Angebote sollen den Zugang erweitern, nicht Menschen ausschließen, die Hilfe vor Ort benötigen.",
+      "listeningQuestions": [
+        {
+          "prompt": "Welche Bedingung nennt der Datenschutzbeauftragte für die Datenverwendung?",
+          "options": [
+            "Einen klaren Zweck und rechtliche Grenzen.",
+            "Ein einziges Passwort für alle.",
+            "Die Zustimmung aller Ämter ohne Rechtsgrundlage."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Wie werden neue Formulare geprüft?",
+          "options": [
+            "Nur durch Softwareentwickler.",
+            "Mit unterschiedlichen Nutzergruppen.",
+            "Ohne Testphase."
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Was soll mit der persönlichen Beratung geschehen?",
+          "options": [
+            "Sie wird vollständig eingestellt.",
+            "Sie wird nur noch telefonisch angeboten.",
+            "Sie bleibt als Zugangsmöglichkeit erhalten."
+          ],
+          "answer": 2
+        }
+      ],
+      "writing": "Schreiben Sie eine Stellungnahme (ca. 150–180 Wörter) zur digitalen Verwaltung. Diskutieren Sie Effizienz, Barrierefreiheit und Datenschutz, greifen Sie ein Gegenargument auf und schlagen Sie eine konkrete Verbesserung vor.",
+      "speaking": "Halten Sie einen Kurzvortrag über Chancen und Risiken digitaler Behördendienste. Diskutieren Sie danach mit einem Partner, welche Informationen Behörden austauschen dürfen sollten und wie man Menschen ohne digitale Erfahrung unterstützt.",
+      "focus": "Öffentliche Dienste, Datenschutz, Inklusion",
+      "id": "b2-4",
+      "number": 4,
+      "origin": "original_generated_for_gpt_training_v16_4",
+      "review": "author_draft_not_externally_proofread",
+      "moduleDurations": {
+        "reading": 65,
+        "listening": 40,
+        "writing": 75,
+        "speaking": 15
+      },
+      "practiceDurations": {
+        "reading": 15,
+        "listening": 12,
+        "writing": 30,
+        "speaking": 10
+      }
+    }
+  ]
+}

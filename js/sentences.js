@@ -1,0 +1,33 @@
+import {$,h,data,params,level,levels,activeLevel,get,set,sectionHead,listen,linkGermanWords} from './core.js';
+
+// Filter and practise all contextual domain sentences, with explicit state and honest model comparison.
+const root=$('#app');
+const norm=s=>String(s||'').normalize('NFC').toLocaleLowerCase('de').replace(/[„“”"'.,!?;:()–—]/g,' ').replace(/\s+/g,' ').trim();
+const bookmarkKey=d=>'domain:'+d+':bookmarks';
+export async function sentences(){
+ const ds=(await data('domains-v14')).domains;const cards=ds.flatMap(d=>d.sentences.map(s=>({...s,level:d.level,domain:d.title,domainId:d.id})));
+ let l=level(params.get('level')||activeLevel()),d=params.get('domain')||'all',q='',page=0,mode='browse';
+ root.innerHTML=sectionHead('SENTENCE LIBRARY','Sentence Observatory','Search all contextual sentences from A1 through B2, listen to German, bookmark useful examples, and check active recall without leaving the page.')+
+ `<div class="v13-hero-ribbon"><span class="v13-live-dot"></span> SEARCHABLE BILINGUAL CORPUS <span class="v13-ribbon-end">${cards.length.toLocaleString('en')} SENTENCE PLACEMENTS</span></div>
+ <section class="v13-sentence-controls paper"><label class="field">Search German or English<input id="sentenceQuery" type="search" placeholder="Try: könnte, Termin, privacy…" autocomplete="off"></label><label class="field">CEFR level<select id="sentenceLevel">${levels.map(x=>`<option>${x}</option>`).join('')}</select></label><label class="field">Domain<select id="sentenceDomain"></select></label><label class="field">Study mode<select id="sentenceMode"><option value="browse">Explore and listen</option><option value="recall">German recall</option><option value="saved">Bookmarked sentences</option></select></label></section><div id="sentenceResultsInfo" class="v13-results-info" role="status"></div><div id="sentenceResults" class="v13-sentence-results"></div><div class="v13-pager" id="sentencePager"></div><p class="fine">These are contextual practice sentences, not individually verified dictionary headwords. The comparisons in Recall mode only test equality with one model answer; other grammatical alternatives can be valid.</p>`;
+ const domain=$('#sentenceDomain');function domainOptions(){const filtered=ds.filter(x=>x.level===l);domain.innerHTML='<option value="all">All '+l+' domains</option>'+filtered.map(x=>`<option value="${h(x.id)}">${h(x.title)}</option>`).join('');if(!filtered.some(x=>x.id===d))d='all';domain.value=d;}
+ const saved=s=>{const a=get(bookmarkKey(s.domainId),[]);return Array.isArray(a)&&a.includes(s.id)};
+ function filtered(){return cards.filter(s=>s.level===l&&(d==='all'||s.domainId===d)&&(mode!=='saved'||saved(s))&&(!q||(s.de+' '+s.en+' '+s.domain).toLocaleLowerCase('de').includes(q)))}
+ function draw(){const arr=filtered(),limit=12;page=Math.min(page,Math.max(0,Math.ceil(arr.length/limit)-1));const start=page*limit,items=arr.slice(start,start+limit);
+  $('#sentenceResultsInfo').textContent=arr.length+' matching sentences · showing '+(arr.length?start+1:0)+'–'+Math.min(start+limit,arr.length)+'.';
+  $('#sentenceResults').innerHTML=items.length?items.map(s=>`<article class="v13-sentence-card" data-id="${h(s.id)}"><div class="v13-sentence-index"><span>${h(s.level)} · ${h(s.domain)}</span><small>Scene ${s.scene}</small></div>${mode==='recall'?`<div class="v13-big-de">${h(s.en)}</div><label class="field">Translate into German<textarea class="v13-recall-input" lang="de" spellcheck="false" rows="2" maxlength="500"></textarea></label><button type="button" class="primary" data-recall-check>Check German</button><div class="v13-recall-feedback" role="status"></div>`:`<p class="v13-sentence-de" lang="de">${linkGermanWords(s.de)}</p><p class="v13-sentence-en" hidden>${h(s.en)}</p>`}<div class="v13-sentence-actions">${listen(s.de,'Hear German')}<button type="button" data-sentence-reveal>${mode==='recall'?'Reveal model':'Show English'}</button><button type="button" data-sentence-save>${saved(s)?'Saved ✓':'Save sentence'}</button><a href="/German-Pocket-Teacher/domains/?level=${s.level}&domain=${encodeURIComponent(s.domainId)}">Study domain ↗</a></div></article>`).join(''):'<div class="paper v13-empty"><h2>No sentence matches</h2><p>Try a shorter search, another level, or turn off Saved only.</p></div>';
+  const totalPages=Math.ceil(arr.length/limit);$('#sentencePager').innerHTML=totalPages>1?`<button id="sentencePrev" ${page===0?'disabled':''}>← Previous</button><span>Page ${page+1} of ${totalPages}</span><button id="sentenceNext" ${page===totalPages-1?'disabled':''}>Next →</button>`:'';
+  $('#sentencePrev')?.addEventListener('click',()=>{page--;draw();$('#sentenceResultsInfo').scrollIntoView({block:'start'})});
+  $('#sentenceNext')?.addEventListener('click',()=>{page++;draw();$('#sentenceResultsInfo').scrollIntoView({block:'start'})});
+ }
+ $('#sentenceResults').addEventListener('click',e=>{const el=e.target.closest('[data-id]');if(!el)return;const s=cards.find(x=>x.id===el.dataset.id);if(!s)return;
+  if(e.target.closest('[data-sentence-save]')){let a=get(bookmarkKey(s.domainId),[]);if(!Array.isArray(a))a=[];const exists=a.includes(s.id);a=exists?a.filter(x=>x!==s.id):[...a,s.id];if(set(bookmarkKey(s.domainId),a)){if(mode==='saved')draw();else el.querySelector('[data-sentence-save]').textContent=exists?'Save sentence':'Saved ✓'}return}
+  if(e.target.closest('[data-sentence-reveal]')){if(mode==='recall'){let f=el.querySelector('.v13-recall-feedback');f.innerHTML=`<div class="v13-model"><b>Model:</b> <span lang="de">${h(s.de)}</span></div><p class="fine">Model revealed without submitting a checked attempt.</p>`}else{const target=el.querySelector('.v13-sentence-en');target.hidden=!target.hidden;el.querySelector('[data-sentence-reveal]').textContent=target.hidden?'Show English':'Hide English'}return}
+  if(e.target.closest('[data-recall-check]')){const value=el.querySelector('.v13-recall-input').value.trim(),feedback=el.querySelector('.v13-recall-feedback');if(!value){feedback.textContent='Write a German answer before checking.';return}
+   const exact=norm(value)===norm(s.de);const id='sentences:attempt:'+s.id;set(id,{draft:value,exact,time:Date.now()});feedback.innerHTML=`<div class="v13-model"><b>${exact?'Exact model match':'Checked; compare with model'}</b><p lang="de">${h(s.de)}</p><p>${h(s.en)}</p></div>`;return}
+ });
+ $('#sentenceQuery').oninput=e=>{q=e.target.value.trim().toLocaleLowerCase('de');page=0;draw()};
+ $('#sentenceLevel').value=l;$('#sentenceLevel').onchange=e=>{l=level(e.target.value);page=0;d='all';domainOptions();draw()};
+ domain.onchange=e=>{d=e.target.value;page=0;draw()};
+ $('#sentenceMode').onchange=e=>{mode=e.target.value;page=0;draw()};domainOptions();draw();
+}

@@ -1,0 +1,189 @@
+[
+  {
+    "name": "Deutsch im Blick",
+    "provider": "University of Texas at Austin",
+    "url": "https://coerll.utexas.edu/dib/",
+    "level": "A1–A2",
+    "focus": "Courses",
+    "access": "Public link; some services may be paid",
+    "signup": "Provider conditions apply",
+    "description": "University course with multimedia learning materials.",
+    "tip": "Visit the original provider. No third-party learning content is copied into this academy."
+  },
+  {
+    "name": "Grimm Grammar",
+    "provider": "University of Texas at Austin",
+    "url": "https://coerll.utexas.edu/gg/",
+    "level": "A1–B1",
+    "focus": "Grammar",
+    "access": "Public link; some services may be paid",
+    "signup": "Provider conditions apply",
+    "description": "Grammar explanations and interactive practice.",
+    "tip": "Visit the original provider. No third-party learning content is copied into this academy."
+  },
+  {
+    "name": "German learning resources",
+    "provider": "University of Michigan",
+    "url": "https://lsa.umich.edu/german/community-engagement/german-language-learning-resources.html",
+    "level": "All levels",
+    "focus": "Courses",
+    "access": "Public link; some services may be paid",
+    "signup": "Provider conditions apply",
+    "description": "University-curated study resources and grammar practice.",
+    "tip": "Visit the original provider. No third-party learning content is copied into this academy."
+  },
+  {
+    "name": "German resource guide",
+    "provider": "University of Michigan Library",
+    "url": "https://guides.lib.umich.edu/german_language",
+    "level": "All levels",
+    "focus": "Reference",
+    "access": "Public link; some services may be paid",
+    "signup": "Provider conditions apply",
+    "description": "Library guide to German learning materials.",
+    "tip": "Visit the original provider. No third-party learning content is copied into this academy."
+  },
+  {
+    "name": "German language resources",
+    "provider": "Memorial University of Newfoundland",
+    "url": "https://www.mun.ca/dlc/resources-for-students/german-resources/",
+    "level": "All levels",
+    "focus": "Reference",
+    "access": "Public link; some services may be paid",
+    "signup": "Provider conditions apply",
+    "description": "University collection of language practice links.",
+    "tip": "Visit the original provider. No third-party learning content is copied into this academy."
+  },
+  {
+    "name": "German grammar and language resources",
+    "provider": "University of Pittsburgh",
+    "url": "https://german.pitt.edu/opportunities/useful-websites",
+    "level": "All levels",
+    "focus": "Grammar",
+    "access": "Public link; some services may be paid",
+    "signup": "Provider conditions apply",
+    "description": "University-curated grammar and dictionary links.",
+    "tip": "Visit the original provider. No third-party learning content is copied into this academy."
+  },
+  {
+    "name": "Online German courses",
+    "provider": "Freie Universität Berlin",
+    "url": "https://www.sprachenzentrum.fu-berlin.de/slz/sprachen-links/deutsch/onlinekurse/index.html",
+    "level": "All levels",
+    "focus": "Courses",
+    "access": "Public link; some services may be paid",
+    "signup": "Provider conditions apply",
+    "description": "Self-learning centre guide to online courses.",
+    "tip": "Visit the original provider. No third-party learning content is copied into this academy."
+  },
+  {
+    "name": "German learning portals",
+    "provider": "Freie Universität Berlin",
+    "url": "https://www.sprachenzentrum.fu-berlin.de/slz/sprachen-links/deutsch/daf_portale/index.html",
+    "level": "All levels",
+    "focus": "Courses",
+    "access": "Public link; some services may be paid",
+    "signup": "Provider conditions apply",
+    "description": "Guide to independent German-learning portals.",
+    "tip": "Visit the original provider. No third-party learning content is copied into this academy."
+  },
+  {
+    "name": "Sprachportal",
+    "provider": "Austrian Integration Fund",
+    "url": "https://sprachportal.at/",
+    "level": "A1–B2",
+    "focus": "Courses",
+    "access": "Public link; some services may be paid",
+    "signup": "Provider conditions apply",
+    "description": "German practice for everyday life in Austria.",
+    "tip": "Visit the original provider. No third-party learning content is copied into this academy."
+  },
+  {
+    "name": "DWDS",
+    "provider": "Berlin-Brandenburg Academy of Sciences and Humanities",
+    "url": "https://www.dwds.de/",
+    "level": "B1–B2 / reference",
+    "focus": "Dictionary",
+    "access": "Public link; some services may be paid",
+    "signup": "Provider conditions apply",
+    "description": "German definitions, usage examples and corpus information.",
+    "tip": "Visit the original provider. No third-party learning content is copied into this academy."
+  },
+  {
+    "name": "Duden",
+    "provider": "Duden",
+    "url": "https://www.duden.de/",
+    "level": "All levels",
+    "focus": "Dictionary",
+    "access": "Public link; some services may be paid",
+    "signup": "Provider conditions apply",
+    "description": "German spelling and usage reference.",
+    "tip": "Visit the original provider. No third-party learning content is copied into this academy."
+  },
+  {
+    "name": "LEO German–English",
+    "provider": "LEO",
+    "url": "https://dict.leo.org/englisch-deutsch/",
+    "level": "All levels",
+    "focus": "Dictionary",
+    "access": "Public link; some services may be paid",
+    "signup": "Provider conditions apply",
+    "description": "Bilingual dictionary and usage reference.",
+    "tip": "Visit the original provider. No third-party learning content is copied into this academy."
+  },
+  {
+    "name": "FreeDict",
+    "provider": "FreeDict project",
+    "url": "https://freedict.org/downloads/",
+    "level": "Reference",
+    "focus": "Open data",
+    "access": "Public link; some services may be paid",
+    "signup": "Provider conditions apply",
+    "description": "Downloadable dictionary sources; check each dictionary license before reuse.",
+    "tip": "Visit the original provider. No third-party learning content is copied into this academy."
+  },
+  {
+    "name": "German Wiktionary",
+    "provider": "Wikimedia community",
+    "url": "https://de.wiktionary.org/",
+    "level": "Reference",
+    "focus": "Dictionary",
+    "access": "Public link; some services may be paid",
+    "signup": "Provider conditions apply",
+    "description": "Collaborative dictionary; verify entries and follow license terms.",
+    "tip": "Visit the original provider. No third-party learning content is copied into this academy."
+  },
+  {
+    "name": "German open educational materials",
+    "provider": "COERLL, University of Texas",
+    "url": "https://coerll.utexas.edu/coerll/materials/language/german/",
+    "level": "All levels",
+    "focus": "Courses",
+    "access": "Public link; some services may be paid",
+    "signup": "Provider conditions apply",
+    "description": "Catalogue of German open educational resources.",
+    "tip": "Visit the original provider. No third-party learning content is copied into this academy."
+  },
+  {
+    "name": "German learning materials",
+    "provider": "LMU Munich",
+    "url": "https://www.lernen-lehren-helfen.daf.uni-muenchen.de/e-learning/emedien/index.html",
+    "level": "All levels",
+    "focus": "Reference",
+    "access": "Public link; some services may be paid",
+    "signup": "Provider conditions apply",
+    "description": "University collection of digital learning resources.",
+    "tip": "Visit the original provider. No third-party learning content is copied into this academy."
+  },
+  {
+    "name": "German learning resources",
+    "provider": "Goethe-Institut Bangladesh",
+    "url": "https://www.goethe.de/ins/bd/en/index.html",
+    "level": "All levels",
+    "focus": "Exam",
+    "access": "Public link; some services may be paid",
+    "signup": "Provider conditions apply",
+    "description": "Local institute information and links to language-learning services.",
+    "tip": "Visit the original provider. No third-party learning content is copied into this academy."
+  }
+]

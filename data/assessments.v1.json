@@ -1,0 +1,806 @@
+{
+  "version": "1.0.0",
+  "assessments": [
+    {
+      "id": "a1-checkpoint",
+      "level": "A1",
+      "kind": "checkpoint",
+      "title": "Your first evening class",
+      "minutes": 12,
+      "reading": {
+        "title": "A note at the classroom door",
+        "de": "Willkommen! Der Deutschkurs ist heute in Raum drei. Frau Kaya kommt um sechs Uhr. Bitte bringen Sie einen Stift mit. Die Bücher sind hier.",
+        "en": "Welcome! The German class is in room three today. Ms Kaya is coming at six. Please bring a pen. The books are here.",
+        "questions": [
+          {
+            "prompt": "What should you bring?",
+            "options": [
+              "A book",
+              "A pen",
+              "A key"
+            ],
+            "correct": 1,
+            "explanation": "Einen Stift means a pen. The books are already there."
+          },
+          {
+            "prompt": "Where is the class?",
+            "options": [
+              "Room three",
+              "Room six",
+              "The library"
+            ],
+            "correct": 0,
+            "explanation": "Raum drei gives the room number. Sechs Uhr gives the time."
+          }
+        ]
+      },
+      "listening": {
+        "title": "A message from a classmate",
+        "de": "Hallo! Ich bin Nora. Ich wohne in Bremen. Am Montag lerne ich Deutsch. Kommst du auch? Wir treffen uns vor der Schule. Bis bald!",
+        "en": "Hi! I’m Nora. I live in Bremen. On Monday I study German. Are you coming too? We’ll meet in front of the school. See you soon!",
+        "questions": [
+          {
+            "prompt": "Where does Nora want to meet?",
+            "options": [
+              "In the classroom",
+              "At the station",
+              "In front of the school"
+            ],
+            "correct": 2,
+            "explanation": "Vor der Schule means in front of the school."
+          },
+          {
+            "prompt": "On which day does she study German?",
+            "options": [
+              "Monday",
+              "Sunday",
+              "Wednesday"
+            ],
+            "correct": 0,
+            "explanation": "Am Montag identifies the day."
+          }
+        ],
+        "audio": "assets/listening/a1-checkpoint.mp3"
+      },
+      "writing": {
+        "prompt": "Send Nora a greeting. Give your name, say where you live and tell her whether you are coming.",
+        "model": "Hallo Nora! Ich heiße Sam. Ich wohne in Bonn. Ja, ich komme am Montag. Bis bald!",
+        "translation": "Hi Nora! My name is Sam. I live in Bonn. Yes, I’m coming on Monday. See you soon!",
+        "criteria": [
+          "Introduce yourself with a name and a place.",
+          "Give a clear yes or no.",
+          "Use a verb in every statement."
+        ]
+      },
+      "speaking": {
+        "prompt": "At the classroom door, introduce yourself and ask a classmate for their name. They answer: „Ich heiße Alex.“ Say something to end the exchange.",
+        "model": "Hallo! Ich bin Sam. Wie heißt du? – Ich heiße Alex. – Schön, dich kennenzulernen, Alex!",
+        "translation": "Hi! I’m Sam. What’s your name? – My name is Alex. – Nice to meet you, Alex!",
+        "criteria": [
+          "Give your own name.",
+          "Ask a question the other person can understand.",
+          "Respond to the name you hear."
+        ]
+      },
+      "revision": [
+        "A1-02",
+        "A1-05",
+        "A1-09"
+      ]
+    },
+    {
+      "id": "a1-mock",
+      "level": "A1",
+      "kind": "mock",
+      "title": "A Saturday at the market",
+      "minutes": 20,
+      "reading": {
+        "title": "A shopping note",
+        "de": "Hallo Leo, am Samstag gehe ich mit Oma zum Markt. Wir kaufen Brot, Äpfel und Käse. Komm bitte um neun Uhr zur Bushaltestelle. Bring eine Tasche mit. Milch haben wir noch zu Hause. Nach dem Markt trinken wir bei Oma Kaffee. Liebe Grüße, Mia",
+        "en": "Hi Leo, on Saturday I’m going to the market with Grandma. We’re buying bread, apples and cheese. Please come to the bus stop at nine. Bring a bag. We still have milk at home. After the market we’ll have coffee at Grandma’s. Love, Mia",
+        "questions": [
+          {
+            "prompt": "What can Leo leave off the shopping list?",
+            "options": [
+              "Apples",
+              "Cheese",
+              "Milk"
+            ],
+            "correct": 2,
+            "explanation": "Milch haben wir noch means they still have milk."
+          },
+          {
+            "prompt": "Where should Leo go at nine?",
+            "options": [
+              "Grandma’s kitchen",
+              "The bus stop",
+              "The cheese stall"
+            ],
+            "correct": 1,
+            "explanation": "Zur Bushaltestelle identifies the meeting point before the market."
+          },
+          {
+            "prompt": "What happens after shopping?",
+            "options": [
+              "They have coffee",
+              "They go to work",
+              "They bake bread"
+            ],
+            "correct": 0,
+            "explanation": "Nach dem Markt introduces the later activity."
+          }
+        ]
+      },
+      "listening": {
+        "title": "A message on Saturday morning",
+        "de": "Guten Morgen, Leo. Hier ist Oma. Der Bus kommt heute um zehn nach neun. Warte bitte an der Haltestelle. Ich habe zwei Taschen, aber keinen Schirm. Hast du einen Schirm? Bring ihn bitte mit. Danke!",
+        "en": "Good morning, Leo. It’s Grandma. The bus is coming at ten past nine today. Please wait at the bus stop. I have two bags but no umbrella. Do you have an umbrella? Please bring it. Thank you!",
+        "questions": [
+          {
+            "prompt": "When does the bus come?",
+            "options": [
+              "8:50",
+              "9:10",
+              "10:09"
+            ],
+            "correct": 1,
+            "explanation": "Zehn nach neun means ten minutes after nine."
+          },
+          {
+            "prompt": "What does Grandma now ask for?",
+            "options": [
+              "An umbrella",
+              "Another bag",
+              "A ticket"
+            ],
+            "correct": 0,
+            "explanation": "Keinen Schirm tells us what Grandma lacks. Ihn refers back to Schirm."
+          },
+          {
+            "prompt": "What does she have already?",
+            "options": [
+              "Two umbrellas",
+              "One bag",
+              "Two bags"
+            ],
+            "correct": 2,
+            "explanation": "Zwei Taschen identifies the things she already has."
+          }
+        ],
+        "audio": "assets/listening/a1-mock.mp3"
+      },
+      "writing": {
+        "prompt": "You have a German class on Saturday morning. Write Mia a short message. Say you cannot come to the market, say why, and suggest a time for coffee.",
+        "model": "Liebe Mia, am Samstag kann ich nicht zum Markt kommen. Ich habe Deutschkurs. Hast du um zwölf Uhr Zeit? Dann trinken wir zusammen Kaffee. Liebe Grüße, Leo",
+        "translation": "Dear Mia, I can’t come to the market on Saturday. I have German class. Are you free at twelve? Then we can have coffee together. Best, Leo",
+        "criteria": [
+          "State whether you can come and give a reason.",
+          "Name a specific time in your suggestion.",
+          "Choose a friendly greeting and ending."
+        ]
+      },
+      "speaking": {
+        "prompt": "At a market stall, ask for apples and their price. The seller says: „Drei Euro das Kilo.“ Tell the seller how much you want and finish politely.",
+        "model": "Guten Morgen! Was kostet ein Kilo Äpfel? – Drei Euro das Kilo. – Dann nehme ich ein Kilo, bitte. Danke!",
+        "translation": "Good morning! How much is a kilo of apples? – Three euros a kilo. – I’ll take a kilo, please. Thanks!",
+        "criteria": [
+          "Make the item and quantity clear.",
+          "Ask a price question.",
+          "Respond to the seller and close politely."
+        ]
+      },
+      "revision": [
+        "A1-11",
+        "A1-14",
+        "A1-17",
+        "A1-26"
+      ]
+    },
+    {
+      "id": "a2-checkpoint",
+      "level": "A2",
+      "kind": "checkpoint",
+      "title": "Collecting a repaired bicycle",
+      "minutes": 16,
+      "reading": {
+        "title": "An email from the workshop",
+        "de": "Guten Tag, Frau Klein! Ihr Fahrrad ist fertig. Sie können es am Mittwoch ab vierzehn Uhr abholen. Am Donnerstag haben wir nur vormittags geöffnet. Bringen Sie bitte den gelben Zettel mit. An der Kasse können Sie auch mit Karte bezahlen. Freundliche Grüße, Ihr Werkstattteam",
+        "en": "Hello, Ms Klein! Your bicycle is ready. You can collect it on Wednesday from 2 p.m. On Thursday we’re only open in the morning. Please bring the yellow slip. You can also pay by card at the till. Best wishes, the workshop team",
+        "questions": [
+          {
+            "prompt": "When could Ms Klein collect her bike?",
+            "options": [
+              "Wednesday at noon",
+              "Thursday afternoon",
+              "Wednesday at three in the afternoon"
+            ],
+            "correct": 2,
+            "explanation": "Ab vierzehn Uhr means from 2 p.m. onward on Wednesday."
+          },
+          {
+            "prompt": "What does the workshop request?",
+            "options": [
+              "A yellow slip",
+              "Cash only",
+              "A bank statement"
+            ],
+            "correct": 0,
+            "explanation": "Bringen Sie bitte den gelben Zettel mit asks her to bring the slip."
+          }
+        ]
+      },
+      "listening": {
+        "title": "Directions to the workshop",
+        "de": "Hallo, hier ist Ben aus der Werkstatt. Unser Eingang ist jetzt im Hof. Gehen Sie an der Bäckerei vorbei und dann rechts durch das blaue Tor. An der roten Tür steht noch unser altes Schild. Da sind wir nicht mehr.",
+        "en": "Hi, this is Ben from the workshop. Our entrance is in the courtyard now. Go past the bakery and then turn right through the blue gate. Our old sign is still on the red door. We’re no longer there.",
+        "questions": [
+          {
+            "prompt": "What do you pass before turning?",
+            "options": [
+              "A blue door",
+              "A bakery",
+              "The till"
+            ],
+            "correct": 1,
+            "explanation": "An der Bäckerei vorbei means past the bakery."
+          },
+          {
+            "prompt": "Why should you ignore the red door?",
+            "options": [
+              "It is behind the workshop",
+              "It opens tomorrow",
+              "It has the old sign"
+            ],
+            "correct": 2,
+            "explanation": "The old sign is still there, but Ben says the workshop has moved."
+          }
+        ],
+        "audio": "assets/listening/a2-checkpoint.mp3"
+      },
+      "writing": {
+        "prompt": "Reply to the workshop. Thank the team, choose a collection time that fits the email and ask one practical question.",
+        "model": "Guten Tag, vielen Dank für Ihre Nachricht. Ich komme am Donnerstag um zehn Uhr und bringe den gelben Zettel mit. Wie viel kostet die Reparatur? Freundliche Grüße, Pia Klein",
+        "translation": "Hello, thank you for your message. I’ll come at ten on Thursday and bring the yellow slip. How much does the repair cost? Best wishes, Pia Klein",
+        "criteria": [
+          "Choose a time when the workshop is open.",
+          "Ask one clear question.",
+          "Use a polite form of address."
+        ]
+      },
+      "speaking": {
+        "prompt": "You are outside the bakery and cannot see the entrance. Call the workshop and ask for directions. The employee says: „Gehen Sie durch das blaue Tor.“ Repeat the instruction to check it.",
+        "model": "Guten Tag, ich stehe vor der Bäckerei. Wie komme ich zu Ihnen? – Gehen Sie durch das blaue Tor. – Durch das blaue Tor, richtig? Vielen Dank!",
+        "translation": "Hello, I’m standing in front of the bakery. How do I get to you? – Go through the blue gate. – Through the blue gate, right? Thank you!",
+        "criteria": [
+          "Describe your location.",
+          "Ask for the way.",
+          "Repeat the key direction to check your understanding."
+        ]
+      },
+      "revision": [
+        "A2-07",
+        "A2-09",
+        "A2-10"
+      ]
+    },
+    {
+      "id": "a2-mock",
+      "level": "A2",
+      "kind": "mock",
+      "title": "A change to the weekend plan",
+      "minutes": 25,
+      "reading": {
+        "title": "An invitation from the neighbourhood centre",
+        "de": "Am Sonntag wollen wir zusammen im Park frühstücken. Leider soll es am Morgen regnen. Deshalb treffen wir uns zuerst um zehn Uhr im Nachbarschaftshaus, nicht auf der Wiese. Kaffee und Tee gibt es dort. Jeder bringt etwas zu essen mit. Wenn es nach dem Frühstück trocken ist, gehen wir eine Runde spazieren. Kinder sind herzlich willkommen. Bitte sagt uns bis Freitag, mit wie vielen Personen ihr kommt.",
+        "en": "On Sunday we want to have breakfast together in the park. Unfortunately, rain is forecast for the morning. That is why we are meeting first at ten in the neighbourhood centre instead of on the lawn. Coffee and tea are available there. Everyone brings something to eat. If it is dry after breakfast, we’ll go for a walk. Children are very welcome. Please tell us by Friday how many people are coming.",
+        "questions": [
+          {
+            "prompt": "Why has the meeting place changed?",
+            "options": [
+              "The park is closed",
+              "Rain is expected",
+              "More children are coming"
+            ],
+            "correct": 1,
+            "explanation": "Deshalb points back to the forecast of morning rain."
+          },
+          {
+            "prompt": "What should guests bring?",
+            "options": [
+              "Something to eat",
+              "Tea for everyone",
+              "A picnic table"
+            ],
+            "correct": 0,
+            "explanation": "Coffee and tea are provided. Jeder bringt etwas zu essen mit assigns food to guests."
+          },
+          {
+            "prompt": "What depends on the weather?",
+            "options": [
+              "The reply deadline",
+              "The indoor breakfast",
+              "The walk after breakfast"
+            ],
+            "correct": 2,
+            "explanation": "Wenn es … trocken ist introduces the condition for the walk."
+          }
+        ]
+      },
+      "listening": {
+        "title": "A friend’s voice message",
+        "de": "Hallo Jule! Ich bin es, Anton. Wir wollten doch am Sonntag mit dem Auto zum Frühstück fahren. Mein Auto ist aber noch in der Werkstatt. Ich fahre deshalb mit der Straßenbahn. Sie hält direkt vor dem Nachbarschaftshaus. Wollen wir uns um halb zehn an der Haltestelle am Bahnhof treffen? Ich bringe Brötchen mit. Wenn du magst, kannst du noch etwas Käse kaufen. Ruf mich heute Abend kurz an!",
+        "en": "Hi Jule! It’s Anton. We were going to drive to the breakfast on Sunday. But my car is still at the workshop. So I’m taking the tram. It stops right outside the neighbourhood centre. Shall we meet at half past nine at the stop by the station? I’m bringing bread rolls. If you like, you could buy some cheese. Give me a quick call this evening!",
+        "questions": [
+          {
+            "prompt": "How will Anton travel?",
+            "options": [
+              "By train",
+              "By tram",
+              "By car"
+            ],
+            "correct": 1,
+            "explanation": "Mit der Straßenbahn is by tram. His car is still at the workshop."
+          },
+          {
+            "prompt": "When does he suggest meeting?",
+            "options": [
+              "9:30",
+              "10:30",
+              "10:00"
+            ],
+            "correct": 0,
+            "explanation": "Halb zehn means halfway to ten, or 9:30."
+          },
+          {
+            "prompt": "What would he like Jule to do this evening?",
+            "options": [
+              "Buy bread rolls",
+              "Collect his car",
+              "Call him"
+            ],
+            "correct": 2,
+            "explanation": "Ruf mich heute Abend kurz an is a direct request for a call."
+          }
+        ],
+        "audio": "assets/listening/a2-mock.mp3"
+      },
+      "writing": {
+        "prompt": "Reply to the centre on behalf of yourself and a friend. Say how many people will come, name the food you will bring and ask about the walk.",
+        "model": "Liebes Team, danke für die Einladung! Ich komme mit meinem Freund Anton, wir sind also zu zweit. Wir bringen Brötchen und Käse mit. Wie lange dauert der Spaziergang? Ich muss am Nachmittag arbeiten. Wir freuen uns auf Sonntag! Viele Grüße, Jule",
+        "translation": "Dear team, thanks for the invitation! I’m coming with my friend Anton, so there will be two of us. We’re bringing rolls and cheese. How long will the walk take? I have to work in the afternoon. We’re looking forward to Sunday! Best, Jule",
+        "criteria": [
+          "Confirm a clear number of guests.",
+          "Say what you will bring and ask about the walk.",
+          "Use a connector to link two pieces of information."
+        ]
+      },
+      "speaking": {
+        "prompt": "Call Anton. Explain that 9:30 is too early, suggest another time and place, and agree on who will bring the food. Anton asks: „Schaffen wir es dann noch pünktlich?“",
+        "model": "Um halb zehn kann ich noch nicht am Bahnhof sein, weil ich vorher einkaufen muss. Wollen wir uns um Viertel vor zehn an der nächsten Haltestelle treffen? – Schaffen wir es dann noch pünktlich? – Ja, von dort dauert die Fahrt nur zehn Minuten. Du bringst die Brötchen mit und ich den Käse. Abgemacht?",
+        "translation": "I can’t be at the station at 9:30 because I have to shop first. Shall we meet at a quarter to ten at the next stop? – Will we still make it on time? – Yes, the ride from there takes only ten minutes. You bring the rolls and I’ll bring the cheese. Deal?",
+        "criteria": [
+          "Give a reason for the change.",
+          "Suggest both a place and a time.",
+          "Answer the follow-up and confirm who brings what."
+        ]
+      },
+      "revision": [
+        "A2-09",
+        "A2-10",
+        "A2-13",
+        "A2-22"
+      ]
+    },
+    {
+      "id": "b1-checkpoint",
+      "level": "B1",
+      "kind": "checkpoint",
+      "title": "When a volunteer shift changes",
+      "minutes": 22,
+      "reading": {
+        "title": "An email from the book exchange",
+        "de": "Liebe Helferinnen und Helfer, am Samstag bekommen wir zehn Kisten mit gebrauchten Büchern. Normalerweise sortieren wir die Bücher direkt im Laden. Diesmal bringt der Fahrer sie aber zum Gemeindehaus, weil die Straße vor dem Laden gesperrt ist. Wer schon um neun Uhr Zeit hat, kann dort beim Ausladen helfen. Alle anderen kommen wie vereinbart um elf in den Laden und beschriften die Regale. Bitte antwortet nur, wenn ihr euren bisherigen Plan ändern möchtet. So behalte ich den Überblick. Danke euch! Tanja",
+        "en": "Dear volunteers, on Saturday we’re getting ten boxes of second-hand books. We usually sort the books right in the shop, but this time the driver is taking them to the community hall because the street outside the shop is closed. Anyone available at nine can help unload there. Everyone else comes to the shop at eleven as arranged and labels the shelves. Please reply only if you want to change your previous plan. That way I can keep track. Thanks, Tanja",
+        "questions": [
+          {
+            "prompt": "You can still do your usual eleven o’clock shift. What should you do?",
+            "options": [
+              "Go to the shop without replying",
+              "Confirm by email first",
+              "Go to the community hall"
+            ],
+            "correct": 0,
+            "explanation": "Alle anderen names the existing shift. Replies are only needed for a change."
+          },
+          {
+            "prompt": "Why will the delivery arrive elsewhere?",
+            "options": [
+              "The shop has no shelves",
+              "Nobody can meet the driver",
+              "The street by the shop is closed"
+            ],
+            "correct": 2,
+            "explanation": "The clause beginning with weil explains the driver’s new destination."
+          }
+        ]
+      },
+      "listening": {
+        "title": "An experienced helper leaves advice",
+        "de": "Hallo Mira, ich habe letztes Mal beim Ausladen geholfen. Wir wollten zuerst alle Bücher nach Themen sortieren. Das hat aber so lange gedauert, dass der Fahrer warten musste. Mein Vorschlag für Samstag: Wir tragen erst alle Kisten ins Haus und schauen danach in Ruhe hinein. Ich bringe einen kleinen Wagen mit. Dann muss niemand eine schwere Kiste allein tragen. Könntest du ein paar große Zettel mitbringen? Darauf schreiben wir später, welche Bücher in den Laden kommen.",
+        "en": "Hi Mira, I helped unload last time. We wanted to sort all the books by topic first. But that took so long that the driver had to wait. My suggestion for Saturday is to carry all the boxes inside first and look through them afterwards. I’ll bring a small trolley. Then no one has to carry a heavy box alone. Could you bring a few large sheets of paper? We’ll use them later to write down which books are going to the shop.",
+        "questions": [
+          {
+            "prompt": "Which part of the work should wait this time?",
+            "options": [
+              "Unloading the vehicle",
+              "Looking through the books",
+              "Bringing the trolley"
+            ],
+            "correct": 1,
+            "explanation": "Erst and danach distinguish moving the boxes from examining them."
+          },
+          {
+            "prompt": "What went wrong last time?",
+            "options": [
+              "Sorting held up the driver",
+              "The paper was too small",
+              "A box fell off the trolley"
+            ],
+            "correct": 0,
+            "explanation": "So lange … dass links the sorting time to the driver’s wait."
+          }
+        ],
+        "audio": "assets/listening/b1-checkpoint.mp3"
+      },
+      "writing": {
+        "prompt": "You usually work at eleven. Email Tanja to change to the earlier shift, give your reason and ask one question about the new arrangements.",
+        "model": "Hallo Tanja, ich würde am Samstag gern schon um neun Uhr beim Ausladen helfen. Um zwölf muss ich meine Tochter vom Bahnhof abholen, deshalb passt die frühere Schicht besser. Soll ich direkt zum Haupteingang des Gemeindehauses kommen oder wartet der Fahrer auf dem Parkplatz? Gib mir bitte kurz Bescheid. Viele Grüße, Mira",
+        "translation": "Hi Tanja, on Saturday I’d like to help with unloading at nine. I have to pick up my daughter from the station at twelve, so the earlier shift works better. Should I go straight to the main entrance of the community hall, or will the driver wait in the car park? Please let me know. Best, Mira",
+        "criteria": [
+          "Specify your old or new arrangement clearly.",
+          "Link your request to a reason.",
+          "Ask a practical question that Tanja can answer."
+        ]
+      },
+      "speaking": {
+        "prompt": "Explain the unloading plan to a new volunteer. They say: „Aber dann sind die Bücher doch alle durcheinander!“ Acknowledge their concern and explain your order of work.",
+        "model": "Zuerst bringen wir die Kisten ins Gemeindehaus. – Aber dann sind die Bücher doch alle durcheinander! – Das stimmt, sortieren müssen wir sie auf jeden Fall. Letztes Mal musste der Fahrer aber fast eine Stunde warten. Wenn die Kisten erst einmal drinnen sind, können wir die Bücher gemeinsam in Ruhe sortieren.",
+        "translation": "First we take the boxes into the community hall. – But then all the books will be mixed up! – That’s true, we’ll definitely have to sort them. But last time the driver had to wait almost an hour. Once the boxes are inside, we can sort the books together at our own pace.",
+        "criteria": [
+          "Explain the sequence in connected sentences.",
+          "Respond to the concern.",
+          "Use an experience or example to support the plan."
+        ]
+      },
+      "revision": [
+        "B1-01",
+        "B1-03",
+        "B1-04"
+      ]
+    },
+    {
+      "id": "b1-mock",
+      "level": "B1",
+      "kind": "mock",
+      "title": "Making a shared room work",
+      "minutes": 35,
+      "reading": {
+        "title": "A letter to the tenants’ group",
+        "de": "Als wir vor einem Jahr in unser Haus gezogen sind, hat mir der Gemeinschaftsraum sehr geholfen. Dort habe ich beim Spielenachmittag meine ersten Nachbarn kennengelernt. In letzter Zeit bleibt der Raum jedoch oft leer. Im Hausflur hängt zwar ein Kalender, aber viele wissen nicht, wie sie einen Termin eintragen können. Einige möchten den Raum deshalb nur noch für feste Gruppen öffnen. Das fände ich schade. Wer gerade eingezogen ist, kennt solche Gruppen meistens noch gar nicht. Mein Vorschlag wäre ein offener Nachmittag im Monat. Eine Person aus dem Haus könnte dann zeigen, wo die Spiele stehen und wie man den Schlüssel bekommt. Wenn sich mehrere Nachbarn abwechseln, wäre der Aufwand für jeden klein. Was meint ihr? Viele Grüße, Lea",
+        "en": "When we moved into our building a year ago, the common room helped me a lot. I met my first neighbours there at an afternoon of games. Recently, though, the room has often been empty. There is a calendar in the hallway, but many people don’t know how to add a booking. Some therefore want to open the room only to established groups. I think that would be a shame. People who have just moved in usually don’t know those groups yet. I suggest an open afternoon once a month. Someone from the building could show people where the games are and how to get a key. If several neighbours took turns, it wouldn’t be much work for anyone. What do you think? Best, Lea",
+        "questions": [
+          {
+            "prompt": "What does Lea identify as one reason for the empty room?",
+            "options": [
+              "Games have gone missing",
+              "The key has been lost",
+              "People are unsure how to book"
+            ],
+            "correct": 2,
+            "explanation": "The calendar exists, but the procedure is unclear to many residents."
+          },
+          {
+            "prompt": "Why does she object to a groups-only rule?",
+            "options": [
+              "It would exclude many newcomers",
+              "Existing groups never use the room",
+              "The room is too small"
+            ],
+            "correct": 0,
+            "explanation": "Lea connects recent arrivals with a lack of contacts in established groups."
+          },
+          {
+            "prompt": "What would make her suggestion manageable?",
+            "options": [
+              "Buying a second calendar",
+              "Sharing the hosting duties",
+              "Hiring a caretaker"
+            ],
+            "correct": 1,
+            "explanation": "Sich abwechseln means taking turns."
+          }
+        ]
+      },
+      "listening": {
+        "title": "A neighbour reports back after the trial",
+        "de": "Guten Abend miteinander. Bevor wir über den nächsten Termin sprechen, möchte ich kurz erzählen, wie unser erster offener Nachmittag gelaufen ist. Zuerst sah es schlecht aus. Um drei waren nur zwei Kinder und ich im Raum. Gegen vier kamen dann sechs Erwachsene dazu. Drei von ihnen hatten vorher noch nie einen Fuß in den Raum gesetzt. Das war für mich der schönste Teil. Weniger gut war, dass ich ständig nach unten laufen musste, um die Haustür zu öffnen. Beim nächsten Mal könnte ein zweiter Helfer die Gäste am Eingang begrüßen. Einige haben gefragt, ob wir später anfangen können, weil sie samstags arbeiten. Ich würde das einmal ausprobieren. Ob der spätere Termin wirklich besser ist, wissen wir erst hinterher.",
+        "en": "Good evening, everyone. Before we talk about the next date, I’d like to say how our first open afternoon went. At first it didn’t look promising. At three there were just two children and me in the room. Around four six adults joined us. Three of them had never set foot in the room before. For me that was the best part. One difficulty was that I kept having to go downstairs to open the front door. Next time a second helper could greet guests at the entrance. Some people asked whether we could start later because they work on Saturdays. I’d try that once. We’ll only know afterwards whether the later time really is better.",
+        "questions": [
+          {
+            "prompt": "What pleased the speaker most?",
+            "options": [
+              "The event began on time",
+              "Some adults were visiting for the first time",
+              "The children stayed all day"
+            ],
+            "correct": 1,
+            "explanation": "Der schönste Teil refers to the three adults who had never been in the room."
+          },
+          {
+            "prompt": "What job does he suggest for a second helper?",
+            "options": [
+              "Welcoming arrivals downstairs",
+              "Recording the minutes",
+              "Finding a new room"
+            ],
+            "correct": 0,
+            "explanation": "He had to keep leaving to open the front door."
+          },
+          {
+            "prompt": "What is his attitude toward starting later?",
+            "options": [
+              "He thinks it has already solved the problem",
+              "He refuses to change the time",
+              "He is willing to test it once"
+            ],
+            "correct": 2,
+            "explanation": "Einmal ausprobieren and erst hinterher signal a trial with an uncertain result."
+          }
+        ],
+        "audio": "assets/listening/b1-mock.mp3"
+      },
+      "writing": {
+        "prompt": "Write a response to the tenants’ group. Describe an experience in a shared space, give your opinion about an open afternoon, and suggest a practical improvement. Aim for a coherent short message of around 70–100 words.",
+        "model": "Liebe Nachbarinnen und Nachbarn, in meinem früheren Haus gab es auch einen gemeinsamen Raum. Ich wollte ihn einmal für eine Geburtstagsfeier buchen, konnte aber niemanden erreichen. Deshalb gefällt mir Leas Idee. Bei einem offenen Nachmittag kann man Fragen stellen und gleichzeitig andere Leute kennenlernen. Ich würde außerdem eine kurze Anleitung neben den Kalender hängen. Darauf könnten die Telefonnummer der zuständigen Person und die Regeln für den Schlüssel stehen. Beim ersten Termin helfe ich gern mit. Herzliche Grüße, Farid",
+        "translation": "Dear neighbours, my previous building also had a common room. Once I wanted to book it for a birthday party, but I couldn’t reach anyone. That is why I like Lea’s idea. At an open afternoon you can ask questions and meet other people at the same time. I’d also put short instructions next to the calendar. They could include the contact person’s phone number and the rules for the key. I’d be happy to help at the first session. Best, Farid",
+        "criteria": [
+          "Cover an experience, a position and an actionable suggestion.",
+          "Link past events and present reasons clearly.",
+          "Use sentence order and connectors that make the message easy to follow."
+        ]
+      },
+      "speaking": {
+        "prompt": "At a residents’ meeting, propose a schedule and offer a role. A neighbour objects: „Samstagnachmittag bin ich fast nie da.“ Suggest a compromise and ask whether it works for them.",
+        "model": "Ich könnte am ersten Samstag im Monat die Gäste begrüßen. – Samstagnachmittag bin ich fast nie da. – Verstehe. Was hältst du davon, wenn wir uns abwechselnd samstags und mittwochabends treffen? Dann könnten auch Leute teilnehmen, die am Wochenende arbeiten. Für den Mittwoch brauchen wir allerdings noch eine Person mit Schlüssel. Könntest du das übernehmen?",
+        "translation": "I could welcome guests on the first Saturday of each month. – I’m hardly ever around on Saturday afternoons. – I see. How about alternating Saturdays and Wednesday evenings? People who work at weekends could then take part too. We would still need someone with a key for Wednesdays. Could you do that?",
+        "criteria": [
+          "Offer a concrete arrangement and your contribution.",
+          "Respond to the objection and propose a workable compromise.",
+          "Invite your partner to respond."
+        ]
+      },
+      "revision": [
+        "B1-02",
+        "B1-09",
+        "B1-16",
+        "B1-22"
+      ]
+    },
+    {
+      "id": "b2-checkpoint",
+      "level": "B2",
+      "kind": "checkpoint",
+      "title": "Who gets heard in a survey?",
+      "minutes": 27,
+      "reading": {
+        "title": "A letter about the planned cycle route",
+        "de": "In der jüngsten Ausgabe Ihres Stadtmagazins heißt es, die Mehrheit im Viertel wünsche sich einen neuen Radweg entlang der Marktstraße. Ich fahre selbst täglich mit dem Rad und würde mich über eine sichere Verbindung freuen. Gerade deshalb stört mich, wie die Umfrage in Ihrem Bericht dargestellt wird. Der Fragebogen lag zwei Wochen lang in drei Fahrradläden aus. Wer sein Rad dort reparieren ließ, konnte sogar direkt an der Kasse abstimmen. Ein solches Verfahren liefert durchaus Hinweise darauf, welche Strecke regelmäßige Radfahrer bevorzugen. Über die Wünsche des gesamten Viertels sagt es jedoch wenig aus. Ich schlage vor, den Entwurf zusätzlich an der Bushaltestelle und im Seniorentreff vorzustellen. Das wird die Entscheidung vielleicht verzögern. Dafür könnten Einwände zur Sprache kommen, an die selbst überzeugte Radfahrer bisher nicht gedacht haben.",
+        "en": "In the latest issue of your town magazine you say that a majority in the neighbourhood wants a new cycle path along Marktstraße. I cycle every day myself and would welcome a safe route. That is precisely why the way the survey is presented bothers me. The questionnaire was available for two weeks in three bicycle shops. Anyone having their bike repaired there could even vote at the till. That procedure does give some indication of the route regular cyclists prefer. It tells us little, however, about the wishes of the whole neighbourhood. I suggest also presenting the proposal at the bus stop and the seniors’ centre. That may delay the decision, but it could bring up objections that even committed cyclists have overlooked.",
+        "questions": [
+          {
+            "prompt": "What exactly does the writer challenge?",
+            "options": [
+              "The use of cycle paths in shopping streets",
+              "The cost of consulting residents",
+              "The extension of a finding to all residents"
+            ],
+            "correct": 2,
+            "explanation": "The writer supports safer cycling but challenges what the sample can establish."
+          },
+          {
+            "prompt": "Why mention being a daily cyclist?",
+            "options": [
+              "To claim a professional qualification",
+              "To show the criticism can coexist with support for the project",
+              "To demand an extra vote"
+            ],
+            "correct": 1,
+            "explanation": "Gerade deshalb ties personal support to a concern about a credible process."
+          }
+        ]
+      },
+      "listening": {
+        "title": "An editor replies at a public meeting",
+        "de": "Wenn bei uns eine Zahl in der Überschrift steht, lesen manche den Rest des Artikels gar nicht mehr. Insofern kann ich den Einwand gegen unsere Darstellung nachvollziehen. Ganz auf die Ergebnisse zu verzichten, hielte ich allerdings für falsch. Mehrere Antworten beschreiben dieselbe unübersichtliche Kreuzung; diesen Hinweis sollte die Verkehrsplanung ernst nehmen. Unser Fehler bestand darin, dass wir aus solchen Beobachtungen eine Aussage über die Zustimmung im ganzen Viertel gemacht haben. In der nächsten Ausgabe werden wir den Ort der Befragung gleich im ersten Absatz nennen. Wer daraus nun schließt, der Radweg müsse vom Tisch, geht für meinen Geschmack ebenso weit über die Daten hinaus wie unsere ursprüngliche Überschrift.",
+        "en": "When we put a number in the headline, some people never read the rest of the article. In that respect I can understand the objection to our reporting. However, I think it would be wrong to discard the results entirely. Several responses describe the same hard-to-see junction; transport planners should take that observation seriously. Our mistake was turning such observations into a claim about support across the whole neighbourhood. In the next issue we’ll identify where the survey took place in the first paragraph. Anyone concluding that the cycle path must now be scrapped is, in my view, going just as far beyond the data as our original headline did.",
+        "questions": [
+          {
+            "prompt": "What does the editor still find valuable?",
+            "options": [
+              "Repeated reports of a problem at a specific place",
+              "Proof of a majority",
+              "The effect of headlines on turnout"
+            ],
+            "correct": 0,
+            "explanation": "The junction is a concrete observation independent of a majority claim."
+          },
+          {
+            "prompt": "What would the editor probably say about cancelling the project immediately?",
+            "options": [
+              "The correction makes cancellation necessary",
+              "Cancellation is the cheapest solution",
+              "The survey cannot justify that decision either"
+            ],
+            "correct": 2,
+            "explanation": "The last sentence challenges both an exaggerated majority claim and the opposite policy conclusion."
+          }
+        ],
+        "audio": "assets/listening/b2-checkpoint.mp3"
+      },
+      "writing": {
+        "prompt": "Write a brief letter to the editor. Distinguish one justified inference from an overstatement, propose a practical change and explain why your suggestion matters.",
+        "model": "Sehr geehrte Redaktion, die Antworten aus den Fahrradläden zeigen, dass mehrere Menschen dieselbe Kreuzung als gefährlich erleben. Sie belegen allerdings nicht, dass die Mehrheit im Viertel genau diesen Radweg wünscht. Hilfreich wäre eine kleine Karte gewesen, auf der die genannten Problemstellen markiert sind. Ergänzend könnten Sie an zwei Nachmittagen Menschen an unterschiedlichen Orten befragen. Auch diese zweite Befragung wäre keine Abstimmung. Sie würde aber zeigen, ob Fußgänger an derselben Stelle andere Schwierigkeiten sehen. Mit freundlichen Grüßen, Jo Weber",
+        "translation": "Dear editors, the responses from the bicycle shops show that several people experience the same junction as dangerous. They do not, however, establish that most people in the neighbourhood want this particular path. A small map marking the problem spots would have been useful. In addition, you could question people in different places on two afternoons. This second survey would not be a vote either. But it would show whether pedestrians see different difficulties at the same spot. Yours sincerely, Jo Weber",
+        "criteria": [
+          "Distinguish what the available evidence supports from what it cannot establish.",
+          "Make a feasible suggestion and justify it.",
+          "Maintain a measured register and connect qualifications clearly."
+        ]
+      },
+      "speaking": {
+        "prompt": "At a meeting, a resident says: „Noch eine Befragung kostet doch nur Zeit.“ Respond to the concern, distinguish a delay from a cancellation, and negotiate one next step.",
+        "model": "Die Sorge verstehe ich, vor allem weil die Kreuzung schon lange als gefährlich gilt. Eine weitere Befragung müsste das Projekt aber nicht auf unbestimmte Zeit verschieben. Könnten wir die Planungsunterlagen jetzt veröffentlichen und gleichzeitig zwei Wochen lang Rückmeldungen sammeln? Dann hätten wir einen festen Termin. Falls sich dabei keine neuen Probleme zeigen, könnten wir ohne weitere Runde entscheiden.",
+        "translation": "I understand the concern, especially since the junction has long been considered dangerous. Another survey wouldn’t have to postpone the project indefinitely, though. Could we publish the planning documents now while collecting feedback for two weeks? Then we’d have a firm date. If no new problems emerge, we could decide without another round.",
+        "criteria": [
+          "Recognize the other side’s concern.",
+          "Qualify a claim using a condition or a limit.",
+          "Propose a concrete next step and invite agreement."
+        ]
+      },
+      "revision": [
+        "B2-01",
+        "B2-02",
+        "B2-11"
+      ]
+    },
+    {
+      "id": "b2-mock",
+      "level": "B2",
+      "kind": "mock",
+      "title": "Who benefits from longer library hours?",
+      "minutes": 45,
+      "reading": {
+        "title": "A commentary in a local newspaper",
+        "de": "Seit die Stadtbibliothek dienstags bis zwanzig Uhr geöffnet ist, gilt der Versuch im Rathaus als Erfolg. Als Beleg dient die Zahl der Besuche nach achtzehn Uhr. Sie ist über den Sommer hinweg gestiegen. Auf den ersten Blick spricht das für eine Ausweitung auf weitere Abende. Bevor die Stadt jedoch zusätzliches Personal einplant, sollte sie genauer fragen, wen das neue Angebot erreicht.\n\nIm Gespräch erzählt eine Auszubildende, dass sie früher samstags mit zwei Bussen in die Bibliothek fahren musste. Nun kann sie auf dem Heimweg ihre Fachbücher abholen. Für sie hat sich tatsächlich eine Tür geöffnet. Ein Rentner berichtet dagegen, er verlege seinen üblichen Besuch vom Vormittag auf den Abend, weil dann ein Bekannter zum Schachspielen komme. Beides sind gute Gründe für einen Besuch. Nur beantworten sie unterschiedliche Fragen: Hat die Bibliothek neue Menschen erreicht, oder haben sich die Besuche der bisherigen Nutzer zeitlich verschoben?\n\nWer aus dieser Unterscheidung einen Einwand gegen die längeren Öffnungszeiten macht, missversteht sie. Auch ein Ort, an dem man sich zu einer passenden Zeit treffen kann, hat einen Wert. Aber die Entscheidung über den nächsten Euro fällt anders aus, je nachdem, ob die Stadt vor allem neue Gruppen erreichen oder Begegnungen ermöglichen will. Erst wenn dieses Ziel geklärt ist, lässt sich sinnvoll beurteilen, ob ein zweiter langer Abend mehr bewirken würde als etwa ein zusätzlicher Bücherbus am Stadtrand.",
+        "en": "Since the town library began staying open until eight on Tuesdays, the pilot has been hailed as a success at the town hall. Officials point to the number of visits after six, which rose over the summer. At first sight this favours opening on additional evenings. Before scheduling extra staff, though, the town should look more closely at whom the service reaches.\n\nAn apprentice says she used to take two buses to the library on Saturdays. Now she can pick up her textbooks on her way home. For her, a door really has opened. A pensioner, however, says he has moved his usual visit from morning to evening because someone he knows comes to play chess then. Both are good reasons to visit. But they answer different questions: has the library reached new people, or have existing users shifted their visits?\n\nTreating this distinction as an argument against longer hours would miss the point. A place where people can meet at a convenient time is valuable too. But how the next euro should be spent depends on whether the town mainly wants to reach new groups or make encounters possible. Only once the aim is clear can we sensibly judge whether a second late evening would achieve more than, for instance, an extra mobile library on the outskirts.",
+        "questions": [
+          {
+            "prompt": "What is the writer’s central claim?",
+            "options": [
+              "Evening visits prove that the scheme attracts new members",
+              "The town must define its aim before comparing investments",
+              "Social use should take priority over borrowing"
+            ],
+            "correct": 1,
+            "explanation": "The final paragraph links the choice of investment to the service goal."
+          },
+          {
+            "prompt": "What do the apprentice and the chess player illustrate together?",
+            "options": [
+              "Two visits can represent different benefits",
+              "Both visitors are new library members",
+              "Every evening visit replaces a morning one"
+            ],
+            "correct": 0,
+            "explanation": "One example concerns easier access. The other concerns a better time to meet. The text does not establish either person’s membership status as new."
+          },
+          {
+            "prompt": "Why mention a mobile library at the end?",
+            "options": [
+              "To reveal that an order has already been placed",
+              "To argue that opening hours never matter",
+              "To give an alternative whose value depends on the chosen aim"
+            ],
+            "correct": 2,
+            "explanation": "The mobile library is a comparison for spending decisions, introduced with etwa."
+          },
+          {
+            "prompt": "Which headline would best fit the commentary?",
+            "options": [
+              "Fewer morning visitors mean a failed pilot",
+              "Before extending Tuesday, ask what success means",
+              "Chess evenings are driving readers away"
+            ],
+            "correct": 1,
+            "explanation": "The article calls for a clearer measure of success and supports neither a verdict of failure nor rejection of social use."
+          }
+        ]
+      },
+      "listening": {
+        "title": "Evidence at a budget hearing",
+        "de": "Ich leite die Zweigstelle am Nordring und bin ausdrücklich dafür, den langen Dienstag vorerst beizubehalten. Nur die Begründung im Haushaltsentwurf überzeugt mich noch nicht. Dort steht, dass der Abend mehr Ausleihen pro Arbeitsstunde bringe als der Vormittag. Das mag rechnerisch stimmen. Vormittags beraten wir jedoch häufig Menschen, die zum ersten Mal einen Antrag am Computer ausfüllen. In der Ausleihstatistik hinterlässt eine solche halbe Stunde keine Spur.\n\nWir haben deshalb an drei Dienstagen Gäste beim Verlassen der Bibliothek kurz angesprochen. Überraschend viele sagten, sie kämen wegen der ruhigen Arbeitsplätze. Daraus würde ich noch keinen festen Personalbedarf ableiten. Wer früh ging, weil alle Plätze besetzt waren, war zum Zeitpunkt unserer Befragung vielleicht längst zu Hause.\n\nMein Vorschlag wäre, im kommenden Monat zusätzlich zu verschiedenen Uhrzeiten die belegten Plätze zu zählen. Zugleich sollten wir die Beratungszeiten am Vormittag festhalten. Damit hätten wir eine bessere Grundlage für die Frage, ob wir Personal verschieben können. Eins möchte ich vermeiden: dass wir ausgerechnet das Angebot kürzen, dessen Wirkung unsere bisherigen Zahlen am schlechtesten erfassen.",
+        "en": "I manage the Nordring branch and expressly support keeping the late Tuesday opening for now. It’s the reasoning in the draft budget that hasn’t convinced me yet. It says the evening produces more loans per staff hour than the morning. That may be numerically correct. In the mornings, however, we often help people filling out a form on a computer for the first time. Half an hour spent that way leaves no trace in the loan statistics.\n\nWe therefore briefly spoke to visitors as they left the library on three Tuesdays. A surprising number said they came for the quiet workspaces. I would not use that to infer a fixed staffing requirement yet. People who left early because every place was taken may have been home long before we asked.\n\nI suggest that next month we additionally count occupied seats at different times and record how long we spend on consultations in the mornings. That would give us a better basis for deciding whether we can reassign staff. There is one thing I want to avoid: cutting precisely the service whose effect our present figures capture least well.",
+        "questions": [
+          {
+            "prompt": "What does the speaker concede about the budget statement?",
+            "options": [
+              "Its arithmetic may be correct",
+              "It measures all staff services",
+              "It proves that morning demand is lower"
+            ],
+            "correct": 0,
+            "explanation": "Das mag rechnerisch stimmen concedes the calculation while questioning its scope."
+          },
+          {
+            "prompt": "Why might the exit interviews understate demand for seats?",
+            "options": [
+              "Only staff answered",
+              "Everyone was asked twice",
+              "Some disappointed visitors may already have left"
+            ],
+            "correct": 2,
+            "explanation": "People who found no seat may have gone home before the interviews."
+          },
+          {
+            "prompt": "What is the purpose of recording morning consultations?",
+            "options": [
+              "To justify charging for computer use",
+              "To include work missing from loan counts",
+              "To compare staff members by name"
+            ],
+            "correct": 1,
+            "explanation": "The speaker wants time spent on assistance to count in staffing decisions."
+          },
+          {
+            "prompt": "Which decision best fits the speaker’s position?",
+            "options": [
+              "Close on Tuesday until all users are counted",
+              "Transfer all staff immediately",
+              "Retain the pilot while collecting broader evidence"
+            ],
+            "correct": 2,
+            "explanation": "The opening statement supports continuation, while the final proposal delays a staffing change pending better data."
+          }
+        ],
+        "audio": "assets/listening/b2-mock.mp3"
+      },
+      "writing": {
+        "prompt": "Write a reasoned recommendation for the town’s culture committee, around 120–170 words. Use one point from the commentary and one from the hearing. Distinguish evidence from inference, acknowledge a competing use of funds and propose a decision the committee can revisit.",
+        "model": "Sehr geehrte Mitglieder des Kulturausschusses, ich empfehle, den langen Dienstag vorläufig beizubehalten und über einen zweiten Abend erst im Herbst zu entscheiden. Die gestiegenen Besuchszahlen zeigen, dass der Abend genutzt wird. Sie verraten allerdings nicht, ob dadurch zusätzliche Menschen erreicht werden. Wie die Auszubildende im Bericht deutlich macht, kann eine bequemere Uhrzeit schon für bisherige Leserinnen und Leser viel verändern.\n\nGegen eine sofortige Verlagerung von Personal spricht der Hinweis der Zweigstellenleitung: Wer morgens Unterstützung am Computer erhält, erscheint unter Umständen in keiner Ausleihstatistik. Für vier Wochen sollten daher Beratungszeiten, belegte Arbeitsplätze und kurze Rückmeldungen aus verschiedenen Tageszeiten erfasst werden. Parallel ließen sich die Kosten eines Bücherbusses für bisher schlecht angebundene Viertel schätzen. Auf dieser Grundlage könnte der Ausschuss im Herbst entscheiden, ob ein weiterer Abend oder ein mobiles Angebot das vereinbarte Ziel besser erfüllt. Mit freundlichen Grüßen, Eva Reimann",
+        "translation": "Dear members of the culture committee, I recommend retaining the late Tuesday opening for now and deciding on a second evening in autumn. The rising number of visits shows that people use the evening. It does not show whether additional people are being reached. As the apprentice in the article illustrates, a more convenient time can already make a substantial difference to existing readers.\n\nThe branch manager gives a reason against reassigning staff immediately: people receiving computer help in the morning may appear in no loan statistics. For four weeks we should therefore record consultation time, occupied workspaces and short visitor comments at different times of the day. In parallel we could estimate the cost of a mobile library for poorly connected districts. On that basis the committee could decide in autumn whether another evening or a mobile service would better meet the agreed goal. Yours sincerely, Eva Reimann",
+        "criteria": [
+          "Use both sources accurately and distinguish an observation from an inference.",
+          "Consider a genuine alternative and explain a trade-off.",
+          "Propose a specific, revisitable decision using coherent paragraphs and appropriate formal language."
+        ]
+      },
+      "speaking": {
+        "prompt": "Give a short presentation to the committee: what should count as a successful library service? Use evidence, acknowledge a limitation and recommend one change. A committee member replies: „Wir müssen aber schon heute über das Geld entscheiden.“ Negotiate an immediate step and a condition for reviewing it.",
+        "model": "Erfolg würde ich an zwei Fragen messen: Erreichen wir Menschen, die bisher kaum Zugang hatten, und können wir denen helfen, die bereits kommen? Mehr Ausleihen am Abend sagen über die zweite Frage wenig aus. Ein Beratungsgespräch am Morgen kann wichtig sein, auch wenn niemand ein Buch mitnimmt. Deshalb schlage ich vor, die Beratung neben den Ausleihen zu erfassen. – Wir müssen aber schon heute über das Geld entscheiden. – Dann könnten wir die Mittel für den bisherigen Dienstag zunächst für drei Monate sichern. Einen Teil des Geldes würde ich für die Auswertung einplanen. Zeigt sich eine regelmäßige Überlastung der Arbeitsplätze, beraten wir erneut über einen zweiten Abend. Wäre dieser befristete Beschluss für Sie vertretbar?",
+        "translation": "I would measure success by two questions: are we reaching people who have had little access, and can we help those who already come? More evening loans tell us little about the second question. A morning consultation can be valuable even if no one takes out a book. I therefore suggest recording consultations alongside loans. – But we have to decide on the funding today. – Then we could initially secure funding for the existing Tuesday opening for three months. I would set aside some of the money for evaluation. If workspaces prove regularly overstretched, we can reconsider a second evening. Would this time-limited decision be acceptable to you?",
+        "criteria": [
+          "Present a supported position and acknowledge the limits of a measure.",
+          "Adapt the proposal to the new constraint.",
+          "Negotiate a specific condition and invite a response."
+        ]
+      },
+      "revision": [
+        "B2-02",
+        "B2-11",
+        "B2-17",
+        "B2-22",
+        "B2-24"
+      ]
+    }
+  ]
+}

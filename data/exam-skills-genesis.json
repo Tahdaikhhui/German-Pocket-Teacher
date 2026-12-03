@@ -1,0 +1,958 @@
+[
+  {
+    "id": "a1-market",
+    "level": "A1",
+    "title": "At the weekly market",
+    "goal": "Understand opening times, quantities and prices; ask for food politely.",
+    "vocab": [
+      [
+        "der Wochenmarkt",
+        "weekly market"
+      ],
+      [
+        "das Kilo",
+        "kilogram"
+      ],
+      [
+        "die Birne",
+        "pear"
+      ],
+      [
+        "bar bezahlen",
+        "pay in cash"
+      ],
+      [
+        "kosten",
+        "to cost"
+      ]
+    ],
+    "grammar": "Use accusative after möchten: Ich möchte einen Apfel, eine Birne, ein Brot. The plural form is indefinite without an article: Ich möchte zwei Äpfel.",
+    "reading": "Der Wochenmarkt am Rathaus ist jeden Dienstag und Freitag von 8 bis 13 Uhr geöffnet. Ein Kilo Äpfel kostet 3 Euro. Am Freitag gibt es auch frisches Brot. Kartenzahlung ist an diesem Stand nicht möglich.",
+    "rq": [
+      [
+        "Wann kann man am Freitag Brot kaufen?",
+        [
+          "Um 10 Uhr",
+          "Um 15 Uhr",
+          "Am Abend"
+        ],
+        0,
+        "Der Markt ist bis 13 Uhr geöffnet."
+      ],
+      [
+        "Wie muss man an diesem Stand bezahlen?",
+        [
+          "Mit Karte",
+          "Bar",
+          "Per Überweisung"
+        ],
+        1,
+        "Kartenzahlung ist nicht möglich."
+      ]
+    ],
+    "audioText": "Guten Morgen! Ich hätte gern ein Kilo Birnen. Die Birnen kosten heute vier Euro. Möchten Sie noch etwas? Ja, bitte noch zwei Brötchen. Das macht fünf Euro zusammen. Vielen Dank!",
+    "lq": [
+      [
+        "Wie viel kostet das Kilo Birnen?",
+        [
+          "Drei Euro",
+          "Vier Euro",
+          "Fünf Euro"
+        ],
+        1,
+        "Die Birnen kosten vier Euro."
+      ],
+      [
+        "Was kauft die Person noch?",
+        [
+          "Zwei Brötchen",
+          "Zwei Äpfel",
+          "Ein Brot"
+        ],
+        0,
+        "Die Person bestellt zwei Brötchen."
+      ]
+    ],
+    "writing": "Schreiben Sie eine kurze Nachricht an Ihre Mitbewohnerin: Sie gehen am Freitag zum Markt. Fragen Sie, was sie braucht, und wann sie zu Hause ist.",
+    "model": "Hallo Nina, ich gehe am Freitag zum Markt. Brauchst du Obst oder Brot? Wann bist du zu Hause? Ich kann dir etwas mitbringen. Viele Grüße, Samir",
+    "speaking": "Play customer and vendor. Greet, ask for one kilo of apples, ask the price, pay and say goodbye.",
+    "speakingModel": "Guten Morgen! Was kosten die Äpfel? Ich möchte ein Kilo, bitte. Kann ich bar bezahlen? Vielen Dank. Auf Wiedersehen!"
+  },
+  {
+    "id": "a1-train",
+    "level": "A1",
+    "title": "Finding the right train",
+    "goal": "Read a departure notice and understand a short station announcement.",
+    "vocab": [
+      [
+        "das Gleis",
+        "platform track"
+      ],
+      [
+        "die Abfahrt",
+        "departure"
+      ],
+      [
+        "der Fahrplan",
+        "timetable"
+      ],
+      [
+        "umsteigen",
+        "to change trains"
+      ],
+      [
+        "die Verspätung",
+        "delay"
+      ]
+    ],
+    "grammar": "Time with um: Der Zug fährt um neun Uhr ab. The separable prefix comes last in a main clause: Ich steige in Köln um.",
+    "reading": "Ihr Zug nach Bonn fährt heute um 14:20 Uhr von Gleis 4. Der Zug nach Köln fährt um 14:35 Uhr von Gleis 2. Am Bahnhof gibt es einen Fahrkartenautomaten. Der Schalter schließt um 14 Uhr.",
+    "rq": [
+      [
+        "Von welchem Gleis fährt der Zug nach Bonn?",
+        [
+          "Gleis 2",
+          "Gleis 4",
+          "Gleis 14"
+        ],
+        1,
+        "Im Text steht Gleis 4."
+      ],
+      [
+        "Was ist um 14:10 Uhr schon geschlossen?",
+        [
+          "Der Bahnhof",
+          "Der Automat",
+          "Der Schalter"
+        ],
+        2,
+        "Der Schalter schließt um 14 Uhr."
+      ]
+    ],
+    "audioText": "Achtung, liebe Fahrgäste. Der Regionalzug nach Köln hat zehn Minuten Verspätung. Er fährt heute von Gleis sechs, nicht von Gleis zwei. Bitte beachten Sie die Anzeige am Bahnsteig.",
+    "lq": [
+      [
+        "Wie viele Minuten Verspätung hat der Zug?",
+        [
+          "Zehn",
+          "Zwanzig",
+          "Zwei"
+        ],
+        0,
+        "Die Durchsage nennt zehn Minuten."
+      ],
+      [
+        "Von welchem Gleis fährt er heute?",
+        [
+          "Gleis zwei",
+          "Gleis zehn",
+          "Gleis sechs"
+        ],
+        2,
+        "Gleis sechs statt Gleis zwei."
+      ]
+    ],
+    "writing": "Schreiben Sie an einen Freund: Ihr Zug hat zehn Minuten Verspätung. Sagen Sie, wann Sie ungefähr ankommen, und bitten Sie ihn zu warten.",
+    "model": "Hallo Ben, mein Zug hat zehn Minuten Verspätung. Ich komme ungefähr um drei Uhr an. Kannst du bitte am Bahnhof auf mich warten? Bis gleich! Lina",
+    "speaking": "Ask a station employee when and from which track the next train to Bonn leaves; ask whether you must change trains.",
+    "speakingModel": "Entschuldigung, wann fährt der nächste Zug nach Bonn? Von welchem Gleis fährt er ab? Muss ich umsteigen? Danke für Ihre Hilfe."
+  },
+  {
+    "id": "a2-repair",
+    "level": "A2",
+    "title": "Reporting a problem at home",
+    "goal": "Understand a repair notice and write a polite request with a reason and two options.",
+    "vocab": [
+      [
+        "die Hausverwaltung",
+        "property management"
+      ],
+      [
+        "der Wasserhahn",
+        "tap"
+      ],
+      [
+        "der Handwerker",
+        "tradesperson"
+      ],
+      [
+        "vereinbaren",
+        "to arrange"
+      ],
+      [
+        "erreichbar",
+        "reachable"
+      ]
+    ],
+    "grammar": "In a weil-clause, the finite verb moves to the end: Ich schreibe Ihnen, weil der Wasserhahn tropft. Use könnte for a polite request: Könnten Sie bitte einen Termin vereinbaren?",
+    "reading": "Liebe Mieterinnen und Mieter, am Mittwoch wird zwischen 9 und 12 Uhr das Wasser im Haus abgestellt. Bitte füllen Sie vorher etwas Trinkwasser ab. Falls Sie einen Schaden in Ihrer Wohnung bemerken, melden Sie ihn telefonisch bei der Hausverwaltung. Das Büro ist werktags bis 16 Uhr erreichbar.",
+    "rq": [
+      [
+        "Wann steht am Mittwoch kein Wasser zur Verfügung?",
+        [
+          "Von 9 bis 12 Uhr",
+          "Nach 16 Uhr",
+          "Den ganzen Tag"
+        ],
+        0,
+        "Das Wasser wird zwischen 9 und 12 Uhr abgestellt."
+      ],
+      [
+        "Wie sollen Mieter einen Schaden melden?",
+        [
+          "Per Brief",
+          "Telefonisch",
+          "Beim Nachbarn"
+        ],
+        1,
+        "Schäden sind telefonisch zu melden."
+      ]
+    ],
+    "audioText": "Guten Tag, Frau Karim. Hier ist die Firma Weber. Wir können Ihren Wasserhahn am Donnerstag gegen elf Uhr reparieren. Wenn Sie dann nicht zu Hause sind, haben wir am Freitag um acht Uhr noch einen Termin frei. Rufen Sie uns bitte bis morgen zurück.",
+    "lq": [
+      [
+        "Welcher Termin wird zuerst angeboten?",
+        [
+          "Freitag um elf",
+          "Donnerstag gegen elf",
+          "Donnerstag um acht"
+        ],
+        1,
+        "Der erste Termin ist Donnerstag gegen elf."
+      ],
+      [
+        "Bis wann soll Frau Karim zurückrufen?",
+        [
+          "Bis morgen",
+          "Bis Freitag",
+          "Nächste Woche"
+        ],
+        0,
+        "Die Firma bittet um Rückruf bis morgen."
+      ]
+    ],
+    "writing": "Schreiben Sie der Hausverwaltung. Seit drei Tagen tropft der Wasserhahn in der Küche. Beschreiben Sie das Problem, bitten Sie um Hilfe und nennen Sie zwei mögliche Termine.",
+    "model": "Sehr geehrte Damen und Herren, seit drei Tagen tropft der Wasserhahn in meiner Küche. Könnten Sie bitte einen Handwerker schicken? Ich bin am Donnerstag ab 14 Uhr oder am Freitagvormittag zu Hause. Vielen Dank für Ihre Hilfe. Mit freundlichen Grüßen, Amina Karim",
+    "speaking": "Role-play a phone call. Explain the problem, reject an unsuitable time politely, suggest an alternative and confirm the appointment.",
+    "speakingModel": "Leider bin ich am Donnerstag um elf Uhr bei der Arbeit. Wäre Freitag um acht Uhr möglich? Ja, das passt gut. Vielen Dank. Dann erwarte ich Sie am Freitag."
+  },
+  {
+    "id": "a2-course",
+    "level": "A2",
+    "title": "Organizing a language course",
+    "goal": "Compare course options, explain a preference and negotiate a study plan.",
+    "vocab": [
+      [
+        "die Anmeldung",
+        "registration"
+      ],
+      [
+        "die Teilnahmegebühr",
+        "participation fee"
+      ],
+      [
+        "der Unterricht",
+        "instruction"
+      ],
+      [
+        "verschieben",
+        "to reschedule"
+      ],
+      [
+        "stattfinden",
+        "to take place"
+      ]
+    ],
+    "grammar": "Use deshalb to state a consequence with verb second: Ich arbeite vormittags. Deshalb besuche ich den Abendkurs. Use lieber and als for preferences: Ich lerne lieber in einer Gruppe als allein.",
+    "reading": "Die Sprachschule bietet im Januar zwei A2-Kurse an. Der Intensivkurs findet montags bis freitags von 9 bis 12 Uhr statt und kostet 280 Euro. Der Abendkurs findet dienstags und donnerstags von 18 bis 20 Uhr statt und kostet 160 Euro. Für beide Kurse ist eine Anmeldung bis zum 5. Januar erforderlich.",
+    "rq": [
+      [
+        "Welcher Kurs eignet sich für jemanden, der vormittags arbeitet?",
+        [
+          "Der Intensivkurs",
+          "Der Abendkurs",
+          "Keiner der Kurse"
+        ],
+        1,
+        "Der Abendkurs findet erst ab 18 Uhr statt."
+      ],
+      [
+        "Bis wann muss man sich anmelden?",
+        [
+          "Bis zum 15. Januar",
+          "Bis zum Kursende",
+          "Bis zum 5. Januar"
+        ],
+        2,
+        "Die Anmeldefrist ist der 5. Januar."
+      ]
+    ],
+    "audioText": "Hallo Malik, hier ist Jana. Unsere Lerngruppe trifft sich diese Woche nicht am Dienstag, weil ich länger arbeiten muss. Können wir uns stattdessen am Mittwoch um halb sieben in der Bibliothek treffen? Ich bringe die Grammatikübungen mit. Bitte bring deine Notizen zur letzten Stunde mit.",
+    "lq": [
+      [
+        "Wann möchte Jana sich treffen?",
+        [
+          "Dienstag um halb sieben",
+          "Mittwoch um halb sieben",
+          "Mittwoch um sieben"
+        ],
+        1,
+        "Mittwoch um halb sieben."
+      ],
+      [
+        "Was soll Malik mitbringen?",
+        [
+          "Die Grammatikübungen",
+          "Ein Wörterbuch",
+          "Seine Notizen"
+        ],
+        2,
+        "Jana bittet Malik um seine Notizen."
+      ]
+    ],
+    "writing": "Antworten Sie Jana. Bestätigen Sie den neuen Termin, sagen Sie, was Sie mitbringen, und schlagen Sie ein Thema zum Wiederholen vor.",
+    "model": "Hallo Jana, Mittwoch um halb sieben passt mir gut. Ich bringe meine Notizen zur letzten Stunde mit. Können wir zuerst die Nebensätze mit weil und dass wiederholen? Danach können wir zusammen die Übungen machen. Bis Mittwoch, Malik",
+    "speaking": "With a partner choose a course. Compare price, time and workload; explain your preference and agree on a weekly revision plan.",
+    "speakingModel": "Ich würde lieber den Abendkurs besuchen, weil ich tagsüber arbeite. Der Kurs ist auch günstiger. Wollen wir samstags zusammen wiederholen? Dann können wir uns gegenseitig Fragen stellen."
+  },
+  {
+    "id": "a1-library-v19",
+    "level": "A1",
+    "title": "Getting a library card",
+    "goal": "Read opening times, ask for a library card and return a book.",
+    "vocab": [
+      [
+        "der Bibliotheksausweis",
+        "library card"
+      ],
+      [
+        "ausleihen",
+        "borrow"
+      ],
+      [
+        "zurückgeben",
+        "return"
+      ],
+      [
+        "geöffnet",
+        "open"
+      ],
+      [
+        "der Personalausweis",
+        "identity card"
+      ]
+    ],
+    "grammar": "Separable verbs: Ich leihe ein Buch aus. Ich gebe das Buch zurück. With möchten: Ich möchte ein Buch ausleihen.",
+    "reading": "Die Stadtbibliothek ist am Montag geschlossen. Von Dienstag bis Freitag öffnet sie um zehn Uhr. Ein Bibliotheksausweis kostet fünf Euro im Jahr. Bitte bringen Sie einen Personalausweis mit.",
+    "rq": [
+      [
+        "Wann ist die Bibliothek geschlossen?",
+        [
+          "Am Freitag",
+          "Am Montag",
+          "Am Dienstag"
+        ],
+        1,
+        "Am Montag geschlossen."
+      ],
+      [
+        "Was muss man mitbringen?",
+        [
+          "Ein Buch",
+          "Fünf Bücher",
+          "Einen Personalausweis"
+        ],
+        2,
+        "Bitte bringen Sie einen Personalausweis mit."
+      ]
+    ],
+    "audioText": "Guten Tag! Ich möchte dieses Buch ausleihen. Haben Sie einen Bibliotheksausweis? Ja, hier ist er. Sie können das Buch drei Wochen behalten. Bitte geben Sie es am vierten Mai zurück.",
+    "lq": [
+      [
+        "Wie lange darf die Person das Buch behalten?",
+        [
+          "Drei Tage",
+          "Drei Wochen",
+          "Vier Wochen"
+        ],
+        1,
+        "Sie können das Buch drei Wochen behalten."
+      ],
+      [
+        "Wann soll das Buch zurück sein?",
+        [
+          "Am vierten Mai",
+          "Am dritten Mai",
+          "Am fünften Mai"
+        ],
+        0,
+        "Am vierten Mai zurück."
+      ]
+    ],
+    "writing": "Schreiben Sie einer Freundin. Sie gehen morgen in die Bibliothek. Nennen Sie die Uhrzeit und fragen Sie, ob sie mitkommt.",
+    "model": "Hallo Mia, ich gehe morgen um elf Uhr in die Bibliothek. Ich möchte ein Buch ausleihen. Kommst du mit? Liebe Grüße, Alex",
+    "speaking": "Ask for a library card, the price and the loan period.",
+    "speakingModel": "Guten Tag. Ich möchte einen Bibliotheksausweis. Was kostet er? Wie lange darf ich ein Buch behalten? Vielen Dank.",
+    "origin": "V19 original authored practice; independent review pending"
+  },
+  {
+    "id": "a1-doctor-v19",
+    "level": "A1",
+    "title": "Making an appointment",
+    "goal": "Understand a simple appointment reminder and ask for a time.",
+    "vocab": [
+      [
+        "der Termin",
+        "appointment"
+      ],
+      [
+        "die Praxis",
+        "doctor’s office"
+      ],
+      [
+        "die Versichertenkarte",
+        "health insurance card"
+      ],
+      [
+        "verschieben",
+        "reschedule"
+      ],
+      [
+        "der Dienstag",
+        "Tuesday"
+      ]
+    ],
+    "grammar": "Use am for days and um for clock times: am Dienstag um neun Uhr. Use können for polite requests: Kann ich den Termin verschieben?",
+    "reading": "Nachricht von der Praxis: Ihr Termin ist am Dienstag um 9 Uhr. Bitte kommen Sie zehn Minuten früher und bringen Sie Ihre Versichertenkarte mit. Die Praxis ist am Freitag geschlossen.",
+    "rq": [
+      [
+        "Wann ist der Termin?",
+        [
+          "Am Freitag um neun",
+          "Am Dienstag um neun",
+          "Am Dienstag um zehn"
+        ],
+        1,
+        "Ihr Termin ist am Dienstag um 9 Uhr."
+      ],
+      [
+        "Was soll man mitbringen?",
+        [
+          "Die Versichertenkarte",
+          "Ein Rezept",
+          "Einen Kalender"
+        ],
+        0,
+        "Bringen Sie Ihre Versichertenkarte mit."
+      ]
+    ],
+    "audioText": "Guten Morgen, hier ist die Praxis Weber. Ihr Termin am Dienstag muss leider verschoben werden. Können Sie am Mittwoch um elf Uhr kommen? Bitte rufen Sie uns bis Montag an. Vielen Dank.",
+    "lq": [
+      [
+        "An welchem Tag ist der neue Termin?",
+        [
+          "Dienstag",
+          "Montag",
+          "Mittwoch"
+        ],
+        2,
+        "Am Mittwoch um elf Uhr."
+      ],
+      [
+        "Bis wann soll man anrufen?",
+        [
+          "Bis Mittwoch",
+          "Bis Montag",
+          "Bis Freitag"
+        ],
+        1,
+        "Bitte rufen Sie uns bis Montag an."
+      ]
+    ],
+    "writing": "Sie können am Dienstag nicht kommen. Schreiben Sie der Praxis, bitten Sie um einen neuen Termin und nennen Sie einen möglichen Tag.",
+    "model": "Guten Tag, ich kann am Dienstag leider nicht kommen. Kann ich bitte einen neuen Termin am Donnerstag bekommen? Vielen Dank. Mit freundlichen Grüßen, Lina Weber",
+    "speaking": "Role-play calling a practice. State your name, ask for an appointment and confirm the date.",
+    "speakingModel": "Guten Tag, mein Name ist Lina Weber. Ich brauche einen Termin. Haben Sie am Donnerstag Zeit? Um zehn Uhr passt mir gut.",
+    "origin": "V19 original authored practice; independent review pending"
+  },
+  {
+    "id": "a1-shopping-v19",
+    "level": "A1",
+    "title": "Buying clothes",
+    "goal": "Read shop notices, ask about a size and understand a price.",
+    "vocab": [
+      [
+        "die Größe",
+        "size"
+      ],
+      [
+        "die Hose",
+        "trousers"
+      ],
+      [
+        "anprobieren",
+        "try on"
+      ],
+      [
+        "passen",
+        "fit"
+      ],
+      [
+        "die Umkleidekabine",
+        "changing room"
+      ]
+    ],
+    "grammar": "Use accusative for the object: Ich suche eine Hose, einen Pullover, ein Hemd. Passen often takes dative: Die Hose passt mir.",
+    "reading": "Heute im Geschäft: Blaue Hosen kosten 25 Euro. Rote Pullover kosten 18 Euro. Die Umkleidekabinen sind im ersten Stock. Das Geschäft schließt um 19 Uhr.",
+    "rq": [
+      [
+        "Was kosten die blauen Hosen?",
+        [
+          "18 Euro",
+          "19 Euro",
+          "25 Euro"
+        ],
+        2,
+        "Blaue Hosen kosten 25 Euro."
+      ],
+      [
+        "Wo sind die Umkleidekabinen?",
+        [
+          "Im ersten Stock",
+          "Im Erdgeschoss",
+          "Draußen"
+        ],
+        0,
+        "Die Umkleidekabinen sind im ersten Stock."
+      ]
+    ],
+    "audioText": "Kann ich diese Jacke anprobieren? Natürlich. Welche Größe brauchen Sie? Größe achtunddreißig, bitte. Die blaue Jacke kostet dreißig Euro. Die schwarze kostet fünfunddreißig Euro.",
+    "lq": [
+      [
+        "Welche Größe braucht die Person?",
+        [
+          "36",
+          "38",
+          "40"
+        ],
+        1,
+        "Größe achtunddreißig."
+      ],
+      [
+        "Wie viel kostet die schwarze Jacke?",
+        [
+          "30 Euro",
+          "38 Euro",
+          "35 Euro"
+        ],
+        2,
+        "Die schwarze kostet fünfunddreißig Euro."
+      ]
+    ],
+    "writing": "Schreiben Sie einem Freund: Sie möchten am Samstag Kleidung kaufen. Fragen Sie nach einem Treffpunkt und einer Uhrzeit.",
+    "model": "Hallo Ben, ich möchte am Samstag eine Jacke kaufen. Treffen wir uns vor dem Geschäft? Hast du um zwei Uhr Zeit? Viele Grüße, Sara",
+    "speaking": "Ask a shop assistant about a jacket, its size and price.",
+    "speakingModel": "Entschuldigung, haben Sie diese Jacke in Größe achtunddreißig? Was kostet sie? Kann ich sie anprobieren?",
+    "origin": "V19 original authored practice; independent review pending"
+  },
+  {
+    "id": "a1-cooking-v19",
+    "level": "A1",
+    "title": "Planning dinner",
+    "goal": "Understand a shopping list and make a simple invitation.",
+    "vocab": [
+      [
+        "die Zutat",
+        "ingredient"
+      ],
+      [
+        "das Gemüse",
+        "vegetables"
+      ],
+      [
+        "mitbringen",
+        "bring along"
+      ],
+      [
+        "der Saft",
+        "juice"
+      ],
+      [
+        "zusammen",
+        "together"
+      ]
+    ],
+    "grammar": "Use kein for nouns without an article: Ich habe keine Eier. Use nicht for an action: Ich koche heute nicht.",
+    "reading": "Für das Abendessen brauchen wir Reis, Tomaten und zwei Eier. Reis haben wir schon. Tomaten und Eier kaufen wir noch. Wir essen um sieben Uhr bei Anna.",
+    "rq": [
+      [
+        "Was haben sie schon?",
+        [
+          "Tomaten",
+          "Reis",
+          "Eier"
+        ],
+        1,
+        "Reis haben wir schon."
+      ],
+      [
+        "Wo essen sie?",
+        [
+          "Bei Anna",
+          "Im Restaurant",
+          "Bei Ben"
+        ],
+        0,
+        "Wir essen ... bei Anna."
+      ]
+    ],
+    "audioText": "Hallo, hier ist Anna. Das Abendessen beginnt heute erst um halb acht. Bring bitte einen Liter Apfelsaft mit. Wasser haben wir genug. Ben bringt den Salat. Bis später!",
+    "lq": [
+      [
+        "Wann beginnt das Abendessen?",
+        [
+          "Um sieben",
+          "Um halb acht",
+          "Um acht"
+        ],
+        1,
+        "Erst um halb acht."
+      ],
+      [
+        "Was soll die Person mitbringen?",
+        [
+          "Wasser",
+          "Salat",
+          "Apfelsaft"
+        ],
+        2,
+        "Einen Liter Apfelsaft."
+      ]
+    ],
+    "writing": "Laden Sie eine Freundin zum Abendessen ein. Nennen Sie den Tag, die Uhrzeit und was sie mitbringen soll.",
+    "model": "Hallo Nina, kommst du am Freitag zum Abendessen? Wir essen um sieben Uhr bei mir. Bring bitte etwas Saft mit. Liebe Grüße, Anna",
+    "speaking": "Invite a partner to dinner and agree on food and a time.",
+    "speakingModel": "Möchtest du am Freitag mit mir essen? Ich koche Reis mit Gemüse. Um sieben Uhr? Kannst du etwas Saft mitbringen?",
+    "origin": "V19 original authored practice; independent review pending"
+  },
+  {
+    "id": "a2-housing-v19",
+    "level": "A2",
+    "title": "Organizing a move",
+    "goal": "Understand a moving arrangement, propose a new plan and ask for help.",
+    "vocab": [
+      [
+        "der Umzug",
+        "move"
+      ],
+      [
+        "der Transporter",
+        "van"
+      ],
+      [
+        "die Kiste",
+        "box"
+      ],
+      [
+        "ausleihen",
+        "borrow"
+      ],
+      [
+        "vereinbaren",
+        "arrange"
+      ]
+    ],
+    "grammar": "Use weil with the finite verb at the end: Wir kommen später, weil der Transporter noch nicht da ist. With deshalb, verb position is second: Der Transporter fehlt. Deshalb kommen wir später.",
+    "reading": "Am Samstag zieht Nora in eine neue Wohnung. Der Transporter ist von 8 bis 13 Uhr reserviert. Zwei Freunde helfen beim Tragen. Die schweren Möbel müssen zuerst in den dritten Stock gebracht werden. Der Aufzug wird erst am Montag repariert.",
+    "rq": [
+      [
+        "Bis wann ist der Transporter reserviert?",
+        [
+          "Bis 8 Uhr",
+          "Bis 13 Uhr",
+          "Bis Montag"
+        ],
+        1,
+        "Von 8 bis 13 Uhr reserviert."
+      ],
+      [
+        "Warum müssen die Freunde die Möbel tragen?",
+        [
+          "Der Aufzug ist noch kaputt.",
+          "Die Wohnung ist im Erdgeschoss.",
+          "Der Transporter ist zu klein."
+        ],
+        0,
+        "Der Aufzug wird erst am Montag repariert."
+      ]
+    ],
+    "audioText": "Hallo Nora, leider kann ich am Samstag erst um zehn Uhr kommen, weil ich vorher arbeiten muss. Ich bringe aber vier leere Kisten mit. Wenn du möchtest, kann ich am Freitag schon die Bücher einpacken. Ruf mich bitte heute Abend an.",
+    "lq": [
+      [
+        "Warum kommt die Person später?",
+        [
+          "Sie muss vorher arbeiten.",
+          "Sie hat keine Kisten.",
+          "Sie fährt am Samstag weg."
+        ],
+        0,
+        "Weil ich vorher arbeiten muss."
+      ],
+      [
+        "Was bietet sie für Freitag an?",
+        [
+          "Den Transporter abholen",
+          "Die Bücher einpacken",
+          "Möbel kaufen"
+        ],
+        1,
+        "Am Freitag schon die Bücher einpacken."
+      ]
+    ],
+    "writing": "Antworten Sie: Bedanken Sie sich, vereinbaren Sie eine Zeit am Freitag und nennen Sie eine weitere Aufgabe.",
+    "model": "Hallo Jana, vielen Dank für deine Hilfe! Freitag um sechs Uhr wäre perfekt. Wir können die Bücher einpacken und die Kisten beschriften. Am Samstag brauchst du erst um zehn zu kommen. Viele Grüße, Nora",
+    "speaking": "Plan a move with a partner: transport, time, tasks and refreshments.",
+    "speakingModel": "Wir brauchen einen Transporter und einige Kisten. Ich kann die Bücher einpacken. Kannst du die Möbel tragen? Danach können wir zusammen etwas essen.",
+    "origin": "V19 original authored practice; independent review pending"
+  },
+  {
+    "id": "a2-work-v19",
+    "level": "A2",
+    "title": "Changing a work shift",
+    "goal": "Read a team notice and arrange a shift exchange politely.",
+    "vocab": [
+      [
+        "die Schicht",
+        "shift"
+      ],
+      [
+        "tauschen",
+        "swap"
+      ],
+      [
+        "einspringen",
+        "cover a shift"
+      ],
+      [
+        "die Besprechung",
+        "meeting"
+      ],
+      [
+        "zustimmen",
+        "agree"
+      ]
+    ],
+    "grammar": "Modal verbs in the past: Ich musste arbeiten. Ich konnte nicht kommen. A subordinate clause with dass ends in the finite verb: Ich hoffe, dass du Zeit hast.",
+    "reading": "Nächste Woche findet die Teambesprechung am Dienstag um 14 Uhr statt. Wer an diesem Tag frei hat, kann online teilnehmen. Änderungen im Schichtplan müssen bis Freitag mit der Teamleitung vereinbart werden.",
+    "rq": [
+      [
+        "Wann findet die Besprechung statt?",
+        [
+          "Dienstag um 14 Uhr",
+          "Freitag um 14 Uhr",
+          "Dienstag um 10 Uhr"
+        ],
+        0,
+        "Am Dienstag um 14 Uhr."
+      ],
+      [
+        "Bis wann muss man eine Änderung vereinbaren?",
+        [
+          "Bis Dienstag",
+          "Bis Montag",
+          "Bis Freitag"
+        ],
+        2,
+        "Bis Freitag ... vereinbart werden."
+      ]
+    ],
+    "audioText": "Guten Morgen, hier ist Lukas. Könntest du am Mittwoch meine Frühschicht übernehmen? Mein Sohn hat einen Arzttermin. Dafür kann ich am Donnerstag deine Spätschicht machen. Die Teamleitung hat schon zugestimmt. Sag mir bitte bis morgen Bescheid.",
+    "lq": [
+      [
+        "Welche Schicht soll übernommen werden?",
+        [
+          "Mittwoch Frühschicht",
+          "Donnerstag Frühschicht",
+          "Mittwoch Spätschicht"
+        ],
+        0,
+        "Am Mittwoch meine Frühschicht."
+      ],
+      [
+        "Was bietet Lukas an?",
+        [
+          "Am Mittwoch länger bleiben",
+          "Am Donnerstag die Spätschicht übernehmen",
+          "Am Freitag frei nehmen"
+        ],
+        1,
+        "Am Donnerstag deine Spätschicht machen."
+      ]
+    ],
+    "writing": "Antworten Sie Lukas. Sagen Sie, ob Sie tauschen können, und fragen Sie nach der genauen Anfangszeit.",
+    "model": "Hallo Lukas, ich kann deine Frühschicht am Mittwoch übernehmen. Danke für dein Angebot am Donnerstag. Um wie viel Uhr beginnt die Schicht am Mittwoch genau? Viele Grüße, Amira",
+    "speaking": "Negotiate a shift exchange and confirm it with a colleague.",
+    "speakingModel": "Könntest du meine Schicht am Mittwoch übernehmen? Ich muss zu einem Termin. Dafür kann ich am Donnerstag für dich arbeiten. Passt dir das?",
+    "origin": "V19 original authored practice; independent review pending"
+  },
+  {
+    "id": "a2-course-v19",
+    "level": "A2",
+    "title": "Joining an evening course",
+    "goal": "Compare course arrangements and write a polite inquiry.",
+    "vocab": [
+      [
+        "die Anmeldung",
+        "registration"
+      ],
+      [
+        "die Kursgebühr",
+        "course fee"
+      ],
+      [
+        "stattfinden",
+        "take place"
+      ],
+      [
+        "die Ermäßigung",
+        "discount"
+      ],
+      [
+        "die Teilnahmebescheinigung",
+        "certificate of attendance"
+      ]
+    ],
+    "grammar": "Use an indirect question after Können Sie mir sagen ... : Können Sie mir sagen, wann der Kurs beginnt? After ob: Ich möchte wissen, ob noch Plätze frei sind.",
+    "reading": "Der Abendkurs beginnt am 12. September. Der Unterricht findet montags und donnerstags von 18 bis 20 Uhr statt. Die Kursgebühr beträgt 160 Euro. Studierende zahlen mit einem gültigen Nachweis 120 Euro. Eine Anmeldung ist bis zum 5. September möglich.",
+    "rq": [
+      [
+        "An welchen Tagen ist Unterricht?",
+        [
+          "Montag und Donnerstag",
+          "Dienstag und Freitag",
+          "Nur Montag"
+        ],
+        0,
+        "Montags und donnerstags."
+      ],
+      [
+        "Wie viel zahlen Studierende mit Nachweis?",
+        [
+          "160 Euro",
+          "120 Euro",
+          "80 Euro"
+        ],
+        1,
+        "Studierende zahlen ... 120 Euro."
+      ]
+    ],
+    "audioText": "Guten Tag, Sie haben sich für unseren Abendkurs interessiert. Der Kurs am Montag ist bereits voll. Für den Intensivkurs am Dienstag und Freitag gibt es noch zwei Plätze. Er beginnt um siebzehn Uhr. Bitte schicken Sie uns Ihre Anmeldung bis Mittwoch.",
+    "lq": [
+      [
+        "Für welchen Kurs gibt es noch Plätze?",
+        [
+          "Montagskurs",
+          "Intensivkurs am Dienstag und Freitag",
+          "Samstagskurs"
+        ],
+        1,
+        "Für den Intensivkurs am Dienstag und Freitag gibt es noch zwei Plätze."
+      ],
+      [
+        "Bis wann soll die Anmeldung kommen?",
+        [
+          "Bis Freitag",
+          "Bis Dienstag",
+          "Bis Mittwoch"
+        ],
+        2,
+        "Bis Mittwoch."
+      ]
+    ],
+    "writing": "Schreiben Sie dem Kursbüro. Fragen Sie, ob der Intensivkurs noch frei ist, wie hoch die Gebühr ist und ob es eine Bescheinigung gibt.",
+    "model": "Sehr geehrte Damen und Herren, ich interessiere mich für Ihren Intensivkurs am Dienstag und Freitag. Sind noch Plätze frei? Können Sie mir bitte sagen, wie hoch die Kursgebühr ist und ob man am Ende eine Teilnahmebescheinigung erhält? Mit freundlichen Grüßen, Ali Hasan",
+    "speaking": "Compare courses with a partner and choose one based on time and price.",
+    "speakingModel": "Der Abendkurs passt mir besser, weil ich tagsüber arbeite. Wie sieht es bei dir aus? Können wir uns gemeinsam anmelden?",
+    "origin": "V19 original authored practice; independent review pending"
+  },
+  {
+    "id": "a2-trip-v19",
+    "level": "A2",
+    "title": "Handling a train disruption",
+    "goal": "Understand a journey announcement and communicate a delay.",
+    "vocab": [
+      [
+        "der Ersatzbus",
+        "replacement bus"
+      ],
+      [
+        "die Verspätung",
+        "delay"
+      ],
+      [
+        "ausfallen",
+        "be cancelled"
+      ],
+      [
+        "umsteigen",
+        "change trains"
+      ],
+      [
+        "der Anschluss",
+        "connection"
+      ]
+    ],
+    "grammar": "Use wenn for a condition: Wenn der Zug ausfällt, nehmen wir den Bus. Use trotz with a noun phrase: Trotz der Verspätung kommen wir heute an.",
+    "reading": "Wegen Bauarbeiten fährt am Sonntag kein Zug zwischen Langen und Neustadt. Ein Ersatzbus fährt jede Stunde ab dem Bahnhofsvorplatz. Fahrräder können im Bus leider nicht mitgenommen werden. Fahrkarten für den Zug gelten auch im Bus.",
+    "rq": [
+      [
+        "Warum fahren keine Züge?",
+        [
+          "Wegen Bauarbeiten",
+          "Wegen Schnee",
+          "Wegen eines Streiks"
+        ],
+        0,
+        "Wegen Bauarbeiten."
+      ],
+      [
+        "Was ist im Ersatzbus nicht möglich?",
+        [
+          "Mit einer Zugfahrkarte fahren",
+          "Ein Fahrrad mitnehmen",
+          "Am Bahnhof einsteigen"
+        ],
+        1,
+        "Fahrräder können ... nicht mitgenommen werden."
+      ]
+    ],
+    "audioText": "Achtung, eine Information für Reisende nach Hamburg. Der Regionalzug hat ungefähr fünfundzwanzig Minuten Verspätung. Reisende nach Kiel steigen bitte in Lübeck um. Der Anschlusszug wartet nicht. Fragen Sie am Servicepunkt nach der nächsten Verbindung.",
+    "lq": [
+      [
+        "Wie groß ist die Verspätung?",
+        [
+          "15 Minuten",
+          "20 Minuten",
+          "25 Minuten"
+        ],
+        2,
+        "Ungefähr fünfundzwanzig Minuten Verspätung."
+      ],
+      [
+        "Wo sollen Reisende nach Kiel umsteigen?",
+        [
+          "In Hamburg",
+          "In Lübeck",
+          "In Kiel"
+        ],
+        1,
+        "In Lübeck um."
+      ]
+    ],
+    "writing": "Sie kommen später als geplant. Schreiben Sie Ihrer Freundin: Erklären Sie die Verspätung, sagen Sie, wo Sie umsteigen, und versprechen Sie, sich noch einmal zu melden.",
+    "model": "Hallo Sara, mein Zug hat leider 25 Minuten Verspätung. Ich muss in Lübeck umsteigen und weiß noch nicht, wann ich ankomme. Ich melde mich wieder, sobald ich die nächste Verbindung kenne. Liebe Grüße, Jonas",
+    "speaking": "Plan a replacement journey with a partner and inform the person waiting for you.",
+    "speakingModel": "Unser Zug fällt aus. Wir können den Ersatzbus nehmen. Wo fährt er ab? Ich schreibe unserer Freundin, dass wir später ankommen.",
+    "origin": "V19 original authored practice; independent review pending"
+  }
+]

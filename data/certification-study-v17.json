@@ -1,0 +1,1135 @@
+{
+  "A1": {
+    "grammar": [
+      {
+        "title": "Present tense and verb position",
+        "example": "Ich lerne Deutsch. Heute lerne ich Deutsch.",
+        "note": "The finite verb is in position two in a statement; a time expression can occupy position one.",
+        "prompt": "Ich ___ heute Deutsch.",
+        "options": [
+          "lerne",
+          "lernst",
+          "lernen"
+        ],
+        "answer": 0,
+        "lesson": "A1-08"
+      },
+      {
+        "title": "sein and haben",
+        "example": "Ich bin müde. Ich habe Zeit.",
+        "note": "Learn the irregular present forms, especially bin/bist/ist and habe/hast/hat.",
+        "prompt": "Er ___ ein Fahrrad.",
+        "options": [
+          "haben",
+          "hat",
+          "hast"
+        ],
+        "answer": 1,
+        "lesson": "A1-04"
+      },
+      {
+        "title": "Nouns and articles",
+        "example": "Das ist ein Tisch. Der Tisch ist groß.",
+        "note": "Learn a noun with its article and plural; capitalize nouns.",
+        "prompt": "Das ist ___ Buch.",
+        "options": [
+          "ein",
+          "eine",
+          "einen"
+        ],
+        "answer": 0,
+        "lesson": "A1-07"
+      },
+      {
+        "title": "Accusative objects",
+        "example": "Ich kaufe einen Apfel.",
+        "note": "The masculine indefinite article changes from ein to einen for a direct object.",
+        "prompt": "Sie kauft ___ Mantel.",
+        "options": [
+          "ein",
+          "einem",
+          "einen"
+        ],
+        "answer": 2,
+        "lesson": "A1-12"
+      },
+      {
+        "title": "Dative basics",
+        "example": "Ich fahre mit dem Bus.",
+        "note": "After mit, use the dative; learn common fixed phrases.",
+        "prompt": "Wir fahren mit ___ Bahn.",
+        "options": [
+          "die",
+          "der",
+          "den"
+        ],
+        "answer": 1,
+        "lesson": "A1-19"
+      },
+      {
+        "title": "Negation",
+        "example": "Ich habe kein Auto. Ich komme heute nicht.",
+        "note": "Use kein with indefinite or articleless nouns; use nicht for other negation.",
+        "prompt": "Ich habe ___ Geld.",
+        "options": [
+          "kein",
+          "nicht",
+          "keine"
+        ],
+        "answer": 0,
+        "lesson": "A1-13"
+      },
+      {
+        "title": "Questions",
+        "example": "Wo wohnen Sie? Haben Sie Zeit?",
+        "note": "A question word normally comes before the finite verb; yes/no questions start with the verb.",
+        "prompt": "Ask for a price: ___ kostet das?",
+        "options": [
+          "Wo",
+          "Wie viel",
+          "Wann"
+        ],
+        "answer": 1,
+        "lesson": "A1-09"
+      },
+      {
+        "title": "Modal verbs",
+        "example": "Ich möchte einen Tee trinken.",
+        "note": "The conjugated modal comes early; the main infinitive goes to the end.",
+        "prompt": "Ich kann Deutsch ___.",
+        "options": [
+          "spreche",
+          "sprichst",
+          "sprechen"
+        ],
+        "answer": 2,
+        "lesson": "A1-17"
+      },
+      {
+        "title": "Separable verbs",
+        "example": "Der Kurs fängt um neun Uhr an.",
+        "note": "In a simple main clause the prefix often separates to the end.",
+        "prompt": "Ich stehe um sieben Uhr ___.",
+        "options": [
+          "auf",
+          "an",
+          "ein"
+        ],
+        "answer": 0,
+        "lesson": "A1-16"
+      },
+      {
+        "title": "Time and dates",
+        "example": "Am Montag um acht Uhr.",
+        "note": "Use am for days and dates and um for clock times.",
+        "prompt": "Der Kurs beginnt ___ zehn Uhr.",
+        "options": [
+          "am",
+          "um",
+          "im"
+        ],
+        "answer": 1,
+        "lesson": "A1-14"
+      },
+      {
+        "title": "Possessives",
+        "example": "Das ist meine Schwester.",
+        "note": "Possessive determiners agree with the following noun.",
+        "prompt": "Das ist ___ Bruder. (ich)",
+        "options": [
+          "meine",
+          "meinen",
+          "mein"
+        ],
+        "answer": 2,
+        "lesson": "A1-10"
+      },
+      {
+        "title": "First past-tense phrases",
+        "example": "Ich habe heute gearbeitet.",
+        "note": "Perfekt uses haben or sein and the past participle. Start with common everyday expressions.",
+        "prompt": "Ich habe Brot ___.",
+        "options": [
+          "gekauft",
+          "kaufe",
+          "kaufen"
+        ],
+        "answer": 0,
+        "lesson": "A1-23"
+      },
+      {
+        "title": "Time expressions",
+        "example": "Der Kurs beginnt am Montag um neun Uhr.",
+        "note": "Use am before days and um before clock times.",
+        "prompt": "Der Termin ist ___ Dienstag.",
+        "options": [
+          "im",
+          "am",
+          "um"
+        ],
+        "answer": 1,
+        "lesson": "A1-14"
+      },
+      {
+        "title": "Separable verb position",
+        "example": "Ich stehe um sieben Uhr auf.",
+        "note": "In a main clause the conjugated verb is second and its separable prefix comes at the end.",
+        "prompt": "Ich möchte mit dir telefonieren. Ich rufe dich heute Abend ___.",
+        "options": [
+          "an",
+          "auf",
+          "mit"
+        ],
+        "answer": 0,
+        "lesson": "A1-16"
+      },
+      {
+        "title": "Modal verb with infinitive",
+        "example": "Wir müssen heute arbeiten.",
+        "note": "Conjugate the modal verb; put the other verb in the infinitive at the end.",
+        "prompt": "Er kann sehr gut ___.",
+        "options": [
+          "schwimmt",
+          "schwimmen",
+          "geschwommen"
+        ],
+        "answer": 1,
+        "lesson": "A1-17"
+      },
+      {
+        "title": "Negative articles",
+        "example": "Ich habe keinen Bruder.",
+        "note": "Kein changes like ein; for a masculine accusative noun use keinen.",
+        "prompt": "Ich habe ___ Schlüssel.",
+        "options": [
+          "keinen",
+          "keine",
+          "kein"
+        ],
+        "answer": 0,
+        "lesson": "A1-13"
+      },
+      {
+        "title": "Polite imperative",
+        "example": "Bitte kommen Sie morgen.",
+        "note": "Use verb + Sie for a formal request.",
+        "prompt": "___ Sie bitte hier.",
+        "options": [
+          "Wartet",
+          "Warte",
+          "Warten"
+        ],
+        "answer": 2,
+        "lesson": "A1-09"
+      },
+      {
+        "title": "Possessive forms",
+        "example": "Das ist mein Bruder. Das ist meine Schwester.",
+        "note": "The possessive determiner agrees with the noun.",
+        "prompt": "Das ist ___ Mutter.",
+        "options": [
+          "mein",
+          "meine",
+          "meinen"
+        ],
+        "answer": 1,
+        "lesson": "A1-10"
+      },
+      {
+        "title": "Perfekt with haben",
+        "example": "Ich habe heute gearbeitet.",
+        "note": "Many verbs use haben plus the past participle in the Perfekt.",
+        "prompt": "Wir ___ gestern gekocht.",
+        "options": [
+          "sind",
+          "haben",
+          "seid"
+        ],
+        "answer": 1,
+        "lesson": "A1-23"
+      },
+      {
+        "title": "With dative",
+        "example": "Ich fahre mit dem Zug.",
+        "note": "Mit always takes dative.",
+        "prompt": "Sie fährt mit ___ Fahrrad.",
+        "options": [
+          "das",
+          "den",
+          "dem"
+        ],
+        "answer": 2,
+        "lesson": "A1-19"
+      }
+    ],
+    "vocab": {
+      "Introductions & forms": [
+        {
+          "de": "der Vorname",
+          "en": "first name"
+        },
+        {
+          "de": "der Nachname",
+          "en": "surname"
+        },
+        {
+          "de": "die Adresse",
+          "en": "address"
+        },
+        {
+          "de": "die Telefonnummer",
+          "en": "telephone number"
+        },
+        {
+          "de": "das Geburtsdatum",
+          "en": "date of birth"
+        },
+        {
+          "de": "der Wohnort",
+          "en": "place of residence"
+        },
+        {
+          "de": "buchstabieren",
+          "en": "to spell"
+        },
+        {
+          "de": "ledig",
+          "en": "single"
+        },
+        {
+          "de": "verheiratet",
+          "en": "married"
+        },
+        {
+          "de": "die Sprache",
+          "en": "language"
+        }
+      ],
+      "Time & numbers": [
+        {
+          "de": "heute",
+          "en": "today"
+        },
+        {
+          "de": "morgen",
+          "en": "tomorrow"
+        },
+        {
+          "de": "gestern",
+          "en": "yesterday"
+        },
+        {
+          "de": "der Montag",
+          "en": "Monday"
+        },
+        {
+          "de": "die Woche",
+          "en": "week"
+        },
+        {
+          "de": "der Monat",
+          "en": "month"
+        },
+        {
+          "de": "die Uhr",
+          "en": "clock"
+        },
+        {
+          "de": "halb",
+          "en": "half"
+        },
+        {
+          "de": "die Minute",
+          "en": "minute"
+        },
+        {
+          "de": "der Termin",
+          "en": "appointment"
+        }
+      ],
+      "Shopping & food": [
+        {
+          "de": "das Brot",
+          "en": "bread"
+        },
+        {
+          "de": "die Milch",
+          "en": "milk"
+        },
+        {
+          "de": "der Apfel",
+          "en": "apple"
+        },
+        {
+          "de": "das Ei",
+          "en": "egg"
+        },
+        {
+          "de": "das Wasser",
+          "en": "water"
+        },
+        {
+          "de": "die Rechnung",
+          "en": "bill"
+        },
+        {
+          "de": "der Preis",
+          "en": "price"
+        },
+        {
+          "de": "kaufen",
+          "en": "to buy"
+        },
+        {
+          "de": "bezahlen",
+          "en": "to pay"
+        },
+        {
+          "de": "kosten",
+          "en": "to cost"
+        }
+      ],
+      "Travel & signs": [
+        {
+          "de": "der Bahnhof",
+          "en": "train station"
+        },
+        {
+          "de": "die Haltestelle",
+          "en": "stop"
+        },
+        {
+          "de": "die Fahrkarte",
+          "en": "ticket"
+        },
+        {
+          "de": "der Bus",
+          "en": "bus"
+        },
+        {
+          "de": "der Zug",
+          "en": "train"
+        },
+        {
+          "de": "links",
+          "en": "left"
+        },
+        {
+          "de": "rechts",
+          "en": "right"
+        },
+        {
+          "de": "geradeaus",
+          "en": "straight ahead"
+        },
+        {
+          "de": "geöffnet",
+          "en": "open"
+        },
+        {
+          "de": "geschlossen",
+          "en": "closed"
+        }
+      ],
+      "Home & family": [
+        {
+          "de": "die Wohnung",
+          "en": "apartment"
+        },
+        {
+          "de": "das Zimmer",
+          "en": "room"
+        },
+        {
+          "de": "die Küche",
+          "en": "kitchen"
+        },
+        {
+          "de": "der Tisch",
+          "en": "table"
+        },
+        {
+          "de": "die Tür",
+          "en": "door"
+        },
+        {
+          "de": "die Mutter",
+          "en": "mother"
+        },
+        {
+          "de": "der Vater",
+          "en": "father"
+        },
+        {
+          "de": "die Schwester",
+          "en": "sister"
+        },
+        {
+          "de": "der Bruder",
+          "en": "brother"
+        },
+        {
+          "de": "das Kind",
+          "en": "child"
+        }
+      ],
+      "Health & daily routines": [
+        {
+          "de": "der Arzt",
+          "en": "doctor"
+        },
+        {
+          "de": "die Ärztin",
+          "en": "doctor"
+        },
+        {
+          "de": "krank",
+          "en": "ill"
+        },
+        {
+          "de": "die Apotheke",
+          "en": "pharmacy"
+        },
+        {
+          "de": "der Kopf",
+          "en": "head"
+        },
+        {
+          "de": "arbeiten",
+          "en": "to work"
+        },
+        {
+          "de": "lernen",
+          "en": "to learn"
+        },
+        {
+          "de": "schlafen",
+          "en": "to sleep"
+        },
+        {
+          "de": "aufstehen",
+          "en": "to get up"
+        },
+        {
+          "de": "brauchen",
+          "en": "to need"
+        }
+      ],
+      "Useful requests": [
+        {
+          "de": "bitte",
+          "en": "please"
+        },
+        {
+          "de": "danke",
+          "en": "thanks"
+        },
+        {
+          "de": "Entschuldigung",
+          "en": "excuse me"
+        },
+        {
+          "de": "die Hilfe",
+          "en": "help"
+        },
+        {
+          "de": "können",
+          "en": "can"
+        },
+        {
+          "de": "möchten",
+          "en": "would like"
+        },
+        {
+          "de": "wiederholen",
+          "en": "to repeat"
+        },
+        {
+          "de": "langsam",
+          "en": "slowly"
+        },
+        {
+          "de": "verstehen",
+          "en": "to understand"
+        },
+        {
+          "de": "zeigen",
+          "en": "to show"
+        }
+      ]
+    }
+  },
+  "A2": {
+    "grammar": [
+      {
+        "title": "Perfekt with haben",
+        "example": "Ich habe gestern eingekauft.",
+        "note": "Use conjugated haben and put the past participle at the end in a main clause.",
+        "prompt": "Wir haben gestern ___.",
+        "options": [
+          "gekocht",
+          "kochen",
+          "kocht"
+        ],
+        "answer": 0,
+        "lesson": "A2-03"
+      },
+      {
+        "title": "Perfekt with sein",
+        "example": "Sie ist nach Hause gegangen.",
+        "note": "Many intransitive movement and change-of-state verbs use sein.",
+        "prompt": "Complete the Perfekt: Er ___ nach Berlin gefahren.",
+        "options": [
+          "hat",
+          "ist",
+          "wird"
+        ],
+        "answer": 1,
+        "lesson": "A2-04"
+      },
+      {
+        "title": "Past sein and haben",
+        "example": "Früher war ich oft müde. Ich hatte wenig Zeit.",
+        "note": "War and hatte are frequent in accounts of past situations.",
+        "prompt": "Complete the sentence in the simple past: Gestern ___ ich keine Zeit.",
+        "options": [
+          "bin",
+          "habe",
+          "hatte"
+        ],
+        "answer": 2,
+        "lesson": "A2-23"
+      },
+      {
+        "title": "Accusative and dative",
+        "example": "Ich gebe dem Mann den Schlüssel.",
+        "note": "Identify the recipient and direct object; learn verb patterns.",
+        "prompt": "Sie hilft ___ Nachbarn. (one male neighbor)",
+        "options": [
+          "dem",
+          "den",
+          "der"
+        ],
+        "answer": 0,
+        "lesson": "A2-07"
+      },
+      {
+        "title": "Two-way prepositions",
+        "example": "Ich stelle die Tasche auf den Tisch. Sie steht auf dem Tisch.",
+        "note": "With two-way prepositions, a destination uses accusative; a location uses dative.",
+        "prompt": "Das Buch liegt auf ___ Tisch. (der Tisch)",
+        "options": [
+          "den",
+          "dem",
+          "der"
+        ],
+        "answer": 1,
+        "lesson": "A2-08"
+      },
+      {
+        "title": "weil clauses",
+        "example": "Ich bleibe zu Hause, weil ich krank bin.",
+        "note": "The finite verb goes to the end of a subordinate clause introduced by weil.",
+        "prompt": "Ich komme später, weil ich arbeiten ___. (ich)",
+        "options": [
+          "muss",
+          "müssen",
+          "musst"
+        ],
+        "answer": 0,
+        "lesson": "A2-13"
+      },
+      {
+        "title": "dass clauses",
+        "example": "Ich hoffe, dass du Zeit hast.",
+        "note": "A dass-clause expresses the content of a thought, hope or statement.",
+        "prompt": "Ich weiß, dass er morgen ___.",
+        "options": [
+          "kommen",
+          "kommt er",
+          "kommt"
+        ],
+        "answer": 2,
+        "lesson": "A2-14"
+      },
+      {
+        "title": "wenn clauses",
+        "example": "Wenn es regnet, bleiben wir zu Hause.",
+        "note": "Wenn introduces a condition; the main clause verb follows the initial subordinate clause.",
+        "prompt": "Wenn ich Zeit habe, ___ ich dich an.",
+        "options": [
+          "rufe",
+          "ich rufe",
+          "rufen"
+        ],
+        "answer": 0,
+        "lesson": "A2-15"
+      },
+      {
+        "title": "Comparatives and superlatives",
+        "example": "Der Zug ist schneller als der Bus.",
+        "note": "Use als for unequal comparisons; am schnellsten is a common superlative form.",
+        "prompt": "Der Bus ist billiger ___ das Taxi.",
+        "options": [
+          "wie",
+          "als",
+          "so"
+        ],
+        "answer": 1,
+        "lesson": "A2-11"
+      },
+      {
+        "title": "Reflexive verbs",
+        "example": "Ich freue mich auf das Wochenende.",
+        "note": "Learn the reflexive pronoun together with the verb and its preposition.",
+        "prompt": "We meet each other tomorrow: Wir treffen ___ morgen.",
+        "options": [
+          "sich",
+          "euch",
+          "uns"
+        ],
+        "answer": 2,
+        "lesson": "A2-16"
+      },
+      {
+        "title": "Polite requests and advice",
+        "example": "Könnten Sie mir helfen? Du solltest mehr schlafen.",
+        "note": "Use polite modal forms for requests and sollte for advice.",
+        "prompt": "Use formal polite speech: ___ Sie das bitte wiederholen?",
+        "options": [
+          "Könnten",
+          "Könnte",
+          "Kannst"
+        ],
+        "answer": 0,
+        "lesson": "A2-18"
+      },
+      {
+        "title": "Adjective endings",
+        "example": "Ich suche eine kleine Wohnung.",
+        "note": "Adjective endings depend on case, gender, number and determiner.",
+        "prompt": "Ich kaufe einen ___ Mantel.",
+        "options": [
+          "neuer",
+          "neuen",
+          "neue"
+        ],
+        "answer": 1,
+        "lesson": "A2-06"
+      },
+      {
+        "title": "Sequencing a story",
+        "example": "Zuerst kaufe ich ein. Danach koche ich.",
+        "note": "Time adverbs help organize a coherent description; keep verb-second order.",
+        "prompt": "Danach ___ wir nach Hause.",
+        "options": [
+          "wir gehen",
+          "gehen wir",
+          "gehen"
+        ],
+        "answer": 2,
+        "lesson": "A2-23"
+      },
+      {
+        "title": "Movement and location",
+        "example": "Ich lege das Buch auf den Tisch. Es liegt auf dem Tisch.",
+        "note": "Two-way prepositions take accusative for destination and dative for location.",
+        "prompt": "Das Buch liegt auf ___ Tisch.",
+        "options": [
+          "den",
+          "dem",
+          "der"
+        ],
+        "answer": 1,
+        "lesson": "A2-08"
+      },
+      {
+        "title": "Perfect tense with sein",
+        "example": "Er ist nach Berlin gefahren.",
+        "note": "Many verbs of change of place use sein in Perfekt.",
+        "prompt": "Wir ___ gestern angekommen.",
+        "options": [
+          "haben",
+          "sind",
+          "hat"
+        ],
+        "answer": 1,
+        "lesson": "A2-04"
+      },
+      {
+        "title": "Indirect yes/no question",
+        "example": "Ich weiß nicht, ob er kommt.",
+        "note": "Ob introduces an indirect yes/no question; finite verb goes last.",
+        "prompt": "Complete the indirect yes/no question: Weißt du, ___ der Kurs heute stattfindet?",
+        "options": [
+          "dass",
+          "weil",
+          "ob"
+        ],
+        "answer": 2,
+        "lesson": "A2-14"
+      },
+      {
+        "title": "Subordinate weil clause",
+        "example": "Ich bleibe zu Hause, weil ich krank bin.",
+        "note": "The finite verb comes at the end of a weil-clause.",
+        "prompt": "Ich gehe nicht mit, weil ich heute ___.",
+        "options": [
+          "arbeiten muss",
+          "muss arbeiten",
+          "muss ich arbeiten"
+        ],
+        "answer": 0,
+        "lesson": "A2-13"
+      },
+      {
+        "title": "Reflexive dative",
+        "example": "Ich wasche mir die Hände.",
+        "note": "With a separate accusative object, the reflexive pronoun can be dative.",
+        "prompt": "Du wäschst ___ die Hände.",
+        "options": [
+          "dich",
+          "dir",
+          "du"
+        ],
+        "answer": 1,
+        "lesson": "A2-16"
+      },
+      {
+        "title": "Comparative with als",
+        "example": "Der Zug ist schneller als der Bus.",
+        "note": "Use als after a comparative when comparing unequal things.",
+        "prompt": "Heute ist es wärmer ___ gestern.",
+        "options": [
+          "wie",
+          "als",
+          "denn"
+        ],
+        "answer": 1,
+        "lesson": "A2-11"
+      },
+      {
+        "title": "Past modal verbs",
+        "example": "Ich konnte gestern nicht kommen.",
+        "note": "The simple past is frequent with modal verbs in everyday speech.",
+        "prompt": "Gestern ___ wir lange warten.",
+        "options": [
+          "müssen",
+          "mussten",
+          "gemusst"
+        ],
+        "answer": 1,
+        "lesson": "A2-23"
+      },
+      {
+        "title": "Polite request",
+        "example": "Könnten Sie mir bitte helfen?",
+        "note": "Könnten is a polite request form; mir is dative.",
+        "prompt": "Könnten Sie ___ bitte die Adresse sagen?",
+        "options": [
+          "mich",
+          "ich",
+          "mir"
+        ],
+        "answer": 2,
+        "lesson": "A2-18"
+      }
+    ],
+    "vocab": {
+      "Housing & services": [
+        {
+          "de": "die Miete",
+          "en": "rent"
+        },
+        {
+          "de": "die Nebenkosten",
+          "en": "additional housing costs"
+        },
+        {
+          "de": "der Vertrag",
+          "en": "contract"
+        },
+        {
+          "de": "der Umzug",
+          "en": "move"
+        },
+        {
+          "de": "die Besichtigung",
+          "en": "viewing"
+        },
+        {
+          "de": "reparieren",
+          "en": "to repair"
+        },
+        {
+          "de": "die Anmeldung",
+          "en": "registration"
+        },
+        {
+          "de": "die Unterschrift",
+          "en": "signature"
+        },
+        {
+          "de": "die Gebühr",
+          "en": "fee"
+        },
+        {
+          "de": "die Öffnungszeiten",
+          "en": "opening hours"
+        }
+      ],
+      "Work & education": [
+        {
+          "de": "die Bewerbung",
+          "en": "application"
+        },
+        {
+          "de": "der Lebenslauf",
+          "en": "CV"
+        },
+        {
+          "de": "die Ausbildung",
+          "en": "vocational training"
+        },
+        {
+          "de": "die Erfahrung",
+          "en": "experience"
+        },
+        {
+          "de": "die Arbeitszeit",
+          "en": "working hours"
+        },
+        {
+          "de": "die Besprechung",
+          "en": "meeting"
+        },
+        {
+          "de": "die Prüfung",
+          "en": "exam"
+        },
+        {
+          "de": "der Unterricht",
+          "en": "instruction"
+        },
+        {
+          "de": "die Aufgabe",
+          "en": "task"
+        },
+        {
+          "de": "teilnehmen",
+          "en": "to participate"
+        }
+      ],
+      "Travel & transport": [
+        {
+          "de": "die Verbindung",
+          "en": "connection"
+        },
+        {
+          "de": "die Verspätung",
+          "en": "delay"
+        },
+        {
+          "de": "das Gleis",
+          "en": "platform track"
+        },
+        {
+          "de": "umsteigen",
+          "en": "to change trains"
+        },
+        {
+          "de": "die Abfahrt",
+          "en": "departure"
+        },
+        {
+          "de": "die Ankunft",
+          "en": "arrival"
+        },
+        {
+          "de": "die Unterkunft",
+          "en": "accommodation"
+        },
+        {
+          "de": "die Reservierung",
+          "en": "reservation"
+        },
+        {
+          "de": "das Gepäck",
+          "en": "luggage"
+        },
+        {
+          "de": "die Fahrtrichtung",
+          "en": "direction of travel"
+        }
+      ],
+      "Health & arrangements": [
+        {
+          "de": "die Beschwerden",
+          "en": "symptoms"
+        },
+        {
+          "de": "das Rezept",
+          "en": "prescription"
+        },
+        {
+          "de": "die Versicherung",
+          "en": "insurance"
+        },
+        {
+          "de": "die Untersuchung",
+          "en": "examination"
+        },
+        {
+          "de": "vereinbaren",
+          "en": "to arrange"
+        },
+        {
+          "de": "absagen",
+          "en": "to cancel"
+        },
+        {
+          "de": "verschieben",
+          "en": "to postpone"
+        },
+        {
+          "de": "empfehlen",
+          "en": "to recommend"
+        },
+        {
+          "de": "die Erholung",
+          "en": "recovery"
+        },
+        {
+          "de": "die Sprechstunde",
+          "en": "consultation hours"
+        }
+      ],
+      "Social life & messages": [
+        {
+          "de": "die Einladung",
+          "en": "invitation"
+        },
+        {
+          "de": "die Veranstaltung",
+          "en": "event"
+        },
+        {
+          "de": "die Verabredung",
+          "en": "arrangement"
+        },
+        {
+          "de": "die Nachricht",
+          "en": "message"
+        },
+        {
+          "de": "die Entschuldigung",
+          "en": "apology"
+        },
+        {
+          "de": "der Vorschlag",
+          "en": "suggestion"
+        },
+        {
+          "de": "zusagen",
+          "en": "to accept"
+        },
+        {
+          "de": "ablehnen",
+          "en": "to decline"
+        },
+        {
+          "de": "Bescheid sagen",
+          "en": "to let someone know"
+        },
+        {
+          "de": "sich treffen",
+          "en": "to meet"
+        }
+      ],
+      "Shopping & problems": [
+        {
+          "de": "die Quittung",
+          "en": "receipt"
+        },
+        {
+          "de": "der Umtausch",
+          "en": "exchange"
+        },
+        {
+          "de": "die Lieferung",
+          "en": "delivery"
+        },
+        {
+          "de": "die Bestellung",
+          "en": "order"
+        },
+        {
+          "de": "beschädigt",
+          "en": "damaged"
+        },
+        {
+          "de": "zurückgeben",
+          "en": "to return"
+        },
+        {
+          "de": "die Erstattung",
+          "en": "refund"
+        },
+        {
+          "de": "die Größe",
+          "en": "size"
+        },
+        {
+          "de": "vergleichen",
+          "en": "to compare"
+        },
+        {
+          "de": "die Auswahl",
+          "en": "selection"
+        }
+      ],
+      "Connecting & describing": [
+        {
+          "de": "weil",
+          "en": "because"
+        },
+        {
+          "de": "deshalb",
+          "en": "therefore"
+        },
+        {
+          "de": "trotzdem",
+          "en": "nevertheless"
+        },
+        {
+          "de": "zuerst",
+          "en": "first"
+        },
+        {
+          "de": "danach",
+          "en": "after that"
+        },
+        {
+          "de": "schließlich",
+          "en": "finally"
+        },
+        {
+          "de": "wahrscheinlich",
+          "en": "probably"
+        },
+        {
+          "de": "gemeinsam",
+          "en": "together"
+        },
+        {
+          "de": "zufrieden",
+          "en": "satisfied"
+        },
+        {
+          "de": "notwendig",
+          "en": "necessary"
+        }
+      ]
+    }
+  }
+}

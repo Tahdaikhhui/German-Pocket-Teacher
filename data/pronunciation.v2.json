@@ -1,0 +1,851 @@
+{
+  "version": "2.0.0",
+  "notation": "Broad IPA for a common standard pronunciation in Germany. Regional and individual pronunciations vary. The letter-name transcription and the example-word transcription refer to different things.",
+  "letters": [
+    {
+      "symbol": "A",
+      "name": "A",
+      "ipa": "aː",
+      "audioText": "A",
+      "example": {
+        "de": "Abend",
+        "en": "evening",
+        "ipa": "ˈaːbənt"
+      },
+      "tip": "Keep the vowel steady. There is no English-style glide at the end."
+    },
+    {
+      "symbol": "B",
+      "name": "Be",
+      "ipa": "beː",
+      "audioText": "B",
+      "example": {
+        "de": "Bett",
+        "en": "bed",
+        "ipa": "bɛt"
+      },
+      "tip": "At the start of Bett, close both lips, then release them."
+    },
+    {
+      "symbol": "C",
+      "name": "Ce",
+      "ipa": "tseː",
+      "audioText": "C",
+      "example": {
+        "de": "Café",
+        "en": "café",
+        "ipa": "kaˈfeː"
+      },
+      "tip": "The letter name starts with ts. In Café the first sound is k."
+    },
+    {
+      "symbol": "D",
+      "name": "De",
+      "ipa": "deː",
+      "audioText": "D",
+      "example": {
+        "de": "Dach",
+        "en": "roof",
+        "ipa": "dax"
+      },
+      "tip": "Listen for the initial d. At the end of Rad the written d sounds like t."
+    },
+    {
+      "symbol": "E",
+      "name": "E",
+      "ipa": "eː",
+      "audioText": "E",
+      "example": {
+        "de": "Esel",
+        "en": "donkey",
+        "ipa": "ˈeːzl̩"
+      },
+      "tip": "Stretch the first vowel of Esel. The unstressed last syllable is much shorter."
+    },
+    {
+      "symbol": "F",
+      "name": "Eff",
+      "ipa": "ɛf",
+      "audioText": "F",
+      "example": {
+        "de": "Fenster",
+        "en": "window",
+        "ipa": "ˈfɛnstɐ"
+      },
+      "tip": "Rest the top teeth lightly against the lower lip."
+    },
+    {
+      "symbol": "G",
+      "name": "Ge",
+      "ipa": "ɡeː",
+      "audioText": "G",
+      "example": {
+        "de": "Geld",
+        "en": "money",
+        "ipa": "ɡɛlt"
+      },
+      "tip": "The first sound is a hard g. The written d at the end sounds like t."
+    },
+    {
+      "symbol": "H",
+      "name": "Ha",
+      "ipa": "haː",
+      "audioText": "H",
+      "example": {
+        "de": "Hand",
+        "en": "hand",
+        "ipa": "hant"
+      },
+      "tip": "Let air out gently at the start. In a word such as Zahl, h marks length."
+    },
+    {
+      "symbol": "I",
+      "name": "I",
+      "ipa": "iː",
+      "audioText": "I",
+      "example": {
+        "de": "Igel",
+        "en": "hedgehog",
+        "ipa": "ˈiːɡl̩"
+      },
+      "tip": "Keep the tongue high and toward the front for the long initial vowel."
+    },
+    {
+      "symbol": "J",
+      "name": "Jot",
+      "ipa": "jɔt",
+      "audioText": "J",
+      "example": {
+        "de": "Jahr",
+        "en": "year",
+        "ipa": "jaːɐ̯"
+      },
+      "tip": "Start Jahr with the y sound in English yes."
+    },
+    {
+      "symbol": "K",
+      "name": "Ka",
+      "ipa": "kaː",
+      "audioText": "K",
+      "example": {
+        "de": "Kind",
+        "en": "child",
+        "ipa": "kɪnt"
+      },
+      "tip": "The initial k is followed by a short i."
+    },
+    {
+      "symbol": "L",
+      "name": "Ell",
+      "ipa": "ɛl",
+      "audioText": "L",
+      "example": {
+        "de": "Lampe",
+        "en": "lamp",
+        "ipa": "ˈlampə"
+      },
+      "tip": "Touch the ridge behind the front teeth with the tongue tip."
+    },
+    {
+      "symbol": "M",
+      "name": "Emm",
+      "ipa": "ɛm",
+      "audioText": "M",
+      "example": {
+        "de": "Mund",
+        "en": "mouth",
+        "ipa": "mʊnt"
+      },
+      "tip": "Close your lips and let the first sound resonate through the nose."
+    },
+    {
+      "symbol": "N",
+      "name": "Enn",
+      "ipa": "ɛn",
+      "audioText": "N",
+      "example": {
+        "de": "Nase",
+        "en": "nose",
+        "ipa": "ˈnaːzə"
+      },
+      "tip": "The first syllable is stressed. The s between the vowels is voiced."
+    },
+    {
+      "symbol": "O",
+      "name": "O",
+      "ipa": "oː",
+      "audioText": "O",
+      "example": {
+        "de": "Ofen",
+        "en": "oven",
+        "ipa": "ˈoːfn̩"
+      },
+      "tip": "Keep the long o rounded and steady."
+    },
+    {
+      "symbol": "P",
+      "name": "Pe",
+      "ipa": "peː",
+      "audioText": "P",
+      "example": {
+        "de": "Pilz",
+        "en": "mushroom",
+        "ipa": "pɪlt͡s"
+      },
+      "tip": "At the end, z is one tight ts sound."
+    },
+    {
+      "symbol": "Q",
+      "name": "Ku",
+      "ipa": "kuː",
+      "audioText": "Q",
+      "example": {
+        "de": "Quelle",
+        "en": "spring; source",
+        "ipa": "ˈkvɛlə"
+      },
+      "tip": "Qu usually begins with kv. Touch the lower lip for the v."
+    },
+    {
+      "symbol": "R",
+      "name": "Er",
+      "ipa": "ɛʁ",
+      "audioText": "R",
+      "example": {
+        "de": "Reis",
+        "en": "rice",
+        "ipa": "ʁaɪ̯s"
+      },
+      "tip": "German r varies regionally. The model here uses a sound at the back of the mouth."
+    },
+    {
+      "symbol": "S",
+      "name": "Ess",
+      "ipa": "ɛs",
+      "audioText": "S",
+      "example": {
+        "de": "Sonne",
+        "en": "sun",
+        "ipa": "ˈzɔnə"
+      },
+      "tip": "The initial s here is voiced, like the z in English zoo."
+    },
+    {
+      "symbol": "T",
+      "name": "Te",
+      "ipa": "teː",
+      "audioText": "T",
+      "example": {
+        "de": "Tee",
+        "en": "tea",
+        "ipa": "teː"
+      },
+      "tip": "The double e represents one long vowel."
+    },
+    {
+      "symbol": "U",
+      "name": "U",
+      "ipa": "uː",
+      "audioText": "U",
+      "example": {
+        "de": "Uhr",
+        "en": "clock; watch",
+        "ipa": "uːɐ̯"
+      },
+      "tip": "Round the lips for the long vowel. The h is silent."
+    },
+    {
+      "symbol": "V",
+      "name": "Fau",
+      "ipa": "faʊ̯",
+      "audioText": "V",
+      "example": {
+        "de": "Vater",
+        "en": "father",
+        "ipa": "ˈfaːtɐ"
+      },
+      "tip": "V is pronounced f here. Loanwords such as Vase often use v."
+    },
+    {
+      "symbol": "W",
+      "name": "We",
+      "ipa": "veː",
+      "audioText": "W",
+      "example": {
+        "de": "Weg",
+        "en": "path",
+        "ipa": "veːk"
+      },
+      "tip": "Touch the upper front teeth to the lower lip for the first sound."
+    },
+    {
+      "symbol": "X",
+      "name": "Ix",
+      "ipa": "ɪks",
+      "audioText": "X",
+      "example": {
+        "de": "Taxi",
+        "en": "taxi",
+        "ipa": "ˈtaksi"
+      },
+      "tip": "X stands for the sequence ks in Taxi."
+    },
+    {
+      "symbol": "Y",
+      "name": "Ypsilon",
+      "ipa": "ˈʏpsilɔn",
+      "audioText": "Y",
+      "example": {
+        "de": "Typ",
+        "en": "type",
+        "ipa": "tyːp"
+      },
+      "tip": "Y behaves differently across loanwords. In Typ it sounds like long ü."
+    },
+    {
+      "symbol": "Z",
+      "name": "Zett",
+      "ipa": "t͡sɛt",
+      "audioText": "Z",
+      "example": {
+        "de": "Zug",
+        "en": "train",
+        "ipa": "t͡suːk"
+      },
+      "tip": "Say t and s together at the start of Zug."
+    },
+    {
+      "symbol": "Ä",
+      "name": "Ä",
+      "ipa": "ɛː",
+      "audioText": "Ä",
+      "example": {
+        "de": "Äpfel",
+        "en": "apples",
+        "ipa": "ˈɛpfəl"
+      },
+      "tip": "The dots change the vowel. Compare Apfel with its plural Äpfel."
+    },
+    {
+      "symbol": "Ö",
+      "name": "Ö",
+      "ipa": "øː",
+      "audioText": "Ö",
+      "example": {
+        "de": "Öl",
+        "en": "oil",
+        "ipa": "øːl"
+      },
+      "tip": "Start with a long German e and round your lips while keeping the tongue forward."
+    },
+    {
+      "symbol": "Ü",
+      "name": "Ü",
+      "ipa": "yː",
+      "audioText": "Ü",
+      "example": {
+        "de": "Tür",
+        "en": "door",
+        "ipa": "tyːɐ̯"
+      },
+      "tip": "Start with a long German i. Keep the tongue there and round the lips."
+    },
+    {
+      "symbol": "ß",
+      "name": "Eszett",
+      "ipa": "ɛsˈt͡sɛt",
+      "audioText": "Eszett",
+      "example": {
+        "de": "Fuß",
+        "en": "foot",
+        "ipa": "fuːs"
+      },
+      "tip": "ß stands for a voiceless s. It occurs inside or at the end of words."
+    }
+  ],
+  "rules": [
+    {
+      "id": "vowel-length",
+      "title": "Long and short vowels",
+      "explanation": "Listen to the first vowel in each pair. A doubled consonant often signals a short stressed vowel. A silent h can mark a long vowel. Length and vowel quality can both carry meaning.",
+      "examples": [
+        {
+          "de": "Miete",
+          "en": "rent",
+          "ipa": "ˈmiːtə"
+        },
+        {
+          "de": "Mitte",
+          "en": "middle",
+          "ipa": "ˈmɪtə"
+        },
+        {
+          "de": "Bahn",
+          "en": "railway",
+          "ipa": "baːn"
+        },
+        {
+          "de": "Bann",
+          "en": "spell",
+          "ipa": "ban"
+        }
+      ],
+      "drill": {
+        "prompt": "Which word has the long, close i sound?",
+        "options": [
+          "Mitte",
+          "Miete",
+          "Bann"
+        ],
+        "correct": 1,
+        "feedback": "Miete has [iː]. Mitte has the shorter, more open [ɪ]."
+      }
+    },
+    {
+      "id": "umlaut-a",
+      "title": "Ä in words",
+      "explanation": "Short ä sounds like the short e of Bett. Long ä often sounds more open than long e, although many speakers use a closer vowel. An umlaut can distinguish singular and plural.",
+      "examples": [
+        {
+          "de": "Hand",
+          "en": "hand",
+          "ipa": "hant"
+        },
+        {
+          "de": "Hände",
+          "en": "hands",
+          "ipa": "ˈhɛndə"
+        },
+        {
+          "de": "spät",
+          "en": "late",
+          "ipa": "ʃpɛːt"
+        }
+      ],
+      "drill": {
+        "prompt": "Which plural changes the stressed vowel of Hand?",
+        "options": [
+          "Hände",
+          "Hunde",
+          "Wände"
+        ],
+        "correct": 0,
+        "feedback": "Hand becomes Hände. The a changes to short ä and the ending gains an unstressed e."
+      }
+    },
+    {
+      "id": "umlaut-o",
+      "title": "Ö and rounded front vowels",
+      "explanation": "For long ö, hold the tongue as for long e and round the lips. For short ö, relax the tongue and open the mouth a little more. Compare the two distinct vowels in the examples.",
+      "examples": [
+        {
+          "de": "schön",
+          "en": "beautiful",
+          "ipa": "ʃøːn"
+        },
+        {
+          "de": "schon",
+          "en": "already",
+          "ipa": "ʃoːn"
+        },
+        {
+          "de": "können",
+          "en": "to be able to",
+          "ipa": "ˈkœnən"
+        }
+      ],
+      "drill": {
+        "prompt": "Which word means “already” and has a back vowel?",
+        "options": [
+          "schön",
+          "können",
+          "schon"
+        ],
+        "correct": 2,
+        "feedback": "In schon the tongue sits farther back. In schön it moves forward while the lips stay rounded."
+      }
+    },
+    {
+      "id": "umlaut-u",
+      "title": "Ü and U",
+      "explanation": "For ü, keep the tongue near the front as for i and round the lips. For u, the tongue moves farther back. Say the first two words slowly and keep the lips rounded through both.",
+      "examples": [
+        {
+          "de": "Tür",
+          "en": "door",
+          "ipa": "tyːɐ̯"
+        },
+        {
+          "de": "Tour",
+          "en": "tour",
+          "ipa": "tuːɐ̯"
+        },
+        {
+          "de": "fünf",
+          "en": "five",
+          "ipa": "fʏnf"
+        }
+      ],
+      "drill": {
+        "prompt": "Which word begins with a consonant followed by a long front rounded vowel?",
+        "options": [
+          "Tour",
+          "Tür",
+          "fünf"
+        ],
+        "correct": 1,
+        "feedback": "The vowel in Tür is long ü [yː]. Fünf has the short rounded vowel [ʏ]."
+      }
+    },
+    {
+      "id": "ich-ach",
+      "title": "Two common CH sounds",
+      "explanation": "For the soft ch in ich, bring the middle of the tongue close to the hard palate and let air through. After a, o, u or au, ch is often produced farther back, as in Bach. The suffix -chen uses the soft sound.",
+      "examples": [
+        {
+          "de": "ich",
+          "en": "I",
+          "ipa": "ɪç"
+        },
+        {
+          "de": "Bach",
+          "en": "stream",
+          "ipa": "bax"
+        },
+        {
+          "de": "Buch",
+          "en": "book",
+          "ipa": "buːx"
+        },
+        {
+          "de": "Bücher",
+          "en": "books",
+          "ipa": "ˈbyːçɐ"
+        }
+      ],
+      "drill": {
+        "prompt": "Where does ch sound furthest back in the mouth?",
+        "options": [
+          "ich",
+          "Bücher",
+          "Buch"
+        ],
+        "correct": 2,
+        "feedback": "The u in Buch is followed by [x]. In Bücher the front vowel ü is followed by [ç]."
+      }
+    },
+    {
+      "id": "sch-sp-st",
+      "title": "SCH, SP and ST",
+      "explanation": "Sch usually makes one sh sound. At the start of many German words and stems, sp and st sound like shp and sht. In the middle or at the end of many other words, st stays st.",
+      "examples": [
+        {
+          "de": "Schuh",
+          "en": "shoe",
+          "ipa": "ʃuː"
+        },
+        {
+          "de": "Spiel",
+          "en": "game",
+          "ipa": "ʃpiːl"
+        },
+        {
+          "de": "Stein",
+          "en": "stone",
+          "ipa": "ʃtaɪ̯n"
+        },
+        {
+          "de": "Kiste",
+          "en": "box",
+          "ipa": "ˈkɪstə"
+        }
+      ],
+      "drill": {
+        "prompt": "Which word has a plain st between its vowels?",
+        "options": [
+          "Stein",
+          "Kiste",
+          "Spiel"
+        ],
+        "correct": 1,
+        "feedback": "Kiste has [st]. In Stein, the stem begins with [ʃt]."
+      }
+    },
+    {
+      "id": "ei-ie",
+      "title": "EI and IE",
+      "explanation": "Ei usually glides from an open vowel toward i, as in English eye. Ie usually represents long i, like a sustained ee. Swap the spellings and the meaning can change.",
+      "examples": [
+        {
+          "de": "Wein",
+          "en": "wine",
+          "ipa": "vaɪ̯n"
+        },
+        {
+          "de": "Wien",
+          "en": "Vienna",
+          "ipa": "viːn"
+        },
+        {
+          "de": "Seite",
+          "en": "page",
+          "ipa": "ˈzaɪ̯tə"
+        }
+      ],
+      "drill": {
+        "prompt": "Which German word has the same vowel sound as Wien?",
+        "options": [
+          "Wein",
+          "Seite",
+          "Lied"
+        ],
+        "correct": 2,
+        "feedback": "Lied and Wien both have long [iː]. Wein and Seite use the glide [aɪ̯]."
+      }
+    },
+    {
+      "id": "au-eu",
+      "title": "AU, EU and ÄU",
+      "explanation": "Au moves toward a rounded u sound. Eu and äu normally share the same glide. A change from au to äu sometimes marks a plural.",
+      "examples": [
+        {
+          "de": "Maus",
+          "en": "mouse",
+          "ipa": "maʊ̯s"
+        },
+        {
+          "de": "Mäuse",
+          "en": "mice",
+          "ipa": "ˈmɔʏ̯zə"
+        },
+        {
+          "de": "neu",
+          "en": "new",
+          "ipa": "nɔʏ̯"
+        }
+      ],
+      "drill": {
+        "prompt": "Which two words have the same vowel glide?",
+        "options": [
+          "Maus and neu",
+          "Mäuse and neu",
+          "Maus and Mäuse"
+        ],
+        "correct": 1,
+        "feedback": "Both äu and eu can represent [ɔʏ̯]. The au in Maus is [aʊ̯]."
+      }
+    },
+    {
+      "id": "word-stress",
+      "title": "Finding the stressed syllable",
+      "explanation": "The stressed syllable sounds more prominent. Many simple German words stress their first syllable. Separable verb prefixes usually take stress, while prefixes such as be- and ver- are unstressed. In IPA, ˈ comes immediately before the stressed syllable.",
+      "examples": [
+        {
+          "de": "anrufen",
+          "en": "to call by phone",
+          "ipa": "ˈanˌʁuːfn̩"
+        },
+        {
+          "de": "besuchen",
+          "en": "to visit",
+          "ipa": "bəˈzuːxn̩"
+        },
+        {
+          "de": "bezahlen",
+          "en": "to pay",
+          "ipa": "bəˈt͡saːlən"
+        }
+      ],
+      "drill": {
+        "prompt": "Which verb stresses its prefix?",
+        "options": [
+          "besuchen",
+          "bezahlen",
+          "anrufen"
+        ],
+        "correct": 2,
+        "feedback": "Anrufen stresses an-. The be- in besuchen and bezahlen is weak."
+      }
+    },
+    {
+      "id": "final-devoicing",
+      "title": "Why Rad ends like Rat",
+      "explanation": "At the end of a syllable, written b, d and g often sound like p, t and k. Compare a singular with a related form where the consonant begins a new syllable.",
+      "examples": [
+        {
+          "de": "Rad",
+          "en": "wheel",
+          "ipa": "ʁaːt"
+        },
+        {
+          "de": "Räder",
+          "en": "wheels",
+          "ipa": "ˈʁɛːdɐ"
+        },
+        {
+          "de": "Tag",
+          "en": "day",
+          "ipa": "taːk"
+        },
+        {
+          "de": "Tage",
+          "en": "days",
+          "ipa": "ˈtaːɡə"
+        }
+      ],
+      "drill": {
+        "prompt": "Which pair shows a final t sound becoming a voiced d before a vowel?",
+        "options": [
+          "Tag / Tage",
+          "Rad / Räder",
+          "Buch / Bücher"
+        ],
+        "correct": 1,
+        "feedback": "Rad ends in [t]. In Räder, the [d] starts the next syllable."
+      }
+    },
+    {
+      "id": "letter-traps",
+      "title": "W, V, J and Z",
+      "explanation": "German w usually sounds like English v. German v often sounds like f in familiar native words. J is usually like the English y in yes. Z begins with a brief t closure and releases into s.",
+      "examples": [
+        {
+          "de": "Wasser",
+          "en": "water",
+          "ipa": "ˈvasɐ"
+        },
+        {
+          "de": "viel",
+          "en": "much",
+          "ipa": "fiːl"
+        },
+        {
+          "de": "ja",
+          "en": "yes",
+          "ipa": "jaː"
+        },
+        {
+          "de": "zehn",
+          "en": "ten",
+          "ipa": "t͡seːn"
+        }
+      ],
+      "drill": {
+        "prompt": "Which word begins with [v]?",
+        "options": [
+          "viel",
+          "zehn",
+          "Wasser"
+        ],
+        "correct": 2,
+        "feedback": "Wasser begins with a voiced [v]. Viel begins with the voiceless [f]."
+      }
+    },
+    {
+      "id": "s-ss-eszett",
+      "title": "S, SS and ß",
+      "explanation": "Both ss and ß usually stand for voiceless s. In German spelling in Germany and Austria, ss typically follows a short vowel, while ß follows a long vowel or diphthong. Swiss spelling uses ss in both positions.",
+      "examples": [
+        {
+          "de": "müssen",
+          "en": "to have to",
+          "ipa": "ˈmʏsən"
+        },
+        {
+          "de": "grüßen",
+          "en": "to greet",
+          "ipa": "ˈɡʁyːsən"
+        },
+        {
+          "de": "heiß",
+          "en": "hot",
+          "ipa": "haɪ̯s"
+        }
+      ],
+      "drill": {
+        "prompt": "Which word has a short stressed vowel before ss?",
+        "options": [
+          "heiß",
+          "müssen",
+          "grüßen"
+        ],
+        "correct": 1,
+        "feedback": "The vowel in müssen is short [ʏ]. Grüßen has long [yː], and heiß has a diphthong."
+      }
+    },
+    {
+      "id": "unstressed-endings",
+      "title": "Unstressed endings",
+      "explanation": "Many final e sounds are short and relaxed. In ordinary speech, -en is often reduced to a syllabic consonant. A common pronunciation of unstressed -er is a vowel-like sound, [ɐ].",
+      "examples": [
+        {
+          "de": "Bitte",
+          "en": "please",
+          "ipa": "ˈbɪtə"
+        },
+        {
+          "de": "lesen",
+          "en": "to read",
+          "ipa": "ˈleːzn̩"
+        },
+        {
+          "de": "Lehrer",
+          "en": "teacher",
+          "ipa": "ˈleːʁɐ"
+        }
+      ],
+      "drill": {
+        "prompt": "Which word ends with a relaxed e sound [ə]?",
+        "options": [
+          "Lehrer",
+          "Bitte",
+          "lesen"
+        ],
+        "correct": 1,
+        "feedback": "Bitte ends with [ə]. The final syllable is shorter and less prominent than Bit-."
+      }
+    },
+    {
+      "id": "pf-ng",
+      "title": "PF and NG",
+      "explanation": "For pf, start with the lips closed, then release straight into f. Ng in words such as lang is a single nasal sound made at the back of the mouth. Avoid adding an extra hard g.",
+      "examples": [
+        {
+          "de": "Pfanne",
+          "en": "pan",
+          "ipa": "ˈp͡fanə"
+        },
+        {
+          "de": "lang",
+          "en": "long",
+          "ipa": "laŋ"
+        },
+        {
+          "de": "singen",
+          "en": "to sing",
+          "ipa": "ˈzɪŋən"
+        }
+      ],
+      "drill": {
+        "prompt": "Which word starts with a stop followed immediately by f?",
+        "options": [
+          "lang",
+          "singen",
+          "Pfanne"
+        ],
+        "correct": 2,
+        "feedback": "Pfanne begins with [p͡f]. The first two written letters form a closely connected sound."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Deutsche Welle · The alphabet and vowel sounds",
+      "url": "https://static.dw.com/downloads/26294179/lektion1-learner-pronunciation.pdf"
+    },
+    {
+      "title": "United Nations Group of Experts on Geographical Names · German alphabet",
+      "url": "https://unstats.un.org/unsd/geoinfo/ungegn/docs/6th-uncsgn-docs/e_conf_85_L93.pdf"
+    }
+  ]
+}

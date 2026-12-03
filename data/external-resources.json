@@ -1,0 +1,178 @@
+[
+  {
+    "name": "DW Learn German",
+    "provider": "Deutsche Welle",
+    "url": "https://learngerman.dw.com/",
+    "level": "A1-B2",
+    "focus": "Courses",
+    "access": "Free core",
+    "signup": "Optional for some tracking features",
+    "description": "Structured learning pathways, video-led German, vocabulary and listening. Nicos Weg provides a particularly approachable A1–B1 route.",
+    "tip": "Best starting point: follow Nicos Weg alongside an A1 or A2 German Pocket Teacher course."
+  },
+  {
+    "name": "vhs-Lernportal",
+    "provider": "German Adult Education Association",
+    "url": "https://www.vhs-lernportal.de/",
+    "level": "A1-B2",
+    "focus": "Courses",
+    "access": "Free core",
+    "signup": "Account commonly used for progress",
+    "description": "Free structured German online courses, exercises and practical workplace-language routes.",
+    "tip": "Best for learners who want a guided sequence of lessons, rather than disconnected videos."
+  },
+  {
+    "name": "deutsch.info",
+    "provider": "deutsch.info project",
+    "url": "https://deutsch.info/",
+    "level": "A1-B2",
+    "focus": "Courses",
+    "access": "Free core",
+    "signup": "Free account for course participation",
+    "description": "Free A1, A2, B1 and B2 courses with audio-visual lessons, grammar and practical information about life in German-speaking countries.",
+    "tip": "Best for following a second, structured A1–B2 course and checking grammar in context."
+  },
+  {
+    "name": "Deutsch für dich",
+    "provider": "Goethe-Institut",
+    "url": "https://www.goethe.de/prj/dfd/en/home.cfm",
+    "level": "A1-B2",
+    "focus": "Grammar",
+    "access": "Free core",
+    "signup": "Free registration may be required",
+    "description": "Free interactive grammar, vocabulary, listening and reading exercises across language levels.",
+    "tip": "Best as a follow-up practice source after studying one grammar rule."
+  },
+  {
+    "name": "Goethe-Institut Exam Practice",
+    "provider": "Goethe-Institut",
+    "url": "https://www.goethe.de/en/spr/prf/ueb.html",
+    "level": "A1-B2",
+    "focus": "Exam",
+    "access": "Free core",
+    "signup": "No paid course required for sample files",
+    "description": "Free official sample activities and preparation materials for recognised Goethe examination formats.",
+    "tip": "Best for understanding task types and checking the timing and format of the exam you plan to take."
+  },
+  {
+    "name": "Mein Weg nach Deutschland",
+    "provider": "Goethe-Institut",
+    "url": "https://www.goethe.de/prj/mwd/en/deu.html",
+    "level": "A1-B2",
+    "focus": "Courses",
+    "access": "Free core",
+    "signup": "Some free course components may require a login",
+    "description": "Free language practice with everyday-life and workplace scenarios, useful for living and working in Germany.",
+    "tip": "Best for learning real-life communication and everyday practical German."
+  },
+  {
+    "name": "DeutschAkademie Grammar Trainer",
+    "provider": "DeutschAkademie",
+    "url": "https://www.deutschakademie.de/en/learn-german-online/",
+    "level": "A1-B2",
+    "focus": "Grammar",
+    "access": "Free core",
+    "signup": "Free grammar trainer; paid classes separate",
+    "description": "A dedicated free grammar trainer and exercise collection; the language school also sells taught courses.",
+    "tip": "Best for additional topic-specific grammar drills after each academy grammar lesson."
+  },
+  {
+    "name": "Schubert-Verlag Online Exercises",
+    "provider": "Schubert-Verlag",
+    "url": "https://www.aufgaben.schubert-verlag.de/",
+    "level": "A1-B2",
+    "focus": "Grammar",
+    "access": "Free core",
+    "signup": "Generally accessible for personal study",
+    "description": "Online German as a foreign language exercises. The provider permits free personal use; redistribution is restricted.",
+    "tip": "Best for extra fill-in exercises by textbook level and grammar topic."
+  },
+  {
+    "name": "mein-deutschbuch.de",
+    "provider": "mein-deutschbuch.de",
+    "url": "https://mein-deutschbuch.de/",
+    "level": "A1-B2",
+    "focus": "Grammar",
+    "access": "Free core",
+    "signup": "Free grammar pages and practice worksheets",
+    "description": "Free German explanations, worksheets, verb lists, reading exercises and dictation material for independent learners.",
+    "tip": "Best for grammar lookup, conjugation review and printable worksheets."
+  },
+  {
+    "name": "Nachrichtenleicht",
+    "provider": "Deutschlandfunk",
+    "url": "https://www.nachrichtenleicht.de/",
+    "level": "B1-B2",
+    "focus": "Reading",
+    "access": "Free core",
+    "signup": "No account required for articles",
+    "description": "Current news in simplified German, often with corresponding audio, suitable for reading and listening development.",
+    "tip": "Best for building a habit of reading one short news item and summarising it in German."
+  },
+  {
+    "name": "Language Transfer: German",
+    "provider": "Language Transfer",
+    "url": "https://www.languagetransfer.org/german",
+    "level": "A1-A2",
+    "focus": "Listening",
+    "access": "Free core",
+    "signup": "Audio available without a paid plan",
+    "description": "Free audio-based German learning focused on reasoning through language patterns. The German course remains unfinished.",
+    "tip": "Best as an additional listening and grammar-thinking exercise, not as a complete A1–B2 curriculum."
+  },
+  {
+    "name": "Council of Europe CEFR",
+    "provider": "Council of Europe",
+    "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "level": "A1-B2",
+    "focus": "Reference",
+    "access": "Free core",
+    "signup": "No account needed",
+    "description": "Public CEFR framework resources describing communicative competence and proficiency levels. This is a reference, not an interactive German course.",
+    "tip": "Best for understanding what A1, A2, B1 and B2 mean beyond vocabulary counts."
+  },
+  {
+    "name": "Easy German Videos",
+    "provider": "Easy German",
+    "url": "https://www.easygerman.org/videos",
+    "level": "A1-B2",
+    "focus": "Listening",
+    "access": "Free + paid extras",
+    "signup": "Free videos; membership extras optional",
+    "description": "Free German/English-subtitled YouTube interviews and slower beginner videos; supplemental community and tools can require membership.",
+    "tip": "Best for natural speech exposure and listening to conversations with two-language subtitles."
+  },
+  {
+    "name": "Lingolia German Grammar",
+    "provider": "Lingolia",
+    "url": "https://deutsch.lingolia.com/en/grammar",
+    "level": "A1-B2",
+    "focus": "Grammar",
+    "access": "Free + paid extras",
+    "signup": "Free explanations and one free exercise per topic",
+    "description": "Free grammar articles with example sentences and one free interactive exercise for each topic; extended exercises are paid.",
+    "tip": "Best for checking a grammar explanation and practising one quick example."
+  },
+  {
+    "name": "Coffee Break German Podcasts",
+    "provider": "Coffee Break Languages",
+    "url": "https://coffeebreaklanguages.com/coffeebreakgerman/",
+    "level": "A1-B2",
+    "focus": "Listening",
+    "access": "Free + paid extras",
+    "signup": "Free podcast episodes; additional paid courses",
+    "description": "Free audio podcast episodes and selected videos for German learners; premium course materials are separate.",
+    "tip": "Best for regular listening practice when travelling or commuting."
+  },
+  {
+    "name": "Deutsch perfekt — Open Articles",
+    "provider": "Deutsch perfekt",
+    "url": "https://www.deutsch-perfekt.com/deutsch-lesen",
+    "level": "B1-B2",
+    "focus": "Reading",
+    "access": "Free + paid extras",
+    "signup": "Selected articles are free; some content is paid",
+    "description": "Selected free German reading articles and learning tips; complete magazine or digital products may require a subscription.",
+    "tip": "Best for graded magazine-style reading, with care to open publicly accessible articles."
+  }
+]

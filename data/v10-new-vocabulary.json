@@ -1,0 +1,947 @@
+{
+  "version": "10.0",
+  "items": [
+    {
+      "id": "v10-lex-0001",
+      "level": "A1",
+      "topic": "Education",
+      "de": "das Klassenzimmer",
+      "en": "classroom",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "das Klassenzimmer",
+      "tags": [
+        "Education",
+        "A1"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "das",
+      "gender": "neuter"
+    },
+    {
+      "id": "v10-lex-0002",
+      "level": "A1",
+      "topic": "Home",
+      "de": "das Badezimmer",
+      "en": "bathroom",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "das Badezimmer",
+      "tags": [
+        "Home",
+        "A1"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "das",
+      "gender": "neuter"
+    },
+    {
+      "id": "v10-lex-0003",
+      "level": "A1",
+      "topic": "Health",
+      "de": "der Kopfschmerz",
+      "en": "headache",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "der Kopfschmerz",
+      "tags": [
+        "Health",
+        "A1"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "der",
+      "gender": "masculine"
+    },
+    {
+      "id": "v10-lex-0004",
+      "level": "A1",
+      "topic": "Work",
+      "de": "der Kunde",
+      "en": "customer",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "der Kunde",
+      "tags": [
+        "Work",
+        "A1"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "der",
+      "gender": "masculine"
+    },
+    {
+      "id": "v10-lex-0005",
+      "level": "A1",
+      "topic": "Education",
+      "de": "die Wortkarte",
+      "en": "vocabulary card",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Wortkarte",
+      "tags": [
+        "Education",
+        "A1"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0006",
+      "level": "A2",
+      "topic": "Community",
+      "de": "der Stadtteil",
+      "en": "district; neighborhood",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "der Stadtteil",
+      "tags": [
+        "Community",
+        "A2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "der",
+      "gender": "masculine"
+    },
+    {
+      "id": "v10-lex-0007",
+      "level": "A2",
+      "topic": "Travel",
+      "de": "die Verzögerung",
+      "en": "delay",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Verzögerung",
+      "tags": [
+        "Travel",
+        "A2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0008",
+      "level": "A2",
+      "topic": "Travel",
+      "de": "die Bauarbeit",
+      "en": "construction work",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Bauarbeit",
+      "tags": [
+        "Travel",
+        "A2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0009",
+      "level": "A2",
+      "topic": "Health",
+      "de": "sich ausruhen",
+      "en": "to rest",
+      "kind": "word",
+      "pos": "verb",
+      "audioText": "sich ausruhen",
+      "tags": [
+        "Health",
+        "A2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending"
+    },
+    {
+      "id": "v10-lex-0010",
+      "level": "A2",
+      "topic": "Health",
+      "de": "die Versicherungskarte",
+      "en": "health insurance card",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Versicherungskarte",
+      "tags": [
+        "Health",
+        "A2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0011",
+      "level": "A2",
+      "topic": "Food",
+      "de": "das Milchprodukt",
+      "en": "dairy product",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "das Milchprodukt",
+      "tags": [
+        "Food",
+        "A2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "das",
+      "gender": "neuter"
+    },
+    {
+      "id": "v10-lex-0012",
+      "level": "A2",
+      "topic": "Food",
+      "de": "vertragen",
+      "en": "to tolerate",
+      "kind": "word",
+      "pos": "verb",
+      "audioText": "vertragen",
+      "tags": [
+        "Food",
+        "A2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending"
+    },
+    {
+      "id": "v10-lex-0013",
+      "level": "A2",
+      "topic": "Education",
+      "de": "der Vortrag",
+      "en": "presentation; talk",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "der Vortrag",
+      "tags": [
+        "Education",
+        "A2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "der",
+      "gender": "masculine"
+    },
+    {
+      "id": "v10-lex-0014",
+      "level": "A2",
+      "topic": "Work",
+      "de": "das Dokument",
+      "en": "document",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "das Dokument",
+      "tags": [
+        "Work",
+        "A2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "das",
+      "gender": "neuter"
+    },
+    {
+      "id": "v10-lex-0015",
+      "level": "A2",
+      "topic": "Work",
+      "de": "die Teambesprechung",
+      "en": "team meeting",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Teambesprechung",
+      "tags": [
+        "Work",
+        "A2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0016",
+      "level": "A2",
+      "topic": "Community",
+      "de": "der Innenhof",
+      "en": "courtyard",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "der Innenhof",
+      "tags": [
+        "Community",
+        "A2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "der",
+      "gender": "masculine"
+    },
+    {
+      "id": "v10-lex-0017",
+      "level": "A2",
+      "topic": "Digital life",
+      "de": "erreichbar",
+      "en": "reachable; available",
+      "kind": "word",
+      "pos": "adjective/adverb",
+      "audioText": "erreichbar",
+      "tags": [
+        "Digital life",
+        "A2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending"
+    },
+    {
+      "id": "v10-lex-0018",
+      "level": "A2",
+      "topic": "Education",
+      "de": "sich konzentrieren",
+      "en": "to concentrate",
+      "kind": "word",
+      "pos": "verb",
+      "audioText": "sich konzentrieren",
+      "tags": [
+        "Education",
+        "A2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending"
+    },
+    {
+      "id": "v10-lex-0019",
+      "level": "B1",
+      "topic": "Education",
+      "de": "überwältigend",
+      "en": "overwhelming",
+      "kind": "word",
+      "pos": "adjective/adverb",
+      "audioText": "überwältigend",
+      "tags": [
+        "Education",
+        "B1"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending"
+    },
+    {
+      "id": "v10-lex-0020",
+      "level": "B1",
+      "topic": "Work",
+      "de": "der Konflikt",
+      "en": "conflict",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "der Konflikt",
+      "tags": [
+        "Work",
+        "B1"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "der",
+      "gender": "masculine"
+    },
+    {
+      "id": "v10-lex-0021",
+      "level": "B1",
+      "topic": "Work",
+      "de": "die Absprache",
+      "en": "agreement; arrangement",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Absprache",
+      "tags": [
+        "Work",
+        "B1"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0022",
+      "level": "B1",
+      "topic": "Community",
+      "de": "die Freiwillige",
+      "en": "female volunteer",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Freiwillige",
+      "tags": [
+        "Community",
+        "B1"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0023",
+      "level": "B1",
+      "topic": "Environment",
+      "de": "das Bauteil",
+      "en": "component",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "das Bauteil",
+      "tags": [
+        "Environment",
+        "B1"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "das",
+      "gender": "neuter"
+    },
+    {
+      "id": "v10-lex-0024",
+      "level": "B1",
+      "topic": "Transport",
+      "de": "das Verkehrsnetz",
+      "en": "transport network",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "das Verkehrsnetz",
+      "tags": [
+        "Transport",
+        "B1"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "das",
+      "gender": "neuter"
+    },
+    {
+      "id": "v10-lex-0025",
+      "level": "B1",
+      "topic": "Transport",
+      "de": "der Befürworter",
+      "en": "supporter; advocate",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "der Befürworter",
+      "tags": [
+        "Transport",
+        "B1"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "der",
+      "gender": "masculine"
+    },
+    {
+      "id": "v10-lex-0026",
+      "level": "B1",
+      "topic": "Community",
+      "de": "die Anwohnerin",
+      "en": "female local resident",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Anwohnerin",
+      "tags": [
+        "Community",
+        "B1"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0027",
+      "level": "B1",
+      "topic": "Education",
+      "de": "der Sprachkurs",
+      "en": "language course",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "der Sprachkurs",
+      "tags": [
+        "Education",
+        "B1"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "der",
+      "gender": "masculine"
+    },
+    {
+      "id": "v10-lex-0028",
+      "level": "B1",
+      "topic": "Education",
+      "de": "die Teilnehmerin",
+      "en": "female participant",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Teilnehmerin",
+      "tags": [
+        "Education",
+        "B1"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0029",
+      "level": "B1",
+      "topic": "Community",
+      "de": "die Geduld",
+      "en": "patience",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Geduld",
+      "tags": [
+        "Community",
+        "B1"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0030",
+      "level": "B1",
+      "topic": "Wellbeing",
+      "de": "die Erholung",
+      "en": "rest; recovery",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Erholung",
+      "tags": [
+        "Wellbeing",
+        "B1"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0031",
+      "level": "B2",
+      "topic": "Education",
+      "de": "die Fördermöglichkeit",
+      "en": "funding opportunity",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Fördermöglichkeit",
+      "tags": [
+        "Education",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0032",
+      "level": "B2",
+      "topic": "Education",
+      "de": "die Selbstständigkeit",
+      "en": "independence",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Selbstständigkeit",
+      "tags": [
+        "Education",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0033",
+      "level": "B2",
+      "topic": "Housing",
+      "de": "der Wohnungsbau",
+      "en": "housing construction",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "der Wohnungsbau",
+      "tags": [
+        "Housing",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "der",
+      "gender": "masculine"
+    },
+    {
+      "id": "v10-lex-0034",
+      "level": "B2",
+      "topic": "Housing",
+      "de": "die Nachverdichtung",
+      "en": "urban densification",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Nachverdichtung",
+      "tags": [
+        "Housing",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0035",
+      "level": "B2",
+      "topic": "Housing",
+      "de": "die Mietbelastung",
+      "en": "rent burden",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Mietbelastung",
+      "tags": [
+        "Housing",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0036",
+      "level": "B2",
+      "topic": "Transport",
+      "de": "die Erreichbarkeit",
+      "en": "accessibility; reachability",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Erreichbarkeit",
+      "tags": [
+        "Transport",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0037",
+      "level": "B2",
+      "topic": "Health",
+      "de": "die Nebenwirkung",
+      "en": "side effect; unintended consequence",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Nebenwirkung",
+      "tags": [
+        "Health",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0038",
+      "level": "B2",
+      "topic": "Digital life",
+      "de": "die Legitimität",
+      "en": "legitimacy",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Legitimität",
+      "tags": [
+        "Digital life",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0039",
+      "level": "B2",
+      "topic": "Digital life",
+      "de": "das Prüfverfahren",
+      "en": "review process",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "das Prüfverfahren",
+      "tags": [
+        "Digital life",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "das",
+      "gender": "neuter"
+    },
+    {
+      "id": "v10-lex-0040",
+      "level": "B2",
+      "topic": "Digital life",
+      "de": "anfechten",
+      "en": "to challenge; to contest",
+      "kind": "word",
+      "pos": "verb",
+      "audioText": "anfechten",
+      "tags": [
+        "Digital life",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending"
+    },
+    {
+      "id": "v10-lex-0041",
+      "level": "B2",
+      "topic": "Environment",
+      "de": "die Emissionseinsparung",
+      "en": "emissions reduction",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Emissionseinsparung",
+      "tags": [
+        "Environment",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0042",
+      "level": "B2",
+      "topic": "Environment",
+      "de": "die Übergangsfrist",
+      "en": "transition period",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Übergangsfrist",
+      "tags": [
+        "Environment",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0043",
+      "level": "B2",
+      "topic": "Environment",
+      "de": "die Umsetzbarkeit",
+      "en": "feasibility",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Umsetzbarkeit",
+      "tags": [
+        "Environment",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0044",
+      "level": "B2",
+      "topic": "Media",
+      "de": "die Recherche",
+      "en": "research; investigation",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Recherche",
+      "tags": [
+        "Media",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0045",
+      "level": "B2",
+      "topic": "Media",
+      "de": "die Unfehlbarkeit",
+      "en": "infallibility",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Unfehlbarkeit",
+      "tags": [
+        "Media",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0046",
+      "level": "B2",
+      "topic": "Health",
+      "de": "die Vorbeugung",
+      "en": "prevention",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Vorbeugung",
+      "tags": [
+        "Health",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0047",
+      "level": "B2",
+      "topic": "Health",
+      "de": "die Gesundheitsversorgung",
+      "en": "healthcare provision",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Gesundheitsversorgung",
+      "tags": [
+        "Health",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0048",
+      "level": "B2",
+      "topic": "Community",
+      "de": "die Fördermittel",
+      "en": "funding; grants",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Fördermittel",
+      "tags": [
+        "Community",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0049",
+      "level": "B2",
+      "topic": "Work",
+      "de": "das Anreizsystem",
+      "en": "incentive system",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "das Anreizsystem",
+      "tags": [
+        "Work",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "das",
+      "gender": "neuter"
+    },
+    {
+      "id": "v10-lex-0050",
+      "level": "B2",
+      "topic": "Work",
+      "de": "die Verantwortlichkeit",
+      "en": "accountability; responsibility",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Verantwortlichkeit",
+      "tags": [
+        "Work",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0051",
+      "level": "B2",
+      "topic": "Work",
+      "de": "die Verhältnismäßigkeit",
+      "en": "proportionality",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Verhältnismäßigkeit",
+      "tags": [
+        "Work",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0052",
+      "level": "B2",
+      "topic": "Culture",
+      "de": "die gesellschaftliche Wirkung",
+      "en": "societal impact",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die gesellschaftliche Wirkung",
+      "tags": [
+        "Culture",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    },
+    {
+      "id": "v10-lex-0053",
+      "level": "B2",
+      "topic": "Media",
+      "de": "die Verlässlichkeit",
+      "en": "reliability",
+      "kind": "word",
+      "pos": "noun",
+      "audioText": "die Verlässlichkeit",
+      "tags": [
+        "Media",
+        "B2"
+      ],
+      "status": "draft",
+      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "article": "die",
+      "gender": "feminine"
+    }
+  ]
+}

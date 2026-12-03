@@ -1,0 +1,1410 @@
+[
+  {
+    "id": "deep-a1-01",
+    "level": "A1",
+    "title": "First day in class",
+    "reading": "Heute ist mein erster Tag im Deutschkurs. Ich heiße Emma und komme aus Kanada. Mein Lehrer heißt Herr Weber. Im Kurs sind zwölf Personen. Wir lernen neue Wörter und sprechen langsam Deutsch. Nach dem Unterricht trinke ich mit Anna einen Kaffee.",
+    "readingQuestion": {
+      "id": "read-1",
+      "prompt": "Woher kommt Emma?",
+      "options": [
+        "Aus Kanada",
+        "Aus Österreich",
+        "Aus der Schweiz"
+      ],
+      "answer": "Aus Kanada",
+      "explanation": "Emma sagt, dass sie aus Kanada kommt."
+    },
+    "listening": "Guten Morgen! Mein Name ist Emma. Ich bin neu im Deutschkurs. Wo ist Raum drei? Der Unterricht beginnt um neun Uhr.",
+    "listeningQuestion": {
+      "id": "listen-1",
+      "prompt": "Wann beginnt der Unterricht?",
+      "options": [
+        "Um acht Uhr",
+        "Um neun Uhr",
+        "Um zehn Uhr"
+      ],
+      "answer": "Um neun Uhr",
+      "explanation": "The announcement says: Der Unterricht beginnt um neun Uhr."
+    },
+    "writingPrompt": "Write 4–6 simple sentences introducing yourself to a classmate. Mention your name, home country, city and reason for learning German.",
+    "writingModel": "Hallo! Ich heiße Emma. Ich komme aus Kanada und wohne jetzt in Berlin. Ich lerne Deutsch für meine Arbeit. Der Kurs macht Spaß.",
+    "speakingPrompt": "Introduce yourself aloud and ask someone two basic questions.",
+    "speakingFrame": "Wie heißen Sie? Woher kommen Sie?",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ],
+    "readingEn": "Today is my first day in the German course. My name is Emma and I come from Canada. My teacher is Mr Weber. There are twelve people in the course. We learn new words and speak German slowly. After class, I have a coffee with Anna.",
+    "listeningEn": "Good morning! My name is Emma. I am new to the German course. Where is room three? Class begins at nine o’clock.",
+    "writingModelEn": "Hello! My name is Emma. I come from Canada and now live in Berlin. I am learning German for my job. The course is fun.",
+    "speakingFrameEn": "What is your name? Where are you from?",
+    "source": "editorial_source_v14"
+  },
+  {
+    "id": "deep-a1-02",
+    "level": "A1",
+    "title": "At the supermarket",
+    "reading": "Jonas geht am Samstag in den Supermarkt. Er braucht Milch, Brot, Eier und Äpfel. Die Milch kostet einen Euro fünfzig. Das Brot kostet zwei Euro. Er bezahlt mit Karte. Danach fährt er mit dem Bus nach Hause.",
+    "readingQuestion": {
+      "id": "read-2",
+      "prompt": "Wie bezahlt Jonas?",
+      "options": [
+        "Mit Karte",
+        "Mit Bargeld",
+        "Gar nicht"
+      ],
+      "answer": "Mit Karte",
+      "explanation": "Er bezahlt mit Karte."
+    },
+    "listening": "Entschuldigung, wo finde ich die Äpfel? Die Äpfel sind links neben dem Gemüse. Vielen Dank! Haben Sie auch frisches Brot?",
+    "listeningQuestion": {
+      "id": "listen-2",
+      "prompt": "Wo sind die Äpfel?",
+      "options": [
+        "Rechts von der Kasse",
+        "Links neben dem Gemüse",
+        "Hinter dem Eingang"
+      ],
+      "answer": "Links neben dem Gemüse",
+      "explanation": "The speaker says: links neben dem Gemüse."
+    },
+    "writingPrompt": "Write a shopping list in German and three sentences saying what you need and what you like to eat.",
+    "writingModel": "Ich brauche Brot, Milch und Tomaten. Ich kaufe heute zwei Äpfel. Ich esse gern Obst. Ich trinke morgens Kaffee.",
+    "speakingPrompt": "Ask a shop assistant where to find two foods and how much something costs.",
+    "speakingFrame": "Wo finde ich ...? Was kostet das?",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ],
+    "readingEn": "Jonas goes to the supermarket on Saturday. He needs milk, bread, eggs and apples. The milk costs one euro fifty. The bread costs two euros. He pays by card. Afterwards he takes the bus home.",
+    "listeningEn": "Excuse me, where can I find the apples? The apples are to the left of the vegetables. Thank you! Do you also have fresh bread?",
+    "writingModelEn": "I need bread, milk and tomatoes. Today I am buying two apples. I like eating fruit. I drink coffee in the morning.",
+    "speakingFrameEn": "Where can I find …? How much does that cost?",
+    "source": "editorial_source_v14"
+  },
+  {
+    "id": "deep-a1-03",
+    "level": "A1",
+    "title": "An ordinary morning",
+    "reading": "Mira steht jeden Morgen um sieben Uhr auf. Sie frühstückt mit ihrer Schwester. Um acht Uhr fährt sie mit dem Fahrrad zur Arbeit. Sie arbeitet in einer Bäckerei. Am Abend kocht sie Gemüse und liest ein Buch.",
+    "readingQuestion": {
+      "id": "read-3",
+      "prompt": "Wie kommt Mira zur Arbeit?",
+      "options": [
+        "Mit dem Fahrrad",
+        "Mit dem Zug",
+        "Zu Fuß"
+      ],
+      "answer": "Mit dem Fahrrad",
+      "explanation": "Mira fährt mit dem Fahrrad zur Arbeit."
+    },
+    "listening": "Hallo Paul! Ich komme heute etwas später. Mein Bus fährt erst um halb neun. Wir treffen uns um zehn Uhr vor dem Büro.",
+    "listeningQuestion": {
+      "id": "listen-3",
+      "prompt": "Um wie viel Uhr treffen sich die Personen?",
+      "options": [
+        "Um halb neun",
+        "Um zehn Uhr",
+        "Um zwölf Uhr"
+      ],
+      "answer": "Um zehn Uhr",
+      "explanation": "Wir treffen uns um zehn Uhr."
+    },
+    "writingPrompt": "Describe your weekday routine using five short sentences and at least two time expressions.",
+    "writingModel": "Ich stehe um sieben Uhr auf. Danach frühstücke ich. Um acht Uhr lerne ich Deutsch. Mittags esse ich zu Hause. Abends lese ich.",
+    "speakingPrompt": "Describe your morning without reading your notes.",
+    "speakingFrame": "Zuerst ..., dann ..., danach ...",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ],
+    "readingEn": "Mira gets up at seven every morning. She has breakfast with her sister. At eight, she cycles to work. She works at a bakery. In the evening she cooks vegetables and reads a book.",
+    "listeningEn": "Hello, Paul! I am coming a little later today. My bus does not leave until half past eight. We will meet at ten in front of the office.",
+    "writingModelEn": "I get up at seven. Then I have breakfast. At eight I study German. At midday I eat at home. In the evening I read.",
+    "speakingFrameEn": "First …, then …, after that …",
+    "source": "editorial_source_v14"
+  },
+  {
+    "id": "deep-a1-04",
+    "level": "A1",
+    "title": "A short invitation",
+    "reading": "Lena hat am Freitag Geburtstag. Sie lädt drei Freunde zum Abendessen ein. Die Freunde kommen um sechs Uhr. Lena kocht Nudeln und macht einen Salat. Alle bringen etwas zu trinken mit. Sie feiern bis neun Uhr.",
+    "readingQuestion": {
+      "id": "read-4",
+      "prompt": "Wann kommen die Freunde?",
+      "options": [
+        "Am Donnerstag",
+        "Am Freitag um sechs",
+        "Am Samstag um neun"
+      ],
+      "answer": "Am Freitag um sechs",
+      "explanation": "The birthday dinner is Friday at six."
+    },
+    "listening": "Hallo Max! Hast du am Sonntag Zeit? Wir gehen um drei Uhr in den Park. Du kannst gern deine Schwester mitbringen.",
+    "listeningQuestion": {
+      "id": "listen-4",
+      "prompt": "Wohin gehen sie?",
+      "options": [
+        "Ins Kino",
+        "In den Park",
+        "Ins Restaurant"
+      ],
+      "answer": "In den Park",
+      "explanation": "Wir gehen ... in den Park."
+    },
+    "writingPrompt": "Write a short message inviting a friend to meet you. Include a day, time and place.",
+    "writingModel": "Hallo Paul! Hast du am Samstag Zeit? Wir treffen uns um 15 Uhr im Café am Markt. Kommst du? Viele Grüße, Lena",
+    "speakingPrompt": "Invite a friend and respond politely to an invitation.",
+    "speakingFrame": "Hast du am ... Zeit? Ja, gern! / Leider kann ich nicht.",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ],
+    "readingEn": "Lena’s birthday is on Friday. She invites three friends for dinner. The friends arrive at six. Lena cooks pasta and makes a salad. Everyone brings something to drink. They celebrate until nine.",
+    "listeningEn": "Hello, Max! Are you free on Sunday? We’re going to the park at three. You’re welcome to bring your sister.",
+    "writingModelEn": "Hello, Paul! Are you free on Saturday? We are meeting at 3 p.m. in the café by the market. Can you come? Best wishes, Lena",
+    "speakingFrameEn": "Are you free on …? Yes, gladly! / Unfortunately, I can’t.",
+    "source": "editorial_source_v14"
+  },
+  {
+    "id": "deep-a2-05",
+    "level": "A2",
+    "title": "A weekend away",
+    "reading": "Letztes Wochenende ist Nora nach Hamburg gefahren. Sie hat eine Freundin besucht und in einer kleinen Pension übernachtet. Am Samstag haben die beiden einen Spaziergang am Hafen gemacht. Am Sonntag hat es geregnet, deshalb sind sie ins Museum gegangen. Die Reise war kurz, aber sehr schön.",
+    "readingQuestion": {
+      "id": "read-5",
+      "prompt": "Was haben sie am Sonntag gemacht?",
+      "options": [
+        "Sie waren im Museum",
+        "Sie sind schwimmen gegangen",
+        "Sie haben gearbeitet"
+      ],
+      "answer": "Sie waren im Museum",
+      "explanation": "Wegen des Regens gingen sie ins Museum."
+    },
+    "listening": "Guten Tag, hier ist die Rezeption. Ihr Zimmer ist ab vierzehn Uhr frei. Das Frühstück beginnt morgen um sieben Uhr dreißig.",
+    "listeningQuestion": {
+      "id": "listen-5",
+      "prompt": "Wann beginnt das Frühstück?",
+      "options": [
+        "Um sieben Uhr dreißig",
+        "Um vierzehn Uhr",
+        "Um sechs Uhr"
+      ],
+      "answer": "Um sieben Uhr dreißig",
+      "explanation": "Das Frühstück beginnt um sieben Uhr dreißig."
+    },
+    "writingPrompt": "Write 6–8 sentences about a weekend trip. Use at least three Perfekt forms.",
+    "writingModel": "Am Samstag bin ich nach Köln gefahren. Ich habe die Altstadt besucht und einen Freund getroffen. Wir haben zusammen gegessen. Am Sonntag bin ich nach Hause zurückgefahren.",
+    "speakingPrompt": "Tell a friend what you did last weekend and ask about their weekend.",
+    "speakingFrame": "Am Wochenende habe ich ... / Und was hast du gemacht?",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ],
+    "readingEn": "Last weekend Nora travelled to Hamburg. She visited a friend and stayed overnight in a small guesthouse. On Saturday they walked around the harbour. On Sunday it rained, so they went to the museum. The trip was short but very nice.",
+    "listeningEn": "Good afternoon, this is reception. Your room will be ready from 2 p.m. Breakfast starts tomorrow at 7:30 a.m.",
+    "writingModelEn": "On Saturday I travelled to Cologne. I visited the old town and met a friend. We ate together. On Sunday I travelled home.",
+    "speakingFrameEn": "At the weekend I … / And what did you do?",
+    "source": "editorial_source_v14"
+  },
+  {
+    "id": "deep-a2-06",
+    "level": "A2",
+    "title": "Changing an appointment",
+    "reading": "Herr Brandt hat am Dienstag einen Arzttermin. Er kann aber nicht kommen, weil er arbeiten muss. Deshalb ruft er in der Praxis an. Die Mitarbeiterin bietet ihm einen Termin am Donnerstag um elf Uhr an. Herr Brandt bedankt sich und schreibt die neue Zeit in seinen Kalender.",
+    "readingQuestion": {
+      "id": "read-6",
+      "prompt": "Warum verschiebt Herr Brandt den Termin?",
+      "options": [
+        "Er muss arbeiten",
+        "Er ist im Urlaub",
+        "Die Praxis ist geschlossen"
+      ],
+      "answer": "Er muss arbeiten",
+      "explanation": "Er kann wegen der Arbeit nicht kommen."
+    },
+    "listening": "Guten Tag, Frau Müller. Leider muss ich unser Treffen verschieben. Können wir uns stattdessen am Mittwoch um sechzehn Uhr treffen?",
+    "listeningQuestion": {
+      "id": "listen-6",
+      "prompt": "Welcher neue Tag wird vorgeschlagen?",
+      "options": [
+        "Dienstag",
+        "Mittwoch",
+        "Freitag"
+      ],
+      "answer": "Mittwoch",
+      "explanation": "The speaker suggests Wednesday."
+    },
+    "writingPrompt": "Write a polite email asking to move an appointment. Explain why and suggest another time.",
+    "writingModel": "Sehr geehrte Frau Weber, leider kann ich am Dienstag nicht kommen, weil ich arbeiten muss. Wäre Mittwoch um 16 Uhr möglich? Vielen Dank. Mit freundlichen Grüßen, Anna Klein",
+    "speakingPrompt": "Telephone an office to change an appointment politely.",
+    "speakingFrame": "Könnten wir den Termin verschieben? Wäre ... möglich?",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ],
+    "readingEn": "Mr Brandt has a doctor’s appointment on Tuesday. But he cannot come because he has to work. So he calls the practice. The receptionist offers him an appointment on Thursday at eleven. Mr Brandt thanks her and writes the new time in his calendar.",
+    "listeningEn": "Good afternoon, Ms Müller. Unfortunately, I have to postpone our meeting. Could we meet on Wednesday at four instead?",
+    "writingModelEn": "Dear Ms Weber, unfortunately I cannot come on Tuesday because I have to work. Would Wednesday at 4 p.m. be possible? Thank you. Kind regards, Anna Klein",
+    "speakingFrameEn": "Could we postpone the appointment? Would … be possible?",
+    "source": "editorial_source_v14"
+  },
+  {
+    "id": "deep-a2-07",
+    "level": "A2",
+    "title": "Looking for an apartment",
+    "reading": "Seit zwei Wochen sucht Daniel eine neue Wohnung. Seine jetzige Wohnung ist zu klein, und die Miete ist ziemlich hoch. Gestern hat er eine Wohnung in der Nähe des Bahnhofs besichtigt. Sie hat zwei Zimmer und einen Balkon. Allerdings gibt es keinen Aufzug. Daniel möchte noch eine Nacht darüber nachdenken.",
+    "readingQuestion": {
+      "id": "read-7",
+      "prompt": "Welcher Nachteil wird erwähnt?",
+      "options": [
+        "Kein Aufzug",
+        "Kein Balkon",
+        "Keine Küche"
+      ],
+      "answer": "Kein Aufzug",
+      "explanation": "Allerdings gibt es keinen Aufzug."
+    },
+    "listening": "Die Wohnung ist im dritten Stock. Die Warmmiete beträgt achthundertfünfzig Euro. Haustiere sind erlaubt, aber Rauchen ist nicht gestattet.",
+    "listeningQuestion": {
+      "id": "listen-7",
+      "prompt": "Wie hoch ist die Warmmiete?",
+      "options": [
+        "750 Euro",
+        "850 Euro",
+        "950 Euro"
+      ],
+      "answer": "850 Euro",
+      "explanation": "Die Warmmiete beträgt achthundertfünfzig Euro."
+    },
+    "writingPrompt": "Describe your ideal apartment, including location, rooms, price and one preference.",
+    "writingModel": "Meine ideale Wohnung liegt nicht weit vom Zentrum entfernt. Sie hat zwei Zimmer, einen Balkon und eine helle Küche. Die Miete sollte nicht zu hoch sein.",
+    "speakingPrompt": "Ask a landlord three questions about a rental apartment.",
+    "speakingFrame": "Wie hoch ist die Miete? Gibt es einen Balkon? Sind Haustiere erlaubt?",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ],
+    "readingEn": "Daniel has been looking for a new apartment for two weeks. His current apartment is too small and the rent is quite high. Yesterday he viewed an apartment near the station. It has two rooms and a balcony. However, there is no elevator. Daniel wants to think about it for another night.",
+    "listeningEn": "The apartment is on the third floor. The rent including utilities is 850 euros. Pets are allowed, but smoking is not permitted.",
+    "writingModelEn": "My ideal apartment is not far from the centre. It has two rooms, a balcony and a bright kitchen. The rent should not be too high.",
+    "speakingFrameEn": "How much is the rent? Is there a balcony? Are pets allowed?",
+    "source": "editorial_source_v14"
+  },
+  {
+    "id": "deep-a2-08",
+    "level": "A2",
+    "title": "Healthy habits",
+    "reading": "Seit einem Monat versucht Eva, gesünder zu leben. Sie geht zweimal pro Woche schwimmen und kocht öfter selbst. Früher hat sie mittags häufig Fast Food gegessen. Jetzt nimmt sie meistens einen Salat mit zur Arbeit. Trotzdem isst sie am Wochenende manchmal gern Kuchen.",
+    "readingQuestion": {
+      "id": "read-8",
+      "prompt": "Was hat Eva früher mittags oft gegessen?",
+      "options": [
+        "Fast Food",
+        "Nur Obst",
+        "Immer Suppe"
+      ],
+      "answer": "Fast Food",
+      "explanation": "Früher hat sie häufig Fast Food gegessen."
+    },
+    "listening": "Wenn Sie Kopfschmerzen haben, sollten Sie genug Wasser trinken und sich ausruhen. Falls die Beschwerden länger bleiben, vereinbaren Sie bitte einen Termin.",
+    "listeningQuestion": {
+      "id": "listen-8",
+      "prompt": "Was wird zuerst empfohlen?",
+      "options": [
+        "Mehr arbeiten",
+        "Wasser trinken und ausruhen",
+        "Sport treiben"
+      ],
+      "answer": "Wasser trinken und ausruhen",
+      "explanation": "The advice is to drink water and rest."
+    },
+    "writingPrompt": "Write advice for a friend who wants to improve their daily routine. Use sollte or könnten.",
+    "writingModel": "Du solltest regelmäßig schlafen und mehr Wasser trinken. Du könntest zu Fuß zur Arbeit gehen. Außerdem solltest du dir Zeit für Pausen nehmen.",
+    "speakingPrompt": "Give two pieces of health advice and explain your own habits.",
+    "speakingFrame": "Du solltest ... / Ich versuche, ...",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ],
+    "readingEn": "For a month, Eva has been trying to live more healthily. She goes swimming twice a week and cooks for herself more often. She used to eat fast food frequently at lunchtime. Now she usually takes a salad to work. Nevertheless, she sometimes enjoys cake at the weekend.",
+    "listeningEn": "If you have a headache, you should drink enough water and rest. If the symptoms persist, please make an appointment.",
+    "writingModelEn": "You should sleep regularly and drink more water. You could walk to work. You should also make time for breaks.",
+    "speakingFrameEn": "You should … / I am trying to …",
+    "source": "editorial_source_v14"
+  },
+  {
+    "id": "deep-b1-09",
+    "level": "B1",
+    "title": "Working from home",
+    "reading": "In vielen Unternehmen können Beschäftigte inzwischen an mehreren Tagen pro Woche von zu Hause aus arbeiten. Für manche Menschen ist das eine große Erleichterung, weil sie weniger Zeit auf dem Arbeitsweg verbringen. Andere vermissen den persönlichen Kontakt zu ihren Kolleginnen und Kollegen. Deshalb bieten einige Firmen flexible Modelle an, bei denen Büroarbeit und Homeoffice kombiniert werden.",
+    "readingQuestion": {
+      "id": "read-9",
+      "prompt": "Warum ist Homeoffice für manche Menschen angenehm?",
+      "options": [
+        "Weniger Arbeitsweg",
+        "Mehr Geschäftsreisen",
+        "Längere Meetings"
+      ],
+      "answer": "Weniger Arbeitsweg",
+      "explanation": "They save commuting time."
+    },
+    "listening": "Unser Team trifft sich ab nächster Woche immer dienstags im Büro. An den übrigen Tagen können Sie weiterhin von zu Hause arbeiten. Bitte tragen Sie Ihre Anwesenheit im Kalender ein.",
+    "listeningQuestion": {
+      "id": "listen-9",
+      "prompt": "Wann trifft sich das Team im Büro?",
+      "options": [
+        "Dienstags",
+        "Jeden Tag",
+        "Freitags"
+      ],
+      "answer": "Dienstags",
+      "explanation": "The announcement specifies Tuesdays."
+    },
+    "writingPrompt": "Write a short opinion paragraph about remote work. Include one advantage, one disadvantage and a conclusion.",
+    "writingModel": "Meiner Meinung nach bietet Homeoffice viele Vorteile. Man spart Zeit und kann oft konzentrierter arbeiten. Allerdings fehlt manchmal der direkte Austausch. Deshalb halte ich ein flexibles Modell für sinnvoll.",
+    "speakingPrompt": "Explain advantages and disadvantages of working from home.",
+    "speakingFrame": "Einerseits ... andererseits ... / Meiner Meinung nach ...",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ],
+    "readingEn": "In many companies, employees can now work from home on several days a week. For some, this is a great relief because they spend less time commuting. Others miss personal contact with colleagues. Some companies therefore offer flexible arrangements that combine office work and working from home.",
+    "listeningEn": "Starting next week, our team will meet in the office every Tuesday. On the other days you can continue working from home. Please enter your attendance in the calendar.",
+    "writingModelEn": "In my opinion, working from home has many advantages. You save time and can often concentrate better. However, direct exchange is sometimes missing. So I think a flexible arrangement makes sense.",
+    "speakingFrameEn": "On the one hand … on the other hand … / In my opinion …",
+    "source": "editorial_source_v14"
+  },
+  {
+    "id": "deep-b1-10",
+    "level": "B1",
+    "title": "A public transport debate",
+    "reading": "Eine Stadt plant, die Busfahrkarten günstiger zu machen. Die Verwaltung hofft, dass dadurch mehr Menschen öffentliche Verkehrsmittel benutzen und die Straßen entlastet werden. Einige Bürger begrüßen den Vorschlag. Andere finden, dass zuerst die Busverbindungen verbessert werden müssen, denn auf dem Land fahren viele Busse nur selten.",
+    "readingQuestion": {
+      "id": "read-10",
+      "prompt": "Welche zusätzliche Verbesserung wünschen einige Bürger?",
+      "options": [
+        "Bessere Verbindungen",
+        "Mehr Parkplätze",
+        "Höhere Preise"
+      ],
+      "answer": "Bessere Verbindungen",
+      "explanation": "They want improved bus connections first."
+    },
+    "listening": "Wegen einer technischen Störung fällt der Regionalzug nach Bonn heute aus. Reisende können den Ersatzbus vor dem Hauptbahnhof benutzen. Bitte rechnen Sie mit einer Verspätung von etwa dreißig Minuten.",
+    "listeningQuestion": {
+      "id": "listen-10",
+      "prompt": "Warum fährt der Zug nicht?",
+      "options": [
+        "Technische Störung",
+        "Schlechtes Wetter",
+        "Ein Feiertag"
+      ],
+      "answer": "Technische Störung",
+      "explanation": "The cause is a technical problem."
+    },
+    "writingPrompt": "Write a brief letter to the city council about public transport. Make one suggestion and justify it.",
+    "writingModel": "Sehr geehrte Damen und Herren, ich begrüße günstigere Fahrkarten. Meiner Ansicht nach sollten jedoch auch die Verbindungen am Abend verbessert werden, damit mehr Menschen den Bus nutzen können. Mit freundlichen Grüßen",
+    "speakingPrompt": "Discuss whether public transport should be cheaper or more frequent.",
+    "speakingFrame": "Ich bin dafür, dass ... / Ein weiterer Punkt ist ...",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ],
+    "readingEn": "A city plans to make bus tickets cheaper. The administration hopes this will encourage more people to use public transport and reduce traffic. Some residents welcome the idea. Others think that bus connections should be improved first, because buses rarely run in many rural areas.",
+    "listeningEn": "Due to a technical problem, today’s regional train to Bonn is cancelled. Passengers can use the replacement bus outside the main station. Please expect a delay of about thirty minutes.",
+    "writingModelEn": "Dear Sir or Madam, I welcome cheaper tickets. However, in my view, evening connections should also be improved so that more people can use the bus. Kind regards",
+    "speakingFrameEn": "I support the idea that … / Another point is …",
+    "source": "editorial_source_v14"
+  },
+  {
+    "id": "deep-b1-11",
+    "level": "B1",
+    "title": "Learning a new skill",
+    "reading": "Karim hat vor einem Jahr begonnen, Gitarre zu lernen. Anfangs konnte er nur wenige Akkorde spielen, doch er übte jeden Abend zwanzig Minuten. Inzwischen begleitet er einfache Lieder und spielt manchmal mit Freunden. Besonders motivierend findet er, dass er seine Fortschritte selbst hören kann. Wenn er einen Fehler macht, probiert er die Stelle noch einmal.",
+    "readingQuestion": {
+      "id": "read-11",
+      "prompt": "Was motiviert Karim besonders?",
+      "options": [
+        "Hörbare Fortschritte",
+        "Ein Wettbewerb",
+        "Ein neues Instrument"
+      ],
+      "answer": "Hörbare Fortschritte",
+      "explanation": "He hears his own improvement."
+    },
+    "listening": "Für unseren Workshop am Samstag sind noch Plätze frei. Bitte melden Sie sich bis Donnerstag an. Instrumente stehen zur Verfügung; Vorkenntnisse sind nicht erforderlich.",
+    "listeningQuestion": {
+      "id": "listen-11",
+      "prompt": "Wer darf teilnehmen?",
+      "options": [
+        "Nur Fortgeschrittene",
+        "Auch Anfänger",
+        "Nur Berufsmusiker"
+      ],
+      "answer": "Auch Anfänger",
+      "explanation": "Vorkenntnisse sind nicht erforderlich."
+    },
+    "writingPrompt": "Describe a skill you learned and explain what helped you make progress.",
+    "writingModel": "Vor zwei Jahren habe ich angefangen, regelmäßig zu fotografieren. Am Anfang war vieles schwierig. Mit der Zeit wurde ich sicherer, weil ich viel geübt und Rückmeldungen bekommen habe.",
+    "speakingPrompt": "Give a two-minute talk about learning a new skill.",
+    "speakingFrame": "Am Anfang ... / Mit der Zeit ... / Besonders hilfreich war ...",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ],
+    "readingEn": "Karim started learning guitar a year ago. At first he could play only a few chords, but he practised for twenty minutes every evening. He can now accompany simple songs and sometimes plays with friends. He finds it particularly motivating that he can hear his own progress. When he makes a mistake, he tries the passage again.",
+    "listeningEn": "There are still places available in our workshop on Saturday. Please register by Thursday. Instruments will be provided; no prior knowledge is required.",
+    "writingModelEn": "Two years ago I started taking photographs regularly. At first a lot was difficult. Over time I became more confident because I practised a lot and received feedback.",
+    "speakingFrameEn": "At first … / Over time … / Especially helpful was …",
+    "source": "editorial_source_v14"
+  },
+  {
+    "id": "deep-b1-12",
+    "level": "B1",
+    "title": "Volunteering in the neighborhood",
+    "reading": "Eine Gruppe von Nachbarn organisiert einmal im Monat eine gemeinsame Aufräumaktion im Park. Viele Teilnehmende bringen Handschuhe und Müllsäcke selbst mit. Außerdem gibt es danach Kaffee und Kuchen. Die Organisatoren betonen, dass es nicht nur um eine saubere Umgebung geht: Bei den Treffen entstehen auch neue Kontakte zwischen Menschen verschiedener Generationen.",
+    "readingQuestion": {
+      "id": "read-12",
+      "prompt": "Welchen weiteren Vorteil nennen die Organisatoren?",
+      "options": [
+        "Neue Kontakte",
+        "Kostenlose Reisen",
+        "Mehr Parkplätze"
+      ],
+      "answer": "Neue Kontakte",
+      "explanation": "They form social connections."
+    },
+    "listening": "Die nächste Aufräumaktion findet am Sonntag um zehn Uhr am südlichen Parkeingang statt. Bitte bringen Sie feste Schuhe mit. Handschuhe und Müllsäcke werden vor Ort verteilt.",
+    "listeningQuestion": {
+      "id": "listen-12",
+      "prompt": "Was sollen Teilnehmende mitbringen?",
+      "options": [
+        "Feste Schuhe",
+        "Eigene Müllsäcke",
+        "Einen Ausweis"
+      ],
+      "answer": "Feste Schuhe",
+      "explanation": "The announcement requests sturdy shoes."
+    },
+    "writingPrompt": "Write an invitation encouraging neighbors to join a volunteering event. Explain its purpose.",
+    "writingModel": "Liebe Nachbarinnen und Nachbarn, am Sonntag wollen wir gemeinsam unseren Park sauber machen. Wir treffen uns um 10 Uhr am Südeingang. Jede helfende Hand ist willkommen. Gemeinsam können wir etwas verändern!",
+    "speakingPrompt": "Persuade a friend to volunteer and respond to one concern.",
+    "speakingFrame": "Es lohnt sich, weil ... / Ich verstehe deinen Einwand, aber ...",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ],
+    "readingEn": "A group of neighbours organises a cleanup in the park once a month. Many participants bring their own gloves and rubbish bags. Afterwards there is coffee and cake. The organisers stress that it is not only about a clean environment: the meetings also create new contacts between people from different generations.",
+    "listeningEn": "The next cleanup will take place on Sunday at ten o’clock at the southern park entrance. Please bring sturdy shoes. Gloves and rubbish bags will be handed out on site.",
+    "writingModelEn": "Dear neighbours, on Sunday we want to clean our park together. We will meet at 10 a.m. at the south entrance. Every helping hand is welcome. Together we can make a difference!",
+    "speakingFrameEn": "It is worthwhile because … / I understand your objection, but …",
+    "source": "editorial_source_v14"
+  },
+  {
+    "id": "deep-b2-13",
+    "level": "B2",
+    "title": "Digital privacy at work",
+    "reading": "Digitale Werkzeuge erleichtern die Zusammenarbeit über große Entfernungen hinweg. Gleichzeitig stellt sich jedoch die Frage, wie Unternehmen mit personenbezogenen Daten umgehen. Besonders kritisch wird es, wenn Programme das Verhalten von Beschäftigten kontinuierlich auswerten. Befürworter argumentieren, solche Analysen könnten Abläufe verbessern. Kritiker warnen hingegen davor, dass das notwendige Vertrauen am Arbeitsplatz Schaden nehmen könnte.",
+    "readingQuestion": {
+      "id": "read-13",
+      "prompt": "Welcher mögliche Nachteil wird genannt?",
+      "options": [
+        "Verlust von Vertrauen",
+        "Geringere Internetgeschwindigkeit",
+        "Weniger Geräte"
+      ],
+      "answer": "Verlust von Vertrauen",
+      "explanation": "Continuous monitoring may harm trust."
+    },
+    "listening": "Im Rahmen der neuen Datenschutzrichtlinie werden alle Mitarbeitenden gebeten, ihre Zugriffsrechte zu überprüfen. Sensible Dokumente dürfen künftig nur über den verschlüsselten Unternehmensspeicher geteilt werden.",
+    "listeningQuestion": {
+      "id": "listen-13",
+      "prompt": "Wie sollen sensible Dokumente geteilt werden?",
+      "options": [
+        "Über einen verschlüsselten Speicher",
+        "Per privater E-Mail",
+        "In öffentlichen Gruppen"
+      ],
+      "answer": "Über einen verschlüsselten Speicher",
+      "explanation": "Use encrypted company storage."
+    },
+    "writingPrompt": "Write a balanced argument on monitoring employees with digital tools. Include a counterargument and a recommendation.",
+    "writingModel": "Die digitale Erfassung von Arbeitsabläufen kann die Effizienz verbessern. Dennoch ist zu berücksichtigen, dass umfassende Überwachung das Vertrauen schwächt. Statt pauschaler Kontrolle sollten Unternehmen transparente Regeln einführen und die Beschäftigten beteiligen.",
+    "speakingPrompt": "Present an argument for privacy protections at work and respond to an objection.",
+    "speakingFrame": "Zwar ... , jedoch ... / Ein entscheidender Gesichtspunkt ist ...",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ],
+    "readingEn": "Digital tools make collaboration across great distances easier. At the same time, however, the question arises of how companies handle personal data. It becomes particularly critical when software continuously analyses employee behaviour. Supporters argue that such analyses can improve workflows. Critics, on the other hand, warn that the necessary trust in the workplace could be damaged.",
+    "listeningEn": "Under the new data protection policy, all employees are asked to review their access rights. Sensitive documents may in future be shared only via the encrypted company storage system.",
+    "writingModelEn": "Digital recording of work processes can improve efficiency. Nevertheless, extensive monitoring may weaken trust. Instead of blanket surveillance, companies should introduce transparent rules and involve employees.",
+    "speakingFrameEn": "Although …, nevertheless … / One decisive consideration is …",
+    "source": "editorial_source_v14"
+  },
+  {
+    "id": "deep-b2-14",
+    "level": "B2",
+    "title": "Cities and climate adaptation",
+    "reading": "Angesichts steigender Temperaturen stehen viele Städte vor der Aufgabe, öffentliche Räume neu zu gestalten. Bäume, begrünte Dächer und entsiegelte Flächen können die Umgebung im Sommer abkühlen. Solche Maßnahmen kosten zunächst Geld, doch langfristig könnten sie die Lebensqualität erhöhen. Voraussetzung dafür ist allerdings, dass unterschiedliche Stadtteile gleichermaßen berücksichtigt werden und nicht nur wohlhabende Wohngebiete profitieren.",
+    "readingQuestion": {
+      "id": "read-14",
+      "prompt": "Welche Bedingung betont der Text?",
+      "options": [
+        "Faire Verteilung der Maßnahmen",
+        "Ausschließlich private Finanzierung",
+        "Weniger Grünflächen"
+      ],
+      "answer": "Faire Verteilung der Maßnahmen",
+      "explanation": "Benefits should reach all neighborhoods."
+    },
+    "listening": "Die Stadtverwaltung lädt zu einer öffentlichen Diskussion über neue Grünflächen ein. Ziel ist es, konkrete Vorschläge zu sammeln und besonders stark von Hitze betroffene Stadtteile zu berücksichtigen.",
+    "listeningQuestion": {
+      "id": "listen-14",
+      "prompt": "Welches Ziel hat die Veranstaltung?",
+      "options": [
+        "Vorschläge sammeln",
+        "Parkplätze verkaufen",
+        "Bäume fällen"
+      ],
+      "answer": "Vorschläge sammeln",
+      "explanation": "The city wants suggestions."
+    },
+    "writingPrompt": "Compose a formal comment supporting or criticizing a proposed urban greening project with two arguments.",
+    "writingModel": "Ich befürworte die geplante Begrünung öffentlicher Plätze, da sie sowohl die Aufenthaltsqualität als auch das Stadtklima verbessern kann. Allerdings sollte die Stadt gewährleisten, dass auch weniger zentrale Viertel berücksichtigt werden.",
+    "speakingPrompt": "Give a three-minute presentation on climate-friendly city planning.",
+    "speakingFrame": "Von zentraler Bedeutung ist ... / Langfristig betrachtet ...",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ],
+    "readingEn": "As temperatures rise, many cities face the task of redesigning public spaces. Trees, green roofs and removing paving can cool surrounding areas in summer. Such measures initially cost money, but in the long term they could improve quality of life. A prerequisite is that different districts are treated equally rather than only wealthy residential areas benefiting.",
+    "listeningEn": "The city administration invites the public to a discussion about new green spaces. The aim is to gather specific proposals and consider districts particularly affected by heat.",
+    "writingModelEn": "I support the planned greening of public squares because it can improve both the quality of public space and the urban climate. However, the city should ensure that less central neighbourhoods are included too.",
+    "speakingFrameEn": "Of central importance is … / In the long term …",
+    "source": "editorial_source_v14"
+  },
+  {
+    "id": "deep-b2-15",
+    "level": "B2",
+    "title": "University and artificial intelligence",
+    "reading": "Der Einsatz künstlicher Intelligenz an Hochschulen eröffnet neue Möglichkeiten, wirft aber auch Fragen nach Eigenständigkeit und Fairness auf. Während adaptive Lernprogramme gezielte Unterstützung bieten können, ist ihre Nutzung bei Prüfungsleistungen umstritten. Entscheidend erscheint deshalb nicht ein pauschales Verbot, sondern eine nachvollziehbare Regelung, die erlaubt, Hilfsmittel transparent anzugeben und selbstständige Denkleistungen zu beurteilen.",
+    "readingQuestion": {
+      "id": "read-15",
+      "prompt": "Welche Lösung schlägt der Text eher vor?",
+      "options": [
+        "Transparente Regeln",
+        "Ein vollständiges Verbot",
+        "Prüfungen abschaffen"
+      ],
+      "answer": "Transparente Regeln",
+      "explanation": "It argues for accountable policies."
+    },
+    "listening": "Ab dem kommenden Semester müssen Studierende die Verwendung automatisierter Textwerkzeuge bei schriftlichen Arbeiten dokumentieren. Die Verantwortung für Inhalt und Quellen bleibt vollständig bei den Verfassenden.",
+    "listeningQuestion": {
+      "id": "listen-15",
+      "prompt": "Wer bleibt für die Quellen verantwortlich?",
+      "options": [
+        "Die Verfassenden",
+        "Die Software",
+        "Die Bibliothek"
+      ],
+      "answer": "Die Verfassenden",
+      "explanation": "The author is responsible."
+    },
+    "writingPrompt": "Write a short argumentative text on AI tools in education, acknowledging benefits and limitations.",
+    "writingModel": "KI-gestützte Lernwerkzeuge können individuelles Feedback erleichtern und den Zugang zu Wissen verbessern. Dennoch besteht die Gefahr, dass Lernende Inhalte ungeprüft übernehmen. Daher sollten Hochschulen klare Transparenzregeln mit einer konsequenten Förderung kritischen Denkens verbinden.",
+    "speakingPrompt": "Debate whether universities should allow AI-assisted learning.",
+    "speakingFrame": "Es spricht einiges dafür, dass ... / Dem lässt sich entgegenhalten, dass ...",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ],
+    "readingEn": "The use of artificial intelligence at universities opens up new possibilities but also raises questions about independent work and fairness. While adaptive learning programmes can provide targeted support, using them in assessed work is controversial. The key therefore seems not to be a blanket ban, but clear rules that allow tools to be disclosed transparently and independent thinking to be assessed.",
+    "listeningEn": "Starting next semester, students must document the use of automated writing tools in written assignments. Responsibility for content and sources remains entirely with the authors.",
+    "writingModelEn": "AI-powered learning tools can make individual feedback easier and improve access to knowledge. Nevertheless, learners may adopt content without checking it. Universities should therefore combine clear transparency rules with consistent support for critical thinking.",
+    "speakingFrameEn": "There is some evidence that … / An objection to this is that …",
+    "source": "editorial_source_v14"
+  },
+  {
+    "id": "deep-b2-16",
+    "level": "B2",
+    "title": "Cultural participation",
+    "reading": "Kulturelle Angebote können Menschen zusammenbringen, die im Alltag nur wenige Berührungspunkte haben. Dennoch ist der Zugang zu Museen, Konzerten und Theateraufführungen oft ungleich verteilt. Hohe Eintrittspreise und lange Anfahrtswege erschweren insbesondere einkommensschwachen Haushalten die Teilnahme. Kommunen könnten dem entgegenwirken, indem sie öffentliche Programme fördern und Veranstaltungen dezentral organisieren.",
+    "readingQuestion": {
+      "id": "read-16",
+      "prompt": "Welche Hürde wird ausdrücklich genannt?",
+      "options": [
+        "Hohe Eintrittspreise",
+        "Zu viele Fremdsprachen",
+        "Kurze Öffnungszeiten"
+      ],
+      "answer": "Hohe Eintrittspreise",
+      "explanation": "The text mentions high ticket prices."
+    },
+    "listening": "Im nächsten Monat startet ein neues Kulturprogramm mit ermäßigten Eintrittspreisen für Auszubildende und Studierende. Ein Teil der Veranstaltungen wird außerdem in kleineren Stadtteilen angeboten.",
+    "listeningQuestion": {
+      "id": "listen-16",
+      "prompt": "Wer bekommt ermäßigte Preise?",
+      "options": [
+        "Auszubildende und Studierende",
+        "Nur Rentner",
+        "Alle Unternehmen"
+      ],
+      "answer": "Auszubildende und Studierende",
+      "explanation": "The discount is for trainees and students."
+    },
+    "writingPrompt": "Write a persuasive article on making cultural events accessible to more people.",
+    "writingModel": "Kultur darf nicht allein eine Frage des Einkommens sein. Ermäßigte Eintrittspreise und wohnortnahe Angebote könnten erheblich dazu beitragen, mehr Menschen die Teilnahme zu ermöglichen. Zugleich müssten die Programme langfristig finanziert werden.",
+    "speakingPrompt": "Discuss the social role of libraries, museums and community events.",
+    "speakingFrame": "Darüber hinaus ... / Nicht zu unterschätzen ist ...",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ],
+    "readingEn": "Cultural activities can bring together people who rarely meet in everyday life. Yet access to museums, concerts and theatre is often unequal. High ticket prices and long journeys make participation particularly difficult for low-income households. Municipalities could counter this by funding public programmes and organising events in more local neighbourhoods.",
+    "listeningEn": "A new cultural programme will start next month with reduced admission prices for apprentices and university students. Some events will also take place in smaller districts.",
+    "writingModelEn": "Culture should not depend solely on income. Discounted tickets and local events could help many more people participate. At the same time, programmes would need reliable long-term funding.",
+    "speakingFrameEn": "Furthermore … / It should not be underestimated that …",
+    "source": "editorial_source_v14"
+  },
+  {
+    "id": "deep-a1-v15-05",
+    "level": "A1",
+    "title": "At the bakery",
+    "reading": "Am Morgen kauft Sara zwei Brötchen und ein Brot. Sie möchte auch einen Kaffee. Die Verkäuferin sagt: „Das macht sechs Euro.“ Sara bezahlt bar und geht zur Arbeit.",
+    "readingEn": "In the morning Sara buys two rolls and a loaf of bread. She also wants a coffee. The shop assistant says, “That will be six euros.” Sara pays in cash and goes to work.",
+    "readingQuestion": {
+      "id": "deep-a1-v15-05-rq",
+      "prompt": "Wie bezahlt Sara?",
+      "options": [
+        "Mit Karte",
+        "Bar",
+        "Mit dem Handy"
+      ],
+      "answer": "Bar",
+      "explanation": "Find this information in the reading passage."
+    },
+    "listening": "Guten Morgen! Wir haben heute frische Brötchen. Das Brot kostet drei Euro. Möchten Sie auch einen Kaffee?",
+    "listeningEn": "Good morning! We have fresh rolls today. The bread costs three euros. Would you also like a coffee?",
+    "listeningQuestion": {
+      "id": "deep-a1-v15-05-lq",
+      "prompt": "Wie viel kostet das Brot?",
+      "options": [
+        "Zwei Euro",
+        "Drei Euro",
+        "Fünf Euro"
+      ],
+      "answer": "Drei Euro",
+      "explanation": "Listen for this detail in the announcement or conversation."
+    },
+    "writingPrompt": "Write a short German shopping order for bread, rolls and a drink.",
+    "writingModel": "Guten Morgen! Ich hätte gern ein Brot, zwei Brötchen und einen Tee, bitte. Vielen Dank!",
+    "writingModelEn": "Good morning! I would like one loaf of bread, two rolls and a tea, please. Thank you!",
+    "speakingPrompt": "Order two foods and one drink in a bakery.",
+    "speakingFrame": "Ich hätte gern zwei Brötchen. Was kostet der Kaffee?",
+    "speakingFrameEn": "I would like two rolls. How much is the coffee?",
+    "source": "new_v15_editorial_example",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ]
+  },
+  {
+    "id": "deep-a1-v15-06",
+    "level": "A1",
+    "title": "Asking for directions",
+    "reading": "Tom ist neu in der Stadt. Er sucht die Bibliothek. Eine Frau erklärt: „Gehen Sie geradeaus und dann nach links.“ Die Bibliothek ist neben der Post. Tom bedankt sich.",
+    "readingEn": "Tom is new in town. He is looking for the library. A woman explains, “Go straight ahead and then turn left.” The library is next to the post office. Tom thanks her.",
+    "readingQuestion": {
+      "id": "deep-a1-v15-06-rq",
+      "prompt": "Wo ist die Bibliothek?",
+      "options": [
+        "Vor dem Bahnhof",
+        "Neben der Post",
+        "Hinter dem Rathaus"
+      ],
+      "answer": "Neben der Post",
+      "explanation": "Find this information in the reading passage."
+    },
+    "listening": "Entschuldigung! Der Bahnhof ist hier in der Nähe. Gehen Sie bis zur Ampel und dann nach rechts.",
+    "listeningEn": "Excuse me! The railway station is nearby. Walk to the traffic light and then turn right.",
+    "listeningQuestion": {
+      "id": "deep-a1-v15-06-lq",
+      "prompt": "Wohin geht man an der Ampel?",
+      "options": [
+        "Nach links",
+        "Nach rechts",
+        "Geradeaus"
+      ],
+      "answer": "Nach rechts",
+      "explanation": "Listen for this detail in the announcement or conversation."
+    },
+    "writingPrompt": "Write three simple directions to a café near your home.",
+    "writingModel": "Gehen Sie geradeaus bis zur Ampel. Dann gehen Sie nach rechts. Das Café ist neben der Bank.",
+    "writingModelEn": "Go straight ahead to the traffic light. Then turn right. The café is next to the bank.",
+    "speakingPrompt": "Ask where the train station is and repeat a direction.",
+    "speakingFrame": "Wo ist der Bahnhof? Muss ich hier nach rechts gehen?",
+    "speakingFrameEn": "Where is the train station? Do I have to turn right here?",
+    "source": "new_v15_editorial_example",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ]
+  },
+  {
+    "id": "deep-a1-v15-07",
+    "level": "A1",
+    "title": "At the bus stop",
+    "reading": "Nina wartet an der Haltestelle. Der Bus kommt um acht Uhr zehn. Sie fährt zum Bahnhof und steigt dort aus. Ein Ticket kostet zwei Euro fünfzig.",
+    "readingEn": "Nina is waiting at the bus stop. The bus arrives at 8:10. She goes to the station and gets off there. A ticket costs two euros fifty.",
+    "readingQuestion": {
+      "id": "deep-a1-v15-07-rq",
+      "prompt": "Wann kommt der Bus?",
+      "options": [
+        "Um neun Uhr",
+        "Um acht Uhr zehn",
+        "Um acht Uhr dreißig"
+      ],
+      "answer": "Um acht Uhr zehn",
+      "explanation": "Find this information in the reading passage."
+    },
+    "listening": "Der Bus der Linie fünf fährt in fünf Minuten ab. Bitte steigen Sie vorne ein.",
+    "listeningEn": "Bus number five leaves in five minutes. Please board at the front.",
+    "listeningQuestion": {
+      "id": "deep-a1-v15-07-lq",
+      "prompt": "Wo soll man einsteigen?",
+      "options": [
+        "Hinten",
+        "Vorne",
+        "In der Mitte"
+      ],
+      "answer": "Vorne",
+      "explanation": "Listen for this detail in the announcement or conversation."
+    },
+    "writingPrompt": "Write three sentences about a bus journey.",
+    "writingModel": "Ich fahre heute mit dem Bus zum Bahnhof. Der Bus kommt um acht Uhr. Ich kaufe ein Ticket.",
+    "writingModelEn": "Today I am going to the station by bus. The bus comes at eight. I buy a ticket.",
+    "speakingPrompt": "Ask about the departure time and ticket price.",
+    "speakingFrame": "Wann kommt der nächste Bus? Wie viel kostet ein Ticket?",
+    "speakingFrameEn": "When is the next bus? How much does a ticket cost?",
+    "source": "new_v15_editorial_example",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ]
+  },
+  {
+    "id": "deep-a1-v15-08",
+    "level": "A1",
+    "title": "A simple phone call",
+    "reading": "Lea ruft ihren Freund Ben an. Er ist zu Hause und lernt Deutsch. Lea fragt, ob Ben am Nachmittag Zeit hat. Sie treffen sich um vier Uhr im Park.",
+    "readingEn": "Lea calls her friend Ben. He is at home studying German. Lea asks whether Ben is free in the afternoon. They will meet at four in the park.",
+    "readingQuestion": {
+      "id": "deep-a1-v15-08-rq",
+      "prompt": "Wo treffen sich Lea und Ben?",
+      "options": [
+        "Im Café",
+        "Im Park",
+        "Am Bahnhof"
+      ],
+      "answer": "Im Park",
+      "explanation": "Find this information in the reading passage."
+    },
+    "listening": "Hallo, hier ist Ben! Ich bin noch im Kurs. Ich rufe dich um drei Uhr zurück.",
+    "listeningEn": "Hello, this is Ben! I am still in class. I will call you back at three.",
+    "listeningQuestion": {
+      "id": "deep-a1-v15-08-lq",
+      "prompt": "Wann ruft Ben zurück?",
+      "options": [
+        "Um vier Uhr",
+        "Um drei Uhr",
+        "Um fünf Uhr"
+      ],
+      "answer": "Um drei Uhr",
+      "explanation": "Listen for this detail in the announcement or conversation."
+    },
+    "writingPrompt": "Write a short message arranging a call with a friend.",
+    "writingModel": "Hallo Lea! Ich habe heute um fünf Uhr Zeit. Können wir dann telefonieren? Bis später!",
+    "writingModelEn": "Hello Lea! I am free today at five. Can we talk on the phone then? See you later!",
+    "speakingPrompt": "Say your name, ask to speak to someone and arrange a call.",
+    "speakingFrame": "Hallo, hier ist Ben. Ist Lea da? Kann ich später noch einmal anrufen?",
+    "speakingFrameEn": "Hello, this is Ben. Is Lea there? Can I call back later?",
+    "source": "new_v15_editorial_example",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ]
+  },
+  {
+    "id": "deep-a2-v15-05",
+    "level": "A2",
+    "title": "Returning a purchase",
+    "reading": "Mara hat gestern eine Jacke gekauft. Zu Hause merkt sie, dass sie zu klein ist. Heute geht sie mit dem Kassenbon ins Geschäft. Die Verkäuferin bietet ihr eine größere Größe an.",
+    "readingEn": "Mara bought a jacket yesterday. At home she notices that it is too small. Today she goes back to the shop with the receipt. The shop assistant offers her a larger size.",
+    "readingQuestion": {
+      "id": "deep-a2-v15-05-rq",
+      "prompt": "Warum geht Mara zurück ins Geschäft?",
+      "options": [
+        "Die Jacke ist schmutzig",
+        "Die Jacke ist zu klein",
+        "Die Jacke ist zu teuer"
+      ],
+      "answer": "Die Jacke ist zu klein",
+      "explanation": "Find this information in the reading passage."
+    },
+    "listening": "Guten Tag, Sie können den Pullover innerhalb von vierzehn Tagen umtauschen. Bitte bringen Sie den Kassenbon mit.",
+    "listeningEn": "Hello, you can exchange the jumper within fourteen days. Please bring the receipt.",
+    "listeningQuestion": {
+      "id": "deep-a2-v15-05-lq",
+      "prompt": "Was muss man mitbringen?",
+      "options": [
+        "Einen Reisepass",
+        "Den Kassenbon",
+        "Eine Kundenkarte"
+      ],
+      "answer": "Den Kassenbon",
+      "explanation": "Listen for this detail in the announcement or conversation."
+    },
+    "writingPrompt": "Write a polite message explaining that an item is too small.",
+    "writingModel": "Guten Tag, ich habe gestern eine Jacke gekauft. Leider ist sie zu klein. Kann ich sie gegen eine größere umtauschen?",
+    "writingModelEn": "Hello, I bought a jacket yesterday. Unfortunately, it is too small. Can I exchange it for a larger one?",
+    "speakingPrompt": "Ask whether you can exchange an item and show your receipt.",
+    "speakingFrame": "Kann ich diese Jacke umtauschen? Hier ist mein Kassenbon.",
+    "speakingFrameEn": "Can I exchange this jacket? Here is my receipt.",
+    "source": "new_v15_editorial_example",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ]
+  },
+  {
+    "id": "deep-a2-v15-06",
+    "level": "A2",
+    "title": "Planning a day trip",
+    "reading": "Für Samstag plant Luis einen Ausflug nach Dresden. Er möchte früh losfahren, weil die Fahrt zwei Stunden dauert. Er kauft die Zugtickets online. Nach der Ankunft besucht er zuerst die Altstadt.",
+    "readingEn": "Luis is planning a day trip to Dresden for Saturday. He wants to leave early because the journey takes two hours. He buys the train tickets online. After arriving, he visits the old town first.",
+    "readingQuestion": {
+      "id": "deep-a2-v15-06-rq",
+      "prompt": "Wie kauft Luis die Zugtickets?",
+      "options": [
+        "Im Reisebüro",
+        "Online",
+        "Am Schalter"
+      ],
+      "answer": "Online",
+      "explanation": "Find this information in the reading passage."
+    },
+    "listening": "Achtung, der Regionalzug nach Dresden fährt heute um acht Uhr zwanzig von Gleis zwei ab.",
+    "listeningEn": "Attention, the regional train to Dresden leaves today at 8:20 from platform two.",
+    "listeningQuestion": {
+      "id": "deep-a2-v15-06-lq",
+      "prompt": "Von welchem Gleis fährt der Zug?",
+      "options": [
+        "Gleis vier",
+        "Gleis zwei",
+        "Gleis fünf"
+      ],
+      "answer": "Gleis zwei",
+      "explanation": "Listen for this detail in the announcement or conversation."
+    },
+    "writingPrompt": "Write a short plan for a day trip with travel and two activities.",
+    "writingModel": "Am Samstag fahre ich nach Leipzig. Ich nehme den Zug um neun Uhr. Dort besuche ich ein Museum und esse später in einem Café.",
+    "writingModelEn": "On Saturday I am travelling to Leipzig. I will take the train at nine. There I will visit a museum and later eat in a café.",
+    "speakingPrompt": "Describe a day trip and ask about train departures.",
+    "speakingFrame": "Wir möchten am Samstag nach Dresden fahren. Wann fährt der nächste Zug?",
+    "speakingFrameEn": "We would like to travel to Dresden on Saturday. When is the next train?",
+    "source": "new_v15_editorial_example",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ]
+  },
+  {
+    "id": "deep-a2-v15-07",
+    "level": "A2",
+    "title": "Joining an evening course",
+    "reading": "Im neuen Semester möchte Amira einen Computerkurs besuchen. Der Kurs findet zweimal pro Woche statt. Amira arbeitet tagsüber, deshalb meldet sie sich für den Abendkurs an. Die Anmeldung ist online möglich.",
+    "readingEn": "In the new semester, Amira wants to take a computer course. The course takes place twice a week. Amira works during the day, so she registers for the evening course. Registration is possible online.",
+    "readingQuestion": {
+      "id": "deep-a2-v15-07-rq",
+      "prompt": "Warum wählt Amira den Abendkurs?",
+      "options": [
+        "Sie reist viel",
+        "Sie arbeitet tagsüber",
+        "Sie hat morgens Unterricht"
+      ],
+      "answer": "Sie arbeitet tagsüber",
+      "explanation": "Find this information in the reading passage."
+    },
+    "listening": "Der Abendkurs beginnt am Montag um achtzehn Uhr. Bitte melden Sie sich bis Freitag online an.",
+    "listeningEn": "The evening course starts on Monday at six. Please register online by Friday.",
+    "listeningQuestion": {
+      "id": "deep-a2-v15-07-lq",
+      "prompt": "Bis wann muss man sich anmelden?",
+      "options": [
+        "Bis Montag",
+        "Bis Freitag",
+        "Bis Sonntag"
+      ],
+      "answer": "Bis Freitag",
+      "explanation": "Listen for this detail in the announcement or conversation."
+    },
+    "writingPrompt": "Write a short registration email for a German course.",
+    "writingModel": "Guten Tag, ich möchte mich für Ihren Abendkurs anmelden. Ich arbeite tagsüber. Gibt es noch freie Plätze?",
+    "writingModelEn": "Hello, I would like to register for your evening course. I work during the day. Are there places still available?",
+    "speakingPrompt": "Ask about a course schedule and registration.",
+    "speakingFrame": "Wann beginnt der Abendkurs? Kann ich mich online anmelden?",
+    "speakingFrameEn": "When does the evening course begin? Can I register online?",
+    "source": "new_v15_editorial_example",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ]
+  },
+  {
+    "id": "deep-a2-v15-08",
+    "level": "A2",
+    "title": "Helping a neighbour",
+    "reading": "Frau Koch ist krank und kann heute nicht einkaufen. Ihr Nachbar Emil bietet seine Hilfe an. Er bringt ihr Obst, Brot und Tee aus dem Supermarkt. Am Abend bedankt sich Frau Koch bei ihm.",
+    "readingEn": "Mrs Koch is ill and cannot go shopping today. Her neighbour Emil offers to help. He brings her fruit, bread and tea from the supermarket. In the evening Mrs Koch thanks him.",
+    "readingQuestion": {
+      "id": "deep-a2-v15-08-rq",
+      "prompt": "Was bringt Emil der Nachbarin?",
+      "options": [
+        "Blumen und Saft",
+        "Obst, Brot und Tee",
+        "Nudeln und Käse"
+      ],
+      "answer": "Obst, Brot und Tee",
+      "explanation": "Find this information in the reading passage."
+    },
+    "listening": "Hallo Emil, könntest du bitte morgen mein Paket annehmen? Ich bin bis fünf Uhr bei der Arbeit.",
+    "listeningEn": "Hello Emil, could you please accept my parcel tomorrow? I will be at work until five.",
+    "listeningQuestion": {
+      "id": "deep-a2-v15-08-lq",
+      "prompt": "Bis wann ist die Person bei der Arbeit?",
+      "options": [
+        "Bis drei Uhr",
+        "Bis fünf Uhr",
+        "Bis acht Uhr"
+      ],
+      "answer": "Bis fünf Uhr",
+      "explanation": "Listen for this detail in the announcement or conversation."
+    },
+    "writingPrompt": "Write a short message offering to help a neighbour.",
+    "writingModel": "Hallo Frau Koch, ich gehe gleich einkaufen. Brauchen Sie etwas? Ich kann Brot und Obst für Sie mitbringen.",
+    "writingModelEn": "Hello Mrs Koch, I am going shopping soon. Do you need anything? I can bring you bread and fruit.",
+    "speakingPrompt": "Offer practical help and ask what the neighbour needs.",
+    "speakingFrame": "Kann ich Ihnen helfen? Soll ich etwas aus dem Supermarkt mitbringen?",
+    "speakingFrameEn": "Can I help you? Shall I bring anything from the supermarket?",
+    "source": "new_v15_editorial_example",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ]
+  },
+  {
+    "id": "deep-b1-v15-05",
+    "level": "B1",
+    "title": "A team deadline",
+    "reading": "Ein kleines Team entwickelt eine neue Website. Die Präsentation ist für Freitag geplant, aber einige Bilder fehlen noch. Daher verteilen die Kolleginnen und Kollegen die Aufgaben neu. Sie vereinbaren, den Fortschritt täglich kurz zu besprechen.",
+    "readingEn": "A small team is developing a new website. The presentation is planned for Friday, but some images are still missing. So the colleagues redistribute the tasks. They agree to discuss progress briefly each day.",
+    "readingQuestion": {
+      "id": "deep-b1-v15-05-rq",
+      "prompt": "Warum werden die Aufgaben neu verteilt?",
+      "options": [
+        "Das Büro wird geschlossen",
+        "Einige Bilder fehlen",
+        "Es fehlen Kunden"
+      ],
+      "answer": "Einige Bilder fehlen",
+      "explanation": "Find this information in the reading passage."
+    },
+    "listening": "Die Präsentation wird auf Freitag verschoben. Bitte senden Sie Ihre letzten Änderungen bis Donnerstagmittag.",
+    "listeningEn": "The presentation has been moved to Friday. Please send your final changes by Thursday at noon.",
+    "listeningQuestion": {
+      "id": "deep-b1-v15-05-lq",
+      "prompt": "Bis wann sollen Änderungen gesendet werden?",
+      "options": [
+        "Bis Freitagabend",
+        "Bis Donnerstagmittag",
+        "Bis Montagmorgen"
+      ],
+      "answer": "Bis Donnerstagmittag",
+      "explanation": "Listen for this detail in the announcement or conversation."
+    },
+    "writingPrompt": "Write a brief update explaining a delayed task and a next step.",
+    "writingModel": "Liebe Kolleginnen und Kollegen, bei der Vorbereitung fehlen noch zwei Grafiken. Ich übernehme die erste Grafik und schicke sie bis Donnerstag. Bitte gebt mir kurz Rückmeldung.",
+    "writingModelEn": "Dear colleagues, two graphics are still missing from the preparation. I will take care of the first graphic and send it by Thursday. Please give me brief feedback.",
+    "speakingPrompt": "Explain a project delay and propose a solution.",
+    "speakingFrame": "Wir sind etwas im Rückstand, weil zwei Grafiken fehlen. Ich schlage vor, die Aufgaben neu zu verteilen.",
+    "speakingFrameEn": "We are a little behind schedule because two graphics are missing. I suggest redistributing the tasks.",
+    "source": "new_v15_editorial_example",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ]
+  },
+  {
+    "id": "deep-b1-v15-06",
+    "level": "B1",
+    "title": "A neighbourhood meeting",
+    "reading": "In einem Stadtviertel wünschen sich viele Menschen mehr Sitzbänke und sichere Radwege. Bei einem Treffen sammeln die Bewohner Vorschläge. Die Stadtverwaltung verspricht, die Ideen im nächsten Monat zu prüfen.",
+    "readingEn": "In a neighbourhood, many people want more benches and safe cycle paths. At a meeting residents collect suggestions. The city administration promises to review the ideas next month.",
+    "readingQuestion": {
+      "id": "deep-b1-v15-06-rq",
+      "prompt": "Wann will die Stadt die Ideen prüfen?",
+      "options": [
+        "In zwei Jahren",
+        "Im nächsten Monat",
+        "Nächste Woche"
+      ],
+      "answer": "Im nächsten Monat",
+      "explanation": "Find this information in the reading passage."
+    },
+    "listening": "Die Bürgerversammlung beginnt am Mittwoch um neunzehn Uhr im Rathaus. Alle Interessierten sind willkommen.",
+    "listeningEn": "The citizens’ meeting begins on Wednesday at seven in the town hall. Everyone interested is welcome.",
+    "listeningQuestion": {
+      "id": "deep-b1-v15-06-lq",
+      "prompt": "Wo findet die Versammlung statt?",
+      "options": [
+        "In der Schule",
+        "Im Rathaus",
+        "Im Park"
+      ],
+      "answer": "Im Rathaus",
+      "explanation": "Listen for this detail in the announcement or conversation."
+    },
+    "writingPrompt": "Write a short request to the city about a local improvement.",
+    "writingModel": "Sehr geehrte Damen und Herren, in unserer Straße fehlen sichere Fahrradwege. Ich bitte Sie, eine Verbesserung zu prüfen. Vielen Dank für Ihre Unterstützung.",
+    "writingModelEn": "Dear Sir or Madam, our street lacks safe cycle paths. I ask you to consider an improvement. Thank you for your support.",
+    "speakingPrompt": "Explain one local problem, suggest a solution and give a reason.",
+    "speakingFrame": "Ich wünsche mir einen sicheren Radweg, weil hier viele Kinder unterwegs sind.",
+    "speakingFrameEn": "I would like a safe cycle path because many children travel along here.",
+    "source": "new_v15_editorial_example",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ]
+  },
+  {
+    "id": "deep-b1-v15-07",
+    "level": "B1",
+    "title": "Checking information online",
+    "reading": "Nora liest im Internet einen Bericht über neue Arbeitszeiten. Bevor sie ihn weiterleitet, prüft sie das Veröffentlichungsdatum und sucht nach einer zweiten zuverlässigen Quelle. Dabei entdeckt sie, dass der Bericht schon mehrere Jahre alt ist.",
+    "readingEn": "Nora reads an online report about new working hours. Before forwarding it, she checks the publication date and looks for a second reliable source. She discovers that the report is already several years old.",
+    "readingQuestion": {
+      "id": "deep-b1-v15-07-rq",
+      "prompt": "Was entdeckt Nora?",
+      "options": [
+        "Der Bericht ist neu",
+        "Der Bericht ist mehrere Jahre alt",
+        "Der Bericht ist frei erfunden"
+      ],
+      "answer": "Der Bericht ist mehrere Jahre alt",
+      "explanation": "Find this information in the reading passage."
+    },
+    "listening": "Bitte teilen Sie diese Meldung noch nicht. Wir überprüfen gerade die Angaben und veröffentlichen morgen eine aktualisierte Mitteilung.",
+    "listeningEn": "Please do not share this report yet. We are currently checking the information and will publish an updated notice tomorrow.",
+    "listeningQuestion": {
+      "id": "deep-b1-v15-07-lq",
+      "prompt": "Wann erscheint eine neue Mitteilung?",
+      "options": [
+        "Heute Abend",
+        "Morgen",
+        "Nächste Woche"
+      ],
+      "answer": "Morgen",
+      "explanation": "Listen for this detail in the announcement or conversation."
+    },
+    "writingPrompt": "Write advice to a friend about checking online claims.",
+    "writingModel": "Ich würde die Meldung zuerst überprüfen. Achte auf das Datum und suche nach weiteren Quellen. Eine alte Nachricht kann leicht missverstanden werden.",
+    "writingModelEn": "I would check the report first. Pay attention to the date and look for other sources. An old report can easily be misunderstood.",
+    "speakingPrompt": "Describe two ways to verify a news story.",
+    "speakingFrame": "Zuerst prüfe ich das Datum. Danach vergleiche ich den Bericht mit einer seriösen zweiten Quelle.",
+    "speakingFrameEn": "First I check the date. Then I compare the report with a reliable second source.",
+    "source": "new_v15_editorial_example",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ]
+  },
+  {
+    "id": "deep-b1-v15-08",
+    "level": "B1",
+    "title": "Preparing for an interview",
+    "reading": "Tariq hat nächste Woche ein Vorstellungsgespräch. Er informiert sich über das Unternehmen und notiert Beispiele aus seiner bisherigen Arbeit. Eine Freundin übt mit ihm typische Fragen. So fühlt er sich am Ende sicherer.",
+    "readingEn": "Tariq has a job interview next week. He researches the company and notes examples from his previous work. A friend practises typical questions with him. In the end he feels more confident.",
+    "readingQuestion": {
+      "id": "deep-b1-v15-08-rq",
+      "prompt": "Wer übt mit Tariq?",
+      "options": [
+        "Sein Bruder",
+        "Eine Freundin",
+        "Sein Chef"
+      ],
+      "answer": "Eine Freundin",
+      "explanation": "Find this information in the reading passage."
+    },
+    "listening": "Ihr Vorstellungsgespräch findet am Dienstag um zehn Uhr statt. Bitte melden Sie sich zuerst am Empfang.",
+    "listeningEn": "Your job interview takes place on Tuesday at ten. Please report to reception first.",
+    "listeningQuestion": {
+      "id": "deep-b1-v15-08-lq",
+      "prompt": "Wo soll man sich zuerst melden?",
+      "options": [
+        "In der Kantine",
+        "Am Empfang",
+        "Im Konferenzraum"
+      ],
+      "answer": "Am Empfang",
+      "explanation": "Listen for this detail in the announcement or conversation."
+    },
+    "writingPrompt": "Write a short email confirming an interview appointment.",
+    "writingModel": "Sehr geehrte Frau Berger, vielen Dank für die Einladung. Den Termin am Dienstag um zehn Uhr bestätige ich gern. Ich freue mich auf das Gespräch.",
+    "writingModelEn": "Dear Ms Berger, thank you for the invitation. I am happy to confirm the appointment on Tuesday at ten. I look forward to the interview.",
+    "speakingPrompt": "Introduce your work experience and give an example of a strength.",
+    "speakingFrame": "Ich habe bereits im Kundenservice gearbeitet. Besonders wichtig sind mir Zuverlässigkeit und klare Kommunikation.",
+    "speakingFrameEn": "I have already worked in customer service. Reliability and clear communication are particularly important to me.",
+    "source": "new_v15_editorial_example",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ]
+  },
+  {
+    "id": "deep-b2-v15-05",
+    "level": "B2",
+    "title": "Accessible digital services",
+    "reading": "Viele Behörden bieten ihre Dienstleistungen inzwischen online an. Das spart Wege, kann aber Menschen mit geringen digitalen Kenntnissen ausschließen. Fachleute empfehlen daher barrierefreie Webseiten und persönliche Beratung als gleichwertige Alternativen.",
+    "readingEn": "Many authorities now offer their services online. This saves journeys but can exclude people with limited digital skills. Experts therefore recommend accessible websites and in-person advice as equally valid alternatives.",
+    "readingQuestion": {
+      "id": "deep-b2-v15-05-rq",
+      "prompt": "Welche Alternative wird empfohlen?",
+      "options": [
+        "Nur Chatbots",
+        "Persönliche Beratung",
+        "Nur schriftliche Beschwerden"
+      ],
+      "answer": "Persönliche Beratung",
+      "explanation": "Find this information in the reading passage."
+    },
+    "listening": "Die Stadt testet ab Januar ein neues Online-Formular. Bürgerinnen und Bürger können weiterhin Termine im Servicebüro vereinbaren.",
+    "listeningEn": "The city is testing a new online form from January. Residents can still make appointments at the service office.",
+    "listeningQuestion": {
+      "id": "deep-b2-v15-05-lq",
+      "prompt": "Welche Möglichkeit bleibt bestehen?",
+      "options": [
+        "Nur Online-Termine",
+        "Termine im Servicebüro",
+        "Nur telefonische Auskünfte"
+      ],
+      "answer": "Termine im Servicebüro",
+      "explanation": "Listen for this detail in the announcement or conversation."
+    },
+    "writingPrompt": "Write a balanced recommendation for a municipality improving online services.",
+    "writingModel": "Digitale Anträge können Verwaltungsverfahren beschleunigen. Allerdings müssen auch Menschen ohne technische Erfahrung Zugang behalten. Deshalb sollten persönliche Beratung und barrierefreie Formulare dauerhaft angeboten werden.",
+    "writingModelEn": "Digital applications can speed up administrative processes. However, people without technical experience must also retain access. In-person advice and accessible forms should therefore remain available long term.",
+    "speakingPrompt": "Compare benefits and limitations of online public services.",
+    "speakingFrame": "Einerseits sparen Online-Angebote Zeit. Andererseits dürfen Menschen ohne digitale Kenntnisse nicht ausgeschlossen werden.",
+    "speakingFrameEn": "On the one hand, online services save time. On the other, people without digital skills must not be excluded.",
+    "source": "new_v15_editorial_example",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ]
+  },
+  {
+    "id": "deep-b2-v15-06",
+    "level": "B2",
+    "title": "Public libraries in transition",
+    "reading": "Öffentliche Bibliotheken verleihen längst nicht mehr nur Bücher. Sie bieten auch Lernräume, digitale Medien und Veranstaltungen an. Befürworter sehen darin einen wichtigen Beitrag zur gesellschaftlichen Teilhabe. Kritiker fragen, ob Kommunen diese Angebote dauerhaft finanzieren können.",
+    "readingEn": "Public libraries no longer lend only books. They also offer study spaces, digital media and events. Supporters see this as an important contribution to social participation. Critics ask whether local governments can fund these services permanently.",
+    "readingQuestion": {
+      "id": "deep-b2-v15-06-rq",
+      "prompt": "Welche Sorge wird genannt?",
+      "options": [
+        "Zu wenige Buchausgaben",
+        "Die langfristige Finanzierung",
+        "Zu kleine Gebäude"
+      ],
+      "answer": "Die langfristige Finanzierung",
+      "explanation": "Find this information in the reading passage."
+    },
+    "listening": "Die Stadtbibliothek erweitert ab April ihre Öffnungszeiten. Die neuen Lernräume können ab Dienstag kostenfrei genutzt werden.",
+    "listeningEn": "The city library is extending its opening hours from April. The new study rooms can be used free of charge from Tuesday.",
+    "listeningQuestion": {
+      "id": "deep-b2-v15-06-lq",
+      "prompt": "Ab wann kann man die Lernräume nutzen?",
+      "options": [
+        "Ab Donnerstag",
+        "Ab Dienstag",
+        "Ab Samstag"
+      ],
+      "answer": "Ab Dienstag",
+      "explanation": "Listen for this detail in the announcement or conversation."
+    },
+    "writingPrompt": "Write a reasoned proposal for extending library services.",
+    "writingModel": "Eine moderne Bibliothek kann mehr sein als ein Ort der Ausleihe. Zusätzliche Lernräume würden besonders Studierenden helfen. Entscheidend ist jedoch eine verlässliche Finanzierung.",
+    "writingModelEn": "A modern library can be more than a place for borrowing. Additional study rooms would especially help students. Reliable funding is crucial, however.",
+    "speakingPrompt": "Discuss whether libraries should offer digital services.",
+    "speakingFrame": "Solche Angebote fördern den Zugang zu Bildung. Allerdings müssen Personal und Infrastruktur angemessen finanziert werden.",
+    "speakingFrameEn": "Such services promote access to education. However, staff and infrastructure must be adequately funded.",
+    "source": "new_v15_editorial_example",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ]
+  },
+  {
+    "id": "deep-b2-v15-07",
+    "level": "B2",
+    "title": "Artificial intelligence and recruitment",
+    "reading": "Unternehmen nutzen zunehmend Software, um Bewerbungen vorzusortieren. Das kann den Arbeitsaufwand verringern, birgt aber auch Risiken, wenn die Kriterien intransparent sind. Fachleute fordern deshalb regelmäßige Prüfungen auf Benachteiligung und eine verantwortliche menschliche Entscheidung.",
+    "readingEn": "Companies increasingly use software to pre-screen applications. This can reduce workload but also creates risks when the criteria are opaque. Experts therefore call for regular checks for discrimination and responsible human decisions.",
+    "readingQuestion": {
+      "id": "deep-b2-v15-07-rq",
+      "prompt": "Was fordern Fachleute?",
+      "options": [
+        "Weniger Bewerbungen",
+        "Regelmäßige Prüfungen auf Benachteiligung",
+        "Schnellere Bewerbungen"
+      ],
+      "answer": "Regelmäßige Prüfungen auf Benachteiligung",
+      "explanation": "Find this information in the reading passage."
+    },
+    "listening": "Bei unserer Informationsveranstaltung sprechen wir über transparente Auswahlverfahren. Im Anschluss können Bewerbende Fragen an die Personalabteilung stellen.",
+    "listeningEn": "At our information event we will discuss transparent selection procedures. Afterwards applicants can ask the HR department questions.",
+    "listeningQuestion": {
+      "id": "deep-b2-v15-07-lq",
+      "prompt": "Wer beantwortet danach Fragen?",
+      "options": [
+        "Die Buchhaltung",
+        "Die Personalabteilung",
+        "Der Empfang"
+      ],
+      "answer": "Die Personalabteilung",
+      "explanation": "Listen for this detail in the announcement or conversation."
+    },
+    "writingPrompt": "Write a critical but constructive comment on automated recruitment.",
+    "writingModel": "Automatisierte Auswahlverfahren können Prozesse effizienter machen. Dennoch sollte ihre Wirkung auf unterschiedliche Bewerbergruppen überprüft werden. Die endgültige Entscheidung muss nachvollziehbar und menschlich verantwortet sein.",
+    "writingModelEn": "Automated selection procedures can make processes more efficient. Nevertheless, their effects on different applicant groups should be checked. The final decision must be explainable and subject to human responsibility.",
+    "speakingPrompt": "Discuss fairness and accountability in automated hiring.",
+    "speakingFrame": "Ein Effizienzgewinn allein reicht nicht aus. Notwendig sind transparente Kriterien und die Möglichkeit, Entscheidungen überprüfen zu lassen.",
+    "speakingFrameEn": "Efficiency gains alone are not enough. Transparent criteria and opportunities to review decisions are necessary.",
+    "source": "new_v15_editorial_example",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ]
+  },
+  {
+    "id": "deep-b2-v15-08",
+    "level": "B2",
+    "title": "Housing policy and community needs",
+    "reading": "Steigende Mieten zwingen manche Haushalte, aus vertrauten Stadtteilen wegzuziehen. Eine Kommune erwägt deshalb, zusätzliche Sozialwohnungen zu fördern. Befürworter betonen den gesellschaftlichen Nutzen, während Kritiker auf die begrenzten Haushaltsmittel hinweisen.",
+    "readingEn": "Rising rents force some households to leave familiar neighbourhoods. A municipality is therefore considering supporting additional social housing. Supporters stress the social benefit, while critics point to limited public funds.",
+    "readingQuestion": {
+      "id": "deep-b2-v15-08-rq",
+      "prompt": "Welches Problem soll angegangen werden?",
+      "options": [
+        "Längere Arbeitszeiten",
+        "Steigende Mieten",
+        "Fehlende Parkplätze"
+      ],
+      "answer": "Steigende Mieten",
+      "explanation": "Find this information in the reading passage."
+    },
+    "listening": "Die öffentliche Anhörung zur Wohnraumpolitik beginnt am Donnerstag um achtzehn Uhr. Fragen können vorab per E-Mail eingereicht werden.",
+    "listeningEn": "The public hearing on housing policy begins on Thursday at six. Questions can be submitted by email in advance.",
+    "listeningQuestion": {
+      "id": "deep-b2-v15-08-lq",
+      "prompt": "Wie können Fragen eingereicht werden?",
+      "options": [
+        "Nur telefonisch",
+        "Per E-Mail",
+        "Durch einen Brief per Post"
+      ],
+      "answer": "Per E-Mail",
+      "explanation": "Listen for this detail in the announcement or conversation."
+    },
+    "writingPrompt": "Write a balanced paragraph about housing affordability and city budgets.",
+    "writingModel": "Bezahlbarer Wohnraum ist für den Zusammenhalt einer Stadt wesentlich. Öffentliche Investitionen können helfen, müssen jedoch sorgfältig finanziert werden. Wichtig ist, dass die Betroffenen frühzeitig beteiligt werden.",
+    "writingModelEn": "Affordable housing is essential for a city’s social cohesion. Public investment can help but must be financed carefully. It is important to involve affected people early.",
+    "speakingPrompt": "Explain one potential benefit and one challenge of public housing investment.",
+    "speakingFrame": "Mehr Sozialwohnungen könnten die Belastung vieler Haushalte verringern. Die Finanzierung bleibt allerdings eine erhebliche Herausforderung.",
+    "speakingFrameEn": "More social housing could reduce the burden on many households. Funding remains a considerable challenge.",
+    "source": "new_v15_editorial_example",
+    "skillTags": [
+      "reading",
+      "listening",
+      "writing",
+      "speaking"
+    ]
+  }
+]
