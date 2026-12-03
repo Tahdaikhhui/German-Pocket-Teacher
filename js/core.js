@@ -62,7 +62,7 @@ export function empty(title,desc,link,text){return '<div class="empty"><h3>'+h(t
 export function shuffle(list){const a=list.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 export function speech(text,options={}){
  const report=(msg,status)=>{
-  const outputs=[...document.querySelectorAll('[data-voice-status]')];outputs.forEach(out=>{out.textContent=msg});if(!outputs.length&&(status==='starting'||status==='error'||status==='unavailable'||status==='loading'))message(msg);
+  const outputs=options.output?[options.output]:[...document.querySelectorAll('[data-voice-status]')];outputs.forEach(out=>{out.textContent=msg});if(!outputs.length&&(status==='starting'||status==='error'||status==='unavailable'||status==='loading'))message(msg);
   if(status==='error'||status==='unavailable')message(msg);
  };
  return speakGerman(text,{slow:options.slow??get('slow',false),forceBundled:options.forceBundled??get('audio-bundled',false),onStatus:report});
