@@ -1,17 +1,17 @@
+import {isNaturalDeviceVoice} from './natural-voice.js';
 import {bundledSupported,prepareBundled,stopBundled,playBundled} from './bundled-speech.js';
 // V19.2: single automatic German female voice, inspired by the Nihongo Now behavior. Voice names are heuristics, not gender/quality metadata.
 let generation=0, active=null, pending=null, watchdog=null;
-const rejected=v=>/espeak|mbrola|robot|festival|flite|pico|svox|sam\b|compact|legacy/i.test([v.name,v.voiceURI].join(' '));
 const male=v=>/\b(male|männlich|conrad|stefan|markus|hans|daniel|martin|ralf|michael|thorsten|yannick|hannes|jonas|klaus|peter|thomas|alexander|microsoft hans)\b/i.test(v.name||'');
 const female=v=>/\b(female|weiblich|katja|anna|petra|marlene|vicki|hedda|amala|sandy|gisela|sarah|viktoria|greta|astrid|magdalena|nicole|simone|sabrina|claudia|elke|katrin|helena|klara|julia|ingrid|lena|sonja|steffi)\b/i.test(v.name||'')&&!male(v);
 const enhanced=v=>/natural|neural|premium|enhanced|hochwertig|erweitert/i.test(v.name||'');
-const validGerman=v=>Boolean(v&&typeof v.voiceURI==='string'&&v.voiceURI&&/^de(?:-|_|$)/i.test(v.lang||'')&&!rejected(v)&&!male(v));
+const validGerman=v=>Boolean(v&&typeof v.voiceURI==='string'&&v.voiceURI&&/^de(?:-|_|$)/i.test(v.lang||'')&&isNaturalDeviceVoice(v)&&!male(v));
 const approvalKey='pocket2:voice-approved-v192';
 function approved(v){try{const a=JSON.parse(localStorage.getItem(approvalKey)||'null');return !!a&&a.uri===v.voiceURI&&a.name===v.name&&a.lang===v.lang}catch{return false}}
 const eligible=v=>validGerman(v)&&(female(v)||approved(v));
 function rawVoices(api=globalThis.speechSynthesis){try{return api?.getVoices?.()||[]}catch{return []}}
 function unlabelledVoice(){return rawVoices().filter(v=>validGerman(v)&&!female(v)&&!approved(v)).sort((a,b)=>rank(b)-rank(a))[0]||null}
-export const voiceHelpText='A German female device voice is needed. Test an available German voice in the pronunciation panel or enable one in device settings.';
+export const voiceHelpText='A natural-quality German female voice is not available. Enable a German voice labelled Natural, Enhanced or Premium in your device settings, or use the pronunciation guide.';
 export const letterSpeech=(letter)=>({'A':'Ah','B':'Beh','C':'Zeh','D':'Deh','E':'Eh','F':'Eff','G':'Geh','H':'Ha','I':'I','J':'Jott','K':'Kah','L':'Ell','M':'Emm','N':'Enn','O':'Oh','P':'Peh','Q':'Kuh','R':'Err','S':'Ess','T':'Teh','U':'Uh','V':'Fau','W':'Weh','X':'Iks','Y':'Ypsilon','Z':'Zett','Ä':'Ä','Ö':'Ö','Ü':'Ü','ß':'Eszett'}[letter]||letter);
 
 const prefKey='pocket2:voice-id';
@@ -72,7 +72,7 @@ export function mountVoiceChoice(root){
  const status=t=>{if(out)out.textContent=t};
  function refresh(){
   const best=chooseGermanVoice(germanVoices()),candidate=best?null:unlabelledVoice();
-  if(select){select.replaceChildren(new Option(best?best.name:'German female voice unavailable',best?.voiceURI||'auto'));select.disabled=true}
+  if(select){select.replaceChildren(new Option(best?best.name:'Natural-quality German female voice unavailable',best?.voiceURI||'auto'));select.disabled=true}
   if(confirm)confirm.hidden=true;if(forget)forget.hidden=!best||!approved(best)||female(best);
   if(test)test.textContent=candidate?'▶ Test available German voice':'▶ Test voice';
   status(best?'Automatic German female voice: '+best.name+(approved(best)&&!female(best)?' (confirmed by you).':'. Tap Listen or Test voice.'):candidate?'A German voice is available but its gender is not labelled: '+candidate.name+'. Test the sample, then confirm only if it is a clear female voice.':voiceHelpText)
@@ -89,7 +89,7 @@ export function mountVoiceChoice(root){
  globalThis.speechSynthesis?.addEventListener?.('voiceschanged',refresh);globalThis.addEventListener?.('gpt-voice-change',refresh);refresh();const ready=setTimeout(()=>{if(!previewed)refresh()},700);
  return ()=>{clearTimeout(ready);globalThis.speechSynthesis?.removeEventListener?.('voiceschanged',refresh);globalThis.removeEventListener?.('gpt-voice-change',refresh)};
 }
-export function voicePanelHTML(){return `<section class="cp-panel voice-v191-panel" aria-label="German female pronunciation"><h3>German pronunciation</h3><p>One German female device voice is chosen automatically. Tap any Listen button. An unlabelled German voice can be used only after you test it and confirm it is female. This edition uses your device’s speech and does not include prerecorded audio.</p><button type="button" class="cp-button secondary" data-voice-test>▶ Test voice</button>  <button type="button" class="cp-button secondary" data-voice-stop>Stop</button><button type="button" class="cp-button secondary" data-voice-confirm hidden>Use this female voice</button><button type="button" class="cp-button secondary" data-voice-forget hidden>Clear confirmed voice</button><p role="status" aria-live="polite" data-voice-status></p><details><summary>Voice unavailable? Help</summary><p>Enable a German female voice in your device’s speech or accessibility settings. On Windows, look under Time & language → Speech. On Apple devices, look under Accessibility → Read & Speak or Spoken Content. On Android, look under Text-to-speech output. Restart the browser after installation. Voice availability and quality vary by device.</p><p>Without a compatible voice, try <a href="https://www.goethe.de/de/m/spr/ueb/ast.html" target="_blank" rel="noopener noreferrer">Goethe-Institut’s pronunciation trainer</a> (opens a new tab).</p></details></section>`}
+export function voicePanelHTML(){return `<section class="cp-panel voice-v191-panel" aria-label="German female pronunciation"><h3>German pronunciation</h3><p>Listen uses a higher-quality German device voice (such as Natural, Enhanced or Premium). If the voice’s gender is not labelled, test it and confirm only if it sounds female. Basic voices are not played.</p><button type="button" class="cp-button secondary" data-voice-test>▶ Test voice</button>  <button type="button" class="cp-button secondary" data-voice-stop>Stop</button><button type="button" class="cp-button secondary" data-voice-confirm hidden>Use this female voice</button><button type="button" class="cp-button secondary" data-voice-forget hidden>Clear confirmed voice</button><p role="status" aria-live="polite" data-voice-status></p><details><summary>Voice unavailable? Help</summary><p>Enable a German female voice labelled Natural, Enhanced or Premium in your device’s speech or accessibility settings. On Windows, look under Time & language → Speech. On Apple devices, look under Accessibility → Read & Speak or Spoken Content. On Android, look under Text-to-speech output. Restart the browser after installation. Voice availability and quality vary by device.</p><p>Without a compatible voice, try <a href="https://www.goethe.de/de/m/spr/ueb/ast.html" target="_blank" rel="noopener noreferrer">Goethe-Institut’s pronunciation trainer</a> (opens a new tab).</p></details></section>`}
 export function bindVoicePlayers(root,tracks,{practice=false}={}){
  if(!root)return;
  const stop=()=>{stopGerman();root.querySelectorAll('audio').forEach(a=>a.pause())};
