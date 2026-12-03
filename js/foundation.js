@@ -37,7 +37,7 @@ function recordPlayback(button){
  player.addEventListener('ended',()=>{if(recordedAudio===player)stopRecording('Playback finished.')},{once:true});
  player.play().then(()=>update('Playing a human recording.')).catch(()=>{if(recordedAudio===player)stopRecording('Audio could not play. Tap again or open the recording sources.')});
 }
-const recordingNote='<p class="fz-hint">The Recording buttons play human examples from different speakers and do not need a device voice. <a href="/German-Pocket-Teacher/assets/native-examples/NOTICE.txt">Recording sources and licences</a>.</p>';
+const recordingNote='<p class="fz-hint">Normal and Slow play human recordings in the example-word cards. Those recordings are from different speakers and do not need a device voice. <a href="/German-Pocket-Teacher/assets/native-examples/NOTICE.txt">Recording sources and licences</a>.</p>';
 function naturalButton(text){return `<button type="button" class="fz-voice" data-fz-voice="${E(text)}">${icon('sound',16)} Hear German voice</button>`}
 function percent(){return curriculum.units.filter(u=>get('foundation:done:'+u.id,false)===true).length}
 function header(){return `<div class="fz-topline"><a href="${prefix}">← Start from Zero</a><span>PRE-A1 · BEFORE A1</span><a href="/German-Pocket-Teacher/courses/A1/">A1 course →</a></div>`}
