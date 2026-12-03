@@ -59,7 +59,7 @@ function speakGermanDevice(text,{slow=false,voiceId='auto',previewVoice=null,onS
 }
 export function speakGerman(text,options={}){
  const {previewVoice=null,voiceId='auto'}=options;
- if(!previewVoice&&!chooseGermanVoice(germanVoices(),voiceId)&&hasStudyClip(text,'de')){
+ if(options.allowGenerated!==false&&!previewVoice&&!chooseGermanVoice(germanVoices(),voiceId)&&hasStudyClip(text,'de')){
   stopGerman();return playStudyClip(text,'de',options);
  }
  return speakGermanDevice(text,options);
