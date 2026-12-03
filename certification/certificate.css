@@ -24,3 +24,10 @@ body :is(.prep-wrap,.readiness) nav a{display:inline-flex;align-items:center;min
 body :is(.prep-wrap,.readiness,.cp-main) :is(a,button,input,select,summary):focus-visible{outline:3px solid #1a795e;outline-offset:3px}
 body :is(.prep-wrap,.readiness,.cp-main) .cp-hero a:focus-visible{outline-color:#fbe8ab}
 @media(max-width:540px){body :is(.prep-wrap,.readiness,.cp-main)>.cp-hero{border-radius:18px}}
+body :is(.prep-wrap,.readiness,.cp-main)>.cp-hero .cp-button{
+ color:#172e28;background:#f8dda0;border-color:#f8dda0;
+}
+body :is(.prep-wrap,.readiness,.cp-main)>.cp-hero .cp-button.secondary{
+ color:#194435;background:#f1f8f2;border-color:#d4e6db;
+}
+body :is(.prep-wrap,.readiness,.cp-main) .cp-panel > .cp-eyebrow{color:#28614f}
