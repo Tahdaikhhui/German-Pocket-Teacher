@@ -1,0 +1,40 @@
+/* Study Atlas: grounded depth. No animation, canvas, or remote dependencies. */
+.gpt-welcome:has(.gpt-stage .study-atlas-art){
+ background:linear-gradient(139deg,#0e242a 0%,#173d3d 62%,#254a46 100%);
+ border-color:#436861;box-shadow:0 7px 0 #0b2022,0 22px 44px #081e313a;
+}
+.gpt-welcome:has(.study-atlas-art) :is(h1,.gpt-eyebrow,.gpt-welcome-copy>p,.gpt-welcome-copy>small){color:#f2f6e8}
+.gpt-welcome:has(.study-atlas-art) h1 em{color:#d9edac;text-shadow:0 2px 0 #345f52}
+.gpt-welcome:has(.study-atlas-art) .gpt-actions .button{color:#edf4de;background:#234b47;border-color:#72938c}
+.gpt-welcome:has(.study-atlas-art) .gpt-actions .primary{color:#143229;background:#dcefaf;border-color:#dcefaf}
+.gpt-welcome:has(.study-atlas-art) .gpt-stage-face{transform:none;padding:0;background:#122a2f;border:1px solid #5a7a71;box-shadow:0 9px 0 #071a1e,0 20px 34px #08151985}
+.gpt-welcome:has(.study-atlas-art) .gpt-stage-depth,.gpt-welcome:has(.study-atlas-art) .gpt-stage-chip{display:none}
+.gpt-welcome .gpt-stage img.study-atlas-art{max-height:none;aspect-ratio:640/492;object-fit:contain;border-radius:0}
+.gpt-welcome:has(.study-atlas-art) figcaption{padding:.8rem 1rem 1rem;color:#f2f6e8}
+.gpt-welcome:has(.study-atlas-art) figcaption small{color:#c4d9d1}
+#app :is(.course-card,.fz-unit-card),.gpt-course-grid .gpt-step{
+ border-bottom:5px solid var(--atlas-spine,#738381);
+ box-shadow:0 7px 0 #122c3418,0 15px 24px #102b331a;
+}
+:is(.gpt-course-grid,.courses,.fz-unit-grid)>:nth-child(4n+1){--atlas-spine:#388172}
+:is(.gpt-course-grid,.courses,.fz-unit-grid)>:nth-child(4n+2){--atlas-spine:#6c61a0}
+:is(.gpt-course-grid,.courses,.fz-unit-grid)>:nth-child(4n+3){--atlas-spine:#ac673f}
+:is(.gpt-course-grid,.courses,.fz-unit-grid)>:nth-child(4n){--atlas-spine:#39749d}
+#app :is(.premium-hero-shell,.fz-hero,.fz-unit-intro),.cp-hero{
+ border:1px solid var(--desk-border,#b1c4c0);
+ box-shadow:0 7px 0 #42696372,0 18px 32px #102b3320;
+}
+#app :is(.premium-hero-art,.fz-hero>img,.fz-unit-intro>img){
+ border:1px solid var(--desk-border,#b1c4c0);border-radius:18px;
+ box-shadow:4px 6px 0 #5d877d,8px 12px 0 #295451,9px 22px 25px #122c3438;
+}
+#app .premium-hero-shell{padding-bottom:clamp(24px,4vw,50px)}
+.cp-hero .cp-button,.gpt-actions .button{box-shadow:0 3px 0 #15392c66}
+@media(min-width:901px){
+ #app :is(.premium-hero-art,.fz-hero>img,.fz-unit-intro>img){transform:perspective(1000px) rotateY(-6deg) rotateX(2deg)}
+}
+@media(max-width:760px){
+ .gpt-welcome:has(.study-atlas-art) .gpt-stage{max-width:440px}
+ #app :is(.premium-hero-art,.fz-hero>img,.fz-unit-intro>img){box-shadow:3px 5px 0 #5d877d,5px 8px 0 #295451}
+}
+@media(forced-colors:active){.gpt-welcome:has(.study-atlas-art) :is(h1,em,.gpt-eyebrow,p,small,figcaption){color:CanvasText}}
