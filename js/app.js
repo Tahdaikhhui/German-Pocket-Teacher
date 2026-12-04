@@ -24,7 +24,9 @@ function settings(){
  $('#preferred').onchange=e=>{set('level',level(e.target.value));if(page==='home')load();else message('Study desk level updated.')};
  const voiceSelect=$('#voiceChoice'),fallback=$('#basicFallback');
  if(fallback){fallback.checked=false;fallback.closest('label')?.remove()}if(get('voice-legacy-backup-v182',false))set('voice-legacy-backup-v182',false);
- if(voiceSelect){const wrapper=document.createElement('div');wrapper.innerHTML=voicePanelHTML();const oldHelp=$('#voiceHelp');voiceSelect.closest('label').replaceWith(wrapper);oldHelp?.remove();const dispose=mountVoiceChoice(wrapper.firstElementChild);window.addEventListener('pagehide',dispose,{once:true})}
+ const qs=new URLSearchParams(location.search);const alphabetRoute=page==='pre-a1'&&(['start-01','start-02'].includes(qs.get('unit'))||qs.get('lab')==='alphabet');
+ if(alphabetRoute){voiceSelect?.closest('label')?.remove();$('#voiceHelp')?.remove()}
+ else if(voiceSelect){const wrapper=document.createElement('div');wrapper.innerHTML=voicePanelHTML();const oldHelp=$('#voiceHelp');voiceSelect.closest('label').replaceWith(wrapper);oldHelp?.remove();const dispose=mountVoiceChoice(wrapper.firstElementChild);window.addEventListener('pagehide',dispose,{once:true})}
  const stopBtn=document.createElement('button');stopBtn.type='button';stopBtn.className='iconbtn bare v20-voice-stop';stopBtn.textContent='■';stopBtn.setAttribute('aria-label','Stop audio');stopBtn.title='Stop audio';stopBtn.onclick=()=>{stopGerman();message('Playback stopped.')};document.querySelector('.utilities')?.prepend(stopBtn);window.addEventListener('pagehide',stopGerman);window.speechSynthesis?.getVoices();document.addEventListener('click' ,e=>{const b=e.target.closest('[data-say]');if(b)speech(b.dataset.say,{slow:b.dataset.speechPace?b.dataset.speechPace==='slow':undefined,output:b.closest('.dictation-listen,.v10-body,.gpt-sentence-pace')?.querySelector('[data-study-playback-status]')});const en=e.target.closest('[data-say-en]');if(en){const out=en.closest('.v10-body')?.querySelector('[data-study-playback-status]');speakEnglish(en.dataset.sayEn,out?m=>{out.textContent=m}:message,get('slow',false))}});
  window.addEventListener('pagehide',stopGerman);document.addEventListener('play',e=>{if(e.target instanceof HTMLMediaElement)stopGerman()},true);window.addEventListener('storage',e=>{if(['pocket2:dark','pocket2:reading','pocket2:slow'].includes(e.key))sync()});sync()
 }
@@ -45,7 +47,7 @@ function resources(){
 }
 function plus(){const form=$('#signup');if(!form)return;const notice=document.createElement('p');notice.className='genesis-status';notice.textContent='Membership is not open yet. All current study and mock examinations remain free; no personal information is being collected.';form.replaceWith(notice)}
 async function load(){try{
- if(page==='pre-a1'){const view=await import('./foundation.js?v=alphabet-video');await view.foundation()}else if(Object.hasOwn(routes,page)){const view=await import('./'+routes[page]+'.js');await view[page==='home'?'academyHome':page==='dictionary-sources'?'dictionarySources':page]()}
+ if(page==='pre-a1'){const view=await import('./foundation.js?v=recorded-examples');await view.foundation()}else if(Object.hasOwn(routes,page)){const view=await import('./'+routes[page]+'.js');await view[page==='home'?'academyHome':page==='dictionary-sources'?'dictionarySources':page]()}
  else if(page==='resources'){resources();await(await import('./unified.js')).resources()}else if(page==='plus')plus();
  if(page!=='planner'&&typeof initPremiumUI==='function') initPremiumUI()
  }catch(e){console.error(e);dest.innerHTML=empty('Study content could not load','Check your connection and open the site through a web server.','/German-Pocket-Teacher/','Study desk')+'<button id="reload">Try again</button>';$('#reload').onclick=()=>location.reload()}}
