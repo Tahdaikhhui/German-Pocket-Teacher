@@ -22,20 +22,23 @@ let recordedAudio, recordedStatus;
 function stopRecording(message='Playback stopped.'){
  if(recordedAudio){recordedAudio.pause();recordedAudio=null;if(recordedStatus)recordedStatus.textContent=message;recordedStatus=null}
 }
+const nativeAudioURL=clip=>clip.external||new URL('../assets/native-examples/'+clip.file,import.meta.url).href;
 function recordedButtons(word){
  const clip=nativeWords[word];
  if(!clip)return '';
- return `<div class="fz-actions fz-recorded" role="group" aria-label="Recorded pronunciation: ${E(word)}"><button type="button" class="fz-play" data-fz-recording="${E(word)}" data-rate="1" aria-label="Hear recording at normal speed: ${E(word)}">${icon('volume',16)} Normal</button><button type="button" class="fz-play" data-fz-recording="${E(word)}" data-rate=".82" aria-label="Hear recording slowly: ${E(word)}">Slow</button><p class="fz-hint" role="status" data-recording-status></p>${clip.external?`<a class="fz-hint" href="${E(clip.source)}" target="_blank" rel="noopener noreferrer">Open recording source</a>`:""}</div>`;
+ return `<div class="fz-actions fz-recorded" role="group" aria-label="Recorded pronunciation: ${E(word)}"><button type="button" class="fz-play" data-fz-recording="${E(word)}" data-rate="1" aria-label="Hear recording at normal speed: ${E(word)}">${icon('volume',16)} Normal</button><button type="button" class="fz-play" data-fz-recording="${E(word)}" data-rate=".82" aria-label="Hear recording slowly: ${E(word)}">Slow</button><p class="fz-hint" role="status" data-recording-status></p><a hidden class="fz-hint" data-recording-file href="${E(nativeAudioURL(clip))}" target="_blank" rel="noopener">Open recording file</a>${clip.external?`<a class="fz-hint" href="${E(clip.source)}" target="_blank" rel="noopener noreferrer">Open recording source</a>`:""}</div>`;
 }
 function recordPlayback(button){
  const config=nativeWords[button.dataset.fzRecording];if(!config)return;
  stopGerman();stopRecording();
  const out=button.closest('.fz-recorded')?.querySelector('[data-recording-status]');
- const player=new Audio(config.external||new URL('../assets/native-examples/'+config.file,import.meta.url).href);
+ const fallback=button.closest('.fz-recorded')?.querySelector('[data-recording-file]');
+ if(fallback)fallback.hidden=true;
+ const player=new Audio(nativeAudioURL(config));
  recordedAudio=player;recordedStatus=out;player.playbackRate=Number(button.dataset.rate)||1;player.preservesPitch=true;
  const update=msg=>{if(recordedAudio===player&&out)out.textContent=msg};
  player.addEventListener('ended',()=>{if(recordedAudio===player)stopRecording('Playback finished.')},{once:true});
- player.play().then(()=>update('Playing a human recording.')).catch(()=>{if(recordedAudio===player)stopRecording('Audio could not play. Tap again or open the recording sources.')});
+ player.play().then(()=>update('Playing a human recording.')).catch(()=>{if(recordedAudio===player){stopRecording('Audio could not play here. Try opening the recording file directly.');if(fallback)fallback.hidden=false}});
 }
 const recordingNote='<p class="fz-hint">Normal and Slow play human recordings in the example-word cards. Those recordings are from different speakers and do not need a device voice. <a href="/German-Pocket-Teacher/assets/native-examples/NOTICE.txt">Recording sources and licences</a>.</p>';
 function naturalButton(text){return `<button type="button" class="fz-voice" data-fz-voice="${E(text)}">${icon('sound',16)} Hear German voice</button>`}
@@ -53,7 +56,7 @@ function overview(){
  ${navTools()}<div class="fz-section-head"><h2>16 guided units. One confident beginning.</h2><p>Choose any lesson, or work in order. The next lesson button is always at the bottom where you finish.</p></div><div class="fz-unit-grid">${curriculum.units.map((u,i)=>`<a class="fz-unit-card" href="${href(u)}"><img src="/German-Pocket-Teacher/assets/illustrations/${u.art}.webp" alt="" loading="lazy"><span class="fz-unit-n">UNIT ${String(i+1).padStart(2,'0')}</span><h3>${E(u.title)}</h3><p>${E(u.goal)}</p><span class="fz-unit-state">${get('foundation:done:'+u.id,false)?'✓ Completed':'Open lesson →'}</span></a>`).join('')}</div>
  <section class="fz-finish-banner"><div><h2>After Pre-A1: begin your A1 course.</h2><p>Learn to build longer sentences, follow graded conversations and practise all four language skills.</p></div><a class="fz-outline" href="/German-Pocket-Teacher/courses/A1/">Explore A1 →</a></section></div>`;
 }
-function lettersSection(letters,full=false){return `<div class="fz-letters">${letters.map(x=>`<article class="fz-letter"><div class="fz-letter-heading"><strong>${E(x.letter)}</strong><span>${E(x.ipa)}</span></div><p><b lang="de">${E(x.example)}</b><small>${E(x.en)}</small></p><div class="fz-actions">${playButton(letterSpeech(x.letter),'Hear letter name','',x.letter)}${nativeWords[x.example]?'':playButton(x.example,'Hear example word')}</div>${recordedButtons(x.example)}</article>`).join('')}</div>${full?'<p class="fz-hint">These are letter names and useful example words, not a complete phonetic transcription of every spelling.</p>':''}`}
+function lettersSection(letters,full=false){return `<div class="fz-letters">${letters.map(x=>`<article class="fz-letter"><div class="fz-letter-heading"><strong>${E(x.letter)}</strong><span>${E(x.ipa)}</span></div><p><b lang="de">${E(x.example)}</b><small>${E(x.en)}</small></p><div class="fz-actions">${playButton(letterSpeech(x.letter),'Hear letter name','',x.letter)}${nativeWords[x.example]?'':playButton(x.example,'Hear example word')}<p class="fz-hint" role="status" data-study-playback-status></p></div>${recordedButtons(x.example)}</article>`).join('')}</div>${full?'<p class="fz-hint">These are letter names and useful example words, not a complete phonetic transcription of every spelling.</p>':''}`}
 function patternsSection(){return recordingNote+`<div class="fz-pattern-grid">${curriculum.sound_patterns.map(x=>`<article class="fz-pattern"><div class="fz-letter-heading"><strong>${E(x.pattern)}</strong><span>${E(x.ipa)}</span></div><p><b lang="de">${E(x.example)}</b> · ${E(x.en)}</p><p class="fz-hint">${E(x.tip)}</p>${recordedButtons(x.example)||playButton(x.example,'Hear example')}</article>`).join('')}</div>`}
 function numberTrainer(){return `<section class="fz-paper fz-numbers"><h2>Number Explorer: 0–100</h2><p>Type any whole number from 0 to 100, see its German spelling, and play the pronunciation.</p><form id="fzNumberForm" class="fz-number-form"><label for="fzNumberInput">Choose a number</label><input id="fzNumberInput" type="number" value="21" min="0" max="100" step="1" required><button type="submit">Show number</button></form><div class="fz-number-result"><strong id="fzNumberValue">21</strong><p id="fzNumberWord" lang="de">einundzwanzig</p><button class="fz-play" type="button" id="fzNumberPlay">▶ Hear number</button></div><h3>Try these numbers</h3><div class="fz-number-picks">${[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,25,30,37,40,50,60,70,80,90,99,100].map(n=>`<button type="button" data-pick-number="${n}">${n}</button>`).join('')}</div><details><summary>See all 101 number spellings</summary><div class="fz-number-list">${curriculum.numbers.map(({value,de})=>`<div><b>${value}</b><span lang="de">${E(de)}</span>${playButton(de,'▶')}</div>`).join('')}</div></details></section>`}
 function alphabetLab(){
@@ -75,7 +78,11 @@ function describeUnit(u,i){
  if(!get('foundation:done:'+u.id,false))set('foundation:last-unit',u.id);
  const listened=u.listening.de;
  const examples=u.examples.map((s,j)=>`<article class="fz-sentence"><div class="fz-sentence-row"><span class="fz-line-num">${String(j+1).padStart(2,'0')}</span><strong lang="de">${linkGermanWords(s.de)}</strong></div><p>${E(s.en)}</p>${playbackPair(s.de)}</article>`).join('');
- const words=u.vocab.map(v=>`<div class="fz-word"><span><a lang="de" href="/German-Pocket-Teacher/library/?q=${encodeURIComponent(v.de)}" title="Look up German expression">${E(v.de)}</a><small>${E(v.en)}</small></span>${playButton(v.de,'Hear')}</div>`).join('');
+ const words=u.vocab.map(v=>{
+  const bare=v.de.replace(/^(?:der|die|das) /,'');
+  const clip=Object.hasOwn(nativeWords,v.de)?v.de:Object.hasOwn(nativeWords,bare)?bare:null;
+  return `<div class="fz-word${clip?' fz-word-recorded':''}"><span><a lang="de" href="/German-Pocket-Teacher/library/?q=${encodeURIComponent(v.de)}" title="Look up German expression">${E(v.de)}</a><small>${E(v.en)}</small>${clip&&clip!==v.de?`<small>Recording: <b lang="de">${E(clip)}</b> (without the article)</small>`:''}</span>${clip?recordedButtons(clip):`<div class="fz-actions">${playButton(v.de,'Hear')}<p class="fz-hint" role="status" data-study-playback-status></p></div>`}</div>`;
+ }).join('');
  const special=i===0?`<section class="fz-paper"><h2>Alphabet A–M</h2><p>Use Normal or Slow for each example word. Hear letter name is separate and uses a compatible German device voice.</p>${lettersSection(curriculum.letters.slice(0,13))}</section>`:
  i===1?`<section class="fz-paper"><h2>Alphabet N–Z plus special characters</h2>${lettersSection(curriculum.letters.slice(13))}</section>`:
  i===2?`<section class="fz-paper"><h2>German sound patterns</h2>${patternsSection()}</section>`:
@@ -87,7 +94,7 @@ function describeUnit(u,i){
  <section class="fz-paper"><h2>1. Understand the idea</h2><p>${E(u.kicker)}</p><div class="fz-tip"><b>Teacher’s note</b><p>${E(u.tip)}</p></div></section>
  ${deviceOnly?nativeReference+recordingNote:''}
  ${special}
- <section class="fz-paper"><h2>2. Your first words</h2><p>Every entry has a meaning and pronunciation. Tap a German word to look it up in the main word bank.</p><div class="fz-word-grid">${words}</div></section>
+ <section class="fz-paper"><h2>2. Your first words</h2><p>Tap a German word to look up its meaning. Normal and Slow play a human recording where available. “Hear” uses the pronunciation options available for this lesson.</p><div class="fz-word-grid">${words}</div></section>
  <section class="fz-paper"><h2>3. Short example sentences</h2><p>Read the German, listen, and use the English to check meaning. Each sentence can be opened in the dictionary word by word.</p><div class="fz-example-list">${examples}</div></section>
  <section class="fz-paper" id="fzListen"><h2>4. Listen first</h2><p>Listen without reading. Replay at a slower speed if you need more time, then reveal the transcript.</p><div class="fz-audio-panel">${playbackPair(listened,'German passage')}<p class="fz-hint">${deviceOnly?'This lesson does not use generated German audio. If no eligible device voice is available, see the external pronunciation resource above.':'This passage uses a compatible German voice or the academy’s generated study audio.'}</p></div><details><summary>Show German transcript and English meaning</summary><div class="fz-actions">${listenEnglish(u.listening.en,'Hear English meaning')}</div><p lang="de" class="fz-dialogue">${E(listened)}</p><p>${E(u.listening.en)}</p></details></section>
  <section class="fz-paper" id="fzChecks"><h2>5. Check your understanding</h2><p>Choose each answer and press <b>Check answer</b>. Answers are saved even when you make a mistake.</p><div id="fzQuestions"></div></section>
@@ -112,7 +119,7 @@ function describeUnit(u,i){
  };status();if(i===3||i===4)attachNumbers();
 }
 function playFoundationVoice(text,rate=1){speech(text,{slow:rate<1})}
-function listenDelegates(){app.addEventListener('click',e=>{const r=e.target.closest('[data-fz-recording]');if(r&&app.contains(r)){recordPlayback(r);return}const b=e.target.closest('[data-fz-voice]');if(b&&app.contains(b)){stopRecording();const pace=b.dataset.fzPace;speech(b.dataset.fzVoice,{slow:pace?pace==='slow':undefined,allowGenerated:!deviceOnly,output:b.closest('.fz-playback')?.querySelector('[data-study-playback-status]')})}})}
+function listenDelegates(){app.addEventListener('click',e=>{const r=e.target.closest('[data-fz-recording]');if(r&&app.contains(r)){recordPlayback(r);return}const b=e.target.closest('[data-fz-voice]');if(b&&app.contains(b)){stopRecording();const pace=b.dataset.fzPace;speech(b.dataset.fzVoice,{slow:pace?pace==='slow':undefined,allowGenerated:!deviceOnly,output:b.closest('.fz-actions')?.querySelector('[data-study-playback-status]')})}})}
 export async function foundation(){
  try{curriculum=await data('foundation-v16');document.body.classList.add('premium-ui-v16','foundation-v16');
  const current=query.get('unit');const lab=query.get('lab');

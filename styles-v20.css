@@ -98,3 +98,9 @@ body{font-feature-settings:"kern" 1;line-height:1.62}header:not(.cp-head){border
  a.brand small{display:none}
  a.brand strong{line-height:1.1}
 }
+
+#app .fz-word-recorded{flex-direction:column;align-items:flex-start}
+#app .fz-word .fz-actions{flex-wrap:wrap}
+#app .fz-recorded [hidden]{display:none!important}
+#app .fz-actions [data-study-playback-status]:empty{display:none}
+#app .fz-actions [data-study-playback-status]:not(:empty){flex-basis:100%;overflow-wrap:anywhere}
