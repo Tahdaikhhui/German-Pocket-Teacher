@@ -13,5 +13,5 @@ export function validateAttempt(raw,mock,id,practice=false){
  const answers=Object.fromEntries(Object.entries(raw.answers).filter(([k,v])=>Object.hasOwn(options,k)&&Number.isInteger(v)&&v>=0&&v<options[k]));
  const score=x=>Number.isInteger(x)&&x>=0&&x<=25?x:null;
  const flags=Array.isArray(raw.flags)?[...new Set(raw.flags.filter(k=>Object.hasOwn(options,k)))]:[];
- return {version:1,id,status:raw.status,startedAt:raw.startedAt,deadline:practice?null:raw.deadline,endedAt:Number.isFinite(raw.endedAt)?raw.endedAt:null,answers,writing:raw.writing.slice(),selfScores:{writing:score(raw.selfScores?.writing),speaking:score(raw.selfScores?.speaking)},activeSection:Number.isInteger(raw.activeSection)?Math.max(0,Math.min(3,raw.activeSection)):0,flags};
+ return {version:1,id,audioMode:!practice&&raw.audioMode==='bundled'?'bundled':null,status:raw.status,startedAt:raw.startedAt,deadline:practice?null:raw.deadline,endedAt:Number.isFinite(raw.endedAt)?raw.endedAt:null,answers,writing:raw.writing.slice(),selfScores:{writing:score(raw.selfScores?.writing),speaking:score(raw.selfScores?.speaking)},activeSection:Number.isInteger(raw.activeSection)?Math.max(0,Math.min(3,raw.activeSection)):0,flags};
 }
