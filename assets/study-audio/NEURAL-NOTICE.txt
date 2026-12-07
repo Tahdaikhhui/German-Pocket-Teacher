@@ -1,0 +1,9 @@
+German Pocket Teacher neural study audio
+The neural-*.mp3 study clips are newly generated audio, not human recordings
+and not official examination material. No voice has been cloned for this release.
+Generated locally using Supertone Supertonic 3 and its provided F1/F2/M1 presets.
+Model card: https://huggingface.co/Supertone/supertonic-3
+Model licence: https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE
+The model and voice-preset files are not distributed with this website.
+Slow tracks are tempo-adjusted offline without intentionally shifting pitch.
+Existing licensed human example-word assets remain separate.

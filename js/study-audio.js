@@ -1,9 +1,16 @@
 import {clips} from './study-audio-index.js';
+import {neuralClips} from './neural-audio-index.js';
 
 let context, player, generation=0, current;
 const assetRoot=new URL('../assets/study-audio/',import.meta.url);
 const Context=()=>globalThis.AudioContext||globalThis.webkitAudioContext;
-const cueFor=(text,lang)=>{const bank=clips[lang],key=String(text??'').trim();return bank&&Object.hasOwn(bank,key)?bank[key]:null};
+const neuralFor=(key,lang)=>Object.hasOwn(neuralClips[lang]||{},key)?neuralClips[lang][key]:null;
+const cueFor=(text,lang,slow=false)=>{
+ const key=String(text??'').trim(), fresh=neuralFor(key,lang);
+ if(fresh)return [ ...(slow?fresh.slow:fresh.normal),1 ];
+ const bank=clips[lang];return bank&&Object.hasOwn(bank,key)?[...bank[key],slow?.82:1]:null;
+};
+export function hasNewStudyClip(text,lang='de'){return Boolean(Context()&&neuralFor(String(text??'').trim(),lang))}
 export function hasStudyClip(text,lang='de'){return Boolean(Context()&&cueFor(text,lang));}
 // Verify actual bundled media without playing or exposing the listening content.
 export async function checkStudyClips(texts,lang='de'){
@@ -32,7 +39,7 @@ export function stopStudyAudio(){
  if(player){try{player.stop()}catch{}player=null;}
 }
 export function playStudyClip(text,lang,{slow=false,onStatus=()=>{},onDone=()=>{}}={}) {
- const cue=cueFor(text,lang),Ctx=Context();
+ const cue=cueFor(text,lang,slow),Ctx=Context();
  if(!cue||!Ctx)return false;
  stopStudyAudio();
  const run=generation;
@@ -40,7 +47,7 @@ export function playStudyClip(text,lang,{slow=false,onStatus=()=>{},onDone=()=>{
  try{
   context??=new Ctx();
   const ready=context.state==='running'?Promise.resolve():context.resume();
-  const [file,offset,duration]=cue;
+  const [file,offset,duration,rate]=cue;
   if(current?.file!==file){
    const data=fetch(new URL(file,assetRoot)).then(r=>{if(!r.ok)throw Error('Audio file unavailable');return r.arrayBuffer()}).then(b=>context.decodeAudioData(b));
    current={file,data}; data.catch(()=>{if(current?.data===data)current=undefined});
@@ -51,7 +58,7 @@ export function playStudyClip(text,lang,{slow=false,onStatus=()=>{},onDone=()=>{
    clearTimeout(expiry);
    if(generation!==run)return;
    if(offset<0||duration<=0||offset>=buffer.duration)throw Error('Invalid audio cue');
-   const src=context.createBufferSource();src.buffer=buffer;src.playbackRate.value=slow?.82:1;src.connect(context.destination);
+   const src=context.createBufferSource();src.buffer=buffer;src.playbackRate.value=rate;src.connect(context.destination);
    player=src;
    src.onended=()=>{if(generation!==run)return;player=null;onStatus('Playback finished.','done');onDone(true)};
    src.start(0,offset,Math.min(duration,buffer.duration-offset));

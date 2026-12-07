@@ -7,10 +7,12 @@ from pathlib import Path
 root = Path(__file__).resolve().parents[1]
 index = (root / "js/study-audio-index.js").read_text(encoding="utf-8")
 bank = json.loads(index.split("export const clips=", 1)[1].strip().removesuffix(";"))["de"]
+neural_index = root / "js/neural-audio-index.js"
+neural = json.loads(neural_index.read_text(encoding="utf-8").split("export const neuralClips=",1)[1].strip().removesuffix(";"))["de"] if neural_index.is_file() else {}
 audio = root / "assets/study-audio"
 
 def indexed(script):
-    clip = bank.get(script.strip())
+    clip = neural.get(script.strip(), {}).get("normal") or bank.get(script.strip())
     if not isinstance(clip, list) or len(clip) != 3:
         return False
     name, offset, length = clip
