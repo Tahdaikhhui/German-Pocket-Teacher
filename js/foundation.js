@@ -126,7 +126,7 @@ export async function foundation(){
  let dispose=()=>{};
  if(!deviceOnly){
   const panel=document.createElement('details');panel.className='fz-device-settings';
-  const summary=document.createElement('summary');summary.textContent='Device voice settings (not needed for recordings)';
+  const summary=document.createElement('summary');summary.textContent='About study audio';
   panel.append(summary);const device=document.createElement('div');device.innerHTML=voicePanelHTML();panel.append(device);
   app.append(panel);dispose=mountVoiceChoice(device.firstElementChild);
  }

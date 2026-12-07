@@ -1,3 +1,4 @@
+import {hasOnSiteClip} from './voice-v182.js';
 /* V16 · Illustrated learning UI and voice accessibility layer.
    Non-destructive: the existing assessment, lesson and progress logic remains the owner of state. */
 import {$,$$,h,path,data,get,speech} from './core.js';
@@ -6,7 +7,7 @@ const artBase='/German-Pocket-Teacher/assets/illustrations/';
 const routePicture={skills:'classroom',reading:'cafe',listening:'cafe',writing:'online',speaking:'online',domains:'market',courses:'classroom',library:'classroom',mission:'online',sentences:'cafe',review:'classroom',dictation:'online'};
 const labelByRoute={lessons:'Illustrated German lesson',skills:'Four-skills studio',reading:'Guided reading',listening:'Listening & understanding',writing:'Writing workshop',speaking:'Speaking practice',domains:'Real-life German',courses:'Your learning path',library:'Vocabulary explorer'};
 const escaping=(s)=>h(s);
-let observer, audioReverse=null, humanAudio={}, applying=false;
+let observer, humanAudio={}, applying=false;
 function categoryFor(title=''){
  const t=title.toLowerCase();
  if(/market|shop|supermarkt|food|grocer|essen|kitchen|preis|eat|kaufen|restaurant/.test(t))return 'market';
@@ -59,29 +60,11 @@ function enhanceLayout(){
 }
 function addVoiceButtons(){
  const app=$('#app');if(!app)return;
- // An exact transcript-to-file mapping lets a learner choose natural-sounding device TTS
- // instead of always starting with packaged basic synthesizer audio.
- if(audioReverse){
-  $$('audio[src],audio source[src]',app).forEach(node=>{
-   const audio=node.tagName==='AUDIO'?node:node.closest('audio');if(!audio||audio.dataset.v16Voice==='1')return;
-   const raw=audio.getAttribute('src')||audio.querySelector('source')?.getAttribute('src')||'';
-   let pathname=raw;
-   try{pathname=raw.startsWith('/')?raw.split('?')[0]:new URL(raw,location.href).pathname}catch{}
-   const transcript=audioReverse.get(pathname);
-   audio.dataset.v16Voice='1';
-   if(!transcript)return;
-   const controls=document.createElement('div');controls.className='premium-voice-controls';
-   controls.innerHTML=`<button type="button" class="premium-neural-button" data-v16-speak="${escaping(transcript)}">▶ Hear German female voice</button><span class="premium-voice-caption">Set up and test an eligible German female device voice in Settings.</span>`;
-   audio.pause();audio.replaceWith(controls);
-  });
- }
- // Some teaching examples do not have a packaged file. Make them independently playable
- // with the selected German device voice (not a guarantee of offline audio).
  $$('main [lang="de"]',app).forEach(el=>{
   if(el.dataset.v16Speech==='1'||el.closest('button,[data-say],.premium-hero-shell,.premium-voice-controls'))return;
   if(el.querySelector('button,a[data-say],audio'))return;
   const content=el.textContent?.trim()||'';
-  if(!content||content.length>360||!el.matches('p,div.pair strong,p.studio-german-text,.studio-phrase p,.domain-sentence-de'))return;
+  if(!content||content.length>360||!hasOnSiteClip(content)||!el.matches('p,div.pair strong,p.studio-german-text,.studio-phrase p,.domain-sentence-de'))return;
   el.dataset.v16Speech='1';
   el.insertAdjacentHTML('beforeend',` <button type="button" class="premium-inline-listen" data-v16-speak="${escaping(content)}" aria-label="Hear this German text">▶ Hear</button>`);
  });
@@ -104,13 +87,6 @@ function start(){
  const app=$('#app');
  if(observer)observer.disconnect();
  if(app){observer=new MutationObserver(()=>apply());observer.observe(app,{childList:true,subtree:true})}
- // Load audio mapping only once; never expose a secret or contact a third-party voice API.
- if(audioReverse===null){data('audio-index-v15').then(manifest=>{
-  const reverse=new Map();for(const [phrase,src] of Object.entries(manifest||{})){
-   try{const p=src.startsWith('/')?src.split('?')[0]:new URL(src,location.href).pathname;if(!reverse.has(p))reverse.set(p,phrase)}catch{}
-  }
-  audioReverse=reverse;apply();
- }).catch(()=>{audioReverse=new Map()})}
  data('human-recordings').then(m=>{humanAudio=m&&typeof m==='object'?m:{};apply()}).catch(()=>{});
 }
 document.addEventListener('click',e=>{
