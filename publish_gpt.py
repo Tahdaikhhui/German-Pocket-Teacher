@@ -1,7 +1,5 @@
 #!/usr/bin/env python3
-"""Verified, owner-authenticated bulk publication of German Pocket Teacher V20.9.
-Uses local Git and GitHub CLI; never asks for or stores a personal access token.
-"""
+"""Verify the historical German Pocket Teacher archives without publishing."""
 import argparse
 import hashlib
 import json
@@ -319,29 +317,15 @@ def main():
     p.add_argument('--verify-only', action='store_true')
     p.add_argument('--live-check-seconds', type=int, default=300)
     args = p.parse_args()
+    if not args.verify_only:
+        p.error('Archive publishing is disabled. Live Pages uses gh-pages at the branch root. Use --verify-only to audit archived files.')
     archive_dir = (args.archives or choose_archives()).resolve()
     with tempfile.TemporaryDirectory(prefix='gpt-pages-') as tmp:
         source = Path(tmp)/'site'; source.mkdir()
-        expected = prepare(archive_dir, source)
-        if args.verify_only:
-            print('VERIFY ONLY: no remote or local repository changes.')
-            return 0
-        print('\nThis will publish the complete academy in the PUBLIC repository '+REPO+'.')
-        print('Third-party dataset redistribution and licensing remain your responsibility. Proceed only after reviewing applicable rights.')
-        if input('Type PUBLISH to continue: ').strip() != 'PUBLISH':
-            print('Cancelled; no repository changes.'); return 1
-        gitexe, ghcli = find_program('git'), find_program('gh')
-        identity = authenticate(ghcli)
-        repo = args.repo_dir.resolve()
-        head = stage_site(gitexe, repo, source, expected, identity)
-        git(gitexe, repo, 'push', 'origin', 'HEAD:main')
-        verify_remote(ghcli, expected, head)
-        configure_pages(ghcli)
-        ok = verify_live(expected, max(0, args.live_check_seconds))
-        print('Repository:', 'https://github.com/'+REPO)
-        print('Pages:', PAGES)
-        print('Manual learner interaction and audible output still require real-device testing.')
-        return 0 if ok else 2
+        prepare(archive_dir, source)
+    print('VERIFY ONLY: no remote or local repository changes.')
+    return 0
+
 
 if __name__ == '__main__':
     try:

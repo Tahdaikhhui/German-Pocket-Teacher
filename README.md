@@ -6,17 +6,21 @@
 
 ### Learn German. Build confidence. Make every word count.
 
-An independent German language academy — structured learning from Pre-A1 to B2.
+An independent German language academy with structured learning from Pre-A1 to B2.
 
-![CEFR](https://img.shields.io/badge/Learning-Pre--A1%20to%20B2-146353?style=for-the-badge) ![Flashcards](https://img.shields.io/badge/Flashcards-12%2C000-146353?style=for-the-badge) ![Static web](https://img.shields.io/badge/Architecture-Static%20Web-25445a?style=for-the-badge)
+[Open the live academy](https://tahdaikhhui.github.io/German-Pocket-Teacher/) · [Browse the maintained site source](https://github.com/Tahdaikhhui/German-Pocket-Teacher/tree/gh-pages)
+
+![CEFR](https://img.shields.io/badge/Learning-Pre--A1%20to%20B2-146353?style=for-the-badge) ![Static web](https://img.shields.io/badge/Architecture-Static%20Web-25445a?style=for-the-badge)
 
 [Learning experience](#learning-experience) · [Architecture](#architecture) · [Quality assurance](#quality-assurance) · [Deployment](#deployment)
 
 </div>
 
-![German Pocket Teacher desktop interface](portfolio/desktop.png)
+![Archived desktop interface](portfolio/desktop.png)
 
 ## Learning experience
+
+This page also documents an archived inventory. The table and screenshots below are historical, not a count of currently published or independently validated resources.
 
 German Pocket Teacher brings vocabulary, grammar, pronunciation, practical communication and assessment together in one independent learning environment. The academy is designed for purposeful study, from the first German sounds to advanced communication.
 
@@ -34,7 +38,7 @@ German Pocket Teacher brings vocabulary, grammar, pronunciation, practical commu
 - **Structured pathways** — foundation skills, guided A1–B2 lessons and practical scenarios.
 - **Vocabulary mastery** — bilingual search, active recall, saved cards and spaced repetition.
 - **Four integrated skills** — reading, writing, speaking and listening.
-- **Pronunciation** — compatible device voices plus bundled synthetic MP3 fallback, slow playback and stop controls.
+- **Pronunciation** — on-site audio with Normal and Slow controls where recordings are available. Missing recordings are not replaced by browser voices.
 - **Personal study desk** — persistent local progress, backup and restore, dark/light modes and responsive learning controls.
 
 <div align="center"><img src="portfolio/mobile.png" width="280" alt="Mobile Mastery Studio"></div>
@@ -48,11 +52,10 @@ flowchart TD
   B --> D[Local progress and recall scheduling]
   B --> E[Bilingual audio engine]
   B --> H[Assessment engine]
-  E --> F[Device speech synthesis]
-  E --> G[Bundled MP3 fallback]
+  E --> G[On-site audio recordings]
 ```
 
-**Technology:** HTML, CSS, JavaScript, structured JSON, Web Speech API, Web Audio API, browser storage. The complete static build requires no application server. Secure accounts, paid memberships and payment processing are not implemented.
+**Technology:** HTML, CSS, JavaScript, structured JSON, Web Audio API, browser storage. The complete static build requires no application server. Secure accounts, paid memberships and payment processing are not implemented.
 
 ## Quality assurance
 
@@ -74,17 +77,11 @@ Original provider pages, checked on 28 November 2026. Some activities may requir
 
 ## Deployment
 
-**Portfolio preview:** [Open German Pocket Teacher](https://tahdaikhhui.github.io/German-Pocket-Teacher/) — the dedicated `gh-pages` branch was successfully deployed. [Deployment run](https://github.com/Tahdaikhhui/German-Pocket-Teacher/actions/runs/46119480762). This is a small portfolio demonstrator with 12 sample cards and a curated external resources section, not the complete academy. Public URL verification and full academy import remain outstanding.
-
-**Status:** portfolio documentation and screenshots published; repository-subpath build prepared and statically audited. Complete site import and live Pages activation pending. See [Deployment guide](DEPLOYMENT.md).
-
-The original complete release includes 955 files and 416 bundled MP3 sprites. A repository-based Pages deployment requires adapting root-relative asset and navigation paths.
-
-Intended demonstration address: `https://tahdaikhhui.github.io/German-Pocket-Teacher/` (not yet verified live).
+The [live academy](https://tahdaikhhui.github.io/German-Pocket-Teacher/) is maintained on the `gh-pages` branch. GitHub Pages serves that branch from its root. The `main` branch holds this project overview and historical material; it is not the deployment source. See the [deployment guide](DEPLOYMENT.md).
 
 ## Roadmap
 
-- Complete repository-subpath compatibility and real-device testing.
+- Expand verified listening coverage and continue real-device testing.
 - Independent vocabulary, grammar and assessment validation.
 - Accessibility, performance and security reviews.
 - Separate production hosting and audio delivery; secure backend before commercial membership.

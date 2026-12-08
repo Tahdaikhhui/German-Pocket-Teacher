@@ -1,31 +1,20 @@
 # GitHub Pages deployment
 
-## Automated full release publisher
+The [live German Pocket Teacher academy](https://tahdaikhhui.github.io/German-Pocket-Teacher/) is served from the root of [`gh-pages`](https://github.com/Tahdaikhhui/German-Pocket-Teacher/tree/gh-pages). The default branch, `main`, holds the overview and historical tools. **Do not switch Pages to `main /docs`.**
 
-`publish_gpt.py` verifies the eight prepared archives, safely clones the authorized repository, imports all 956 website files (416 MP3s), checks every Git blob, commits and pushes the complete `docs/` tree, verifies the remote inventory, configures Pages to `main /docs`, and compares live response hashes with the local archive. It uses the owner's local Git and GitHub CLI authentication; no access token is requested or stored by this utility.
+## Updating the academy
 
-Requirements: Python 3.10+, Git, GitHub CLI (`gh`). Review source redistribution rights before publication. Download the prepared Pages website ZIP and audio parts 02–08 from the owner's private Drive backup, and place all eight in one folder. Run:
+1. Start from the current `gh-pages` head. Keep the repository base path, `/German-Pocket-Teacher/`, and the existing local progress keys.
+2. Test changes in a browser at mobile and desktop sizes. For audio or mock changes, check real media decoding, both available playback speeds, and the timer guard for missing or damaged files.
+3. Review what will become public. Do not publish private archives, credentials, learner data, or unreviewed third-party assets.
+4. Push a normal fast-forward update to `gh-pages`. Check the Pages workflow and verify the changed files at the live address. There is no need to change Pages settings.
 
-```bash
-python publish_gpt.py --archives /path/to/archives
+## Historical archives
+
+V20.9 archives and local audit results document a prior build. They are not inputs to the current live deployment. The historical `publish_gpt.py` tool now only accepts `--verify-only` and cannot publish or reconfigure Pages from its command line. To audit those local archives without changing the repository:
+
+```sh
+python publish_gpt.py --verify-only --archives /path/to/archives
 ```
 
-The utility requests explicit public-publishing confirmation and opens the normal GitHub sign-in flow when required. It never force-pushes or overwrites different existing `docs/` files. Use `--verify-only` to check archives without repository changes. See [local bulk Git test results](LOCAL-TEST-RESULTS.json): all 956 files and 416 audio assets passed a local commit/push and exact blob comparison. This is not a live GitHub test.
-
-## Alternative manual deployment
-
-## Prepared complete site
-
-The Pages-adapted website ZIP and seven audio ZIPs are stored in the owner's private Drive backup. Download the prepared `GPT-V20.9-GitHub-Pages-Website.zip` and audio parts 02–08 (not the old website part 01). The Windows Pages Import Kit verifies SHA-256 hashes and extracts them into a fresh `docs/` folder in the local clone. Alternatively extract these eight archives into the same `docs/` folder manually. Keep `.nojekyll` and do not nest the ZIP filenames as directories. The result contains 956 files including 416 MP3s.
-
-1. Clone this repository with GitHub Desktop or Git.
-2. Assemble the prepared site as described above. Alternatively run `python prepare_pages.py --source "C:\path\to\original\archives"` from the clone root with Python 3 and the original complete ZIP or original eight parts. The script refuses to overwrite `docs/`.
-3. Review the generated website and applicable redistribution rights, then commit and push `docs/` to main. Do not commit private backups, archive files, credentials, or learner data.
-4. Open [Pages settings](https://github.com/Tahdaikhhui/German-Pocket-Teacher/settings/pages). Choose Deploy from a branch, `main`, `/docs`, then Save.
-5. Verify the home page, A1 lessons, library, mastery flashcards, bilingual audio, and mock exam submission on the live site.
-
-Expected address: https://tahdaikhhui.github.io/German-Pocket-Teacher/ (not live-verified).
-
-## Technical notes
-
-The adapted build prefixes internal root paths and normalizes application path lookup. Local checks covered 7,262 HTML references with no missing paths, and all JavaScript files passed syntax checks. The environment blocked live browser navigation; real deployment verification is outstanding. Netlify-specific response headers are not applied by GitHub Pages. Use this as a free portfolio/testing deployment, not a production commercial membership service. Source vocabulary remains provisional and synthetic pronunciation requires device tests. Review third-party licenses before redistribution.
+The archived inventory does not establish independent linguistic validation or current audio coverage. German Pocket Teacher offers independent practice, not an accredited exam service.
