@@ -337,7 +337,7 @@
       "t": "Information zum Sprachkurs",
       "lvl": "A2",
       "f": "v182-a2-02-h3",
-      "s": "Willkommen in der Sprachschule. Der Kurs für Englisch beginnt am Dienstag um fünfzehn Uhr in Raum drei. Bitte bringen Sie einen Laptop mit. Falls Sie an diesem Tag verhindert sind, informieren Sie bitte das Sekretariat.",
+      "s": "Willkommen in der Sprachschule. Der Kurs für Englisch beginnt am Dienstag um fünfzehn Uhr in Raum drei. Ein Laptop ist für den Kurs nötig. Bitte bringen Sie ihn mit. Falls Sie an diesem Tag verhindert sind, informieren Sie bitte das Sekretariat.",
       "q": [
         [
           "Welche Sprache wird gelernt?",
@@ -390,7 +390,7 @@
         "Dienstag",
         "fünfzehn Uhr",
         "Raum drei",
-        "einen Laptop"
+        "Ein Laptop"
       ],
       "quality": "script_key_linked_generated_review_pending",
       "audioOrigin": "device_voice_primary_matched_synthetic_backup"
@@ -399,7 +399,7 @@
       "t": "Durchsage am Bahnhof",
       "lvl": "A2",
       "f": "v182-a2-02-h4",
-      "s": "Achtung, eine Information für Reisende. Der Zug nach Münster fährt heute um neun Uhr von Gleis sechs ab. Er hat zehn Minuten Verspätung. Die Fahrkarten bekommen Sie in der App. Bitte beachten Sie diese Änderung, damit Sie Ihren Anschluss nicht verpassen.",
+      "s": "Achtung, eine Information für Reisende. Der Zug nach Münster sollte heute um neun Uhr von Gleis sechs abfahren. Er hat zehn Minuten Verspätung. Die Fahrkarten bekommen Sie in der App. Bitte beachten Sie diese Änderung, damit Sie Ihren Anschluss nicht verpassen.",
       "q": [
         [
           "Wohin fährt der Zug?",
@@ -411,7 +411,7 @@
           1
         ],
         [
-          "Wann fährt der Zug heute ab?",
+          "Wann sollte der Zug nach Plan abfahren?",
           [
             "neun Uhr",
             "fünfzehn Uhr",
