@@ -115,3 +115,6 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 @media(max-width:950px){.domain-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.domain-grid,.domain-vocab{grid-template-columns:1fr}.domain-progressbar{grid-template-columns:1fr}.domain-checks{grid-column:1}.domain-sectionhead{display:block}.domain-scene-nav{gap:.5rem;justify-content:space-between}.domain-scene-nav strong{width:100%;order:-1}.domain-sentence{gap:.6rem}.domain-sentence-content .actions{flex-wrap:wrap}.domain-sentence-content>p[lang="de"]{font-size:1.03rem}.domain-sentence-content button{min-height:42px}}
 @media(prefers-reduced-motion:reduce){.domain-card{transition:none}.domain-card:hover{transform:none}}
+
+/* Long German compounds must not push lesson audio controls off screen. */
+.reading-content .pair>div:first-child{min-width:0;overflow-wrap:anywhere}
