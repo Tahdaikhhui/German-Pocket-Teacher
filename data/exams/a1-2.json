@@ -292,7 +292,7 @@
       "t": "Einladung von einer Freundin",
       "lvl": "A1",
       "f": "v182-a1-02-h3",
-      "s": "Hallo, hier ist Anna. Ich lade dich zu unserem Treffen ein. Wir machen einen Spieleabend. Wir treffen uns am Freitag um elf Uhr, vor der Bibliothek. Bitte bring einen Salat mit.",
+      "s": "Hallo, hier ist Anna. Am Freitag treffen wir uns um elf Uhr vor der Bibliothek. Das ist am Vormittag. Danach sehen wir uns am Abend zum Spieleabend. Ein Salat fehlt noch. Bitte bringe ihn mit.",
       "q": [
         [
           "Wer spricht?",
@@ -322,7 +322,7 @@
           0
         ],
         [
-          "Wann ist das Treffen?",
+          "Wann treffen sie sich vor der Bibliothek?",
           [
             "elf Uhr",
             "acht Uhr",
@@ -345,7 +345,7 @@
         "Spieleabend",
         "Freitag",
         "elf Uhr",
-        "einen Salat"
+        "Ein Salat"
       ],
       "quality": "script_key_linked_generated_review_pending",
       "audioOrigin": "device_voice_primary_matched_synthetic_backup"

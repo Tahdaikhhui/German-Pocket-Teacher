@@ -13,7 +13,7 @@ const cueFor=(text,lang,slow=false)=>{
 export function hasNewStudyClip(text,lang='de'){return Boolean(Context()&&neuralFor(String(text??'').trim(),lang))}
 export function hasStudyClip(text,lang='de'){return Boolean(Context()&&cueFor(text,lang));}
 // Verify actual bundled media without playing or exposing the listening content.
-export async function checkStudyClips(texts,lang='de'){
+export async function prepareStudyClips(texts,lang='de'){
  const Ctx=Context(),cues=texts.map(text=>cueFor(text,lang));
  if(!Ctx||!cues.length||cues.some(cue=>!cue))return false;
  let checker,timer;const controller=new AbortController();
@@ -22,11 +22,11 @@ export async function checkStudyClips(texts,lang='de'){
   const checks=Promise.all([...new Set(cues.map(([file])=>file))].map(async file=>{
    const response=await fetch(new URL(file,assetRoot),{signal:controller.signal});
    if(!response.ok)throw new Error('Study clip not available');
-   return [file,(await checker.decodeAudioData(await response.arrayBuffer())).duration];
+   return [file,await checker.decodeAudioData(await response.arrayBuffer())];
   })).then(rows=>{
-   const lengths=new Map(rows);
+   const buffers=new Map(rows);
    return cues.every(([file,offset,length])=>Number.isFinite(offset)&&offset>=0&&
-       Number.isFinite(length)&&length>0&&offset+length<=lengths.get(file)+0.12);
+       Number.isFinite(length)&&length>0&&offset+length<=buffers.get(file).duration+0.12)?buffers:null;
   }).catch(()=>false);
   return await Promise.race([checks,new Promise(resolve=>{
    timer=setTimeout(()=>{controller.abort();resolve(false)},7500);
@@ -34,11 +34,12 @@ export async function checkStudyClips(texts,lang='de'){
  }catch{return false}
  finally{clearTimeout(timer);controller.abort();if(checker&&checker.state!=='closed')void checker.close().catch(()=>{});}
 }
+export async function checkStudyClips(texts,lang='de'){return Boolean(await prepareStudyClips(texts,lang));}
 export function stopStudyAudio(){
  generation++;
  if(player){try{player.stop()}catch{}player=null;}
 }
-export function playStudyClip(text,lang,{slow=false,onStatus=()=>{},onDone=()=>{}}={}) {
+export function playStudyClip(text,lang,{slow=false,prepared=null,onStatus=()=>{},onDone=()=>{}}={}) {
  const cue=cueFor(text,lang,slow),Ctx=Context();
  if(!cue||!Ctx)return false;
  stopStudyAudio();
@@ -48,13 +49,14 @@ export function playStudyClip(text,lang,{slow=false,onStatus=()=>{},onDone=()=>{
   context??=new Ctx();
   const ready=context.state==='running'?Promise.resolve():context.resume();
   const [file,offset,duration,rate]=cue;
-  if(current?.file!==file){
+  const checked=slow?null:prepared?.get(file);
+  if(!checked&&current?.file!==file){
    const data=fetch(new URL(file,assetRoot)).then(r=>{if(!r.ok)throw Error('Audio file unavailable');return r.arrayBuffer()}).then(b=>context.decodeAudioData(b));
    current={file,data}; data.catch(()=>{if(current?.data===data)current=undefined});
   }
   onStatus('Loading generated '+(lang==='de'?'German':'English')+' study audio…','loading');
   const expiry=setTimeout(()=>{if(generation===run){fail();stopStudyAudio()}},8000);
-  Promise.all([ready,current.data]).then(([,buffer])=>{
+  Promise.all([ready,checked??current.data]).then(([,buffer])=>{
    clearTimeout(expiry);
    if(generation!==run)return;
    if(offset<0||duration<=0||offset>=buffer.duration)throw Error('Invalid audio cue');
