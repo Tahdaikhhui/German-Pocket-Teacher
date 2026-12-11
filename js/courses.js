@@ -1,3 +1,5 @@
+import {hasNewStudyClip,playStudyClip} from './study-audio.js';
+import {stopGerman} from './voice-v182.js';
 import {$,h,icon,levelNames,levelGoals,levels,level,activeLevel,finished,get,set,logEvent,eventsToday,pill,data,path,params,sectionHead,levelTabs,lessonURL,courseURL,listen,speakPair,bindQuestions,message,empty,nfmt} from './core.js';
 const dest=$('#app');
 const tools=[
@@ -42,6 +44,22 @@ export async function courses(){
  function list(){const search=$('#findLesson').value.trim().toLowerCase();const chosen=us.filter(u=>(u.title+' '+u.goal).toLowerCase().includes(search));$('#sequence').innerHTML=chosen.length?'<div class="course-list">'+chosen.map(u=>'<a class="lesson-row" href="'+lessonURL(u.id)+'"><span class="num">'+h(u.id.split('-')[1])+'</span><span><b>'+h(u.title)+'</b><small>'+u.minutes+' min'+(finished(u.id)?' · Completed':'')+'</small></span></a>').join('')+'</div>':empty('No matching lesson','Try a broader search.')}
  $('#findLesson').oninput=list;list()
 }
+function lessonPair(row){
+ const phrase=String(row.en||'');
+ if(!hasNewStudyClip(phrase,'en'))return speakPair(row);
+ const controls=`<div class="actions gpt-sentence-pace" role="group" aria-label="English translation playback"><button type="button" data-course-english="${h(phrase)}" data-course-speed="normal" aria-label="Hear English at normal speed: ${h(phrase)}">English · Normal</button><button type="button" data-course-english="${h(phrase)}" data-course-speed="slow" aria-label="Hear English at slow speed: ${h(phrase)}">English · Slow</button><span class="fine" role="status"></span></div>`;
+ return speakPair(row)+controls;
+}
+function bindLessonEnglish(){
+ for(const b of dest.querySelectorAll('[data-course-english]')){
+  b.onclick=()=>{
+   stopGerman();
+   const status=b.parentElement.querySelector('[role="status"]');
+   const ok=playStudyClip(b.dataset.courseEnglish,'en',{slow:b.dataset.courseSpeed==='slow',onStatus:message=>{status.textContent=message}});
+   if(!ok)status.textContent='The English recording is unavailable. Read the translation above.';
+  };
+ }
+}
 export async function lessons(){
  const {units}=await data('lessons.v2');
  // Resolve old and current links consistently, including case differences,
@@ -60,7 +78,8 @@ export async function lessons(){
 
  const us=units.filter(x=>x.level===u.level),i=us.indexOf(u);set('last:'+u.level,u.id);set('level',u.level);
  const answersKey='lesson-answers:'+u.id,answers=get(answersKey,{})||{};
- dest.innerHTML='<div class="learncol reading-content"><a class="crumb" href="'+courseURL(u.level)+'">'+u.level+' course · '+levelNames[u.level]+'</a>'+sectionHead('Lesson '+(i+1)+' of '+us.length+' · '+u.minutes+' minutes',u.title,u.goal)+'<span class="fine">Before you begin · '+h(u.prerequisite)+'</span><section class="paper"><h2>Understand it</h2><p>'+h(u.intro)+'</p><p>'+h(u.explanation)+'</p>'+speakPair(u.example)+(u.extra?speakPair(u.extra):'')+'<aside class="callout"><b>Watch for this</b><br>'+h(u.mistake)+'</aside></section><section class="paper"><h2>Words to keep</h2>'+u.vocabulary.map(speakPair).join('')+'<a class="textlink" href="/German-Pocket-Teacher/library/?level='+u.level+'">Explore the '+u.level+' word bank</a></section><section class="paper"><h2>Listen, then read</h2><p>'+h(u.listening)+'</p>'+'<div class="actions gpt-sentence-pace" role="group" aria-label="Passage playback speed">'+listen(u.reading.map(x=>x.de).join(' '),'Normal','normal')+listen(u.reading.map(x=>x.de).join(' '),'Slow','slow')+'<p class="fine" role="status" data-study-playback-status></p></div>'+'<details><summary>Read the passage and translation</summary>'+u.reading.map(speakPair).join('')+'</details><h3 class="sectiongap">Say it aloud</h3><p>'+h(u.speaking)+'</p></section><section class="paper"><h2>Try writing</h2><label class="field">'+h(u.writing)+'<textarea id="draft" maxlength="6000" placeholder="Write in German…"></textarea></label><div class="actions sectiongap"><button id="saveDraft" type="button">Save writing draft</button><span class="fine" id="draftStatus" role="status">Draft is stored only in this browser.</span></div></section><section class="paper"><h2>Lesson check</h2><p class="fine">Choose an answer for every question and press Check answer. Then finish the lesson to save your progress.</p><div id="checks"></div><p class="callout">'+h(u.revision)+'</p><div class="actions"><button class="primary" id="complete"></button><button id="retry">Retry questions</button></div><p id="lessonStatus" class="fine" role="status"></p></section><div class="navrow">'+(i?'<a href="'+lessonURL(us[i-1].id)+'">Previous lesson</a>':'')+'<a href="'+courseURL(u.level)+'">Course overview</a>'+(i+1<us.length?'<a href="'+lessonURL(us[i+1].id)+'">Next lesson</a>':'<a href="/German-Pocket-Teacher/exams/?level='+u.level+'">Level assessment</a>')+'</div></div>';
+ dest.innerHTML='<div class="learncol reading-content"><a class="crumb" href="'+courseURL(u.level)+'">'+u.level+' course · '+levelNames[u.level]+'</a>'+sectionHead('Lesson '+(i+1)+' of '+us.length+' · '+u.minutes+' minutes',u.title,u.goal)+'<span class="fine">Before you begin · '+h(u.prerequisite)+'</span><section class="paper"><h2>Understand it</h2><p>'+h(u.intro)+'</p><p>'+h(u.explanation)+'</p>'+lessonPair(u.example)+(u.extra?lessonPair(u.extra):'')+'<aside class="callout"><b>Watch for this</b><br>'+h(u.mistake)+'</aside></section><section class="paper"><h2>Words to keep</h2>'+u.vocabulary.map(lessonPair).join('')+'<a class="textlink" href="/German-Pocket-Teacher/library/?level='+u.level+'">Explore the '+u.level+' word bank</a></section><section class="paper"><h2>Listen, then read</h2><p>'+h(u.listening)+'</p>'+'<div class="actions gpt-sentence-pace" role="group" aria-label="Passage playback speed">'+listen(u.reading.map(x=>x.de).join(' '),'Normal','normal')+listen(u.reading.map(x=>x.de).join(' '),'Slow','slow')+'<p class="fine" role="status" data-study-playback-status></p></div>'+'<details><summary>Read the passage and translation</summary>'+u.reading.map(lessonPair).join('')+'</details><h3 class="sectiongap">Say it aloud</h3><p>'+h(u.speaking)+'</p></section><section class="paper"><h2>Try writing</h2><label class="field">'+h(u.writing)+'<textarea id="draft" maxlength="6000" placeholder="Write in German…"></textarea></label><div class="actions sectiongap"><button id="saveDraft" type="button">Save writing draft</button><span class="fine" id="draftStatus" role="status">Draft is stored only in this browser.</span></div></section><section class="paper"><h2>Lesson check</h2><p class="fine">Choose an answer for every question and press Check answer. Then finish the lesson to save your progress.</p><div id="checks"></div><p class="callout">'+h(u.revision)+'</p><div class="actions"><button class="primary" id="complete"></button><button id="retry">Retry questions</button></div><p id="lessonStatus" class="fine" role="status"></p></section><div class="navrow">'+(i?'<a href="'+lessonURL(us[i-1].id)+'">Previous lesson</a>':'')+'<a href="'+courseURL(u.level)+'">Course overview</a>'+(i+1<us.length?'<a href="'+lessonURL(us[i+1].id)+'">Next lesson</a>':'<a href="/German-Pocket-Teacher/exams/?level='+u.level+'">Level assessment</a>')+'</div></div>';
+ bindLessonEnglish();
  $('#draft').value=get('draft:'+u.id,'');
  $('#draft').oninput=e=>{if(set('draft:'+u.id,e.target.value))$('#draftStatus').textContent='Draft autosaved in this browser.'};
  $('#saveDraft').onclick=()=>{$('#draftStatus').textContent=set('draft:'+u.id,$('#draft').value)?'Writing draft saved on this device.':'Could not save draft. Check browser storage.'};
