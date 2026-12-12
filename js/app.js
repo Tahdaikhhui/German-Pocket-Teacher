@@ -47,7 +47,7 @@ function resources(){
 }
 function plus(){const form=$('#signup');if(!form)return;const notice=document.createElement('p');notice.className='genesis-status';notice.textContent='Membership is not open yet. All current study and mock examinations remain free; no personal information is being collected.';form.replaceWith(notice)}
 async function load(){try{
- if(page==='pre-a1'){const view=await import('./foundation.js?v=bilingual-audio');await view.foundation()}else if(Object.hasOwn(routes,page)){const view=await import('./'+routes[page]+'.js'+(page==='home'?'?v=study-atlas':page==='lessons'?'?v=bilingual-lessons':''));await view[page==='home'?'academyHome':page==='dictionary-sources'?'dictionarySources':page]()}
+ if(page==='pre-a1'){const view=await import('./foundation.js?v=bilingual-audio');await view.foundation()}else if(Object.hasOwn(routes,page)){const view=await import('./'+routes[page]+'.js'+(page==='home'?'?v=study-atlas':page==='lessons'?'?v=lesson-audio-ready':''));await view[page==='home'?'academyHome':page==='dictionary-sources'?'dictionarySources':page]()}
  else if(page==='resources'){resources();await(await import('./unified.js')).resources()}else if(page==='plus')plus();
  if(page!=='planner'&&typeof initPremiumUI==='function') initPremiumUI()
  }catch(e){console.error(e);dest.innerHTML=empty('Study content could not load','Check your connection and open the site through a web server.','/German-Pocket-Teacher/','Study desk')+'<button id="reload">Try again</button>';$('#reload').onclick=()=>location.reload()}}
