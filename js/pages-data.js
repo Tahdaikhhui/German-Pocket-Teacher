@@ -6,5 +6,8 @@ export async function pagesFetch(url,options) {
  if(typeof DecompressionStream!=='function')throw new Error('Please update your browser to load the academy curriculum.');
  const response=await fetch(String(url)+'.gz',options);
  if(!response.ok)return response;
- return new Response(response.body.pipeThrough(new DecompressionStream('gzip')),{headers:{'Content-Type':'application/json'}});
+ // Some static hosts already decode .gz responses based on Content-Encoding.
+ const bytes=new Uint8Array(await response.arrayBuffer());
+ const body=bytes[0]===31&&bytes[1]===139?new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip')):bytes;
+ return new Response(body,{headers:{'Content-Type':'application/json'}});
 }

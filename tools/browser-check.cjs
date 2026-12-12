@@ -1,0 +1,320 @@
+// Run against a local build with Playwright available from the parent directory.
+const { chromium, firefox, webkit } = require("playwright");
+const fs = require("node:fs"),
+  assert = require("node:assert/strict");
+const root =
+  process.env.ACADEMY_URL || "http://127.0.0.1:8321/German-Pocket-Teacher/";
+const run = async () => {
+  const engine = process.env.ENGINE || "chromium";
+  const b = await { chromium, firefox, webkit }[engine].launch(
+      engine === "chromium"
+        ? {
+            executablePath: process.env.CHROME_PATH,
+            args: [
+              "--no-sandbox",
+              "--use-fake-device-for-media-stream",
+              "--use-fake-ui-for-media-stream",
+            ],
+          }
+        : {},
+    ),
+    fail = [];
+  const context = await b.newContext({
+    viewport: { width: 390, height: 850 },
+    reducedMotion: "reduce",
+  });
+  const p = await context.newPage();
+  p.setDefaultTimeout(6500);
+  const errors = [];
+  p.on("pageerror", (e) => errors.push(e.message));
+  p.on("dialog", (d) => d.accept());
+  const goto = async (path) => {
+    await p.goto(root + path);
+    await p.waitForSelector(".mast");
+  };
+  const click = (sel) => p.locator(sel).first().click(),
+    is = (sel) => p.locator(sel).first().waitFor({ state: "visible" });
+  const read = (key) =>
+    p.evaluate((k) => JSON.parse(localStorage.getItem("pocket2:" + k)), key);
+  const test = async (name, fn) => {
+    try {
+      await fn();
+      console.log("PASS", name);
+    } catch (e) {
+      fail.push(name);
+      console.log("FAIL", name, e.message.slice(0, 400));
+      await p.screenshot({ path: "failure-" + name + ".jpg" });
+    }
+  };
+  const quiz = async (id) => {
+    await is(id + " [data-q]");
+    const rows = await p.locator(id + " [data-check-q]").count();
+    assert(rows > 0);
+    for (let i = 0; i < rows; i++) {
+      await click(id + ' [data-q="' + i + '"]');
+      await click(id + ' [data-check-q="' + i + '"]');
+    }
+  };
+  const listen = async (selector) => {
+    await p.evaluate(() => {
+      window.states = [];
+      document.addEventListener("studyplay", (e) =>
+        window.states.push(e.detail.status),
+      );
+    });
+    await click(selector);
+    await p.waitForFunction(() => window.states.includes("playing"));
+    await p.waitForFunction(() => window.states.includes("done"), null, {
+      timeout: 9500,
+    });
+  };
+  await test("home", async () => {
+    await goto("");
+    await is("#gpt-start");
+    assert.equal(await p.locator(".station").count(), 5);
+    await listen(".say-hi");
+    await click("#theme");
+    assert.equal(await read("dark"), true);
+    await p.reload();
+    await is(".mast");
+    assert.equal(await p.getAttribute("html", "data-theme"), "dark");
+    await p.keyboard.press("Control+k");
+    await is("#atlasGlobalQuery");
+    await p.fill("#atlasGlobalQuery", "Sounds & the alphabet");
+    await p.waitForSelector('.atlas-result[href*="A1-01"]');
+    await p.keyboard.press("Escape");
+    await click("#settingsButton");
+    await p.check("#reading");
+    assert.equal(await read("reading"), true);
+    await p.keyboard.press("Escape");
+  });
+  await test("foundation", async () => {
+    await goto("pre-a1/?unit=start-01");
+    await listen('[data-fz-voice="@letter/I"][data-fz-pace="slow"]');
+    await quiz("#fzQuestions");
+    await p.fill("#fzTypeInput", "Apfel");
+    await p.press("#fzTypeInput", "Enter");
+    await click("#fzComplete");
+    assert.equal(await read("foundation:done:start-01"), true);
+    await goto("");
+    await is("#gpt-start");
+    assert((await p.getAttribute("#gpt-start", "href")).endsWith("start-02"));
+    await goto("pre-a1/?lab=alphabet");
+    assert.equal(await p.locator('[data-fz-voice^="@letter/"]').count(), 60);
+    await listen('[data-fz-voice="@letter/Ä"]');
+    await listen('[data-fz-voice="@letter/Ü"]');
+  });
+  await test("numbers", async () => {
+    await goto("pre-a1/?lab=numbers");
+    await p.fill("#fzNumberInput", "42");
+    await p.press("#fzNumberInput", "Enter");
+    assert((await p.innerText("#fzNumberWord")).includes("zweiundvierzig"));
+    await listen("#fzNumberPlay");
+  });
+  await test("lesson", async () => {
+    await goto("lessons/B1-01/");
+    await p.fill("#draft", "Straße, Grüße und Bücher.");
+    await quiz("#checks");
+    await click("#complete");
+    assert.equal(await read("lesson:B1-01"), true);
+    await p.reload();
+    assert.equal(await p.inputValue("#draft"), "Straße, Grüße und Bücher.");
+    await goto("");
+    await is("#gpt-start");
+    assert((await p.getAttribute("#gpt-start", "href")).includes("B1-02"));
+    await goto("courses/B1/");
+    await click("#recent-btn");
+    await is('#recent-pop a[href*="B1-01"]');
+  });
+  await test("word", async () => {
+    await goto("library/?q=Hallo");
+    await is("#entry-v1");
+    await click("#entry-v1 [data-save]");
+    await click("#entry-v1 [data-open-entry]");
+    await p.fill("#entry-v1 textarea", "Meine Notiz");
+    assert.equal(await read("note:v1"), "Meine Notiz");
+    await listen("#entry-v1 [data-word-lang=de]");
+    await listen("#entry-v1 [data-word-lang=en]");
+    await goto("practice/?card=v1");
+    await click("#reveal");
+    await click("#got");
+    assert((await read("review:v1")).due > 0);
+  });
+  await test("grammar", async () => {
+    await goto("grammar/?level=A1");
+    await click(".syntax summary");
+    await is("table");
+    await click("#grammarItems summary");
+    await click("[data-gram-question] [data-q]");
+    await click("[data-gram-question] [data-check-q]");
+    await is(".feedback");
+  });
+  await test("reading", async () => {
+    await goto("reading/?level=A1");
+    await click("summary.v10-title, .v10-study>summary");
+    await click(".v10-copy a");
+    await is("#lensBody h2");
+    await p.keyboard.press("Escape");
+    const a = p.locator(".v10-study").first();
+    for (const x of await a.locator("[data-quiz]").all()) {
+      await x.locator("[data-answer]").first().click();
+      await x.locator("[data-submit-answer]").click();
+    }
+    await a.locator("[data-complete]").click();
+    assert(await read("lesson:v10:r10-a1-01"));
+  });
+  await test("listening", async () => {
+    await goto("listening/?level=A1");
+    await click(".v10-study>summary");
+    await click("[data-play]");
+    await is(".player");
+    await click("[data-slow]");
+    await is("[data-slow][data-playing]");
+    assert.equal(await p.locator("[data-playing]").count(), 1);
+    await click(".v20-voice-stop");
+    assert.equal(await p.locator("[data-playing]").count(), 0);
+  });
+  await test("writing", async () => {
+    await goto("writing/?level=A2");
+    await click(".v10-study>summary");
+    await p.locator(".v10-study textarea").first().fill("Guten Tag!");
+    await p.reload();
+    await click(".v10-study>summary");
+    assert.equal(
+      await p.locator(".v10-study textarea").first().inputValue(),
+      "Guten Tag!",
+    );
+  });
+  await test("speaking", async () => {
+    await goto("speaking/?level=B2");
+    await click(".v10-study>summary");
+    await is(".rec-start");
+    if (engine === "chromium" && !process.env.ACADEMY_URL) {
+      await click(".rec-start");
+      await is(".rec-stop:enabled");
+      await p.waitForTimeout(500);
+      await click(".rec-stop:enabled");
+      await is(".rec-playback");
+      await is(".rec-download");
+    }
+  });
+  await test("bad-audio", async () => {
+    await p.route("**/*.mp3", (r) => r.fulfill({ body: "broken" }));
+    try {
+      await goto("certification/mock/?level=A1&test=49");
+      await click("#cpBegin");
+      await p.waitForFunction(() =>
+        document
+          .querySelector("#cpAudioReadiness")
+          ?.innerText.includes("not load"),
+      );
+      assert.equal(await read("certification:a1-49:v19"), null);
+    } finally {
+      await p.unroute("**/*.mp3");
+    }
+  });
+  await test("mock", async () => {
+    await goto("certification/mock/?level=A1&test=48");
+    await click("#cpBegin");
+    await is("#cpClock");
+    const id = "certification:a1-48:v19",
+      a = await read(id);
+    assert.equal(a.deadline - a.startedAt, 4800000);
+    await click("input[data-answer]");
+    await click(".genesis-qflag input");
+    await click('[data-step="1"]');
+    await click("[data-device-track]");
+    await is(".player");
+    await click("[data-stop-track]");
+    await click('[data-step="2"]');
+    await p.fill("#draft-0", "Liebe Anna,");
+    await p.reload();
+    await is("#draft-0");
+    assert.equal(await p.inputValue("#draft-0"), "Liebe Anna,");
+    const s = await read(id);
+    assert.equal(s.deadline, a.deadline);
+    assert.equal(s.flags.length, 1);
+    assert.equal(Object.keys(s.answers).length, 1);
+    assert.equal(s.activeSection, 2);
+    await click(".genesis-qgrid button");
+    await is("#cpReading");
+    await click(".cp-toolbar a");
+    await click("#cpSubmit");
+    await is("#cpRetry");
+    assert.equal((await read(id)).status, "submitted");
+    await p.fill("#cpWritingScore", "14");
+    await p.fill("#cpSpeakingScore", "20");
+    await click("#cpSaveScore");
+    assert.equal((await read(id)).selfScores.speaking, 20);
+    await goto("insights/");
+    await is(".overview");
+    assert((await p.innerText(".overview")).includes("Paper 48"));
+  });
+  await test("expiry", async () => {
+    await goto("certification/mock/?level=A2&test=46&mode=practice");
+    await click("#cpBegin");
+    await is("#cpEnableClock");
+    await click("#cpEnableClock");
+    const id = "certification:a2-46:practice:v19",
+      s = await read(id);
+    assert.equal(s.deadline - s.practiceClockStartedAt, 6300000);
+    await p.evaluate((end) => {
+      Date.now = () => end + 1;
+      document.dispatchEvent(new Event("visibilitychange"));
+    }, s.deadline);
+    await is("#cpRetry");
+    assert.equal((await read(id)).status, "expired");
+    assert((await p.innerText("h1")).includes("Time expired"));
+  });
+  await test("backup", async () => {
+    await goto("resources/");
+    const [download] = await Promise.all([
+      p.waitForEvent("download"),
+      click("#export"),
+    ]);
+    const path = await download.path();
+    const d = JSON.parse(fs.readFileSync(path));
+    assert.equal(d.storage["pocket2:lesson:B1-01"], true);
+    assert(d.storage["pocket2:certification:a1-48:v19"]);
+    await p.evaluate(() => {
+      localStorage.clear();
+      localStorage.setItem("pocket2:note:v1", '"newer"');
+    });
+    await p.setInputFiles("#restore", path);
+    await p.waitForFunction(() =>
+      document.querySelector("#backupState").textContent.includes("added"),
+    );
+    assert.equal(await read("lesson:B1-01"), true);
+    assert.equal(await read("note:v1"), "newer");
+    assert.equal((await read("certification:a1-48:v19")).status, "submitted");
+    await p.setInputFiles("#restore", {
+      name: "test.json",
+      mimeType: "application/json",
+      buffer: Buffer.from("bad"),
+    });
+    await p.waitForFunction(() =>
+      document.querySelector("#backupState").textContent.includes("Could not"),
+    );
+    assert.equal(await read("note:v1"), "newer");
+  });
+  await test("legacy", async () => {
+    await p.evaluate(() => {
+      localStorage.clear();
+      localStorage.setItem("gpt-a1-done", '["A1-01"]');
+      localStorage.setItem("gpt-bookmarks", '["v1"]');
+    });
+    await goto("");
+    await is("#gpt-start");
+    assert((await p.getAttribute("#gpt-start", "href")).includes("A1-02"));
+    await goto("library/");
+    await is("#cards article");
+    assert.equal(await read("save:v1"), true);
+  });
+  await b.close();
+  console.log({ fail, errors });
+  if (fail.length || errors.length) process.exitCode = 1;
+};
+run().catch((e) => {
+  console.error(e);
+  process.exit(1);
+});

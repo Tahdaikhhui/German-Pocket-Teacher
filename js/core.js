@@ -1,5 +1,5 @@
 import {pagesFetch} from './pages-data.js';
-import {speakGerman,stopGerman} from './voice-v182.js';
+import {speakGerman,stopGerman,hasOnSiteClip} from './voice-v182.js';
 export const levels = ['A1','A2','B1','B2'];
 export const levelNames = {A1:'First steps',A2:'Everyday German',B1:'Independent German',B2:'German in depth'};
 export const levelGoals = {A1:'Introduce yourself, ask simple questions and understand the answers.',A2:'Plan a journey, tell a short story and handle everyday arrangements.',B1:'Explain a problem, share an experience and support an opinion.',B2:'Follow a complex argument, weigh evidence and speak with nuance.'};
@@ -33,6 +33,11 @@ export function data(name){
 let timer;
 export function message(s){const box=$('#status');if(!box)return;box.textContent=s;box.hidden=false;clearTimeout(timer);timer=setTimeout(()=>{box.hidden=true},4500)}
 const glyphs={
+ home:'<path d="M3 10l9-7 9 7v11h-7v-7h-4v7H3z"/>',
+ calendar:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4m8-4v4M8 15h2m4 0h2"/>',
+ chart:'<path d="M4 20V12m7 8V4m7 16V8" stroke-width="3"/>',
+ stop:'<rect x="5" y="5" width="14" height="14" rx="2" fill="currentColor"/>',
+ back:'<path d="M20 12H4m7-7-7 7 7 7"/>',
  desk:'<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M9 9v11"/>',
  book:'<path d="M3 5c4-1 6-.7 9 1.5 3-2.2 5-2.5 9-1.5v14c-4-1-7-.7-9 1-2-1.7-5-2-9-1zM12 6.5V20"/>',
  cards:'<rect x="6" y="8" width="13" height="13" rx="2"/><path d="M3 16V5a2 2 0 0 1 2-2h10M10 13h5m-5 4h3"/>',
@@ -48,8 +53,8 @@ const glyphs={
  search:'<circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/>',play:'<path fill="currentColor" stroke="none" d="m7 4 13 8-13 8z"/>',layers:'<path d="m12 3 10 6-10 6L2 9zm-9 11 9 5 9-5m-18 4 9 5 9-5"/>',map:'<path d="m3 5 6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15m6-12v15"/>',menu:'<path d="M3 6h18M3 12h18M3 18h18"/>'
 };
 export const icon=(name,size=20)=>'<svg class="icon" aria-hidden="true" width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'+(glyphs[name]||'')+'</svg>';
-export const listen=(s,label='Listen',pace='')=>'<button type="button" class="listen" data-say="'+h(s)+'" '+(pace?'data-speech-pace="'+h(pace)+'" ':'')+'aria-label="'+h(label+': '+s)+'">'+icon('volume',16)+' '+h(label)+'</button>';
-export const listenEnglish=(s,label='Hear English')=>'<button type="button" class="listen" data-say-en="'+h(s)+'" aria-label="'+h(label+': '+s)+'">'+icon('volume',16)+' '+h(label)+'</button>';
+export const listen=(s,label='Listen',pace='')=>!hasOnSiteClip(s)?'<span class="fine textonly">Text only</span>':'<button type="button" class="listen" data-say="'+h(s)+'" '+(pace?'data-speech-pace="'+h(pace)+'" ':'')+'aria-label="'+h(label+': '+s)+'">'+icon('volume',16)+' '+h(label)+'</button>';
+export const listenEnglish=(s,label='Hear English')=>!hasOnSiteClip(s,'en')?'':'<button type="button" class="listen" data-say-en="'+h(s)+'" aria-label="'+h(label+': '+s)+'">'+icon('volume',16)+' '+h(label)+'</button>';
 export const speakPair=x=>{const phrase=String(x.de||'');const linked=phrase.trim().split(/\s+/).length>4?linkGermanWords(phrase):'<a class="german-term" href="/German-Pocket-Teacher/library/?q='+encodeURIComponent(phrase)+'" title="Look up this German expression">'+h(phrase)+'</a>';return '<div class="pair"><div><strong lang="de">'+linked+'</strong><div class="muted">'+h(x.en)+'</div></div>'+listen(phrase)+'</div>'};
 // Reading and practice text: each word opens a searchable dictionary entry.
 export function linkGermanWords(value){return String(value||'').split(/(\p{L}+[\p{L}\p{M}’'-]*)/u).map((part,i)=>i%2===1?'<a class="german-term token" title="Look up '+h(part)+'" href="/German-Pocket-Teacher/library/?q='+encodeURIComponent(part)+'">'+h(part)+'</a>':h(part)).join('')}
@@ -62,8 +67,8 @@ export function empty(title,desc,link,text){return '<div class="empty"><h3>'+h(t
 export function shuffle(list){const a=list.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 export function speech(text,options={}){
  const report=(msg,status)=>{
-  const outputs=options.output?[options.output]:[...document.querySelectorAll('[data-voice-status]')];outputs.forEach(out=>{out.textContent=msg});if(!outputs.length&&(status==='starting'||status==='error'||status==='unavailable'||status==='loading'))message(msg);
-  if(status==='error'||status==='unavailable')message(msg);
+  const outputs=options.output?[options.output]:[...document.querySelectorAll('[data-voice-status]')];outputs.forEach(out=>{out.textContent=msg});
+  if((status==='error'||status==='unavailable')&&!document.querySelector('.player'))message(msg);
  };
  return speakGerman(text,{slow:options.slow??get('slow',false),allowGenerated:options.allowGenerated,onStatus:report});
 }

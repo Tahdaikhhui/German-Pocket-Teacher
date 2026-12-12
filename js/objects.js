@@ -1,0 +1,21 @@
+// Layered illustrations for the five stages of the journey, kept independent of typography.
+const paths = {
+  "Pre-A1": `<ellipse cx="52" cy="81" rx="28" ry="7" fill="#6db38a"/><ellipse cx="51" cy="79" rx="27" ry="6" fill="#92d59c"/><path d="M53 80Q57 50 40 37M53 61Q54 44 72 32" fill="none" stroke="#207757" stroke-width="5" stroke-linecap="round"/><path d="M51 55Q14 62 12 25Q47 18 51 55Z" fill="url(#shadow)"/><path d="M51 55Q38 39 12 25Q47 18 51 55Z" fill="url(#lit)"/><path d="M54 48Q49 13 90 11Q91 49 54 48" fill="url(#lit)"/><path d="M54 48Q68 27 90 11Q91 49 54 48" fill="url(#shadow)"/>`,
+  A1: `<g transform="rotate(-10 50 50)"><path d="M12 46Q10 40 18 39L60 34 90 53V73L46 82Q40 84 35 81L12 66Z" fill="url(#shadow)"/><path d="M45 67L87 58V70L45 79" fill="#fff3da"/><path d="M45 72L85 64" stroke="#c1a788"/><path d="M13 42L55 34L90 53 43 64Z" fill="#ffa867"/><path d="M19 37V25Q18 21 24 20L65 13L88 32V50L45 58Q40 59 36 56L21 44Z" fill="url(#shadow)"/><path d="M45 41L86 33V46L45 54" fill="#fff6de"/><path d="M46 48L85 40" stroke="#d6b295"/><path d="M20 22L62 11Q65 10 68 13L88 31 44 40Q41 41 38 39Z" fill="url(#lit)"/><path d="M29 20L50 38" stroke="#ffee96" stroke-width="3"/><path fill="#c85429" d="M69 43L77 41V62L73 59L69 65Z"/></g>`,
+  A2: `<path d="M39 47Q39 34 55 34H76Q93 34 93 50V61Q93 71 83 73L84 86 67 75H55Q38 75 38 60Z" fill="url(#shadow)"/><path d="M10 32Q10 14 28 14H52Q72 14 72 33V45Q72 61 56 61H40L19 76 21 59Q10 56 10 45Z" fill="#2778a4"/><path d="M9 30Q9 12 27 12H51Q69 12 69 30V42Q69 57 54 57H38L19 71 21 56Q9 53 9 41Z" fill="url(#lit)"/><g fill="white"><circle cx="24" cy="35" r="4"/><circle cx="39" cy="35" r="4"/><circle cx="54" cy="35" r="4"/></g>`,
+  B1: `<path d="M7 39L37 29 63 38 85 29 95 70 65 83 36 73 7 84Z" fill="url(#shadow)"/><path d="M7 35L37 25 63 34 85 25 95 66 65 79 36 69 7 80Z" fill="#fff2cb"/><path d="M37 25L63 34 65 79 36 69Z" fill="#d4bbee"/><path d="M13 71Q17 43 36 56T70 61L84 50" fill="none" stroke="#8367bb" stroke-width="3" stroke-dasharray="5 4"/><path d="M59 59Q24 23 48 10Q63 2 75 14Q89 30 59 59" fill="url(#shadow)"/><path d="M57 56Q24 23 47 9Q62 2 72 15Q82 29 57 56" fill="url(#lit)"/><circle cx="57" cy="26" r="8" fill="#fff9ee"/>`,
+  B2: `<path d="M20 37V64Q48 89 80 63V37Z" fill="url(#shadow)"/><path d="M20 43L50 59 80 43V50L50 66 20 51" fill="#892d2d"/><path d="M3 34L48 13 96 33V39L50 61 3 39Z" fill="url(#shadow)"/><path d="M3 34L48 12 96 33 50 56Z" fill="url(#lit)"/><path d="M48 32L84 45V67" stroke="#ffbd4d" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M84 61Q91 66 90 80H78Q77 66 84 61" fill="#f3a32f"/><ellipse cx="48" cy="32" rx="6" ry="4" fill="#ffe5a6"/>`,
+};
+const colors = {
+  "Pre-A1": ["#9ede7c", "#3baa64", "#11634d"],
+  A1: ["#ffde72", "#ff9f32", "#bf5119"],
+  A2: ["#91dcf9", "#42a5e6", "#2455a0"],
+  B1: ["#dac4fc", "#9d7aec", "#553589"],
+  B2: ["#ffb18b", "#ed6a50", "#a02e30"],
+};
+export function object(level) {
+  const [light, mid, deep] = colors[level];
+  return `<svg viewBox="0 0 100 96" aria-hidden="true" class="stage-art"><defs><linearGradient id="lit" x1="0" x2=".55" y1="0" y2="1"><stop stop-color="${light}"/><stop offset="1" stop-color="${mid}"/></linearGradient><linearGradient id="shadow" x2=".8" y2=".6"><stop stop-color="${mid}"/><stop offset="1" stop-color="${deep}"/></linearGradient></defs>${paths[level]}</svg>`
+    .replaceAll("lit", "lt" + level)
+    .replaceAll("shadow", "sh" + level);
+}

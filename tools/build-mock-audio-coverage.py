@@ -9,6 +9,9 @@ index = (root / "js/study-audio-index.js").read_text(encoding="utf-8")
 bank = json.loads(index.split("export const clips=", 1)[1].strip().removesuffix(";"))["de"]
 neural_index = root / "js/neural-audio-index.js"
 neural = json.loads(neural_index.read_text(encoding="utf-8").split("export const neuralClips=",1)[1].strip().removesuffix(";"))["de"] if neural_index.is_file() else {}
+supplement = root / 'js/journey-clips.js'
+if supplement.is_file():
+    bank.update(json.loads(supplement.read_text().split("export const recordings=",1)[1].strip().removesuffix(";"))["de"])
 audio = root / "assets/study-audio"
 
 def indexed(script):
