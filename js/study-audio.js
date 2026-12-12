@@ -1,5 +1,5 @@
 import {clips} from './study-audio-index.js';
-import {neuralClips} from './neural-audio-index.js';
+import {neuralClips} from './neural-audio-index.js?v=review-vocab-dec12';
 
 let context, player, generation=0, current;
 const assetRoot=new URL('../assets/study-audio/',import.meta.url);

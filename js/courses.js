@@ -18,7 +18,7 @@ const tools=[
  ['Mission Control','Five checkpoints combining six skills','goal','/German-Pocket-Teacher/mission/'],
  ['Sentence Observatory','Explore and practise 18,000 entries','book','/German-Pocket-Teacher/sentences/'],
  ['Progress Observatory','Transparent personal study analytics','clock','/German-Pocket-Teacher/insights/'],
- ['Dictation studio','180 device-voice listening and writing challenges','headphones','/German-Pocket-Teacher/dictation/']
+ ['Dictation studio','180 listening and writing challenges with academy audio','headphones','/German-Pocket-Teacher/dictation/']
 ];
 export function courseCards(units){return '<div class="courses">'+levels.map(l=>{const us=units.filter(x=>x.level===l),count=us.filter(x=>finished(x.id)).length;return '<a class="course-card" href="'+courseURL(l)+'"><span class="levelnum">'+l+'</span><h3>'+levelNames[l]+'</h3><p>'+levelGoals[l]+'</p><progress aria-label="'+l+' lessons complete" value="'+count+'" max="'+us.length+'"></progress><span class="fine">'+count+' of '+us.length+' lessons complete</span></a>'}).join('')+'</div>'}
 export async function home(){
