@@ -1,4 +1,4 @@
-import {hasNewStudyClip} from './study-audio.js';
+import {hasOnSiteClip} from './voice-v182.js';
 import {$,$$,h,data,params,level,activeLevel,levels,levelTabs,sectionHead,read,listen,speakPair,bindQuestions,get,set,logEvent,empty,lessonURL,icon,shuffle,pill} from './core.js';
 const dest=$('#app');
 export async function grammar(){
@@ -20,9 +20,15 @@ export async function grammar(){
  $('#grammarPrevious').onclick=()=>{page--;render();$('#grammarStatus').scrollIntoView()};$('#grammarNext').onclick=()=>{page++;render();$('#grammarStatus').scrollIntoView()};render();
  if(topicAt>=0){const x=document.getElementById(fragment);if(x)x.open=true}
 }
+function pronunciationAudio(text,label,letter=false){
+ if(!hasOnSiteClip(text))return '<p class="fine">Recording pending.</p>';
+ return '<div class="actions gpt-sentence-pace" role="group" aria-label="'+h(label)+'">'+
+ listen(text,letter?'Normal letter name':'Normal','normal')+listen(text,letter?'Slow letter name':'Slow','slow')+
+ '<span class="fine" data-study-playback-status role="status"></span></div>';
+}
 export async function sounds(){
  const {letters,rules}=await data('pronunciation.v2');
- dest.innerHTML=sectionHead('Pronunciation','Sound studio','Review German letter names and hear available word examples. Use slow audio to practise the contrast.')+'<div class="actions"><a class="button" href="/German-Pocket-Teacher/numbers/">Learn numbers 1–100</a><a class="button" href="/German-Pocket-Teacher/daily/">Create a daily plan</a></div><h2>The German alphabet</h2><div class="letters">'+letters.map(c=>'<details class="letter"><summary><strong lang="de">'+h(c.symbol)+'</strong><small>/'+h(c.ipa)+'/</small></summary>'+(hasNewStudyClip('@letter/'+c.symbol)?listen('@letter/'+c.symbol,'Letter name', 'normal')+listen('@letter/'+c.symbol,'Slow letter name','slow'):'')+'<div lang="de"><b>'+h(c.example.de)+'</b></div><small>'+h(c.example.en)+'</small>'+listen(c.example.de,'Word')+'<p class="fine">'+h(c.tip)+'</p></details>').join('')+'</div><div class="sectionline"><h2>Sound contrasts</h2></div>'+rules.map(r=>'<details class="module" id="'+h(r.id)+'"><summary>'+h(r.title)+'</summary><div><p>'+h(r.explanation)+'</p>'+r.examples.map(x=>speakPair({de:x.de,en:x.en+' · /'+x.ipa+'/'})).join('')+'<div data-rule="'+h(r.id)+'"></div></div></details>').join('')+'<p class="fine progress-note">IPA gives a broad Standard German pronunciation. Audio plays where a clip is available.</p>';
+ dest.innerHTML=sectionHead('Pronunciation','Sound studio','Review German letter names and hear available word examples. Use slow audio to practise the contrast.')+'<div class="actions"><a class="button" href="/German-Pocket-Teacher/numbers/">Learn numbers 1–100</a><a class="button" href="/German-Pocket-Teacher/daily/">Create a daily plan</a></div><h2>The German alphabet</h2><div class="letters">'+letters.map(c=>'<details class="letter"><summary><strong lang="de">'+h(c.symbol)+'</strong><small>/'+h(c.ipa)+'/</small></summary>'+pronunciationAudio('@letter/'+c.symbol,'German letter '+c.symbol,true)+'<div lang="de"><b>'+h(c.example.de)+'</b></div><small>'+h(c.example.en)+'</small>'+pronunciationAudio(c.example.de,'German example '+c.example.de)+'<p class="fine">'+h(c.tip)+'</p></details>').join('')+'</div><div class="sectionline"><h2>Sound contrasts</h2></div>'+rules.map(r=>'<details class="module" id="'+h(r.id)+'"><summary>'+h(r.title)+'</summary><div><p>'+h(r.explanation)+'</p>'+r.examples.map(x=>'<div class="pair"><div><strong lang="de">'+h(x.de)+'</strong><div class="muted">'+h(x.en)+' · /'+h(x.ipa)+'/</div></div>'+pronunciationAudio(x.de,'German example '+x.de)+'</div>').join('')+'<div data-rule="'+h(r.id)+'"></div></div></details>').join('')+'<p class="fine progress-note">IPA gives a broad Standard German pronunciation. Audio plays where a clip is available.</p>';
  rules.forEach(r=>bindQuestions($('[data-rule="'+r.id+'"]'),[r.drill],{},()=>logEvent('sound:'+r.id)))
 }
 export async function exams(){
