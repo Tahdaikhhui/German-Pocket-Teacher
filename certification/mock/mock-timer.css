@@ -1,0 +1,2 @@
+.cp-main .cp-toolbar.mock-clock-toolbar{position:sticky;top:0;z-index:16}.mock-clock-toolbar .cp-time{font-variant-numeric:tabular-nums}.mock-clock-toolbar .cp-time.urgent{color:#a0231e}
+@media(max-width:700px){.cp-main .cp-toolbar.mock-clock-toolbar{padding:.35rem .65rem;gap:.35rem .65rem}.mock-clock-toolbar .cp-time{font-size:1.25rem;line-height:1.25}.mock-clock-toolbar small{font-size:.72rem}.mock-clock-toolbar .cp-button{font-size:.8rem;padding:.35rem .55rem}.cp-main .online-step .cp-question{scroll-margin-top:9rem}}
