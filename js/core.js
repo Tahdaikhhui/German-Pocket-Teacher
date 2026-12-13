@@ -104,7 +104,7 @@ export function dictionaryForms(entry){
  const strip=s=>norm(s).replace(/^(der|die|das|den|dem|des)\s+/,'');
  const main=norm(entry.de),base=strip(entry.de);
  const values=[entry.plural,...(entry.forms&&typeof entry.forms==='object'?Object.values(entry.forms):[])].flat().filter(v=>typeof v==='string');
- const aliases=values.flatMap(v=>[norm(v),strip(v),...norm(v).split(/\s*[,;/]\s*/),...(entry.pos==="verb"?norm(v).split(" ").filter(s=>s.length>3):[])]).filter(Boolean);
+ const aliases=values.flatMap(v=>[norm(v),strip(v),...norm(v).split(/\s*[,;/]\s*/),...(entry.pos==="verb"?norm(v).split(" ").filter(s=>s.length>3&&!["sich","mich","dich","haben","sein","sind","wird"].includes(s)):[])]).filter(Boolean);
  return {main,base,aliases:[...new Set(aliases)],en:norm(entry.en),text:norm([entry.de,entry.en,entry.topic,...(entry.tags||[])].join(' '))};
 }
 export function dictionaryRank(index,query,direction='both'){

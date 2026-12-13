@@ -17,7 +17,7 @@ export function records() {
 }
 export function suggested(study) {
   const p = get("atlas:v20:plan", {}),
-    stage = study.stages.find((x) => x.l === p.level);
+    stage = study.stages.find((x) => x.l === (p.level || (!study.current && get("level"))));
   if (!stage) return study.first;
   return (
     study.recent.find((x) => x.level === stage.l && !x.done) ||
@@ -32,6 +32,7 @@ export function desk(study) {
     u = suggested(study),
     known =
       study.current ||
+      Object.hasOwn(names, get("level")) ||
       study.complete ||
       a.total ||
       keys.some((k) => /^(event|review|answer-v10|academy):/.test(k)) ||
@@ -62,6 +63,6 @@ export function desk(study) {
           : "Next unfinished lesson on your path.";
   const l = u.level;
   return `<section class="desk31 day31" aria-label="Your study day"><div><span class="cap31">Today${mins ? " · " + mins + " min plan" : ""}</span><b>${h(u.title)}</b><small>${reason}</small><a href="${campus}?level=${l}">${l} modules ${arrow}</a></div>
- <div><span class="cap31">Last 7 days</span><b>${days.filter(Boolean).length} active · ${study.complete} lessons complete</b><div class="week31" aria-hidden="true">${days.map((x) => `<i class="${x ? "active" : ""}"></i>`).join("")} </div><a href="${base}insights/">My progress ${arrow}</a></div>
+ <div><span class="cap31">Last 7 days</span><b>${days.filter(Boolean).length} active days · ${study.complete} lessons complete</b><div class="week31" aria-hidden="true">${days.map((x) => `<i class="${x ? "active" : ""}"></i>`).join("")} </div><a href="${base}insights/">My progress ${arrow}</a></div>
  <div><span class="cap31">From memory</span><b>${due ? due + " due for review" : "Review and practise"}</b><small>${a.later} correct on a later review</small><a href="${campus}?review=1">Mistake notebook ${arrow}</a></div></section>`;
 }

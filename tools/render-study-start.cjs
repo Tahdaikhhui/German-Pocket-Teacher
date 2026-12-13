@@ -80,7 +80,7 @@ const pages = [
         ]
           .map(
             (n) =>
-              '<link data-study-preload rel="modulepreload" href="' +
+              '<link data-study-preload fetchpriority="low" rel="modulepreload" href="' +
               base +
               "js/" +
               n +
@@ -93,13 +93,13 @@ const pages = [
             ? "patterns-v10.json.gz"
             : route +
               "-v10.json" +
-              (route === "listening" ? "?v=academy31" : "");
+              (["reading","listening"].includes(route) ? "?v=academy31" : "");
         html = html
           .replace(/<link data-study-preload[^>]*>/g, "")
           .replace(
             "</head>",
             preload +
-              '<link data-study-preload rel="preload" as="fetch" crossorigin href="' +
+              '<link data-study-preload fetchpriority="low" rel="preload" as="fetch" crossorigin href="' +
               base +
               "data/" +
               data +

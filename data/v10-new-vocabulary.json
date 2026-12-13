@@ -14,10 +14,20 @@
         "Education",
         "A1"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "das",
-      "gender": "neuter"
+      "gender": "neuter",
+      "example": {
+        "de": "Unser Klassenzimmer ist hier links.",
+        "en": "Our classroom is here on the left."
+      },
+      "plural": "Klassenzimmer",
+      "edition": 31,
+      "related": [
+        "die Wortkarte",
+        "der Stundenentwurf"
+      ]
     },
     {
       "id": "v10-lex-0002",
@@ -32,10 +42,20 @@
         "Home",
         "A1"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "das",
-      "gender": "neuter"
+      "gender": "neuter",
+      "example": {
+        "de": "Im Badezimmer ist ein Fenster.",
+        "en": "There is a window in the bathroom."
+      },
+      "plural": "Badezimmer",
+      "edition": 31,
+      "related": [
+        "der Wasserzähler",
+        "die Wohnungsübergabe"
+      ]
     },
     {
       "id": "v10-lex-0003",
@@ -50,10 +70,24 @@
         "Health",
         "A1"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "der",
-      "gender": "masculine"
+      "gender": "masculine",
+      "example": {
+        "de": "Ich habe heute Kopfschmerzen.",
+        "en": "I have a headache today."
+      },
+      "plural": "Kopfschmerzen",
+      "usage": "Use the plural in the everyday expression Kopfschmerzen haben.",
+      "edition": 31,
+      "related": [
+        "sich ausruhen",
+        "die Erholung"
+      ],
+      "collocations": [
+        "Kopfschmerzen haben"
+      ]
     },
     {
       "id": "v10-lex-0004",
@@ -68,10 +102,21 @@
         "Work",
         "A1"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "der",
-      "gender": "masculine"
+      "gender": "masculine",
+      "example": {
+        "de": "Ich helfe dem Kunden an der Kasse.",
+        "en": "I help the customer at the checkout."
+      },
+      "plural": "Kunden",
+      "usage": "A weak masculine noun. Use Kunden after den, dem or des.",
+      "edition": 31,
+      "related": [
+        "die Lieferadresse",
+        "der Kostenvoranschlag"
+      ]
     },
     {
       "id": "v10-lex-0005",
@@ -86,10 +131,20 @@
         "Education",
         "A1"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Auf jeder Wortkarte steht ein Satz.",
+        "en": "There is a sentence on each vocabulary card."
+      },
+      "plural": "Wortkarten",
+      "edition": 31,
+      "related": [
+        "das Klassenzimmer",
+        "der Stundenentwurf"
+      ]
     },
     {
       "id": "v10-lex-0006",
@@ -104,10 +159,20 @@
         "Community",
         "A2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "der",
-      "gender": "masculine"
+      "gender": "masculine",
+      "example": {
+        "de": "In welchem Stadtteil wohnst du?",
+        "en": "Which neighborhood do you live in?"
+      },
+      "plural": "Stadtteile",
+      "edition": 31,
+      "related": [
+        "der Innenhof",
+        "die Anwohnerin"
+      ]
     },
     {
       "id": "v10-lex-0007",
@@ -122,10 +187,23 @@
         "Travel",
         "A2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Wir bitten um Entschuldigung für die Verzögerung.",
+        "en": "We apologize for the delay."
+      },
+      "plural": "Verzögerungen",
+      "edition": 31,
+      "related": [
+        "die Bauarbeit",
+        "das Verkehrsnetz"
+      ],
+      "collocations": [
+        "mit einer Verzögerung rechnen"
+      ]
     },
     {
       "id": "v10-lex-0008",
@@ -140,10 +218,24 @@
         "Travel",
         "A2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Wegen der Bauarbeiten fährt der Bus heute nicht.",
+        "en": "The bus is not running today because of construction work."
+      },
+      "plural": "Bauarbeiten",
+      "usage": "For roadworks or building work in progress, use the plural Bauarbeiten.",
+      "edition": 31,
+      "related": [
+        "die Verzögerung",
+        "das Verkehrsnetz"
+      ],
+      "collocations": [
+        "wegen der Bauarbeiten"
+      ]
     },
     {
       "id": "v10-lex-0009",
@@ -158,8 +250,24 @@
         "Health",
         "A2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending"
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
+      "example": {
+        "de": "Nach der Arbeit ruhe ich mich kurz aus.",
+        "en": "I rest for a bit after work."
+      },
+      "usage": "The prefix moves to the end in a main clause.",
+      "forms": {
+        "ich": "ruhe mich aus",
+        "er/sie": "ruht sich aus",
+        "Past": "ruhte sich aus",
+        "Perfect": "hat sich ausgeruht"
+      },
+      "edition": 31,
+      "related": [
+        "der Kopfschmerz",
+        "die Erholung"
+      ]
     },
     {
       "id": "v10-lex-0010",
@@ -174,10 +282,20 @@
         "Health",
         "A2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Haben Sie Ihre Versicherungskarte dabei?",
+        "en": "Do you have your insurance card with you?"
+      },
+      "plural": "Versicherungskarten",
+      "edition": 31,
+      "related": [
+        "die Gesundheitsversorgung",
+        "die Anlaufstelle"
+      ]
     },
     {
       "id": "v10-lex-0011",
@@ -192,10 +310,19 @@
         "Food",
         "A2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "das",
-      "gender": "neuter"
+      "gender": "neuter",
+      "example": {
+        "de": "Joghurt und Käse sind Milchprodukte.",
+        "en": "Yogurt and cheese are dairy products."
+      },
+      "plural": "Milchprodukte",
+      "edition": 31,
+      "related": [
+        "vertragen"
+      ]
     },
     {
       "id": "v10-lex-0012",
@@ -210,8 +337,23 @@
         "Food",
         "A2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending"
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
+      "example": {
+        "de": "Ich vertrage keine Milch.",
+        "en": "Milk does not agree with me."
+      },
+      "usage": "Use the accusative for the food you cannot tolerate.",
+      "forms": {
+        "ich": "vertrage",
+        "er/sie": "verträgt",
+        "Past": "vertrug",
+        "Perfect": "hat vertragen"
+      },
+      "edition": 31,
+      "related": [
+        "das Milchprodukt"
+      ]
     },
     {
       "id": "v10-lex-0013",
@@ -226,10 +368,24 @@
         "Education",
         "A2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "der",
-      "gender": "masculine"
+      "gender": "masculine",
+      "example": {
+        "de": "Morgen halte ich einen Vortrag über Berlin.",
+        "en": "Tomorrow I am giving a talk about Berlin."
+      },
+      "plural": "Vorträge",
+      "usage": "Use einen Vortrag halten for giving a talk.",
+      "edition": 31,
+      "related": [
+        "der Sprachkurs",
+        "die Teilnehmerin"
+      ],
+      "collocations": [
+        "einen Vortrag halten"
+      ]
     },
     {
       "id": "v10-lex-0014",
@@ -244,10 +400,23 @@
         "Work",
         "A2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "das",
-      "gender": "neuter"
+      "gender": "neuter",
+      "example": {
+        "de": "Bitte laden Sie beide Dokumente hoch.",
+        "en": "Please upload both documents."
+      },
+      "plural": "Dokumente",
+      "edition": 31,
+      "related": [
+        "die Arbeitsbescheinigung",
+        "die Kursbescheinigung"
+      ],
+      "collocations": [
+        "ein Dokument hochladen"
+      ]
     },
     {
       "id": "v10-lex-0015",
@@ -262,10 +431,20 @@
         "Work",
         "A2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Die Teambesprechung beginnt um neun Uhr.",
+        "en": "The team meeting starts at nine."
+      },
+      "plural": "Teambesprechungen",
+      "edition": 31,
+      "related": [
+        "die Absprache",
+        "die Aufgabenverteilung"
+      ]
     },
     {
       "id": "v10-lex-0016",
@@ -280,10 +459,20 @@
         "Community",
         "A2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "der",
-      "gender": "masculine"
+      "gender": "masculine",
+      "example": {
+        "de": "Die Kinder spielen im Innenhof.",
+        "en": "The children are playing in the courtyard."
+      },
+      "plural": "Innenhöfe",
+      "edition": 31,
+      "related": [
+        "der Stadtteil",
+        "die Anwohnerin"
+      ]
     },
     {
       "id": "v10-lex-0017",
@@ -298,8 +487,20 @@
         "Digital life",
         "A2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending"
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
+      "example": {
+        "de": "Ab Montag bin ich wieder telefonisch erreichbar.",
+        "en": "You can reach me by phone again from Monday."
+      },
+      "edition": 31,
+      "related": [
+        "die Erreichbarkeit",
+        "der Arbeitsweg"
+      ],
+      "collocations": [
+        "telefonisch erreichbar sein"
+      ]
     },
     {
       "id": "v10-lex-0018",
@@ -314,8 +515,27 @@
         "Education",
         "A2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending"
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
+      "example": {
+        "de": "Bei so viel Lärm kann ich mich kaum konzentrieren.",
+        "en": "With so much noise I can hardly concentrate."
+      },
+      "usage": "Use auf with the accusative to name your focus.",
+      "forms": {
+        "ich": "konzentriere mich",
+        "er/sie": "konzentriert sich",
+        "Past": "konzentrierte sich",
+        "Perfect": "hat sich konzentriert"
+      },
+      "edition": 31,
+      "related": [
+        "die Geduld",
+        "die Lernvoraussetzung"
+      ],
+      "collocations": [
+        "sich auf eine Aufgabe konzentrieren"
+      ]
     },
     {
       "id": "v10-lex-0019",
@@ -330,8 +550,16 @@
         "Education",
         "B1"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending"
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
+      "example": {
+        "de": "Die Aussicht vom Gipfel war überwältigend.",
+        "en": "The view from the summit was breathtaking."
+      },
+      "edition": 31,
+      "related": [
+        "die Erholung"
+      ]
     },
     {
       "id": "v10-lex-0020",
@@ -346,10 +574,23 @@
         "Work",
         "B1"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "der",
-      "gender": "masculine"
+      "gender": "masculine",
+      "example": {
+        "de": "Wie lässt sich der Konflikt im Team lösen?",
+        "en": "How can the conflict within the team be resolved?"
+      },
+      "plural": "Konflikte",
+      "edition": 31,
+      "related": [
+        "die Absprache",
+        "die Interessenabwägung"
+      ],
+      "collocations": [
+        "einen Konflikt lösen"
+      ]
     },
     {
       "id": "v10-lex-0021",
@@ -364,10 +605,25 @@
         "Work",
         "B1"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Nach Absprache mit dem Team arbeite ich heute zu Hause.",
+        "en": "By agreement with the team, I am working from home today."
+      },
+      "plural": "Absprachen",
+      "edition": 31,
+      "related": [
+        "die Teambesprechung",
+        "die Aufgabenverteilung",
+        "der Konflikt",
+        "die Interessenabwägung"
+      ],
+      "collocations": [
+        "nach Absprache mit dem Team"
+      ]
     },
     {
       "id": "v10-lex-0022",
@@ -382,10 +638,20 @@
         "Community",
         "B1"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Eine Freiwillige liest den Kindern vor.",
+        "en": "A volunteer reads to the children."
+      },
+      "plural": "Freiwilligen",
+      "usage": "Compare eine Freiwillige with die Freiwilligen. The ending changes like an adjective.",
+      "edition": 31,
+      "related": [
+        "die Anlaufstelle"
+      ]
     },
     {
       "id": "v10-lex-0023",
@@ -400,10 +666,21 @@
         "Environment",
         "B1"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "das",
-      "gender": "neuter"
+      "gender": "neuter",
+      "example": {
+        "de": "Das defekte Bauteil lässt sich leicht ersetzen.",
+        "en": "The faulty component is easy to replace."
+      },
+      "plural": "Bauteile",
+      "edition": 31,
+      "related": [
+        "der Kostenvoranschlag",
+        "der Lieferengpass",
+        "die Steckdosenleiste"
+      ]
     },
     {
       "id": "v10-lex-0024",
@@ -418,10 +695,22 @@
         "Transport",
         "B1"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "das",
-      "gender": "neuter"
+      "gender": "neuter",
+      "example": {
+        "de": "Die Stadt baut ihr Verkehrsnetz aus.",
+        "en": "The city is expanding its transport network."
+      },
+      "plural": "Verkehrsnetze",
+      "edition": 31,
+      "related": [
+        "die Verzögerung",
+        "die Bauarbeit",
+        "der Fahrkartenautomat",
+        "der Gepäckschalter"
+      ]
     },
     {
       "id": "v10-lex-0025",
@@ -436,10 +725,20 @@
         "Transport",
         "B1"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "der",
-      "gender": "masculine"
+      "gender": "masculine",
+      "example": {
+        "de": "Ein Befürworter des Plans nennt drei Vorteile.",
+        "en": "A supporter of the plan lists three advantages."
+      },
+      "plural": "Befürworter",
+      "edition": 31,
+      "related": [
+        "die Interessengruppe",
+        "die Mitbestimmung"
+      ]
     },
     {
       "id": "v10-lex-0026",
@@ -454,10 +753,20 @@
         "Community",
         "B1"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Eine Anwohnerin schlägt mehr Zebrastreifen vor.",
+        "en": "A local resident suggests more pedestrian crossings."
+      },
+      "plural": "Anwohnerinnen",
+      "edition": 31,
+      "related": [
+        "der Stadtteil",
+        "der Innenhof"
+      ]
     },
     {
       "id": "v10-lex-0027",
@@ -472,10 +781,20 @@
         "Education",
         "B1"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "der",
-      "gender": "masculine"
+      "gender": "masculine",
+      "example": {
+        "de": "Für den Sprachkurs melde ich mich online an.",
+        "en": "I register for the language course online."
+      },
+      "plural": "Sprachkurse",
+      "edition": 31,
+      "related": [
+        "der Vortrag",
+        "die Teilnehmerin"
+      ]
     },
     {
       "id": "v10-lex-0028",
@@ -490,10 +809,20 @@
         "Education",
         "B1"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Jede Teilnehmerin bekommt eine Rückmeldung.",
+        "en": "Each participant receives feedback."
+      },
+      "plural": "Teilnehmerinnen",
+      "edition": 31,
+      "related": [
+        "der Vortrag",
+        "der Sprachkurs"
+      ]
     },
     {
       "id": "v10-lex-0029",
@@ -508,10 +837,23 @@
         "Community",
         "B1"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Beim Sprachenlernen braucht man Geduld.",
+        "en": "Learning languages takes patience."
+      },
+      "usage": "Usually singular in this sense.",
+      "edition": 31,
+      "related": [
+        "sich konzentrieren",
+        "die Lernvoraussetzung"
+      ],
+      "collocations": [
+        "Geduld haben"
+      ]
     },
     {
       "id": "v10-lex-0030",
@@ -526,10 +868,21 @@
         "Wellbeing",
         "B1"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Nach der Reise brauche ich etwas Erholung.",
+        "en": "I need some rest after the trip."
+      },
+      "usage": "Usually singular in this sense.",
+      "edition": 31,
+      "related": [
+        "der Kopfschmerz",
+        "sich ausruhen",
+        "überwältigend"
+      ]
     },
     {
       "id": "v10-lex-0031",
@@ -544,10 +897,20 @@
         "Education",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Die Beratungsstelle informiert über Fördermöglichkeiten.",
+        "en": "The advice center provides information about funding opportunities."
+      },
+      "plural": "Fördermöglichkeiten",
+      "edition": 31,
+      "related": [
+        "die Fördermittel",
+        "das Anreizsystem"
+      ]
     },
     {
       "id": "v10-lex-0032",
@@ -562,10 +925,20 @@
         "Education",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Die Aufgabe fördert die Selbstständigkeit der Kinder.",
+        "en": "The task encourages children to be independent."
+      },
+      "usage": "In a work context this can also mean self-employment.",
+      "edition": 31,
+      "related": [
+        "die Lernvoraussetzung",
+        "die Selbstwirksamkeit"
+      ]
     },
     {
       "id": "v10-lex-0033",
@@ -580,10 +953,20 @@
         "Housing",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "der",
-      "gender": "masculine"
+      "gender": "masculine",
+      "example": {
+        "de": "Die Gemeinde stellt Flächen für den Wohnungsbau bereit.",
+        "en": "The municipality provides land for housing construction."
+      },
+      "usage": "Usually singular in this sense.",
+      "edition": 31,
+      "related": [
+        "die Nachverdichtung",
+        "die Flächennutzung"
+      ]
     },
     {
       "id": "v10-lex-0034",
@@ -598,10 +981,20 @@
         "Housing",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Durch Nachverdichtung entstehen Wohnungen auf bereits bebauten Grundstücken.",
+        "en": "Urban infill creates homes on land that is already developed."
+      },
+      "usage": "Usually singular in this sense.",
+      "edition": 31,
+      "related": [
+        "der Wohnungsbau",
+        "die Flächennutzung"
+      ]
     },
     {
       "id": "v10-lex-0035",
@@ -616,10 +1009,20 @@
         "Housing",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Bei gleichbleibendem Einkommen steigt die Mietbelastung.",
+        "en": "The rent burden increases while income stays the same."
+      },
+      "plural": "Mietbelastungen",
+      "edition": 31,
+      "related": [
+        "der Mietrückstand",
+        "die Preissteigerung"
+      ]
     },
     {
       "id": "v10-lex-0036",
@@ -634,10 +1037,20 @@
         "Transport",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Die neue Buslinie verbessert die Erreichbarkeit der Klinik.",
+        "en": "The new bus route makes the clinic easier to reach."
+      },
+      "usage": "Usually singular in this sense.",
+      "edition": 31,
+      "related": [
+        "erreichbar",
+        "der Arbeitsweg"
+      ]
     },
     {
       "id": "v10-lex-0037",
@@ -652,10 +1065,23 @@
         "Health",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Welche Nebenwirkungen können auftreten?",
+        "en": "What side effects might occur?"
+      },
+      "plural": "Nebenwirkungen",
+      "edition": 31,
+      "related": [
+        "die Vorbeugung",
+        "die Gesundheitsversorgung"
+      ],
+      "collocations": [
+        "mögliche Nebenwirkungen"
+      ]
     },
     {
       "id": "v10-lex-0038",
@@ -670,10 +1096,20 @@
         "Digital life",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Das Verfahren soll die Legitimität der Entscheidung stärken.",
+        "en": "The process is intended to strengthen the legitimacy of the decision."
+      },
+      "usage": "Usually singular in this sense.",
+      "edition": 31,
+      "related": [
+        "anfechten",
+        "die Verhältnismäßigkeit"
+      ]
     },
     {
       "id": "v10-lex-0039",
@@ -688,10 +1124,20 @@
         "Digital life",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "das",
-      "gender": "neuter"
+      "gender": "neuter",
+      "example": {
+        "de": "Das Prüfverfahren umfasst zwei unabhängige Gutachten.",
+        "en": "The review process includes two independent assessments."
+      },
+      "plural": "Prüfverfahren",
+      "edition": 31,
+      "related": [
+        "die Umsetzbarkeit",
+        "die Entscheidungsgrundlage"
+      ]
     },
     {
       "id": "v10-lex-0040",
@@ -706,8 +1152,27 @@
         "Digital life",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending"
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
+      "example": {
+        "de": "Der Verein hat den Beschluss angefochten.",
+        "en": "The association has challenged the decision."
+      },
+      "usage": "In a main clause the prefix separates. The participle is angefochten.",
+      "forms": {
+        "ich": "fechte an",
+        "er/sie": "ficht an",
+        "Past": "focht an",
+        "Perfect": "hat angefochten"
+      },
+      "edition": 31,
+      "related": [
+        "die Legitimität",
+        "die Verhältnismäßigkeit"
+      ],
+      "collocations": [
+        "einen Beschluss anfechten"
+      ]
     },
     {
       "id": "v10-lex-0041",
@@ -722,10 +1187,20 @@
         "Environment",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Die tatsächlichen Emissionseinsparungen blieben hinter den Erwartungen zurück.",
+        "en": "Actual emissions reductions fell short of expectations."
+      },
+      "plural": "Emissionseinsparungen",
+      "edition": 31,
+      "related": [
+        "die Kreislaufwirtschaft",
+        "die Schadstoffbelastung"
+      ]
     },
     {
       "id": "v10-lex-0042",
@@ -740,10 +1215,22 @@
         "Environment",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Nach Ablauf der Übergangsfrist gelten die neuen Regeln.",
+        "en": "The new rules apply once the transition period ends."
+      },
+      "plural": "Übergangsfristen",
+      "edition": 31,
+      "related": [
+        "die Abgabefrist"
+      ],
+      "collocations": [
+        "eine Übergangsfrist einräumen"
+      ]
     },
     {
       "id": "v10-lex-0043",
@@ -758,10 +1245,20 @@
         "Environment",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Wir prüfen die Umsetzbarkeit des Vorschlags.",
+        "en": "We are assessing whether the proposal is feasible."
+      },
+      "usage": "Usually singular in this sense.",
+      "edition": 31,
+      "related": [
+        "das Prüfverfahren",
+        "die Entscheidungsgrundlage"
+      ]
     },
     {
       "id": "v10-lex-0044",
@@ -776,10 +1273,20 @@
         "Media",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Bei der Recherche stieß ich auf widersprüchliche Angaben.",
+        "en": "During my research I came across conflicting information."
+      },
+      "plural": "Recherchen",
+      "edition": 31,
+      "related": [
+        "die Unfehlbarkeit",
+        "die Verlässlichkeit"
+      ]
     },
     {
       "id": "v10-lex-0045",
@@ -794,10 +1301,20 @@
         "Media",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Niemand erhebt Anspruch auf Unfehlbarkeit.",
+        "en": "Nobody claims to be infallible."
+      },
+      "usage": "Usually singular in this sense.",
+      "edition": 31,
+      "related": [
+        "die Recherche",
+        "die Verlässlichkeit"
+      ]
     },
     {
       "id": "v10-lex-0046",
@@ -812,10 +1329,20 @@
         "Health",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Der Kurs vermittelt Übungen zur Vorbeugung von Rückenschmerzen.",
+        "en": "The course teaches exercises to prevent back pain."
+      },
+      "usage": "Usually singular in this sense.",
+      "edition": 31,
+      "related": [
+        "die Nebenwirkung",
+        "die Gesundheitsversorgung"
+      ]
     },
     {
       "id": "v10-lex-0047",
@@ -830,10 +1357,22 @@
         "Health",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Die Studie untersucht die Gesundheitsversorgung auf dem Land.",
+        "en": "The study examines healthcare provision in rural areas."
+      },
+      "usage": "Usually singular in this sense.",
+      "edition": 31,
+      "related": [
+        "die Versicherungskarte",
+        "die Anlaufstelle",
+        "die Nebenwirkung",
+        "die Vorbeugung"
+      ]
     },
     {
       "id": "v10-lex-0048",
@@ -848,10 +1387,23 @@
         "Community",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Für das Projekt wurden Fördermittel bewilligt.",
+        "en": "Funding has been approved for the project."
+      },
+      "usage": "Plural only in this sense. Use a plural verb even though English funding is singular.",
+      "edition": 31,
+      "related": [
+        "die Fördermöglichkeit",
+        "das Anreizsystem"
+      ],
+      "collocations": [
+        "Fördermittel beantragen"
+      ]
     },
     {
       "id": "v10-lex-0049",
@@ -866,10 +1418,20 @@
         "Work",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "das",
-      "gender": "neuter"
+      "gender": "neuter",
+      "example": {
+        "de": "Das Anreizsystem belohnt langfristiges Handeln.",
+        "en": "The incentive system rewards long-term thinking."
+      },
+      "plural": "Anreizsysteme",
+      "edition": 31,
+      "related": [
+        "die Fördermöglichkeit",
+        "die Fördermittel"
+      ]
     },
     {
       "id": "v10-lex-0050",
@@ -884,10 +1446,20 @@
         "Work",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Vor Beginn des Projekts klären wir die Verantwortlichkeiten.",
+        "en": "We clarify who is responsible for what before the project starts."
+      },
+      "plural": "Verantwortlichkeiten",
+      "edition": 31,
+      "related": [
+        "die Nachbesetzung",
+        "die Aufgabenverteilung"
+      ]
     },
     {
       "id": "v10-lex-0051",
@@ -902,10 +1474,20 @@
         "Work",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Das Gericht prüft die Verhältnismäßigkeit der Maßnahme.",
+        "en": "The court is examining whether the measure is proportionate."
+      },
+      "usage": "Usually singular in this sense.",
+      "edition": 31,
+      "related": [
+        "die Legitimität",
+        "anfechten"
+      ]
     },
     {
       "id": "v10-lex-0052",
@@ -920,10 +1502,19 @@
         "Culture",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Wie lässt sich die gesellschaftliche Wirkung des Projekts messen?",
+        "en": "How can the social impact of the project be measured?"
+      },
+      "plural": "gesellschaftliche Wirkungen",
+      "edition": 31,
+      "related": [
+        "die Leistungsmessung"
+      ]
     },
     {
       "id": "v10-lex-0053",
@@ -938,10 +1529,20 @@
         "Media",
         "B2"
       ],
-      "status": "draft",
-      "reviewStatus": "Original V10 editorial draft; independent linguistic review pending",
+      "status": "published",
+      "reviewStatus": "Context and form pass, Academy Edition. Independent linguistic review pending.",
       "article": "die",
-      "gender": "feminine"
+      "gender": "feminine",
+      "example": {
+        "de": "Die Verlässlichkeit der Daten hängt von der Erhebungsmethode ab.",
+        "en": "The reliability of the data depends on the collection method."
+      },
+      "usage": "Usually singular in this sense.",
+      "edition": 31,
+      "related": [
+        "die Recherche",
+        "die Unfehlbarkeit"
+      ]
     }
   ]
 }

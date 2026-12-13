@@ -100,9 +100,22 @@ print(len(grammar),"grammar topics", count(grammar,"example"),"distinct examples
 patterns=read("patterns-v10")["items"]
 print(len(patterns),"pattern variants",count(patterns,"sourceId"),"source IDs", count(patterns,"de"),"distinct outputs")
 gym=sum((read("gym-"+l)["questions"] for l in ["A1","A2","B1","B2"]),[])
+sentences = {x["id"]:x for x in ref["sentences"]}
+cards = {x["id"]:x for x in lex}
+for x in lex:
+    if x.get("edition")==31:
+        assert x["related"] and set(x["related"]) <= {v["de"] for v in lex}
 for q in gym:
+    if q["mode"].startswith("sentence"):
+        s = sentences[q["source_id"]]
+        assert (s["de"],s["en"],s["level"]) == (q["german"],q["english"],q["level"])
+        if q["options"]:
+            assert q["options"][q["correct"]] == s["en"]
+    if q.get("entryId"):
+        assert q["context"] == cards[q["entryId"]]["example"]
     if q["options"]:
         multiple(q)
+print(sum(q["mode"].startswith("sentence") for q in gym),"aligned sentence exercises",sum("entryId" in q for q in gym),"context links")
 print(len(gym),"gym variants",count(gym,"source_id"),"source IDs",count(gym,"german"),"distinct German strings")
 print(len(read("certification-mocks")),"online papers")
 print("New audio cue counts", {k:len(v) for k,v in clips.items()})

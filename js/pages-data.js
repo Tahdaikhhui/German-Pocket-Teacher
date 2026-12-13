@@ -26,7 +26,7 @@ export async function pagesFetch(url, options) {
   const response = await fetch(
     String(url) +
       ".gz" +
-      (["lexicon.v2", "speech-map", "lessons.v2", "domains-v14"].includes(name)
+      (["gym-A1","gym-A2","gym-B1","gym-B2","lexicon.v2", "speech-map", "lessons.v2", "domains-v14"].includes(name)
         ? "?v=academy31"
         : ""),
     options,

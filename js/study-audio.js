@@ -450,7 +450,7 @@ async function loadIndexes() {
     try {
       if (section === "scenarios")
         scenes = (await import("./scene-clips.js?v=academy31")).sceneClips;
-      if (["academy","reading","library","practice","review","notebook","mastery"].includes(section))
+      if (["academy","reading","gym","library","practice","review","notebook","mastery"].includes(section))
         scenes = await import("./academy-clips.js?v=academy31").then(m=>m.academyClips).catch(()=>({}));
       const tables = [];
       if (
