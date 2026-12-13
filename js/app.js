@@ -77,6 +77,29 @@ function safeImport(v, depth = 0) {
     );
   return false;
 }
+// Dictation stores one array of checked attempts per domain.
+function validDictation(key, rows) {
+  if (!Array.isArray(rows) || rows.length > 100) return false;
+  const domain = key.slice("pocket2:atlas:dictation:".length);
+  const seen = new Set();
+  for (const row of rows) {
+    if (
+      !row ||
+      typeof row.id !== "string" ||
+      !row.id.startsWith(domain + "-") ||
+      !/^\d+$/.test(row.id.slice(domain.length + 1)) ||
+      seen.has(row.id) ||
+      typeof row.draft !== "string" ||
+      row.draft.length > 400 ||
+      typeof row.exact !== "boolean" ||
+      !Number.isInteger(row.coverage) ||
+      row.coverage < 0 || row.coverage > 100 ||
+      !Number.isFinite(row.time) || row.time < 0
+    ) return false;
+    seen.add(row.id);
+  }
+  return true;
+}
 function resources() {
   dest.innerHTML =
     '<p><a href="/German-Pocket-Teacher/library/">Explore the study vocabulary</a> · <a href="/German-Pocket-Teacher/notebook/">My vocabulary notebook</a></p>' +
@@ -169,8 +192,7 @@ function resources() {
           k.startsWith("pocket2:gram-draft:") ||
           k.startsWith("pocket2:foundation:draft:") ||
           k.startsWith("pocket2:foundation:typed:") ||
-          /^pocket2:domain:[\w-]+:draft$/.test(k) ||
-          /^pocket2:atlas:dictation:[\w-]+$/.test(k)
+          /^pocket2:domain:[\w-]+:draft$/.test(k)
         ) {
           if (typeof v !== "string" || v.length > 16000) continue;
         }
@@ -183,6 +205,8 @@ function resources() {
                 !/^(?:start|[AB][12])-\d{2}$/.test(id),
             ))
         )
+          continue;
+        if (k.startsWith("pocket2:atlas:dictation:") && !validDictation(k, v))
           continue;
         if (!safeImport(v)) continue;
         const raw = JSON.stringify(v);

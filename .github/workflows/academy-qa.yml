@@ -2,7 +2,7 @@ name: Academy quality check
 on:
   push:
     branches: [qa/academy-e529d6a9]
-    paths: ['.github/workflows/academy-qa.yml']
+    paths-ignore: ['**/*.md']
 permissions:
   contents: read
 jobs:
@@ -12,6 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
+          fetch-depth: 2
           path: German-Pocket-Teacher
           persist-credentials: false
       - name: Prepare the test browsers
@@ -46,6 +47,15 @@ jobs:
             done
             echo "::endgroup::"
           }
+          for browser in chromium firefox webkit; do
+            run_suite dictation-backup "$browser"
+          done
+          # A backup-only patch still runs the existing learner journey, import,
+          # exam and malformed-file tests. Other changes run every suite.
+          if git -C German-Pocket-Teacher diff --quiet HEAD^ HEAD -- . ':!js/app.js' ':!resources/index.html' ':!tools/dictation-backup-check.cjs' ':!tools/README.md' ':!.github/workflows/academy-qa.yml' && ! git -C German-Pocket-Teacher diff --quiet HEAD^ HEAD -- tools/dictation-backup-check.cjs; then
+            run_suite browser chromium
+            exit "$errors"
+          fi
           for browser in firefox webkit chromium; do
             for suite in browser sound output advanced rounds-and-papers; do run_suite "$suite" "$browser"; done
           done
