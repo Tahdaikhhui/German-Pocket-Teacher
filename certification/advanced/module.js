@@ -1,10 +1,11 @@
-import {checkStudyClips} from '/German-Pocket-Teacher/js/study-audio.js';
+import {outputReady,prepareStudyClips,playStudyClip} from '/German-Pocket-Teacher/js/study-audio.js';
 import {pagesFetch} from '../../js/pages-data.js';
 import {speakGerman,stopGerman,voicePanelHTML,mountVoiceChoice} from '/German-Pocket-Teacher/js/voice-v182.js';
 const app=document.querySelector('#advancedApp');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const query=new URLSearchParams(location.search);const level=['B1','B2'].includes(query.get('level'))?query.get('level'):'B1';const setNo=Number(query.get('set'));const mod=['reading','listening','writing','speaking'].includes(query.get('module'))?query.get('module'):'reading';const labels={reading:'Lesen · Reading',listening:'Hören · Listening',writing:'Schreiben · Writing',speaking:'Sprechen · Speaking'};
 const slug=()=>`pocket2:certification:advanced:${level}:${setNo}:${mod}`;
+let preparedAudio=null, preparedSlow=null;
 let data=null,set=null,state=null,tick=null,recorder=null,stream=null,recordedURL=null,recordedParts=[],disposeVoice=()=>{};
 const href=(item,module)=>`/German-Pocket-Teacher/certification/advanced/session/?level=${item.level}&set=${item.number}&module=${module}`;
 function load(){try{let o=JSON.parse(localStorage.getItem(slug())||'null');return o&&o.version===1&&o.status&&typeof o.deadline==='number'?o:null}catch{return null}}
@@ -20,8 +21,14 @@ function start(){disposeVoice();app.innerHTML=`${nav()}<section class="adv-hero"
  if(mod==='listening'){
   const note=document.querySelector('#advPreflight');begin.disabled=true;
   note.textContent='Checking listening audio…';
-  const ok=await checkStudyClips([set.listeningAudio],'de');
-  if(!ok){note.textContent='The listening clip could not load. No timer has started. Try again or use the transcript below.';begin.disabled=false;return}
+  stopGerman();
+  const output=outputReady();
+  preparedAudio=await prepareStudyClips([set.listeningAudio],'de');
+  if(!preparedAudio||!(await output)){
+   preparedAudio=preparedSlow=null;
+   note.textContent='Listening audio or playback could not start. No timer has started. Check your speakers and connection, then retry or use the transcript below.';begin.disabled=false;return
+  }
+  preparedSlow=await prepareStudyClips([set.listeningAudio],'de',{slow:true,prepared:preparedAudio})||null;
  }
  const t=Date.now();state={version:1,status:'running',startedAt:t,deadline:t+minutes(mod)*60000,submittedAt:null,answers:{},draft:'',checked:false,transcriptOpened:false};save();exam()}}
 function questions(items){return items.map((q,i)=>`<fieldset class="adv-question"><legend>${i+1}. ${esc(q.prompt)}</legend>${q.options.map((opt,j)=>`<label class="adv-option"><input type="radio" name="q${i}" data-q="${i}" value="${j}" ${state.answers[i]===j?'checked':''}><span>${esc(opt)}</span></label>`).join('')}</fieldset>`).join('')}
@@ -33,7 +40,15 @@ function exam(){disposeVoice();if(state.status!=='running')return results();if(l
  const draft=document.querySelector('#advDraft');if(draft){const count=()=>{document.querySelector('#advWordCount').textContent=`${(draft.value.trim().match(/\S+/g)||[]).length} words · autosaved`};draft.addEventListener('input',()=>{state.draft=draft.value;save();count()});count()}
  if(document.querySelector('.voice-v191-panel'))disposeVoice=mountVoiceChoice(document.querySelector('.voice-v191-panel'));
  const voice=document.querySelector('#advTTS');if(voice){const out=document.querySelector('#advVoiceStatus');
- const play=slow=>speakGerman(set.listeningAudio,{slow,onStatus:msg=>{out.textContent=msg}});
+ const play=slow=>{
+  if(left()===0){submit(true);return}
+  stopGerman();
+  const normalOnly=slow&&preparedAudio&&!preparedSlow;
+  const started=playStudyClip(set.listeningAudio,'de',{slow:slow&&!normalOnly,prepared:slow?preparedSlow||preparedAudio:preparedAudio,onStatus:msg=>{
+   out.textContent=(normalOnly?'Slow audio could not be prepared. Using Normal. ':'')+msg
+  }});
+  if(!started)out.textContent='This audio could not start. Try again or use the transcript.';
+ };
  voice.onclick=()=>play(false);document.querySelector('#advSlow').onclick=()=>play(true);document.querySelector('#advAudioStop').onclick=()=>{stopGerman();out.textContent='Playback stopped.'};}
  const tr=document.querySelector('#advTranscript');if(tr)tr.onclick=()=>{state.transcriptOpened=true;save();document.querySelector('#advTranscriptText').innerHTML=`<div class="adv-warn">Transcript revealed: do not treat this attempt as blind listening.</div><p class="adv-transcript" lang="de">${esc(set.listening)}</p>`;tr.disabled=true};
  document.querySelector('#advSubmit').onclick=()=>{if(!window.confirm('Finish this practice module and reveal review information?'))return;submit(false)};
@@ -41,7 +56,7 @@ function exam(){disposeVoice();if(state.status!=='running')return results();if(l
  const stopBtn=document.querySelector('#advStop');if(stopBtn)stopBtn.onclick=()=>{if(recorder?.state==='recording')recorder.stop();stopBtn.disabled=true;if(recordBtn)recordBtn.disabled=false};
  clearInterval(tick);tick=setInterval(()=>{const clock=document.querySelector('#advClock');if(!clock){clearInterval(tick);return}const t=left();clock.textContent=time(t);clock.classList.toggle('urgent',t<=120);if(t===0)submit(true)},1000)
 }
-function submit(expired){if(!state||state.status!=='running')return;state.status=expired?'expired':'submitted';state.submittedAt=Date.now();save();clearInterval(tick);stopGerman();if(recorder?.state==='recording')recorder.stop();stream?.getTracks().forEach(t=>t.stop());results()}
+function submit(expired){if(!state||state.status!=='running')return;state.status=expired?'expired':'submitted';state.submittedAt=Date.now();save();clearInterval(tick);stopGerman();preparedAudio=preparedSlow=null;if(recorder?.state==='recording')recorder.stop();stream?.getTracks().forEach(t=>t.stop());results()}
 function results(){disposeVoice();const qs=mod==='reading'?set.readingQuestions:set.listeningQuestions;const scored=mod==='reading'||mod==='listening';let correct=0;if(scored)for(let i=0;i<qs.length;i++)if(state.answers[i]===qs[i].answer)correct++;const next={reading:'listening',listening:'writing',writing:'speaking',speaking:null}[mod];app.innerHTML=`${nav()}<section class="adv-hero"><span class="cp-pill">${level} · SET ${set.number} · ${esc(labels[mod])}</span><h1>${state.status==='expired'?'Time expired — practice ended':'Module practice saved'}</h1><p>${esc(set.title)} · Short-form skill practice, not a Goethe certificate result.</p></section><section class="cp-panel"><h2>Review</h2>${scored?`<p class="cp-result">${correct} / ${qs.length} answers matched the practice key.</p><p class="adv-warn">Provisional practice feedback only. This short drill is not a full ${level} module or an official score.</p>${qs.map((q,i)=>`<div class="cp-panel" style="margin:.75rem 0"><strong>${i+1}. ${esc(q.prompt)}</strong><p>Your answer: ${Number.isInteger(state.answers[i])?esc(q.options[state.answers[i]]):'Not answered'}</p><p class="cp-key">Model answer: ${esc(q.options[q.answer])}</p></div>`).join('')}`:`<p class="adv-feedback">Your ${mod==='writing'?'writing draft':'speaking practice'} is marked as attempted. It has not been scored automatically.</p>${mod==='writing'?`<h3>Your draft</h3><p class="adv-transcript" lang="de">${esc(state.draft||'No draft saved.')}</p>`:`<p>Review your spoken response using the checklist and, if possible, get feedback from a partner or teacher.</p>`}<ul class="adv-criteria"><li>Communicative goal and relevance</li><li>Coherent structure and clear progression</li><li>Appropriate vocabulary and grammar</li><li>${mod==='speaking'?'Pronunciation, interaction and response to questions':'Appropriate register and spelling'}</li></ul>`}${mod==='listening'?`<details open><summary>Listening transcript</summary><p class="adv-transcript" lang="de">${esc(set.listening)}</p></details>`:''}<div class="adv-actions">${next?`<a class="cp-button" href="${href(set,next)}">Continue to ${esc(labels[next])} →</a>`:set.number<(data.sets.filter(x=>x.level===level).length)?`<a class="cp-button" href="${href(data.sets.find(x=>x.level===level&&x.number===set.number+1),'reading')}">Next training set →</a>`:`<a class="cp-button" href="/German-Pocket-Teacher/certification/advanced/?level=${level}">Return to level catalogue</a>`}<a class="cp-button secondary" href="/German-Pocket-Teacher/certification/advanced/?level=${level}">All modules</a><button class="cp-button secondary" id="advRestart">Retry this drill</button></div></section>`;document.querySelector('#advRestart').onclick=()=>{if(confirm('Erase this module attempt, including answers, drafts and timer?')){localStorage.removeItem(slug());state=null;start()}}}
 pagesFetch('/German-Pocket-Teacher/data/advanced-certification-v16_4.json').then(r=>{if(!r.ok)throw Error('Missing B1/B2 training data');return r.json()}).then(d=>{data=d;if(location.pathname.includes('/session/')){set=data.sets.find(x=>x.level===level&&x.number===setNo);if(!set){app.innerHTML='<div class="cp-panel">Training set not found. <a href="/German-Pocket-Teacher/certification/advanced/">Browse available modules</a>.</div>';return}state=load();if(state){if(state.status==='running')exam();else results()}else start()}else catalog()}).catch(e=>{app.textContent='Cannot load the exam modules. Deploy the complete website including the /data directory. '+e.message});
 

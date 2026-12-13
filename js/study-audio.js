@@ -98,9 +98,9 @@ export function hasStudyClip(text, lang = "de") {
 
 
 // Verify actual bundled media without playing or exposing the listening content.
-export async function prepareStudyClips(texts, lang = "de") {
+export async function prepareStudyClips(texts, lang = "de", { slow = false, prepared } = {}) {
   const Ctx = Context(),
-    passages = texts.map((text) => resolveAudio(text, lang));
+    passages = texts.map((text) => resolveAudio(text, lang, slow));
   if (!Ctx || !passages.length || passages.some((parts) => !parts?.length)) return false;
   // A stitched passage can span several files. Validate every part and retain
   // every decoded buffer so no later network fetch is needed to finish it.
@@ -111,6 +111,7 @@ export async function prepareStudyClips(texts, lang = "de") {
     checker = new Ctx();
     const checks = Promise.all(
       [...new Set(cues.map(([file]) => file))].map(async (file) => {
+        if (prepared?.has(file)) return [file, prepared.get(file)];
         const response = await fetch(new URL(file, root), {
           signal: controller.signal,
         });
