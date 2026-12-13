@@ -1,0 +1,61 @@
+name: Academy quality check
+on:
+  push:
+    branches: [qa/academy-e529d6a9]
+    paths: ['.github/workflows/academy-qa.yml']
+permissions:
+  contents: read
+jobs:
+  academy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: e529d6a9b68020b8444bcd0d0737660d97a1a77b
+          path: German-Pocket-Teacher
+          persist-credentials: false
+      - name: Prepare the test browsers
+        run: |
+          npm install --no-save --ignore-scripts --no-fund --no-audit playwright@1.56.1 axe-core@4.10.3
+          ./node_modules/.bin/playwright install --with-deps chromium firefox webkit
+      - name: Check routes, accessibility, sound, exam scoring and learner workflows
+        shell: bash
+        run: |
+          python3 -m http.server 8321 --bind 127.0.0.1 >server.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          curl -fsS --retry 5 --retry-connrefused http://127.0.0.1:8321/German-Pocket-Teacher/ -o /dev/null
+          errors=0
+          run_suite() {
+            echo "::group::$1 in $2"
+            if ENGINE="$2" timeout 300s node "German-Pocket-Teacher/tools/$1-check.cjs" >"$1-$2.log" 2>&1
+            then
+              echo "PASS $1 in $2" >> "$GITHUB_STEP_SUMMARY"
+            else
+              echo "FAIL $1 in $2" >> "$GITHUB_STEP_SUMMARY"
+              errors=$((errors+1))
+            fi
+            cat "$1-$2.log"
+            for img in failure-*.jpg; do
+              if [[ -f "$img" ]]; then mv "$img" "$2-$img"; fi
+            done
+            echo "::endgroup::"
+          }
+          for suite in routes accessibility media; do run_suite "$suite" chromium; done
+          for browser in chromium firefox webkit; do
+            for suite in browser sound output; do run_suite "$suite" "$browser"; done
+          done
+          exit "$errors"
+      - name: Keep test output for review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: academy-reports
+          retention-days: 7
+          path: |
+            ./*.log
+            ./*.jpg
+            ./routes-check.json
+            ./axe.json
+            ./audio-scan.json
