@@ -31,7 +31,27 @@ const modules = require("../data/academy.json").modules;
     await p.selectOption("#v20Level", "B2");
     await p.locator("#v20PlanForm button").first().click();
     await p.waitForSelector("#v20PlanStatus:not(:empty)");
-    await go("");
+    // Hold the home module so the first painted link can be tested independently.
+    let resume;
+    const gate = new Promise((resolve) => {
+      resume = resolve;
+    });
+    const homeModule = "**/js/home-v20.js*";
+    await p.route(homeModule, async (route) => {
+      await gate;
+      await route.continue();
+    });
+    await p.goto(root, { waitUntil: "commit" });
+    try {
+      const picker = p.locator("[data-course-picker]");
+      await picker.waitFor({ state: "visible" });
+      assert.equal(await p.locator("#gpt-start").count(), 0);
+      assert.match(await picker.getAttribute("href"), /academy\/$/);
+    } finally {
+      resume();
+    }
+    await p.waitForSelector("#gpt-start");
+    await p.unroute(homeModule);
     await p.waitForSelector(".day31");
     assert.match(await p.getAttribute("#gpt-start", "href"), /B2-01/);
     assert.match(
