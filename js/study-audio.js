@@ -1,5 +1,5 @@
 import { clips } from "./study-audio-index.js";
-import { neuralClips } from "./neural-audio-index.js?v=pronunciation-dec12";
+import { neuralClips } from "./neural-audio-index.js?v=verified-slow-dec13";
 
 // The welcome page uses the small original phrase bank. Other surfaces also load
 // the expanded lookup index. Audio bytes are fetched only on demand.
@@ -95,13 +95,16 @@ export function hasNewStudyClip(text, lang = "de") {
 export function hasStudyClip(text, lang = "de") {
   return Boolean(Context() && resolveAudio(text, lang));
 }
-const cueFor = (text, lang) => resolveAudio(text, lang)?.[0];
+
 
 // Verify actual bundled media without playing or exposing the listening content.
 export async function prepareStudyClips(texts, lang = "de") {
   const Ctx = Context(),
-    cues = texts.map((text) => cueFor(text, lang));
-  if (!Ctx || !cues.length || cues.some((cue) => !cue)) return false;
+    passages = texts.map((text) => resolveAudio(text, lang));
+  if (!Ctx || !passages.length || passages.some((parts) => !parts?.length)) return false;
+  // A stitched passage can span several files. Validate every part and retain
+  // every decoded buffer so no later network fetch is needed to finish it.
+  const cues = passages.flat();
   let checker, timer;
   const controller = new AbortController();
   try {
