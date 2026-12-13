@@ -1,5 +1,7 @@
 # Academy maintenance
 
+[Academy Edition release evidence and open work](ACADEMY-QUALITY.md)
+
 The root of the gh-pages branch is the published build. There is no runtime package installation. Run a static server from the parent of a checkout named German-Pocket-Teacher, using port 8321. Use the same case for the directory and URL.
 
 For local checks, install Playwright and axe-core in the parent directory and install the Playwright browsers. Run the scripts from outside the checkout so the generated reports and failed-test screenshots remain local. CHROME_PATH optionally selects a local Chromium executable.
