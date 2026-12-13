@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           path: German-Pocket-Teacher
           persist-credentials: false
@@ -18,9 +18,14 @@ jobs:
         run: |
           npm install --no-save --ignore-scripts --no-fund --no-audit playwright@1.56.1 axe-core@4.10.3
           ./node_modules/.bin/playwright install --with-deps chromium firefox webkit
-      - name: Check multi-question rounds, printable papers, accessibility and routes
+      - name: Check routes, accessibility, sound, exam scoring and learner workflows
         shell: bash
         run: |
+          sudo apt-get install -y --no-install-recommends pulseaudio pulseaudio-utils
+          pulseaudio --start --exit-idle-time=-1
+          pactl load-module module-null-sink sink_name=academy rate=44100
+          pactl set-default-sink academy
+          pactl list short sinks
           python3 -m http.server 8321 --bind 127.0.0.1 >server.log 2>&1 &
           server=$!
           trap 'kill "$server" || true' EXIT
@@ -41,16 +46,17 @@ jobs:
             done
             echo "::endgroup::"
           }
-          for browser in chromium firefox webkit; do
-            run_suite rounds-and-papers "$browser"
+          for browser in firefox webkit chromium; do
+            for suite in browser sound output advanced rounds-and-papers; do run_suite "$suite" "$browser"; done
           done
-          run_suite routes chromium
-          node German-Pocket-Teacher/tools/accessibility-check.cjs gym/ 'gym/?level=B2' certification/materials/ 'certification/materials/?level=A2&test=2' 'certification/materials/?level=A1&test=2' >printable-access.log 2>&1 || errors=$((errors+1))
-          cat printable-access.log
+          for suite in routes accessibility media; do run_suite "$suite" chromium; done
+          mv axe.json base-axe.json
+          node German-Pocket-Teacher/tools/accessibility-check.cjs gym/ 'gym/?level=B2' certification/materials/ 'certification/materials/?level=A2&test=2' 'certification/materials/?level=A1&test=2' 'certification/advanced/session/?level=B2&set=1&module=listening' >extra-access.log 2>&1 || errors=$((errors+1))
+          cat extra-access.log
           exit "$errors"
       - name: Keep test output for review
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: academy-reports
           retention-days: 7
@@ -58,4 +64,5 @@ jobs:
             ./*.log
             ./*.jpg
             ./routes-check.json
-            ./axe.json
+            ./*axe.json
+            ./audio-scan.json

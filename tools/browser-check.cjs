@@ -43,6 +43,7 @@ const run = async () => {
     } catch (e) {
       fail.push(name);
       console.log("FAIL", name, e.message.slice(0, 400));
+      console.log("Page", p.url(), (await p.locator("body").innerText()).slice(0, 450));
       await p.screenshot({ path: "failure-" + name + ".jpg" });
     }
   };
@@ -199,16 +200,25 @@ const run = async () => {
     }
   });
   await test("bad-audio", async () => {
-    await p.route("**/*.mp3", (r) => r.fulfill({ body: "broken" }));
+    // Limit the simulated media failure to the preflight request after the
+    // page loads. Routing before navigation also disables WebKit's HTTP cache.
+    await goto("certification/mock/?level=A1&test=49");
+    await is("#cpBegin");
+    let intercepted = 0;
+    await p.route("**/*.mp3", (r) => {
+      intercepted++;
+      return r.fulfill({ contentType: "audio/mpeg", body: "broken" });
+    });
     try {
-      await goto("certification/mock/?level=A1&test=49");
       await click("#cpBegin");
       await p.waitForFunction(() =>
         document
           .querySelector("#cpAudioReadiness")
           ?.innerText.includes("not load"),
       );
+      assert(intercepted > 0, "corrupt recording was never requested");
       assert.equal(await read("certification:a1-49:v19"), null);
+      assert.equal(await p.locator("#cpClock").count(), 0);
     } finally {
       await p.unroute("**/*.mp3");
     }
