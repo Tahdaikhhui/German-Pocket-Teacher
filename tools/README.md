@@ -5,7 +5,7 @@ The root of the gh-pages branch is the published build. There is no runtime pack
 For local checks, install Playwright and axe-core in the parent directory and install the Playwright browsers. Run the scripts from outside the checkout so the generated reports and failed-test screenshots remain local. CHROME_PATH optionally selects a local Chromium executable.
 
 - The browser-check.cjs suite uses a fresh browser context, memory-only microphone simulation in Chromium, and no learner profile. Set ENGINE to chromium, firefox or webkit.
-- The routes-check.cjs suite covers static files and selected parameterised learning routes at three viewport widths.
+- The routes-check.cjs suite covers static files and selected parameterised learning routes at six viewport widths.
 - The accessibility-check.cjs suite checks both themes with axe-core. Manual keyboard and assistive technology testing still matters.
 - The media-check.cjs suite decodes the local MP3 collection, checks cue bounds and sample peaks, runs each exam preflight, compares answer keys and tests score and timer boundaries. It does not assess pronunciation or translation quality.
 
@@ -17,7 +17,7 @@ For a site mounted at the root of a Netlify or Cloudflare Pages domain, run pyth
 
 Run sound-check.cjs to verify both single and composed German cues, activity coverage, replay of listening clues, saved word practice, interruption, seeking and resume. Run output-check.cjs on each engine to test offline waveform rendering and output failure handling. Inspect its playback result separately. A successful offline render does not show that a speaker worked.
 
-The sound-core, sound-dialogue, sound-gym, sound-domain and sound-pattern modules contain exact-text lookups for the corresponding s-*.mp3 files. Publish lookup and audio changes together. The domain player combines only matching clauses separated by a comma and und or by a quotation. A short silence separates the clips. Existing native examples and the other published voice indexes remain in use.
+The sound-core, sound-dialogue, sound-gym, sound-domain and sound-pattern modules contain exact-text lookups for the corresponding s-*.mp3 files. Publish lookup and audio changes together. The domain player uses a 420 ms pause for paired sentences and a shorter pause for quotations. The previous clause format is still supported for saved material. Existing native examples and the other published voice indexes remain in use.
 
 The player trims excess silence and balances active speech before playback. Its time stretch uses waveform similarity overlap-add at 0.8 speed when no dedicated slow clip exists. The media check measures active-frame signal level, verifies a known frequency after stretching, and validates clip and answer boundaries. Review pronunciation, phrasing, joined clauses and translation separately with a German speaker.
 
@@ -33,3 +33,8 @@ Use `node German-Pocket-Teacher/tools/advanced-check.cjs` with the same engine s
 Run `node German-Pocket-Teacher/tools/dictation-backup-check.cjs` for a download and restore with synthetic dictation records in an isolated profile. It compares all restored rows with the exported values and checks how the importer handles newer local notes and malformed records.
 
 The `mock-recovery-check.cjs` test simulates a temporary server error on first load and a longer outage during a timed exam. It verifies that the initial read retries only once and that resuming keeps the original deadline and selected answer.
+
+
+See the [production review](RELEASE-REVIEW.md) and the [curriculum map](CURRICULUM-MAP.md). Run `node German-Pocket-Teacher/tools/scenarios-check.cjs` from the parent directory for both situations in all ten units. Use a disposable profile. The script creates synthetic learner records and tests an interrupted request locally.
+
+After changing `js/journey-clips.js` or `js/sound-core.js`, rebuild the packed lookup with `python3 tools/pack-speech.py` from the checkout. Ship `js/scene-clips.js`, the matching scene audio and `data/scenarios.json` together. Bump the associated cache versions when changing clips.
