@@ -1,8 +1,9 @@
+import {earTraining,linesOf} from './ear-training.js';
 import {logEvent} from './core.js';
 import {remember} from './journey.js';
 import {announce,hasStudyClip,playStudyClip} from './study-audio.js';
 import {nativeWords} from './native-word-index.js';
-import {voicePanelHTML,mountVoiceChoice,stopGerman} from './voice-v182.js';
+import {speakGerman,voicePanelHTML,mountVoiceChoice,stopGerman} from './voice-v182.js';
 /* V16.1 · Start from Zero, an independent, real Pre-A1 learner pathway.
  * The course is curated foundational practice, not counted in the audited dictionary.
  * All interactions are same-origin and progress stays in localStorage, with existing backup coverage.
@@ -20,10 +21,7 @@ function href(unit){return prefix+'?unit='+encodeURIComponent(unit.id)}
 function playButton(text,label='Listen',pace='',spokenLabel=text){return `<button type="button" class="fz-play" data-fz-voice="${E(text)}" data-fz-pace="${E(pace)}" aria-label="${E(label)}: ${E(spokenLabel)}">${icon('volume',16)} ${E(label)}</button>`}
 function playbackPair(text,label='German sentence'){if(!hasStudyClip(text))return '';return `<div class="fz-actions fz-playback" role="group" aria-label="${E(label)} playback speed"> ${playButton(text,'Normal','normal',label)}${playButton(text,'Slow','slow',label)}<p class="fz-hint" role="status" data-study-playback-status></p></div>`}
 function englishPlayback(text){if(!hasStudyClip(text,'en'))return '';return `<div class="fz-actions fz-playback" role="group" aria-label="English meaning playback"><button type="button" class="fz-play" data-fz-english="${E(text)}" data-fz-pace="normal" aria-label="English · Normal: ${E(text)}">English · Normal</button><button type="button" class="fz-play" data-fz-english="${E(text)}" data-fz-pace="slow" aria-label="English · Slow: ${E(text)}">English · Slow</button><p class="fz-hint" role="status" data-study-playback-status></p></div>`}
-let recordedAudio, recordedStatus;
-function stopRecording(message='Playback stopped.'){
- if(recordedAudio){announce('','stopped');recordedAudio.pause();recordedAudio=null;if(recordedStatus)recordedStatus.textContent=message;recordedStatus=null}
-}
+
 const nativeAudioURL=clip=>clip.external||new URL('../assets/native-examples/'+clip.file,import.meta.url).href;
 function recordedButtons(word){
  const clip=nativeWords[word];
@@ -31,16 +29,9 @@ function recordedButtons(word){
  return `<div class="fz-actions fz-recorded" role="group" aria-label="Recorded pronunciation: ${E(word)}"><button type="button" class="fz-play" data-fz-recording="${E(word)}" data-rate="1" aria-label="Normal recording: ${E(word)}">${icon('volume',16)} Normal</button><button type="button" class="fz-play" data-fz-recording="${E(word)}" data-rate=".82" aria-label="Slow recording: ${E(word)}">Slow</button><p class="fz-hint" role="status" data-recording-status></p><a hidden class="fz-hint" data-recording-file href="${E(nativeAudioURL(clip))}" target="_blank" rel="noopener">Open recording file</a>${clip.external?`<a class="fz-hint" href="${E(clip.source)}" target="_blank" rel="noopener noreferrer">Open recording source</a>`:""}</div>`;
 }
 function recordPlayback(button){
- const config=nativeWords[button.dataset.fzRecording];if(!config)return;
- stopGerman();stopRecording();
- const out=button.closest('.fz-recorded')?.querySelector('[data-recording-status]');
- const fallback=button.closest('.fz-recorded')?.querySelector('[data-recording-file]');
- if(fallback)fallback.hidden=true;
- const player=new Audio(nativeAudioURL(config));
- recordedAudio=player;recordedStatus=out;player.playbackRate=Number(button.dataset.rate)||1;player.preservesPitch=true;
- const update=msg=>{if(recordedAudio===player)announce(msg,'playing');if(recordedAudio===player&&out)out.textContent=msg};
- player.addEventListener('ended',()=>{if(recordedAudio===player)stopRecording('Playback finished.')},{once:true});
- player.play().then(()=>update('Playing a human recording.')).catch(()=>{if(recordedAudio===player){stopRecording('Audio could not play here. Try opening the recording file directly.');if(fallback)fallback.hidden=false}});
+ const panel=button.closest('.fz-recorded')
+ const out=panel.querySelector('[data-recording-status]'),fallback=panel.querySelector('[data-recording-file]')
+ speakGerman(button.dataset.fzRecording,{slow:Number(button.dataset.rate)<1,onStatus:(m,status)=>{if(out)out.textContent=m;if(fallback)fallback.hidden=status!=='error'}})
 }
 const recordingNote='<p class="fz-hint">Letter names and example words have separate Normal and Slow controls where audio is available. Human example recordings are kept where available; other clips use generated study voices.  <a href="/German-Pocket-Teacher/assets/native-examples/NOTICE.txt">Recording sources and licences</a>.</p>';
 function naturalButton(text){return `<button type="button" class="fz-voice" data-fz-voice="${E(text)}">${icon('sound',16)} Hear German voice</button>`}
@@ -71,14 +62,14 @@ function numbersLab(){
 function attachNumbers(){
  const form=$id('fzNumberForm');if(!form)return;
  const input=$id('fzNumberInput');let shown=Number($id('fzNumberValue').textContent);
- const show=(n)=>{if(!Number.isInteger(n)||n<0||n>100)return false;shown=n;input.value=n;$id('fzNumberValue').textContent=n;$id('fzNumberWord').textContent=curriculum.numbers[n].de;return true};
+ const show=(n)=>{if(!Number.isInteger(n)||n<0||n>100)return false;stopGerman();shown=n;input.value=n;$id('fzNumberValue').textContent=n;$id('fzNumberWord').textContent=curriculum.numbers[n].de;return true};
  form.onsubmit=e=>{e.preventDefault();if(!input.reportValidity())return;show(+input.value)};
  $$('.fz-number-picks [data-pick-number]',app).forEach(b=>b.onclick=()=>show(+b.dataset.pickNumber));
  $id('fzNumberPlay').onclick=()=>playFoundationVoice(curriculum.numbers[shown].de);
 }
 function describeUnit(u,i){remember(u.id);
  if(!get('foundation:done:'+u.id,false))set('foundation:last-unit',u.id);
- const listened=u.listening.de,listenAvailable=hasStudyClip(listened)||!deviceOnly;
+ const listened=u.listening.de,listenAvailable=hasStudyClip(listened);
  const examples=u.examples.map((s,j)=>`<article class="fz-sentence"><div class="fz-sentence-row"><span class="fz-line-num">${String(j+1).padStart(2,'0')}</span><strong lang="de">${linkGermanWords(s.de)}</strong></div><p>${E(s.en)}</p>${playbackPair(s.de)}${englishPlayback(s.en)}</article>`).join('');
  const words=u.vocab.map(v=>{
   const bare=v.de.replace(/^(?:der|die|das) /,'');
@@ -105,6 +96,9 @@ function describeUnit(u,i){remember(u.id);
  <section class="fz-paper fz-completion" id="fzFinish"><h2>8. Complete this unit</h2><p id="fzCompletionMessage" role="status"></p><button type="button" id="fzComplete" class="fz-primary">${isComplete?'✓ Unit completed':'Finish this unit'}</button><div class="fz-bottom-nav"><a href="${i?href(curriculum.units[i-1]):prefix}">← ${i?'Previous unit':'Course overview'}</a>${i+1<curriculum.units.length?`<a class="fz-primary" id="fzNext" href="${href(curriculum.units[i+1])}">Continue → Unit ${i+2} ${icon('play',16)}</a>`:`<a class="fz-primary" href="/German-Pocket-Teacher/courses/A1/">Continue → Start A1 ${icon('play',16)}</a>`}</div><p class="fz-hint">Your progress stays on this device. To transfer it, use <a href="/German-Pocket-Teacher/resources/">Download progress</a>.</p></section>
  </div></div></div>`;
  const qs=$id('fzQuestions');bindQuestions(qs,u.questions,answers,()=>{set('foundation:answers:'+u.id,answers);status()});
+ const panel=$id('fzListen');
+ earTraining(panel,u.id,linesOf(listened).map(de=>({de})));
+ if(panel.querySelector('.ear'))panel.querySelector('details:not(.ear)').before(panel.querySelector('.ear'));
  const textarea=$id('fzDraft');textarea.value=get('foundation:draft:'+u.id,'');textarea.oninput=()=>{set('foundation:draft:'+u.id,textarea.value);$id('fzDraftStatus').textContent='Draft autosaved on this device.'};
  $id('fzSaveDraft').onclick=()=>{$id('fzDraftStatus').textContent=set('foundation:draft:'+u.id,textarea.value)?'Draft saved on this device.':'Storage unavailable.'};
  const typeInput=$id('fzTypeInput'),typeFeedback=$id('fzTypeFeedback');typeInput.value=get('foundation:typed:'+u.id,'');
@@ -121,7 +115,7 @@ function describeUnit(u,i){remember(u.id);
  };status();if(i===3||i===4)attachNumbers();
 }
 function playFoundationVoice(text,rate=1){speech(text,{slow:rate<1})}
-function listenDelegates(){document.addEventListener('stopExample',()=>stopRecording());document.addEventListener('studyplay',e=>{if(e.detail.status==='loading')stopRecording()});app.addEventListener('click',e=>{const r=e.target.closest('[data-fz-recording]');if(r&&app.contains(r)){recordPlayback(r);return}const en=e.target.closest('[data-fz-english]');if(en&&app.contains(en)){stopRecording();stopGerman();const status=en.closest('.fz-playback').querySelector('[data-study-playback-status]');playStudyClip(en.dataset.fzEnglish,'en',{slow:en.dataset.fzPace==='slow',onStatus:message=>{status.textContent=message}});return}const b=e.target.closest('[data-fz-voice]');if(b&&app.contains(b)){stopRecording();const pace=b.dataset.fzPace;speech(b.dataset.fzVoice,{slow:pace?pace==='slow':undefined,allowGenerated:!deviceOnly||hasStudyClip(b.dataset.fzVoice),output:b.closest('.fz-actions')?.querySelector('[data-study-playback-status]')})}})}
+function listenDelegates(){app.addEventListener('click',e=>{const r=e.target.closest('[data-fz-recording]');if(r&&app.contains(r)){recordPlayback(r);return}const en=e.target.closest('[data-fz-english]');if(en&&app.contains(en)){stopGerman();const status=en.closest('.fz-playback').querySelector('[data-study-playback-status]');playStudyClip(en.dataset.fzEnglish,'en',{slow:en.dataset.fzPace==='slow',onStatus:message=>{status.textContent=message}});return}const b=e.target.closest('[data-fz-voice]');if(b&&app.contains(b)){const pace=b.dataset.fzPace;speech(b.dataset.fzVoice,{slow:pace?pace==='slow':undefined,allowGenerated:!deviceOnly||hasStudyClip(b.dataset.fzVoice),output:b.closest('.fz-actions')?.querySelector('[data-study-playback-status]')})}})}
 export async function foundation(){
  try{curriculum=await data('foundation-v16');document.body.classList.add('premium-ui-v16','foundation-v16');
  const current=query.get('unit');const lab=query.get('lab');
@@ -134,7 +128,6 @@ export async function foundation(){
   panel.append(summary);const device=document.createElement('div');device.innerHTML=voicePanelHTML();panel.append(device);
   app.append(panel);dispose=mountVoiceChoice(device.firstElementChild);
  }
- document.querySelector('.v20-voice-stop')?.addEventListener('click',()=>stopRecording());
- listenDelegates();window.addEventListener('pagehide',()=>{stopRecording();stopGerman();dispose();disposeRecorder()},{once:true});
+ listenDelegates();window.addEventListener('pagehide',()=>{stopGerman();dispose();disposeRecorder()},{once:true});
  }catch(err){console.error('Pre-A1 could not load:',err);app.innerHTML=`<div class="fz-shell"><section class="fz-paper"><h1>Start from Zero is temporarily unavailable</h1><p>One of the packaged learning files could not load. Try refreshing; if it persists, reinstall the complete website archive.</p><button onclick="location.reload()">Try again</button><a class="fz-outline" href="/German-Pocket-Teacher/courses/A1/">Open A1</a></section></div>`;}
 }

@@ -1,14 +1,12 @@
 import { nativeWords } from "./native-word-index.js";
 import {
   announce,
+  playNativeClip,
   hasStudyClip,
   playStudyClip,
   stopStudyAudio,
 } from "./study-audio.js";
 
-let activeRecording = null,
-  generation = 0;
-const nativeRoot = new URL("../assets/native-examples/", import.meta.url);
 export const voiceHelpText =
   "No German audio has been published for this item yet.";
 export const letterSpeech = (letter) =>
@@ -45,13 +43,7 @@ export const letterSpeech = (letter) =>
     ß: "Eszett",
   })[letter] || letter;
 export function stopGerman(keep) {
-  generation++;
   stopStudyAudio();
-  if (activeRecording) {
-    activeRecording.pause();
-    activeRecording.reportStop?.();
-    activeRecording = null;
-  }
   document.querySelectorAll("audio").forEach((a) => {
     if (a !== keep && !a.paused) a.pause();
   });
@@ -68,7 +60,6 @@ export function hasOnSiteClip(text, lang = "de") {
 }
 export function speakOnSite(text, lang, options = {}) {
   const {
-    slow = false,
     allowGenerated = true,
     onStatus: report = () => {},
     onDone = () => {},
@@ -82,37 +73,7 @@ export function speakOnSite(text, lang, options = {}) {
   const clip =
     lang === "de" && Object.hasOwn(nativeWords, key) ? nativeWords[key] : null;
   if (clip?.file && !clip.external && /^[a-z0-9-]+\.mp3$/i.test(clip.file)) {
-    const token = generation;
-    const player = new Audio(new URL(clip.file, nativeRoot).href);
-    activeRecording = player;
-    player.reportStop = () => report("Playback stopped.", "stopped");
-    player.playbackRate = slow ? 0.82 : 1;
-    player.preservesPitch = true;
-    if ("webkitPreservesPitch" in player) player.webkitPreservesPitch = true;
-    const current = () => token === generation && activeRecording === player;
-    const finish = (ok, msg) => {
-      if (!current()) return;
-      player.pause();
-      activeRecording = null;
-      onStatus(msg, ok ? "done" : "error");
-      onDone(ok);
-    };
-    player.addEventListener("ended", () => finish(true, "Playback finished."), {
-      once: true,
-    });
-    player.addEventListener(
-      "error",
-      () => finish(false, "The recording could not play. Try again."),
-      { once: true },
-    );
-    onStatus("Loading the recording…", "loading");
-    player
-      .play()
-      .then(() => {
-        if (current()) onStatus("Playing a human recording.", "playing");
-      })
-      .catch(() => finish(false, "The recording could not play. Try again."));
-    return true;
+    return playNativeClip(clip.file, options);
   }
   if (allowGenerated && hasStudyClip(key, lang))
     return playStudyClip(key, lang, options);
@@ -146,7 +107,7 @@ export function voicePanelHTML() {
 export function bindVoicePlayers(root, tracks, { practice = false } = {}) {
   if (!root) return;
   const stop = () => {
-    stopGerman(a);
+    stopGerman();
     root.querySelectorAll("audio").forEach((a) => a.pause());
   };
   root.querySelectorAll("[data-device-track]").forEach((btn) => {

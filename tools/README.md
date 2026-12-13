@@ -9,6 +9,16 @@ For local checks, install Playwright and axe-core in the parent directory and in
 - The accessibility-check.cjs suite checks both themes with axe-core. Manual keyboard and assistive technology testing still matters.
 - The media-check.cjs suite decodes the local MP3 collection, checks cue bounds and sample peaks, runs each exam preflight, compares answer keys and tests score and timer boundaries. It does not assess pronunciation or translation quality.
 
-Run build-mock-audio-coverage.py after changing recordings or exam scripts. The additional index in js/journey-clips.js is paired with the generated German and English MP3 files. Retain the files and index together. The study audio notice lists the speech models. Each recording is requested on demand. The new slow control reuses the same audio at reduced speed when there is no dedicated slow clip.
+Run build-mock-audio-coverage.py after changing recordings or exam scripts. The additional index in js/journey-clips.js is paired with the generated German and English MP3 files. Retain the files and index together. The study audio notice lists the speech models. Each recording is requested on demand.
 
 For a site mounted at the root of a Netlify or Cloudflare Pages domain, run python3 tools/export-static.py ../academy-root and serve the resulting directory. Use a new output directory. Existing browser progress is scoped to the original origin. Use the JSON backup and restore controls when changing hosts.
+
+## Lesson audio
+
+Run sound-check.cjs to verify both single and composed German cues, activity coverage, replay of listening clues, saved word practice, interruption, seeking and resume. Run output-check.cjs on each engine to test offline waveform rendering and output failure handling. Inspect its playback result separately. A successful offline render does not show that a speaker worked.
+
+The sound-core, sound-dialogue, sound-gym, sound-domain and sound-pattern modules contain exact-text lookups for the corresponding s-*.mp3 files. Publish lookup and audio changes together. The domain player combines only matching clauses separated by a comma and und or by a quotation. A short silence separates the clips. Existing native examples and the other published voice indexes remain in use.
+
+The player trims excess silence and balances active speech before playback. Its time stretch uses waveform similarity overlap-add at 0.8 speed when no dedicated slow clip exists. The media check measures active-frame signal level, verifies a known frequency after stretching, and validates clip and answer boundaries. Review pronunciation, phrasing, joined clauses and translation separately with a German speaker.
+
+For a manual release check, start with an unused browser profile. Test an umlaut, 42, an English translation, a joined domain sentence, a listening clue and a line in each of the five levels. Check a failed file, a blocked audio device and a working device. Confirm the sample greeting plays before the timed exam. Refresh after selecting an answer. The clock must continue from the original deadline. No real learner data is needed.

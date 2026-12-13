@@ -3,7 +3,9 @@ import { neuralClips } from "./neural-audio-index.js?v=pronunciation-dec12";
 
 // The welcome page uses the small original phrase bank. Other surfaces also load
 // the expanded lookup index. Audio bytes are fetched only on demand.
-let extra = {};
+import { extract, joinClips, wavURL } from "./speech-dsp.js";
+let extra = {},
+  studio = {};
 const section = location.pathname
   .replace("/German-Pocket-Teacher/", "")
   .split("/")[0];
@@ -25,7 +27,22 @@ if (
   ].includes(section)
 ) {
   try {
-    extra = (await import("./journey-clips.js")).recordings;
+    const tables = ["core"];
+    if (
+      ["sentences", "domains", "mission", "review", "daily"].includes(section)
+    )
+      tables.push("domain");
+    if (["gym", "daily", "review"].includes(section)) tables.push("gym");
+    if (["patterns", "review"].includes(section)) tables.push("pattern");
+    if (section === "certification") tables.push("dialogue");
+    const [old, ...fresh] = await Promise.all([
+      import("./journey-clips.js").catch(() => null),
+      ...tables.map((t) => import("./sound-" + t + ".js").catch(() => null)),
+    ]);
+    extra = old?.recordings || {};
+    studio = Object.assign({}, ...fresh.map((t) => t?.default || {}));
+    if (!old || fresh.includes(null))
+      console.warn("Some audio indexes could not load.");
   } catch {
     console.warn("Additional recordings unavailable");
   }
@@ -36,35 +53,50 @@ export function announce(text, status) {
   );
 }
 let context,
-  player,
-  generation = 0,
-  current,
-  statusSink;
-const assetRoot = new URL("../assets/study-audio/", import.meta.url);
+  active = null;
+const root = new URL("../assets/study-audio/", import.meta.url);
 const Context = () => globalThis.AudioContext || globalThis.webkitAudioContext;
-const neuralFor = (key, lang) =>
-  Object.hasOwn(neuralClips[lang] || {}, key) ? neuralClips[lang][key] : null;
-const cueFor = (text, lang, slow = false) => {
-  const key = String(text ?? "").trim(),
-    fresh = neuralFor(key, lang);
-  if (fresh) return [...(slow ? fresh.slow : fresh.normal), 1];
-  const more = extra[lang];
-  if (more && Object.hasOwn(more, key)) return [...more[key], slow ? 0.82 : 1];
+const lookup = (obj, k) => (obj && Object.hasOwn(obj, k) ? obj[k] : null);
+const neuralFor = (k, l) => lookup(neuralClips[l], k);
+function direct(key, lang, slow) {
+  const current = lang === "de" && lookup(studio, key);
+  if (current) return [...current, slow];
+  const neural = neuralFor(key, lang);
+  if (neural) return [...(slow ? neural.slow : neural.normal), false];
   const name =
     lang === "de" && ["@letter/I", "@letter/Ä", "@letter/Ü"].includes(key)
       ? key.slice(8)
       : key;
-  const bank = clips[lang];
-  return bank && Object.hasOwn(bank, name)
-    ? [...bank[name], slow ? 0.82 : 1]
-    : null;
-};
+  const clip = lookup(extra[lang], key) || lookup(clips[lang], name);
+  return clip ? [...clip, slow] : null;
+}
+export function resolveAudio(text, lang = "de", slow = false) {
+  const key = String(text ?? "")
+      .normalize("NFC")
+      .trim(),
+    one = direct(key, lang, slow);
+  if (one) return [one];
+  if (lang !== "de") return null;
+  // Only recombine complete clauses from the authored domain exercises.
+  let parts;
+  const quote = key.match(/^([^„]+:) „([^“]+)“$/u);
+  if (quote) parts = [quote[1], quote[2]];
+  else if (key.includes(", und ")) {
+    const w = key.indexOf(", und ");
+    parts = [key.slice(0, w) + ".", key.slice(w + 2)];
+  }
+  if (!parts) return null;
+  const result = parts.map((t) => direct(t, lang, slow));
+  return result.every(Boolean) ? result : null;
+}
 export function hasNewStudyClip(text, lang = "de") {
   return Boolean(Context() && neuralFor(String(text ?? "").trim(), lang));
 }
 export function hasStudyClip(text, lang = "de") {
-  return Boolean(Context() && cueFor(text, lang));
+  return Boolean(Context() && resolveAudio(text, lang));
 }
+const cueFor = (text, lang) => resolveAudio(text, lang)?.[0];
+
 // Verify actual bundled media without playing or exposing the listening content.
 export async function prepareStudyClips(texts, lang = "de") {
   const Ctx = Context(),
@@ -76,7 +108,7 @@ export async function prepareStudyClips(texts, lang = "de") {
     checker = new Ctx();
     const checks = Promise.all(
       [...new Set(cues.map(([file]) => file))].map(async (file) => {
-        const response = await fetch(new URL(file, assetRoot), {
+        const response = await fetch(new URL(file, root), {
           signal: controller.signal,
         });
         if (!response.ok) throw new Error("Study clip not available");
@@ -121,128 +153,271 @@ export async function prepareStudyClips(texts, lang = "de") {
 export async function checkStudyClips(texts, lang = "de") {
   return Boolean(await prepareStudyClips(texts, lang));
 }
-export function stopStudyAudio() {
-  generation++;
-  if (player) {
-    try {
-      player.stop();
-    } catch {}
-    player = null;
-  }
-  if (statusSink) {
-    const prior = statusSink;
-    statusSink = null;
-    prior("Playback stopped.", "stopped");
-  }
-  announce("", "stopped");
-}
-export function playStudyClip(
-  text,
-  lang,
-  {
-    slow = false,
-    prepared = null,
-    onStatus: output = () => {},
-    onDone = () => {},
-  } = {},
-) {
-  const cue = cueFor(text, lang, slow),
-    Ctx = Context();
-  if (!cue || !Ctx) return false;
-  stopStudyAudio();
-  const run = generation;
-  const onStatus = (msg, status) => {
+// Only retain a small collection of decoded audio. No learner recordings are cached.
+const cache = new Map();
+function remember(key, value) {
+  cache.delete(key);
+  cache.set(key, value);
+  let bytes = 0;
+  for (const [file, b] of [...cache].reverse()) {
+    bytes += b.length * b.numberOfChannels * 4;
     if (
-      statusSink === onStatus &&
-      ["error", "done", "stopped"].includes(status)
+      bytes > 28 * 1024 * 1024 ||
+      (cache.size > 6 && file === cache.keys().next().value)
     )
-      statusSink = null;
-    output(msg, status);
-    announce(msg, status);
-  };
-  statusSink = onStatus;
-  document.querySelectorAll("audio").forEach((a) => a.pause());
-  const fail = () => {
-    if (generation === run) {
-      onStatus(
-        "Study audio could not play. Tap Play again or read the transcript.",
-        "error",
-      );
-      onDone(false);
-    }
-  };
+      cache.delete(file);
+  }
+  return value;
+}
+async function readFile(file, session, prepared) {
+  if (prepared?.has(file)) return prepared.get(file);
+  if (cache.has(file)) return remember(file, cache.get(file));
+  const r = await fetch(new URL(file, root), { signal: session.abort.signal });
+  if (!r.ok) throw Error("Unavailable audio");
+  const decoded = await context.decodeAudioData(await r.arrayBuffer());
+  return remember(file, decoded);
+}
+function disconnect(s) {
+  if (s.source) {
+    s.source.onended = null;
+    try {
+      s.source.stop();
+    } catch {}
+    s.source.disconnect();
+    s.source = null;
+  }
+  if (s.media) {
+    s.media.onended = null;
+    s.media.onerror = null;
+    s.media.pause();
+    s.media.removeAttribute("src");
+    s.media.load();
+    s.media = null;
+  }
+  if (s.url) {
+    URL.revokeObjectURL(s.url);
+    s.url = null;
+  }
+}
+function finish(s, state, reason) {
+  if (active !== s) return;
+  active = null;
+  clearTimeout(s.timeout);
+  clearInterval(s.watch);
+  s.abort.abort();
+  disconnect(s);
+  s.send(reason, state);
+  if (state !== "stopped") s.done(state === "done");
+}
+export function stopStudyAudio() {
+  if (active) finish(active, "stopped", "Playback stopped.");
+  else announce("", "stopped");
+}
+function elapsed(s) {
+  if (s.media) return s.media.currentTime;
+  if (!s.source) return s.offset;
+  return Math.min(
+    s.duration,
+    s.offset + Math.max(0, context.currentTime - s.when),
+  );
+}
+// Called in the Start button's user gesture. File decoding alone cannot
+// establish that the audio clock will run. Never play an exam cue here.
+export async function outputReady() {
   try {
-    context ??= new Ctx();
-    const ready =
-      context.state === "running" ? Promise.resolve() : context.resume();
-    const [file, offset, duration, rate] = cue;
-    const checked = prepared?.get(file);
-    if (!checked && current?.file !== file) {
-      const data = fetch(new URL(file, assetRoot))
-        .then((r) => {
-          if (!r.ok) throw Error("Audio file unavailable");
-          return r.arrayBuffer();
-        })
-        .then((b) => context.decodeAudioData(b));
-      current = { file, data };
-      data.catch(() => {
-        if (current?.data === data) current = undefined;
-      });
+    const Ctx = Context();
+    if (!Ctx) return false;
+    if (!context || context.state === "closed") context = new Ctx();
+    const c = context;
+    if (c.state !== "running")
+      await Promise.race([c.resume(), new Promise((r) => setTimeout(r, 1600))]);
+    if (c.state !== "running") return false;
+    const before = c.currentTime;
+    for (let i = 0; i < 10; i++) {
+      await new Promise((r) => setTimeout(r, 45));
+      if (c.currentTime > before) return true;
     }
-    onStatus(
-      "Loading generated " +
-        (lang === "de" ? "German" : "English") +
-        " study audio…",
-      "loading",
-    );
-    const expiry = setTimeout(() => {
-      if (generation === run) {
-        if (context.state === "suspended") {
-          onStatus(
-            "Audio output is paused. Check browser playback permissions and your audio device, then try again.",
-            "error",
-          );
-          onDone(false);
-        } else fail();
-        stopStudyAudio();
-      }
-    }, 8000);
-    Promise.all([ready, checked ?? current.data])
-      .then(([, buffer]) => {
-        clearTimeout(expiry);
-        if (generation !== run) return;
-        if (
-          offset < 0 ||
-          duration <= 0 ||
-          offset + duration > buffer.duration + 0.12
-        )
-          throw Error("Invalid audio cue");
-        const src = context.createBufferSource();
-        src.buffer = buffer;
-        src.playbackRate.value = rate;
-        src.connect(context.destination);
-        player = src;
-        src.onended = () => {
-          if (generation !== run) return;
-          player = null;
-          onStatus("Playback finished.", "done");
-          onDone(true);
-        };
-        src.start(0, offset, Math.min(duration, buffer.duration - offset));
-        onStatus(
-          "Playing generated " +
-            (lang === "de" ? "German" : "English") +
-            " study audio.",
-          "playing",
-        );
-      })
-      .catch(() => {
-        clearTimeout(expiry);
-        fail();
-      });
-    return true;
+    return false;
   } catch {
-    fail();
     return false;
   }
+}
+export function position() {
+  if (!active?.duration) return null;
+  return {
+    time: elapsed(active),
+    duration: active.duration,
+    paused: active.paused,
+  };
+}
+function startSource(s) {
+  if (active !== s) return;
+  const node = context.createBufferSource();
+  s.source = node;
+  node.buffer = s.buffer;
+  node.connect(context.destination);
+  node.onended = () => {
+    if (s.source === node) finish(s, "done", "Playback finished.");
+  };
+  s.when = context.currentTime;
+  node.start(0, s.offset);
+  clearTimeout(s.timeout);
+  s.send(s.label, "playing");
+}
+const pausedError =
+  "Audio output is paused. Check browser playback permissions and your audio device, then try again.";
+function fail(s) {
+  finish(
+    s,
+    "error",
+    context?.state === "suspended"
+      ? pausedError
+      : "Audio could not load. Check your connection and try Play again.",
+  );
+}
+function fallback(s, samples, hz) {
+  if (active !== s) return;
+  // Some browsers allow HTML media even when the Web Audio device stays suspended.
+  const a = new Audio();
+  s.media = a;
+  s.url = wavURL(samples, hz);
+  a.src = s.url;
+  a.onended = () => {
+    if (active !== s) return;
+    if (!s.confirmed) s.send(s.label, "playing");
+    finish(s, "done", "Playback finished.");
+  };
+  a.onerror = () => fail(s);
+  a.onplaying = () => {
+    if (active !== s) return;
+    // "playing" can fire on a stalled output device before time advances.
+    s.last = elapsed(s);
+    s.stalls = 0;
+    clearInterval(s.watch);
+    s.watch = setInterval(() => {
+      if (active !== s || s.paused) return;
+      const t = elapsed(s);
+      if (t > s.last + 0.005) {
+        if (!s.confirmed) {
+          clearTimeout(s.timeout);
+          s.confirmed = true;
+          s.send(s.label, "playing");
+        }
+        s.stalls = 0;
+      } else if (++s.stalls >= 12) fail(s);
+      s.last = t;
+    }, 200);
+  };
+  a.play().catch(() => fail(s));
+}
+export function pauseOrResume() {
+  const s = active;
+  if (!s?.duration) return;
+  if (s.paused) {
+    s.paused = false;
+    if (s.media) {
+      s.confirmed = false;
+      s.media.play().catch(() => fail(s));
+    } else {
+      context.resume().catch(() => fail(s));
+      startSource(s);
+    }
+  } else {
+    s.offset = elapsed(s);
+    s.paused = true;
+    if (s.media) s.media.pause();
+    else disconnect(s);
+    s.send("Playback paused.", "paused");
+  }
+}
+export function seek(seconds) {
+  const s = active;
+  if (!s?.duration || !Number.isFinite(seconds)) return;
+  s.offset = Math.max(0, Math.min(seconds, s.duration - 0.01));
+  if (s.media) s.media.currentTime = s.offset;
+  else if (!s.paused) {
+    disconnect(s);
+    startSource(s);
+  }
+}
+function play(cues, lang, options, human = false) {
+  const Ctx = Context();
+  if (!cues || !Ctx) return false;
+  stopStudyAudio();
+  document.querySelectorAll("audio").forEach((a) => a.pause());
+  const desc = human
+    ? "a human recording"
+    : "generated " + (lang === "de" ? "German" : "English") + " study audio";
+  const s = (active = {
+    send: (message, state) => {
+      options.onStatus?.(message, state);
+      announce(message, state);
+    },
+    done: options.onDone || (() => {}),
+    abort: new AbortController(),
+    label: "Playing " + desc + ".",
+    offset: 0,
+    paused: false,
+  });
+  s.send("Loading " + desc + "…", "loading");
+  s.timeout = setTimeout(() => fail(s), 12000);
+  try {
+    if (!context || context.state === "closed") context = new Ctx();
+    const unlocked =
+      context.state === "running"
+        ? Promise.resolve(true)
+        : Promise.race([
+            context
+              .resume()
+              .then(() => context.state === "running")
+              .catch(() => false),
+            new Promise((r) => setTimeout(() => r(false), 1050)),
+          ]);
+    const files = new Map();
+    for (const [f] of cues)
+      if (!files.has(f)) files.set(f, readFile(f, s, options.prepared));
+    const raw = Promise.all(
+      cues.map(async ([f, start, len, stretch]) => {
+        const buf = await files.get(f);
+        if (active !== s) return;
+        return {
+          samples: extract(buf, start, len, stretch),
+          hz: buf.sampleRate,
+        };
+      }),
+    );
+    Promise.all([unlocked, raw])
+      .then(([ok, parts]) => {
+        if (active !== s) return;
+        const hz = parts[0].hz,
+          samples = joinClips(
+            parts.map((x) => x.samples),
+            hz,
+          );
+        s.duration = samples.length / hz;
+        if (!ok && context.state !== "running") {
+          fallback(s, samples, hz);
+          return;
+        }
+        s.buffer = context.createBuffer(1, samples.length, hz);
+        s.buffer.copyToChannel(samples, 0);
+        startSource(s);
+      })
+      .catch(() => fail(s));
+  } catch {
+    fail(s);
+  }
+  return true;
+}
+export function playStudyClip(text, lang = "de", options = {}) {
+  return play(resolveAudio(text, lang, !!options.slow), lang, options);
+}
+export function playNativeClip(file, options = {}) {
+  if (!/^[a-z0-9-]+\.mp3$/i.test(file)) return false;
+  return play(
+    [["../native-examples/" + file, 0, undefined, !!options.slow]],
+    "de",
+    options,
+    true,
+  );
 }

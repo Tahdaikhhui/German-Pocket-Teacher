@@ -39,7 +39,39 @@ const fs = require("fs"),
         answers = 0,
         papers = 0,
         tracks = 0;
-      for (const table of [clips, neuralClips, recordings])
+      const maps = await Promise.all(
+        ["core", "gym", "pattern", "domain", "dialogue"].map(async (k) => ({
+          de: (await import(url("sound-" + k))).default,
+          en: {},
+        })),
+      );
+      const { extract, slower } = await import(url("speech-dsp"));
+      const levels = [[], []];
+      let peakOut = 0,
+        rawOver = 0;
+      function measure(data, i) {
+        let total = 0,
+          n = 0,
+          peak = 0;
+        for (let j = 0; j < data.length; j += 882) {
+          let power = 0,
+            k = j;
+          for (; k < Math.min(j + 882, data.length); k += 3) {
+            const v = data[k];
+            power += v * v;
+            peak = Math.max(peak, Math.abs(v));
+          }
+          if ((power / (k - j)) * 3 > 1e-5) {
+            total += power;
+            n += (k - j) / 3;
+          }
+        }
+        if (!n || !Number.isFinite(total)) throw Error("No signal");
+        levels[i].push(10 * Math.log10(total / n));
+        if (!i && peak >= 1) rawOver++;
+        if (i) peakOut = Math.max(peakOut, peak);
+      }
+      for (const table of [clips, neuralClips, recordings, ...maps])
         for (const lang of ["en", "de"])
           for (const [key, x] of Object.entries(table[lang]))
             for (const [name, offset, len] of Array.isArray(x)
@@ -75,6 +107,17 @@ const fs = require("fs"),
               len,
               buffer.duration,
             ]);
+          measure(
+            audio.subarray(
+              Math.round(off * buffer.sampleRate),
+              Math.round((off + len) * buffer.sampleRate),
+            ),
+            0,
+          );
+          const balanced = extract(buffer, off, len);
+          measure(balanced, 1);
+          if (balanced[0] || balanced[balanced.length - 1])
+            faults.push(["edge", file, key]);
           let peak = 0;
           for (
             let j = Math.floor(off * buffer.sampleRate);
@@ -198,7 +241,39 @@ const fs = require("fs"),
         "dictation",
         (await data("dictation-v13")).prompts.map((x) => x.de),
       );
-      return { ncues, nfiles, papers, tracks, answers, coverage, faults };
+      const input = Float32Array.from(
+        { length: 44100 },
+        (_, i) => 0.5 * Math.sin((2 * Math.PI * 220 * i) / 44100),
+      );
+      const slow = slower(input, 44100);
+      const hertz =
+        (slow.filter((x, i) => i > 0 && x >= 0 && slow[i - 1] < 0).length *
+          44100) /
+        slow.length;
+      if (Math.abs(hertz - 220) > 2 || peakOut > 0.89)
+        faults.push(["signal", hertz, peakOut]);
+      const db = levels.map((v) => {
+        v.sort((a, b) => a - b);
+        return [0, 0.05, 0.5, 0.95, 1].map((x) =>
+          Number(v[Math.floor(x * (v.length - 1))].toFixed(2)),
+        );
+      });
+      for (const [name, [got, want]] of Object.entries(coverage))
+        if (got !== want) faults.push(["coverage", name]);
+      return {
+        ncues,
+        nfiles,
+        papers,
+        tracks,
+        answers,
+        coverage,
+        db,
+        peakOut,
+        rawOver,
+        hertz,
+        slowLength: slow.length / 44100,
+        faults,
+      };
     },
     { root, files },
   );

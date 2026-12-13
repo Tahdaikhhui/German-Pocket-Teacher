@@ -9,3 +9,10 @@ English: Piper en_US-ljspeech-high. The model card lists the LJ Speech dataset
 as public domain: https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/high/MODEL_CARD
 
 Training model credit: Piper voice contributors. No model files are shipped here.
+
+The s-*.mp3 files use the same German Kerstin model. They include word,
+sentence, passage, speaking-model and reusable clause recordings. The
+alphabet recordings use phonemes from the published foundation material.
+Practice dialogue models use a single generated voice. Transport speed and
+level adjustments are made in the browser. The original native examples
+remain separately credited.

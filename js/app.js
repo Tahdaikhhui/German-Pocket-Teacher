@@ -1,4 +1,4 @@
-import "./shell.js";
+import "./shell.js?v=studio13";
 import { $, path, levels, read, sectionHead, empty } from "./core.js";
 const dest = $("#app"),
   page = path[0] || "home";
@@ -213,10 +213,10 @@ function plus() {
 async function load() {
   try {
     if (page === "pre-a1") {
-      const view = await import("./foundation.js?v=journey");
+      const view = await import("./foundation.js?v=studio13");
       await view.foundation();
     } else if (Object.hasOwn(routes, page)) {
-      const view = await import("./" + routes[page] + ".js?v=journey");
+      const view = await import("./" + routes[page] + ".js?v=studio13");
       await view[
         page === "home"
           ? "academyHome"

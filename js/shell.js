@@ -13,6 +13,7 @@ import {
   speech,
   message,
 } from "./core.js";
+import { position, pauseOrResume, seek } from "./study-audio.js";
 import { stopGerman } from "./voice-v182.js";
 import { speakEnglish } from "./english-voice.js";
 import { initAtlasShell } from "./atlas-shell.js";
@@ -161,7 +162,7 @@ if (main) {
   document.body.append(footer);
   document.body.insertAdjacentHTML(
     "beforeend",
-    `<nav class="dock" aria-label="Quick navigation">${nav(true)}</nav><div class="player" hidden><span role="status"></span><button class="v20-voice-stop" aria-label="Stop audio">${icon("stop", 16)} Stop</button></div>`,
+    `<nav class="dock" aria-label="Quick navigation">${nav(true)}</nav><div class="player" hidden role="group" aria-label="Audio player"><span role="status"></span><div class="sound-time" hidden><input type="range" aria-label="Playback position" min="0" max="1000" step="1" value="0"><span></span></div><div class="sound-actions"><button type="button" class="sound-restart" aria-label="Replay from the start">Replay</button><button type="button" class="sound-toggle">Pause</button><button class="v20-voice-stop" aria-label="Stop audio">${icon("stop", 16)} Stop</button></div></div>`,
   );
   if (!$("#status"))
     document.body.insertAdjacentHTML(
@@ -303,19 +304,116 @@ document.addEventListener(
   "click",
   (e) => {
     const b = e.target.closest("button");
-    if (b) control = b;
+    if (b && !player.contains(b)) control = b;
+    if (b?.matches(".rec-start,#recordStart,#cpRecord")) stop();
   },
   true,
 );
+const pause = $(".sound-toggle"),
+  restart = $(".sound-restart"),
+  bar = $(".sound-time"),
+  range = $("input", bar);
+const clock = (n) =>
+  Math.floor(n / 60) + ":" + String(Math.floor(n % 60)).padStart(2, "0");
+let ticker,
+  owner,
+  scrubbing = false;
+function updatePosition() {
+  const p = position();
+  if (!p) return;
+  if (owner && !owner.isConnected) {
+    stop();
+    return;
+  }
+  const secs = clock(p.time) + " / " + clock(p.duration);
+  bar.lastElementChild.textContent = secs;
+  if (!scrubbing) {
+    range.value = Math.round((p.time / p.duration) * 1000);
+    range.setAttribute(
+      "aria-valuetext",
+      clock(p.time) + " of " + clock(p.duration),
+    );
+  }
+}
+range.onpointerdown = () => (scrubbing = true);
+range.onpointercancel = () => {
+  scrubbing = false;
+};
+range.onpointerup = () => {
+  scrubbing = false;
+};
+range.onchange = () => {
+  scrubbing = false;
+  const p = position();
+  if (p) seek(range.valueAsNumber * p.duration);
+  updatePosition();
+};
+pause.onclick = () => {
+  pauseOrResume();
+  updatePosition();
+};
+restart.onclick = () => {
+  seek(0);
+  if (position()?.paused) pauseOrResume();
+  updatePosition();
+};
 document.addEventListener("studyplay", (e) => {
-  const { text, status } = e.detail,
-    show = ["loading", "playing"].includes(status);
+  const { text, status } = e.detail;
+  const show = ["loading", "playing", "paused"].includes(status);
+  if (status === "loading") owner = control;
+  clearInterval(ticker);
   $$("[data-playing]").forEach((el) => delete el.dataset.playing);
-  if (show && control) control.dataset.playing = "true";
+  if (show && owner) owner.dataset.playing = status;
+  const p = position();
   player.hidden = !show;
   player.firstElementChild.textContent = show ? text : "";
+  player.dataset.phase = status;
+  const long = show && p?.duration >= 1.85;
+  bar.hidden = !long;
+  pause.hidden = restart.hidden = !long;
+  pause.textContent = status === "paused" ? "Resume" : "Pause";
+  if (show && p) {
+    updatePosition();
+    ticker = setInterval(updatePosition, 200);
+  }
+  if (!show) {
+    scrubbing = false;
+    owner = null;
+  }
   if (status === "error" || status === "unavailable") message(text);
 });
+document.addEventListener(
+  "toggle",
+  (e) => {
+    if (
+      e.target.matches?.("details") &&
+      !e.target.open &&
+      owner &&
+      e.target.contains(owner)
+    )
+      stop();
+  },
+  true,
+);
+document.addEventListener("focusin", (e) => {
+  if (player.hidden || player.contains(e.target) || e.target.closest(".dock"))
+    return;
+  const r = e.target.getBoundingClientRect();
+  if (
+    r.bottom > player.getBoundingClientRect().top &&
+    r.height < innerHeight * 0.6
+  )
+    e.target.scrollIntoView({ block: "center", behavior: "instant" });
+});
+document.addEventListener("keydown", (e) => {
+  if (
+    e.key === "Escape" &&
+    !player.hidden &&
+    !document.querySelector("dialog[open]")
+  )
+    stop();
+});
+
 function stop() {
   document.dispatchEvent(new Event("stopExample"));
   stopGerman();

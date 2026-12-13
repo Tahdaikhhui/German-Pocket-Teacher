@@ -27,7 +27,7 @@ export function logEvent(key){set('event:'+localDay()+':'+key,true)}
 export function eventsToday(){try{return Object.keys(localStorage).filter(k=>k.startsWith('pocket2:event:'+localDay()+':')).map(k=>k.split(':').slice(3).join(':'))}catch{return []}}
 const cache=new Map();
 export function data(name){
- if(!cache.has(name)) cache.set(name,pagesFetch('/German-Pocket-Teacher/data/'+name+'.json').then(r=>{if(!r.ok)throw Error('Data unavailable');return r.json()}).catch(err=>{cache.delete(name);throw err}));
+ if(!cache.has(name)) cache.set(name,pagesFetch('/German-Pocket-Teacher/data/'+name+'.json'+(name==="listening-v10"?"?v=studio13":"")).then(r=>{if(!r.ok)throw Error('Data unavailable');return r.json()}).catch(err=>{cache.delete(name);throw err}));
  return cache.get(name)
 }
 let timer;
@@ -53,7 +53,7 @@ const glyphs={
  search:'<circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/>',play:'<path fill="currentColor" stroke="none" d="m7 4 13 8-13 8z"/>',layers:'<path d="m12 3 10 6-10 6L2 9zm-9 11 9 5 9-5m-18 4 9 5 9-5"/>',map:'<path d="m3 5 6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15m6-12v15"/>',menu:'<path d="M3 6h18M3 12h18M3 18h18"/>'
 };
 export const icon=(name,size=20)=>'<svg class="icon" aria-hidden="true" width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'+(glyphs[name]||'')+'</svg>';
-export const listen=(s,label='Listen',pace='')=>!hasOnSiteClip(s)?'<span class="fine textonly">Text only</span>':'<button type="button" class="listen" data-say="'+h(s)+'" '+(pace?'data-speech-pace="'+h(pace)+'" ':'')+'aria-label="'+h(label+': '+s)+'">'+icon('volume',16)+' '+h(label)+'</button>';
+export const listen=(s,label='Listen',pace='')=>!hasOnSiteClip(s)?'<span class="fine textonly">Text only</span>':'<button type="button" class="listen" data-say="'+h(s)+'" '+(pace?'data-speech-pace="'+h(pace)+'" ':'')+'aria-label="'+h(path[0]==='dictation'||path[0]==='gym'||path[0]==='skills'||path[0]==='workshop'||path[0]==='lessons'&&pace?label:label+': '+s)+'">'+icon('volume',16)+' '+h(label)+'</button>';
 export const listenEnglish=(s,label='Hear English')=>!hasOnSiteClip(s,'en')?'':'<button type="button" class="listen" data-say-en="'+h(s)+'" aria-label="'+h(label+': '+s)+'">'+icon('volume',16)+' '+h(label)+'</button>';
 export const speakPair=x=>{const phrase=String(x.de||'');const linked=phrase.trim().split(/\s+/).length>4?linkGermanWords(phrase):'<a class="german-term" href="/German-Pocket-Teacher/library/?q='+encodeURIComponent(phrase)+'" title="Look up this German expression">'+h(phrase)+'</a>';return '<div class="pair"><div><strong lang="de">'+linked+'</strong><div class="muted">'+h(x.en)+'</div></div>'+listen(phrase)+'</div>'};
 // Reading and practice text: each word opens a searchable dictionary entry.

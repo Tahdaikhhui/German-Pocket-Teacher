@@ -1,4 +1,4 @@
-import {hasStudyClip,prepareStudyClips,playStudyClip,stopStudyAudio} from '/German-Pocket-Teacher/js/study-audio.js';
+import {hasStudyClip,outputReady,prepareStudyClips,playStudyClip,stopStudyAudio} from '/German-Pocket-Teacher/js/study-audio.js';
 import {pagesFetch} from '../../js/pages-data.js';
 import {voicePanelHTML,mountVoiceChoice,bindVoicePlayers,stopGerman} from '/German-Pocket-Teacher/js/voice-v182.js';
 import {attemptKey} from './revision.js';
@@ -41,7 +41,7 @@ function startScreen(){disposeVoiceChoice();stopListening();let minutes=duration
  if(!practice){
   const controls=document.createElement('div');
   controls.className='cp-callout';
-  controls.innerHTML=`<h3>Check listening before you start</h3><p>The site checks the built-in listening files without playing the passages or starting the timer. New timed mocks do not use a device voice.</p><p class="cp-row"><button type="button" class="cp-button secondary" id="cpCheckAudio">Check listening audio</button><a class="cp-button secondary" href="?level=${level}&amp;test=${test}&amp;mode=practice">Open transcript practice</a></p><p id="cpAudioReadiness" role="status" aria-live="polite"></p>`;
+  controls.innerHTML=`<h3>Check listening before you start</h3><p>Play the sample to check your speakers. We check the audio files and browser playback before the timer starts. The sample contains no exam answers.</p><p class="cp-row"><button type="button" class="cp-button secondary" id="cpSample" data-say="Guten Morgen">Play sample greeting</button><button type="button" class="cp-button secondary" id="cpCheckAudio">Check listening audio</button><a class="cp-button secondary" href="?level=${level}&amp;test=${test}&amp;mode=practice">Open transcript practice</a></p><p id="cpAudioReadiness" role="status" aria-live="polite"></p>`;
   begin.closest('p').before(controls);
   checkButton=controls.querySelector('#cpCheckAudio');readinessStatus=controls.querySelector('#cpAudioReadiness');
   if(!hasCompleteSet){begin.remove();checkButton.remove();readinessStatus.textContent='Built-in audio is incomplete or unsupported in this browser. Use transcript practice with a countdown, or study at your own pace.';if(test!==1){const sample=document.createElement('a');sample.href='?level='+level+'&test=1';sample.textContent='Try Mock 01 with built-in listening audio';controls.append(sample)}}
@@ -49,14 +49,22 @@ function startScreen(){disposeVoiceChoice();stopListening();let minutes=duration
  const waitForAudio=async()=>{
   if(!hasCompleteSet)return false;
   readinessStatus.textContent='Checking bundled listening clips…';
+  stopListening();
+  const running=outputReady();
   if(!preparedAudio)preparedAudio=(await prepareStudyClips(texts))||null;
+  const ready=await running;
+  if(preparedAudio&&!ready){
+    readinessStatus.textContent='Audio output is paused. The timer has not started. Check speaker and playback permissions, then try again or open transcript practice.';
+    return false
+  }
   const ok=Boolean(preparedAudio);
   readinessStatus.textContent=ok
    ?`All ${texts.length} bundled clips loaded and decoded. These clips use generated study audio, not human recordings.`
    :'Bundled audio did not load. The timer has not started. Try again or open untimed practice for transcripts.';
   return ok;
  };
- const setBusy=busy=>{begin.disabled=busy;if(checkButton)checkButton.disabled=busy;if(startWithClock)startWithClock.disabled=busy};
+ const setBusy=busy=>{begin.disabled=busy;if(checkButton)checkButton.disabled=busy;
+  const sample=document.querySelector('#cpSample');if(sample)sample.disabled=busy;if(startWithClock)startWithClock.disabled=busy};
  if(checkButton)checkButton.onclick=async()=>{setBusy(true);try{await waitForAudio()}finally{setBusy(false)}};
  const beginAttempt=async(timed)=>{
   setBusy(true);

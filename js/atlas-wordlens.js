@@ -1,3 +1,4 @@
+import {stopGerman} from './voice-v182.js';
 import {h,data,listen,dictionaryForms,dictionaryRank} from './core.js';
 
 // Open an inline dictionary preview instead of navigating away from a lesson.
@@ -8,14 +9,14 @@ export function initWordLens(){
  document.body.append(layer);
  const body=layer.querySelector('#lensBody'),closeBtn=layer.querySelector('#lensClose');let lastFocus=null,term='';
  const clean=s=>String(s||'').normalize('NFC').toLocaleLowerCase('de').trim();
- function close(){layer.hidden=true;lastFocus?.focus?.()}
- function card(e){return '<article class="atlas-lens-entry"><div class="atlas-lens-title"><b lang="de">'+h(e.de)+'</b><span>'+h(e.pos||e.kind||'')+' · '+h(e.level||'')+'</span></div><p>'+h(e.en)+'</p>'+(e.example?.de?'<blockquote><p lang="de">'+h(e.example.de)+'</p><p>'+h(e.example.en||'')+'</p></blockquote>':'')+'</article>'}
+ function close(){if(layer.querySelector('[data-playing]'))stopGerman();layer.hidden=true;lastFocus?.focus?.()}
+ function card(e){return '<article class="atlas-lens-entry"><div class="atlas-lens-title"><b lang="de">'+h(e.de)+'</b><span>'+h(e.pos||e.kind||'')+' · '+h(e.level||'')+'</span></div><p>'+h(e.en)+'</p>'+listen(e.audioText||e.de,'Hear headword')+(e.example?.de?'<blockquote><p lang="de">'+h(e.example.de)+'</p><p>'+h(e.example.en||'')+'</p></blockquote>':'')+'</article>'}
  async function open(word,from){term=word;lastFocus=from;layer.hidden=false;body.innerHTML='<h2 lang="de">'+h(word)+'</h2><p class="muted">Looking up a dictionary entry…</p>';closeBtn.focus();
   try{const lex=await data('lexicon.v2');if(layer.hidden||term!==word)return;
    const entries=Array.isArray(lex.entries)?lex.entries:[];
    const exact=entries.map(e=>({e,r:dictionaryRank(dictionaryForms(e),word,'de')})).filter(x=>x.r===0||x.r===2).sort((a,b)=>a.r-b.r).slice(0,5).map(x=>x.e);
    body.innerHTML='<h2 lang="de">'+h(word)+'</h2>'+(exact.length?'<p class="fine">'+exact.length+' dictionary '+(exact.length>1?'entries':'entry')+' found. Matches use headwords and stored inflected forms.</p>'+exact.map(card).join(''):'<p>No dictionary headword matches this word form. It may be inflected, part of an expression, or absent from this release. Open the dictionary for a wider search.</p>')+
-   '<div class="actions atlas-lens-actions">'+listen(word,'Hear German')+'<a class="button primary" href="/German-Pocket-Teacher/library/?q='+encodeURIComponent(word)+'">Search full dictionary ↗</a></div>';
+   '<div class="actions atlas-lens-actions">'+(exact.some(e=>(e.audioText||e.de)===word)?'':listen(word,'Hear selected form'))+'<a class="button primary" href="/German-Pocket-Teacher/library/?q='+encodeURIComponent(word)+'">Search full dictionary ↗</a></div>';
   }catch{body.innerHTML='<h2 lang="de">'+h(word)+'</h2><p>The dictionary file could not load. You can still search the full vocabulary library.</p><a class="button primary" href="/German-Pocket-Teacher/library/?q='+encodeURIComponent(word)+'">Open dictionary ↗</a>'}
  }
  document.addEventListener('click',e=>{const a=e.target.closest('a.german-term');if(!a||!a.matches('a[href^="/German-Pocket-Teacher/library/?q="]')||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;
