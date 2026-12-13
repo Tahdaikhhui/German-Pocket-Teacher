@@ -1,7 +1,7 @@
 name: Academy quality check
 on:
   push:
-    branches: [release/practical-german]
+    branches: [release/academy-excellence]
     paths-ignore: ['**/*.md']
 permissions:
   contents: read
@@ -33,6 +33,7 @@ jobs:
           server=$!
           trap 'kill "$server" || true' EXIT
           curl -fsS --retry 5 --retry-connrefused http://127.0.0.1:8321/German-Pocket-Teacher/ -o /dev/null
+          python3 German-Pocket-Teacher/tools/academy-audit.py
           errors=0
           run_suite() {
             echo "::group::$1 in $2"
@@ -55,7 +56,7 @@ jobs:
             mkdir -p "reports/$1"
             cd "reports/$1"
             errors=0
-            for suite in browser mock-recovery sound output advanced rounds-and-papers dictation-backup scenarios; do
+            for suite in browser mock-recovery sound output advanced rounds-and-papers dictation-backup scenarios academy; do
               run_suite "$suite" "$1"
             done
             exit "$errors"

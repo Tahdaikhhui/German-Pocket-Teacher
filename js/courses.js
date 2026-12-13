@@ -1,4 +1,4 @@
-import {visit,check,learningPlan} from './recall.js?v=studio14';
+import {visit,check,learningPlan} from './recall.js?v=academy31';
 import {earTraining} from './ear-training.js';
 import {remember,meter} from './journey.js';
 import {hasStudyClip,playStudyClip} from './study-audio.js';

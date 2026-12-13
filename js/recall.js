@@ -91,5 +91,6 @@ export function practiceLink(level = "", stats = false) {
 export function learningPlan(u) {
   const p = u.plan;
   if (!p) return "";
-  return `<details class="lesson-plan"><summary>What you’ll practise</summary><p><b>${h(p.outcome)}</b></p><p>${p.prior ? `Build on <a href="${unitLink(p.prior)}">${h(p.priorTitle)}</a>.` : "Start with no prior German."} ${h(p.form)}</p><p><b>Listen for</b> · ${h(p.sound)}</p><p><b>Show it</b> · ${h(p.evidence)}</p>${p.scene ? `<a href="${base}scenarios/?id=${p.scene}">Try this in a new situation · ${h(p.sceneTitle)}</a>` : ""}</details>`;
+  const [stage,ix]=u.id.split("-"),l=stage==="start"?"pre-a1":stage.toLowerCase(),n=Math.ceil(Number(ix)/(l==="pre-a1"?4:l==="a1"?7:5));
+  return `<details class="lesson-plan"><summary>What you’ll practise</summary><p><b>${h(p.outcome)}</b></p><p>${p.prior ? `Build on <a href="${unitLink(p.prior)}">${h(p.priorTitle)}</a>.` : "Start with no prior German."} ${h(p.form)}</p><p><b>Listen for</b> · ${h(p.sound)}</p><p><b>Show it</b> · ${h(p.evidence)}</p>${p.scene ? `<a href="${base}scenarios/?id=${p.scene}">Try this in a new situation · ${h(p.sceneTitle)}</a>` : ""}<p><a href="${base}academy/?lab=${l}-lab-${n}">Apply this in module ${n} · sentence challenge</a></p></details>`;
 }

@@ -1,3 +1,4 @@
+import {wordOrder} from './production.js';
 import {hasOnSiteClip} from './voice-v182.js';
 import {$,$$,h,data,params,level,activeLevel,levels,levelTabs,sectionHead,read,listen,speakPair,bindQuestions,get,set,logEvent,empty,lessonURL,icon,shuffle,pill} from './core.js';
 const dest=$('#app');
@@ -9,16 +10,28 @@ export async function grammar(){
  function filter(){const search=$('#grammarQuery').value.toLocaleLowerCase('de').trim(),cat=$('#grammarCategory').value;return list.filter(x=>(!cat||(x.category||'General grammar')===cat)&&(!search||(x.title+' '+x.note+' '+x.example+' '+x.translation).toLocaleLowerCase('de').includes(search)))}
  function render(){const rows=filter(),pages=Math.max(1,Math.ceil(rows.length/limit));page=Math.max(0,Math.min(page,pages-1));
   $('#grammarStatus').textContent=rows.length+' matching topics at '+l;$('#grammarPages').textContent='Page '+(page+1)+' of '+pages;$('#grammarPrevious').disabled=page===0;$('#grammarNext').disabled=page===pages-1;
-  $('#grammarItems').innerHTML=rows.slice(page*limit,(page+1)*limit).map(g=>'<details class="module" id="'+h(g.id)+'"><summary>'+h(g.title)+' <span class="fine">· '+h(g.category||'Grammar')+'</span></summary><div><p>'+h(g.note)+'</p>'+speakPair({de:g.example,en:g.translation})+(g.practice?'<div data-gram-question="'+h(g.id)+'"></div><button class="tiny" data-gram-retry="'+h(g.id)+'">Retry question</button>':'<label class="field">Write the English meaning or explain the rule<textarea maxlength="1200" data-gram-draft="'+h(g.id)+'" placeholder="Your own explanation…"></textarea></label><button class="tiny" data-gram-reveal="'+h(g.id)+'">Reveal model meaning</button><p class="feedback" hidden data-gram-model="'+h(g.id)+'">'+h(g.translation)+' · '+h(g.note)+'</p>')+'<label class="consent"><input type="checkbox" data-gram-reviewed="'+h(g.id)+'" '+(get('gram-reviewed:'+g.id,false)?'checked':'')+'> Mark for revision complete</label></div></details>').join('')||empty('No topics found','Try a different search or topic family.');
+  $('#grammarItems').innerHTML=rows.slice(page*limit,(page+1)*limit).map(g=>'<details class="module" id="'+h(g.id)+'"><summary>'+h(g.title)+' <span class="fine">· '+h(g.category||'Grammar')+'</span></summary><div><p>'+h(g.note)+'</p>'+speakPair({de:g.example,en:g.translation})+(g.practice?'<div data-gram-question="'+h(g.id)+'"></div><button class="tiny" data-gram-retry="'+h(g.id)+'">Retry question</button>':'<label class="field">Write the English meaning or explain the rule<textarea maxlength="1200" data-gram-draft="'+h(g.id)+'" placeholder="Your own explanation…"></textarea></label><button class="tiny" data-gram-reveal="'+h(g.id)+'">Reveal model meaning</button><p class="feedback" hidden data-gram-model="'+h(g.id)+'">'+h(g.translation)+' · '+h(g.note)+'</p>')+'<div class="actions"><button data-assemble="'+h(g.id)+'">Build the German sentence</button></div><div data-order-lab="'+h(g.id)+'"></div><label class="consent"><input type="checkbox" data-gram-reviewed="'+h(g.id)+'" '+(get('gram-reviewed:'+g.id,false)?'checked':'')+'> Mark for revision complete</label></div></details>').join('')||empty('No topics found','Try a different search or topic family.');
   rows.slice(page*limit,(page+1)*limit).forEach(g=>{if(g.practice)bindQuestions($('[data-gram-question="'+g.id+'"]'),[g.practice],get('gram:'+g.id,{})||{},(i,j,a)=>{set('gram:'+g.id,a);logEvent('grammar:'+g.id)});const box=$('[data-gram-draft="'+g.id+'"]');if(box){box.value=get('gram-draft:'+g.id,'');box.oninput=()=>set('gram-draft:'+g.id,box.value)}});
   $$('[data-gram-retry]').forEach(btn=>btn.onclick=()=>{const g=list.find(x=>x.id===btn.dataset.gramRetry);set('gram:'+g.id,{});bindQuestions($('[data-gram-question="'+g.id+'"]'),[g.practice],{},(i,j,a)=>set('gram:'+g.id,a))});
+  $$('[data-assemble]').forEach(b=>b.onclick=()=>{
+    const g=list.find(x=>x.id===b.dataset.assemble),lab=$('[data-order-lab="'+g.id+'"]');
+    $$('[data-order-lab]').forEach(x=>{x.replaceChildren();x.closest('details').querySelector('.pair')?.removeAttribute('hidden')});
+    lab.closest('details').querySelector('.pair')?.setAttribute('hidden','');
+    lab.innerHTML='<p>'+h(g.translation)+'</p><div class="gram-builder"></div><p role="status"></p>';
+    wordOrder(lab.querySelector('.gram-builder'),{de:g.example},ok=>{
+      set('gram:order:'+g.id,{miss:!ok});logEvent('word-order:'+g.id);
+      lab.lastElementChild.textContent=g.note+' Try a different person, time or place and make any necessary changes. Other word orders can also work.';
+      lab.closest('details').querySelector('.pair')?.removeAttribute('hidden')
+    });
+    lab.querySelector('button')?.focus()
+  })
   $$('[data-gram-reveal]').forEach(btn=>btn.onclick=()=>{$('[data-gram-model="'+btn.dataset.gramReveal+'"]').hidden=false});
   $$('[data-gram-reviewed]').forEach(x=>x.onchange=()=>set('gram-reviewed:'+x.dataset.gramReviewed,x.checked));
  }
  const fragment=location.hash.slice(1),topicAt=list.findIndex(x=>x.id===fragment);if(topicAt>=0)page=Math.floor(topicAt/limit);
  for(const el of ['grammarQuery','grammarCategory'])$('#'+el).oninput=()=>{page=0;render()};$('#grammarCount').onchange=e=>{limit=+e.target.value;page=0;render()};
  $('#grammarPrevious').onclick=()=>{page--;render();$('#grammarStatus').scrollIntoView()};$('#grammarNext').onclick=()=>{page++;render();$('#grammarStatus').scrollIntoView()};render();
- if(topicAt>=0){const x=document.getElementById(fragment);if(x)x.open=true}
+ if(topicAt>=0){const x=document.getElementById(fragment);if(x){x.open=true;x.scrollIntoView({block:'start'})}}
 }
 function pronunciationAudio(text,label,letter=false){
  if(!hasOnSiteClip(text))return '<p class="fine">Recording pending.</p>';

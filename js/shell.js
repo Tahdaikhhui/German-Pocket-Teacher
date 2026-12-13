@@ -23,7 +23,7 @@ const page = path[0] || "home",
   lev = path[1]?.split("-")[0] || params.get("level");
 const sections = [
   ["home", "Home", "home", ""],
-  ["courses", "Courses", "book", "courses/", "lessons pre-a1 numbers sounds"],
+  ["courses", "Courses", "book", "courses/", "lessons pre-a1 numbers sounds academy"],
   [
     "skills",
     "Practice",
@@ -50,6 +50,7 @@ const groups = [
     "Learn",
     [
       ["Courses", "courses"],
+      ["Academy modules", "academy"],
       ["Start from zero", "pre-a1"],
       ["Alphabet & sounds", "sounds"],
       ["Numbers", "numbers"],
@@ -294,7 +295,7 @@ window.addEventListener("storage", (e) => {
     sync();
 });
 window.addEventListener("pageshow", (e) => {
-  if (e.persisted && ["home", "courses", "insights"].includes(page))
+  if (e.persisted && ["home", "courses", "insights", "academy"].includes(page))
     location.reload();
 });
 initAtlasShell();

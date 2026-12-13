@@ -1,5 +1,5 @@
 import {audioReady} from '/German-Pocket-Teacher/js/study-audio.js';
-import "./shell.js?v=studio14";
+import "./shell.js?v=academy31";
 import { $, path, levels, read, sectionHead, empty } from "./core.js";
 const dest = $("#app"),
   page = path[0] || "home";
@@ -10,6 +10,7 @@ const routes = {
   notebook: "notebook",
   "dictionary-sources": "dictionary-sources",
   home: "home-v20",
+  academy: "academy",
   planner: "planner-v20",
   courses: "pathway",
   lessons: "courses",
@@ -112,7 +113,7 @@ function resources() {
     ) +
     '<section class="paper" id="backupPanel"><h2>Your progress backup</h2><p>Move your saved learning work to another device using a private JSON file. Import adds records not already saved in this browser.</p><div class="actions"><button id="export">Download progress</button><label class="field">Import progress<input type="file" id="restore" accept=".json,application/json"></label></div><p id="backupState" role="status"></p></section>';
   const valid = (k) =>
-    /^pocket2:(?:recall|scene|mastery|notebook|certification|skills-v15|mission|sentences|atlas|save|note|review|lesson|lesson-answers|sound|answer-v10|event|exam|draft|gram|last|gram-reviewed|gram-draft|gym-history|gym-misses|gym-record|daily-unified|skill-draft|skill-answer|domain):[\w:-]{1,150}$/.test(
+    /^pocket2:(?:academy|recall|scene|mastery|notebook|certification|skills-v15|mission|sentences|atlas|save|note|review|lesson|lesson-answers|sound|answer-v10|event|exam|draft|gram|last|gram-reviewed|gram-draft|gym-history|gym-misses|gym-record|daily-unified|skill-draft|skill-answer|domain):[\w:-]{1,150}$/.test(
       k,
     ) ||
     /^pocket2:(?:goal|level|reading|slow|dark|audio-bundled|daily-length|voice-id|voice-approved-v192|basic-fallback|voice-legacy-backup-v182)$/.test(
@@ -171,6 +172,12 @@ function resources() {
       )
         throw Error();
       for (const [k, v] of Object.entries(d.storage)) {
+        if(k.startsWith("pocket2:academy:") &&
+           (!/^pocket2:academy:lab:(?:pre-a1|[ab][12])-lab-[1-5]$/.test(k) ||
+            !v || typeof v!=="object" || Array.isArray(v) ||
+            !Object.entries(v).every(([field,value])=>field==="draft"?typeof value==="string"&&value.length<=2000:
+              ["reviewed","miss","orderMiss"].includes(field)&&typeof value==="boolean") ||
+            (v.reviewed&&!v.draft?.trim())))continue;
         if(k.startsWith("pocket2:scene:") &&
            (!/^pocket2:scene:[a-z-]{1,40}-[12]$/.test(k) || !v || typeof v.draft!=="string" || v.draft.length>6000 ||
             !["passed","compared","done"].every(f=>typeof v[f]==="boolean") || (v.done&&(!v.passed||!v.compared))))continue;
@@ -255,10 +262,10 @@ async function load() {
 
   try {
     if (page === "pre-a1") {
-      const view = await import("./foundation.js?v=studio14");
+      const view = await import("./foundation.js?v=academy31");
       await view.foundation();
     } else if (Object.hasOwn(routes, page)) {
-      const view = await import("./" + routes[page] + ".js?v=studio14");
+      const view = await import("./" + routes[page] + ".js?v=academy31");
       await view[
         page === "home"
           ? "academyHome"
@@ -269,7 +276,7 @@ async function load() {
     } else if (page === "resources") {
       resources();
       try {
-        await (await import("./unified.js?v=studio14")).resources();
+        await (await import("./unified.js?v=academy31")).resources();
       } catch {
         dest.insertAdjacentHTML("beforeend", '<p role="status">The study guides are unavailable. You can still back up and restore progress.</p><button id="retryGuides">Retry study guides</button>');
         $("#retryGuides").onclick=()=>location.reload();

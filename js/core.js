@@ -27,7 +27,7 @@ export function logEvent(key){set('event:'+localDay()+':'+key,true)}
 export function eventsToday(){try{return Object.keys(localStorage).filter(k=>k.startsWith('pocket2:event:'+localDay()+':')).map(k=>k.split(':').slice(3).join(':'))}catch{return []}}
 const cache=new Map();
 export function data(name){
- if(!cache.has(name)) cache.set(name,pagesFetch('/German-Pocket-Teacher/data/'+name+'.json'+(["listening-v10","foundation-v16","scenarios","catalog.v2"].includes(name)?"?v=studio14":"")).then(r=>{if(!r.ok)throw Error('Data unavailable');return r.json()}).catch(err=>{cache.delete(name);throw err}));
+ if(!cache.has(name)) cache.set(name,pagesFetch('/German-Pocket-Teacher/data/'+name+'.json'+(["reading-v10","academy","listening-v10","foundation-v16","scenarios","catalog.v2"].includes(name)?"?v=academy31":"")).then(r=>{if(!r.ok)throw Error('Data unavailable');return r.json()}).catch(err=>{cache.delete(name);throw err}));
  return cache.get(name)
 }
 let timer;
@@ -104,7 +104,7 @@ export function dictionaryForms(entry){
  const strip=s=>norm(s).replace(/^(der|die|das|den|dem|des)\s+/,'');
  const main=norm(entry.de),base=strip(entry.de);
  const values=[entry.plural,...(entry.forms&&typeof entry.forms==='object'?Object.values(entry.forms):[])].flat().filter(v=>typeof v==='string');
- const aliases=values.flatMap(v=>[norm(v),strip(v),...norm(v).split(/\s*[,;/]\s*/)]).filter(Boolean);
+ const aliases=values.flatMap(v=>[norm(v),strip(v),...norm(v).split(/\s*[,;/]\s*/),...(entry.pos==="verb"?norm(v).split(" ").filter(s=>s.length>3):[])]).filter(Boolean);
  return {main,base,aliases:[...new Set(aliases)],en:norm(entry.en),text:norm([entry.de,entry.en,entry.topic,...(entry.tags||[])].join(' '))};
 }
 export function dictionaryRank(index,query,direction='both'){

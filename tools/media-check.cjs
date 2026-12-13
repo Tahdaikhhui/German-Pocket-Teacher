@@ -71,7 +71,7 @@ const fs = require("fs"),
         if (!i && peak >= 1) rawOver++;
         if (i) peakOut = Math.max(peakOut, peak);
       }
-      for (const table of [clips, neuralClips, recordings, (await import(url("scene-clips"))).sceneClips, ...maps])
+      for (const table of [clips, neuralClips, recordings, (await import(url("scene-clips"))).sceneClips, (await import(url("academy-clips"))).academyClips, ...maps])
         for (const lang of ["en", "de"])
           for (const [key, x] of Object.entries(table[lang]))
             for (const [name, offset, len] of Array.isArray(x)

@@ -1,0 +1,113 @@
+"""Read the shipped bundles. Fail on missing evidence, invalid checks or gaps."""
+import gzip
+import json
+import re
+from pathlib import Path
+from collections import Counter
+from xml.etree import ElementTree
+
+root = Path(__file__).resolve().parents[1]
+
+
+def read(name):
+    file = root / "data" / (name + ".json")
+    if file.is_file():
+        return json.loads(file.read_text())
+    return json.loads(gzip.decompress(file.with_suffix(".json.gz").read_bytes()))
+
+
+def unique(items):
+    assert all(x["id"] for x in items)
+    assert len(items) == len(set(x["id"] for x in items))
+
+
+def multiple(q):
+    options = q["options"]
+    assert len(options) == len(set(options)) >= 2, q
+    assert 0 <= q["correct"] < len(options), q
+
+
+def count(items, *fields):
+    return len({tuple(str(x[k]).strip().casefold() for k in fields) for x in items})
+
+
+clips = json.loads((root / "js/academy-clips.js").read_text().split("=",1)[1].strip().rstrip(";"))
+modules = read("academy")["modules"]
+unique(modules)
+units = read("lessons.v2")["units"]
+assert [u["id"] for u in units] == [u["id"] for u in read("catalog.v2")["units"]]
+all_units = read("foundation-v16")["units"] + units
+unique(all_units)
+coverage = []
+for m in modules:
+    level = m["level"]
+    prefix = "start" if level == "Pre-A1" else level
+    coverage.extend(f"{prefix}-{i:02}" for i in range(m["first"],m["last"]+1))
+    assert m["de"] != m["error"] and m["tip"] and m["goal"]
+    assert m["de"] in clips["de"] and m["model"] in clips["de"]
+    assert m["en"] in clips["en"] and m["prompt"] in clips["en"]
+assert coverage == [u["id"] for u in all_units]
+assert len([m for m in modules if m["final"]]) == 5
+for u in all_units:
+    for k in ["writing","speaking","goal","listening","questions"]:
+        assert u[k], (u["id"],k)
+    for k in ["sound","outcome","evidence","form"]:
+        assert u["plan"][k], (u["id"],k)
+    for q in u["questions"]:
+        multiple(q)
+        assert q.get("feedback") or q.get("explanation")
+for u in units:
+    assert all(u[k] for k in ["example","explanation","reading","mistake","revision","vocabulary"])
+    assert (root / "lessons" / u["id"] / "index.html").is_file()
+print(len(all_units), "units", len(modules), "modules", sum(len(u["questions"]) for u in all_units), "checks")
+print("Level counts", Counter(u.get("level","Pre-A1") for u in all_units))
+scenes=read("scenarios")
+unique(scenes)
+assert all(len(x["rounds"])==2 for x in scenes)
+print(len(scenes),"scenarios",sum(len(x["rounds"]) for x in scenes),"rounds")
+for skill in ["reading","listening","speaking","writing"]:
+    items = read(skill + "-v10")["items"]
+    unique(items)
+    if skill in ["reading","listening"]:
+        for x in items:
+            for q in x["questions"]:
+                assert q["answer"] in q["options"] and len(q["options"])==len(set(q["options"]))
+                assert q["explanation"] and q["evidence"]>=0
+                for i in {q["evidence"],q.get("also",q["evidence"])}:
+                    line = re.split(r"(?<=[.!?])\s+",x["de"])[i]
+                    if skill=="reading":
+                        assert line in clips["de"], line
+        print(skill, len(items), "texts",count(items,"de"),"distinct",sum(len(x["questions"]) for x in items),"checks")
+    else:
+        print(skill,len(items),"activities")
+lex = read("lexicon.v2")["entries"]
+unique(lex)
+for x in lex:
+    assert x["de"] and x["en"] and x["example"]["de"] and x["example"]["en"], x["id"]
+    if x.get("edition")==31:
+        for l in ["de","en"]:
+            assert x["example"][l] in clips[l]
+print("Lexicon",len(lex),count(lex,"de"),"distinct spellings",Counter(x["kind"] for x in lex))
+print("New example audio",sum(x.get("edition")==31 for x in lex), "pairs")
+ref=read("reference.v2")
+grammar=ref["grammar"]
+unique(grammar)
+for g in grammar:
+    assert g["note"] and g["example"] and g["translation"]
+    if g.get("practice"):
+        multiple(g["practice"])
+print(len(grammar),"grammar topics", count(grammar,"example"),"distinct examples",sum(bool(g.get("practice")) for g in grammar),"existing choice checks",len(ref["sentences"]),"reference sentences")
+patterns=read("patterns-v10")["items"]
+print(len(patterns),"pattern variants",count(patterns,"sourceId"),"source IDs", count(patterns,"de"),"distinct outputs")
+gym=sum((read("gym-"+l)["questions"] for l in ["A1","A2","B1","B2"]),[])
+for q in gym:
+    if q["options"]:
+        multiple(q)
+print(len(gym),"gym variants",count(gym,"source_id"),"source IDs",count(gym,"german"),"distinct German strings")
+print(len(read("certification-mocks")),"online papers")
+print("New audio cue counts", {k:len(v) for k,v in clips.items()})
+locs=ElementTree.parse(root/"sitemap.xml").findall(".//{*}loc")
+for loc in locs:
+    target=root / loc.text.split("/German-Pocket-Teacher/")[1] / "index.html"
+    assert ('rel="canonical" href="'+loc.text+'"') in target.read_text()
+print(len(locs),"indexed addresses with canonical destinations")

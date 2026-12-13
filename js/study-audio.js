@@ -4,7 +4,7 @@ import { neuralClips } from "./neural-audio-index.js?v=verified-slow-dec13";
 
 // The welcome page uses the small original phrase bank. Other surfaces also load
 // the expanded lookup index. Audio bytes are fetched only on demand.
-import { extract, joinClips, wavURL } from "./speech-dsp.js?v=studio14";
+import { extract, joinClips, wavURL } from "./speech-dsp.js?v=academy31";
 let scenes = {},
   extra = {},
   studio = {};
@@ -449,7 +449,9 @@ async function loadIndexes() {
   ) {
     try {
       if (section === "scenarios")
-        scenes = (await import("./scene-clips.js?v=studio14")).sceneClips;
+        scenes = (await import("./scene-clips.js?v=academy31")).sceneClips;
+      if (["academy","reading","library","practice","review","notebook","mastery"].includes(section))
+        scenes = await import("./academy-clips.js?v=academy31").then(m=>m.academyClips).catch(()=>({}));
       const tables = [];
       if (
         ["sentences", "domains", "mission", "review", "daily"].includes(section)
@@ -476,7 +478,7 @@ async function loadIndexes() {
             return { recordings: index?.recordings, core: sound?.default };
           }),
         ...tables.map((t) =>
-          import("./sound-" + t + ".js?v=studio14").catch(() => null),
+          import("./sound-" + t + ".js?v=academy31").catch(() => null),
         ),
       ]);
       extra = old?.recordings || {};

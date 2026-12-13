@@ -20,3 +20,8 @@ remain separately credited.
 Everyday scenarios (scene-de-* and scene-en-*). Original texts, generated
 locally with the German Kerstin medium and US English LJSpeech high models
 credited above. Each script and response has complete sentence cues.
+
+Academy Edition (academy31-de-* and academy31-en-*). Generated locally with
+the same German Kerstin medium and US English LJSpeech high models credited
+above. Sentence cues cover module demonstrations, responses, vocabulary
+examples and reading evidence. The voices are synthetic.

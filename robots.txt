@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tahdaikhhui.github.io/German-Pocket-Teacher/sitemap.xml

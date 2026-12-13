@@ -47,7 +47,7 @@ function bindAnswers(container,questions,key,passage){
     box.querySelectorAll('[data-answer]').forEach(b=>{b.disabled=false;b.classList.remove('right','wrong','selected-answer');b.setAttribute('aria-pressed','false')});
     const check=box.querySelector('[data-submit-answer]');check.disabled=true;check.textContent='Check answer';
     box.querySelector('.feedback').textContent='';
-    box.querySelector('.hear-evidence')?.remove();
+    box.querySelectorAll('.hear-evidence,.evidence31').forEach(n=>n.remove());
    });
    retry.hidden=true;container.querySelector('[data-answer]')?.focus()
  };
@@ -62,7 +62,16 @@ function bindAnswers(container,questions,key,passage){
     if(line){
      const b=document.createElement('button');b.type='button';b.className='hear-evidence';
      b.textContent='Replay the clue';b.onclick=()=>speech(line,{slow:true});
-     box.append(b)
+     if(key.startsWith('r10-')||key.endsWith('-r')){
+       const proof=document.createElement('div'); proof.className='evidence31';
+       for(const n of [q.also,q.evidence].filter(Number.isInteger).sort((a,b)=>a-b)){
+         const sentence=linesOf(passage)[n];
+         const quote=document.createElement('blockquote');quote.lang='de';quote.textContent=sentence; proof.append(quote);
+         const replay=b.cloneNode(true);replay.onclick=()=>speech(sentence,{slow:true});proof.append(replay)
+       }
+       box.append(proof);
+       if(key==='r10-a1-01')transfer(proof)
+     }else box.append(b)
     }
    }
  };
@@ -82,8 +91,19 @@ function bindAnswers(container,questions,key,passage){
   const box=check.closest('[data-quiz]'),i=Number(box.dataset.quiz),q=questions[i],answer=box.dataset.selected;
   if(!q||!q.options.includes(answer))return;
   if(!set('answer-v10:'+key+':'+i,answer)){box.querySelector('.feedback').textContent='Could not save this answer. Check browser storage permissions.';return}
-  set('lesson:'+key+':'+i,answer===q.answer);apply(box,q,answer)
+  set('lesson:'+key+':'+i,answer===q.answer);logEvent('check:'+key+':'+i);apply(box,q,answer)
  })
+}
+function transfer(proof){
+ const de='Ich heiße Jonas und komme aus der Schweiz.';
+ const next=document.createElement('div'); next.className='fresh31';
+ next.innerHTML='<h4>Try a new introduction</h4><p lang="de">'+de+'</p>'+listen(de,'Listen to Jonas')+'<p>Where does Jonas come from?</p><div class="actions">'+shuffle(['Austria','Spain','Switzerland']).map(x=>'<button type="button" data-country="'+x+'">'+x+'</button>').join('')+'</div><p role="status"></p>';
+ next.onclick=e=>{
+   const country=e.target.closest('[data-country]')?.dataset.country;if(!country)return;
+   const correct=country==='Switzerland';
+   next.querySelector('[role=status]').textContent=correct?'Correct. Die Schweiz takes an article. After aus we use the dative, so it becomes aus der Schweiz.':'Look at the country after aus. '+(country==='Spain'?'Spain is Spanien, the country in Mia’s introduction.':'Austria is Österreich.')+' Try again.';
+   if(correct){logEvent('transfer:jonas');next.querySelectorAll('[data-country]').forEach(x=>x.disabled=true)}
+ };proof.append(next)
 }
 function saveStatus(el,x,label){
  const done=get('lesson:v10:'+x.id,false)===true,button=el.querySelector('[data-complete]'),state=el.querySelector('.v10-save-status');
@@ -102,16 +122,22 @@ function saveStatus(el,x,label){
 }
 function labelBadge(x){return '<span class="pill">'+h(x.level)+'</span> <span class="fine">'+h(x.topic)+'</span>'}
 const head=(eyebrow,title,description)=>sectionHead(eyebrow,title,description)+tabs(eyebrow==='PATTERN PRACTICE'?'patterns':eyebrow==='READING STUDIO'?'reading':eyebrow==='LISTENING STUDIO'?'listening':eyebrow==='WRITING ACADEMY'?'writing':'speaking')+linkTabs(state.level);
+function openSkill(all,draw){
+ const at=all.findIndex(x=>x.id===params.get('item'));
+ if(at>=0)state.page=Math.floor(at/8);
+ draw(all);
+ if(at>=0){const node=document.getElementById('v10Results').querySelector('[data-id="'+all[at].id+'"]');if(node){node.open=true;node.scrollIntoView({block:'start'})}}
+}
 function readingDetails(x){return '<div class="v10-copy reading-content"><p lang="de">'+linkGermanWords(x.de)+'</p></div><div class="actions">'+listen(x.de,'Read aloud','normal')+listen(x.de,'Slow','slow')+'</div>'+'<details><summary>Show complete English translation</summary><p>'+h(x.en)+'</p></details><div class="v10-questions"><h3>Comprehension</h3>'+x.questions.map((q,i)=>answerItem(q,i,x.id)).join('')+'</div><button class="v10-done" data-complete="'+h(x.id)+'">Mark reading complete</button><p class="v10-save-status fine" tabindex="-1" role="status"></p><button type="button" class="primary" data-next-item="'+h(x.id)+'">Continue → Next activity</button>'}
-function readingList(items){const result=filterItems(items);const start=state.page*8;const chunk=result.slice(start,start+8);if(start>=result.length&&state.page>0){state.page=0;return readingList(items)}$('#v10Results').innerHTML=(chunk.length?chunk.map(x=>'<details class="paper v10-study" data-id="'+h(x.id)+'"><summary>'+labelBadge(x)+'<span class="v10-title">'+h(x.title)+'</span><span class="fine">Reading, English translation & comprehension</span></summary><div class="v10-body">'+readingDetails(x)+'</div></details>').join(''):'<div class="empty"><p>No matching readings. Change your search or topic.</p></div>')+pages(result.length,chunk.length,start);pageBtns(items,readingList);attachNextItem(items,readingList);for(const x of chunk){const el=$('[data-id="'+x.id+'"]');bindAnswers(el.querySelector('.v10-questions'),x.questions,x.id);earTraining(el.querySelector('.v10-body'),x.id,linesOf(x.de).map(de=>({de})));
+function readingList(items){const result=filterItems(items);const start=state.page*8;const chunk=result.slice(start,start+8);if(start>=result.length&&state.page>0){state.page=0;return readingList(items)}$('#v10Results').innerHTML=(chunk.length?chunk.map(x=>'<details class="paper v10-study" data-id="'+h(x.id)+'"><summary>'+labelBadge(x)+'<span class="v10-title">'+h(x.title)+'</span><span class="fine">Reading, English translation & comprehension</span></summary><div class="v10-body">'+readingDetails(x)+'</div></details>').join(''):'<div class="empty"><p>No matching readings. Change your search or topic.</p></div>')+pages(result.length,chunk.length,start);pageBtns(items,readingList);attachNextItem(items,readingList);for(const x of chunk){const el=$('[data-id="'+x.id+'"]');bindAnswers(el.querySelector('.v10-questions'),x.questions,x.id,x.de);earTraining(el.querySelector('.v10-body'),x.id,linesOf(x.de).map(de=>({de})));
  const ear=el.querySelector('.ear');if(ear)el.querySelector('.v10-questions').before(ear);
  saveStatus(el,x,'Reading')}}
-export async function reading(){const source=await data('reading-v10');const all=source.items.filter(x=>x.level===state.level);root.innerHTML=head('READING STUDIO','Read German with understanding','Original A1–B2 passages with full English translations, comprehension questions and pronunciation playback.')+filterBar([...new Set(all.map(x=>x.topic))].sort())+'<div id="v10Results"></div>'+grammarNote;setupFilters(all,readingList);readingList(all)}
+export async function reading(){const source=await data('reading-v10');const all=source.items.filter(x=>x.level===state.level);root.innerHTML=head('READING STUDIO','Read German with understanding','Original A1–B2 passages with full English translations, comprehension questions and pronunciation playback.')+filterBar([...new Set(all.map(x=>x.topic))].sort())+'<div id="v10Results"></div>'+grammarNote;setupFilters(all,readingList);openSkill(all,readingList)}
 function listeningDetails(x){return '<div class="listen-board">'+icon('headphones',32)+'<p>Listen for the details in the questions below. You can replay each clue after checking your answer.</p><div class="actions"><button class="primary v10-play" data-play="'+h(x.id)+'">'+icon('volume',16)+' Play German message</button><button class="v10-play" data-slow="'+h(x.id)+'">Play slowly</button></div><p class="fine">Generated German audio · No microphone needed.</p><p class="fine" role="status" data-study-playback-status></p></div><div class="v10-questions">'+x.questions.map((q,i)=>answerItem(q,i,x.id)).join('')+'</div><details><summary>Reveal German transcript and full English meaning</summary><p lang="de">'+linkGermanWords(x.de)+'</p><p class="muted">'+h(x.en)+'</p><div class="actions">'+listenEnglish(x.en,'Hear English meaning')+'</div></details><button class="v10-done" data-complete="'+h(x.id)+'">Mark listening complete</button><p class="v10-save-status fine" tabindex="-1" role="status"></p><button type="button" class="primary" data-next-item="'+h(x.id)+'">Continue → Next activity</button>'}
 function listeningList(items){const result=filterItems(items);const start=state.page*8;const chunk=result.slice(start,start+8);if(start>=result.length&&state.page>0){state.page=0;return listeningList(items)}$('#v10Results').innerHTML=(chunk.length?chunk.map(x=>'<details class="paper v10-study" data-id="'+h(x.id)+'"><summary>'+labelBadge(x)+'<span class="v10-title">'+h(x.title)+'</span><span class="fine">Listen first · questions · transcript</span></summary><div class="v10-body">'+listeningDetails(x)+'</div></details>').join(''):'<div class="empty">No matching listening tasks.</div>')+pages(result.length,chunk.length,start);pageBtns(items,listeningList);attachNextItem(items,listeningList);for(const x of chunk){const el=$('[data-id="'+x.id+'"]');bindAnswers(el.querySelector('.v10-questions'),x.questions,x.id,x.de);const output=el.querySelector('[data-study-playback-status]');el.querySelector('[data-play]').onclick=()=>speech(x.de,{output,slow:false});el.querySelector('[data-slow]').onclick=()=>speech(x.de,{slow:true,output});earTraining(el.querySelector('.v10-body'),x.id,linesOf(x.de).map(de=>({de})));
  const ear=el.querySelector('.ear');if(ear)el.querySelector('.v10-questions').after(ear);
  saveStatus(el,x,'Listening');}}
-export async function listening(){const source=await data('listening-v10');const all=source.items.filter(x=>x.level===state.level);root.innerHTML=head('LISTENING STUDIO','Build listening confidence','Listen to meaningful German messages. Try listening and answering before opening the written transcript and English meaning.')+filterBar([...new Set(all.map(x=>x.topic))].sort())+'<div id="v10Results"></div>'+grammarNote;setupFilters(all,listeningList);listeningList(all)}
+export async function listening(){const source=await data('listening-v10');const all=source.items.filter(x=>x.level===state.level);root.innerHTML=head('LISTENING STUDIO','Build listening confidence','Listen to meaningful German messages. Try listening and answering before opening the written transcript and English meaning.')+filterBar([...new Set(all.map(x=>x.topic))].sort())+'<div id="v10Results"></div>'+grammarNote;setupFilters(all,listeningList);openSkill(all,listeningList)}
 function writingDetails(x){return '<p>'+h(x.prompt)+'</p><label class="field">Your German draft<textarea class="v10-draft" maxlength="14000" spellcheck="true" placeholder="Write your answer in German…"></textarea></label><p class="fine">Autosaved locally as you write. No automatic grading is claimed.</p><details><summary>View a sample structure, German model and English meaning</summary><p lang="de">'+linkGermanWords(x.modelDe)+'</p><p class="muted">'+h(x.modelEn)+'</p>'+audioCard(x.modelDe,'Hear German writing model')+'<p class="fine">This is a short model of useful language, not a complete answer to every prompt.</p></details><h3>Self-review checklist</h3><ul>'+x.checklist.map(q=>'<li><label><input type="checkbox"> '+h(q)+'</label></li>').join('')+'</ul><button class="v10-done" data-complete="'+h(x.id)+'">Save as practised</button><p class="v10-save-status fine" tabindex="-1" role="status"></p><button type="button" class="primary" data-next-item="'+h(x.id)+'">Continue → Next activity</button>'}
 function writingList(items){const result=filterItems(items);const start=state.page*8;const chunk=result.slice(start,start+8);if(start>=result.length&&state.page>0){state.page=0;return writingList(items)}$('#v10Results').innerHTML=(chunk.length?chunk.map(x=>'<details class="paper v10-study" data-id="'+h(x.id)+'"><summary>'+labelBadge(x)+'<span class="v10-title">'+h(x.title)+'</span><span class="fine">Guided writing · model · self-review</span></summary><div class="v10-body">'+writingDetails(x)+'</div></details>').join(''):'<div class="empty">No matching writing tasks.</div>')+pages(result.length,chunk.length,start);pageBtns(items,writingList);attachNextItem(items,writingList);for(const x of chunk){const el=$('[data-id="'+x.id+'"]'),t=el.querySelector('textarea');t.value=get('draft:'+x.id,'');t.addEventListener('input',()=>{const ok=set('draft:'+x.id,t.value);el.querySelector('.v10-save-status').textContent=ok?'Draft autosaved in this browser.':'Draft could not be saved: check browser storage.'});saveStatus(el,x,'Writing');}}
 export async function writing(){const source=await data('writing-v10');const all=source.items.filter(x=>x.level===state.level);root.innerHTML=head('WRITING ACADEMY','Write more natural German','Practical prompts, helpful German models, English translations and private browser-saved drafts at every level.')+filterBar([...new Set(all.map(x=>x.topic))].sort())+'<div id="v10Results"></div>'+grammarNote;setupFilters(all,writingList);writingList(all)}

@@ -12,7 +12,7 @@ import {
 } from "./core.js";
 import { speakOnSite, stopGerman } from "./voice-v182.js";
 import { earTraining, linesOf } from "./ear-training.js";
-import { activity, visit, check, unitLink } from "./recall.js?v=studio14";
+import { activity, visit, check, unitLink } from "./recall.js?v=academy31";
 import { base, names } from "./journey.js";
 const app = $("#app"),
   root = base + "scenarios/";

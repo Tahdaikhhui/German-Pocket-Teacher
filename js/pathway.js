@@ -1,4 +1,4 @@
-import {practiceLink} from './recall.js?v=studio14';
+import {practiceLink} from './recall.js?v=academy31';
 import {
   h,
   $,
@@ -34,7 +34,7 @@ export async function courses() {
         "Choose your level",
         "Start with letters and sounds or pick up at a familiar level. Every lesson is open to you.",
       ) +
-      stageList(study) + practiceLink() +
+      stageList(study) + `<div class="practice-invite"><a href="${base}academy/">Browse academy modules</a><a href="${base}academy/?start=1">Find my level</a></div>` + practiceLink() +
       `<div class="twocol"><section class="paper"><h2>Where should I start?</h2>
    <p>Try a short checkpoint. Use the feedback on your reading, listening, writing and speaking to choose what to practise.</p>
    <div class="actions"><a class="button primary" href="${base}exams/">Take a checkpoint</a><a href="${base}certification/">A1 & A2 mock exams</a></div></section>
@@ -69,7 +69,7 @@ export async function courses() {
   el.innerHTML = `<section class="route-head"><div>${object(l)}<div><span class="eyebrow">${l} · ${focus[l]}</span><h1>${names[l]}</h1><p>${levelGoals[l]}</p></div></div>
  <div class="jump"><b>${count} of ${total} lessons complete</b>${meter(count, total, l)}<a class="button primary" href="${next.url}">${count === total ? "Review" : count ? "Continue" : "Start"} lesson ${next.id.split("-")[1]} ${arrow}</a></div></section>
  ${levelTabs(l, courseURL)}
- ${practiceLink(l)}
+ <div class="practice-invite"><a href="${base}academy/?level=${l}">${l} modules and challenges ${arrow}</a></div>${practiceLink(l)}
  <div class="course-layout"><div><div class="sectionline"><h2>Guided lessons</h2><label class="field"><input id="findLesson" type="search" placeholder="Find a lesson" aria-label="Find a lesson"></label></div><div id="sequence"></div></div>
  <aside><section class="paper"><h2>Skill practice</h2>${skills
    .map((k, i) => {

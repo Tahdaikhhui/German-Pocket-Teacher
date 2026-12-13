@@ -5,17 +5,17 @@ const buttonLink=(url,text)=>'<a class="button" href="'+h(url)+'">'+h(text)+'</a
 
 export async function gym(){
  const l=level(params.get('level')||activeLevel()),raw=await data('gym-'+l),all=raw.questions;
- const groups=[['all','All exercises'],['meaning','Meanings'],['reverse','English → German'],['article','Articles'],['sentence','Sentences'],['listening','Listening'],['typed','Typed recall']];
+ const groups=[['all','All exercises'],['missed','My missed exercises'],['meaning','Meanings'],['reverse','English → German'],['article','Articles'],['sentence','Sentences'],['listening','Listening'],['typed','Typed recall']];
  root.innerHTML=sectionHead('8,000 bilingual practice questions','Grammar & vocabulary Gym','Choose a level and a practice mode. Each new round draws fresh questions from the original study bank. Every answer includes German and English.')+tabbar(l,'gym')+'<div class="paper toolbar"><label>Practice mode<select id="gymMode">'+groups.map(([v,t])=>'<option value="'+v+'">'+t+'</option>').join('')+'</select></label><label>Round length<select id="gymSize">'+[10,20,40,60,100].map(n=>'<option value="'+n+'">'+n+' questions</option>').join('')+'</select></label><button class="primary" id="gymFresh">New round</button></div><p class="fine" id="gymStats"></p><div class="gym-stage" id="gymStage" role="region" aria-label="Grammar Gym question"></div><p class="fine">The exercise bank contains automatically assembled questions alongside original material; some examples remain subject to linguistic review. Explanations and model translations are available after answering.</p>';
  const $stage=$('#gymStage');let pack=[],at=0,correct=0,attempted=0;
  function modeMatches(q,m){return m==='all'||m==='typed'&&q.mode.includes('typed')||m==='sentence'&&(q.mode==='sentence'||q.mode==='sentence-typed'||q.mode==='example')||m==='listening'&&q.mode.includes('listening')||m===q.mode}
  function newPack(){
-  const pool=all.filter(q=>modeMatches(q,$('#gymMode').value)),select=$('#gymSize');
+  const misses=new Set(get('gym-misses:'+l,[]));const pool=all.filter(q=>$('#gymMode').value==='missed'?misses.has(q.id):modeMatches(q,$('#gymMode').value)),select=$('#gymSize');
   for(const option of select.options)option.disabled=Number(option.value)>pool.length;
   if(Number(select.value)>pool.length)select.value=Array.from(select.options).filter(o=>!o.disabled).at(-1)?.value||'';
   const size=Number(select.value)||pool.length,history=get('gym-history:'+l,[])||[],seen=new Set(history);
   const fresh=shuffle(pool.filter(q=>!seen.has(q.id))),older=shuffle(pool.filter(q=>seen.has(q.id)));pack=[...fresh,...older].slice(0,size);const ids=pack.map(x=>x.id);set('gym-history:'+l,[...history.slice(-1200),...ids].slice(-1500));at=0;correct=attempted=0;render();}
- function record(isCorrect){attempted++;if(isCorrect)correct++;else{const misses=get('gym-misses:'+l,[])||[];set('gym-misses:'+l,[...new Set([...misses,pack[at].id])].slice(-1000))}set('gym-record:'+l,{attempted:((get('gym-record:'+l,{attempted:0})||{}).attempted||0)+1,last:localDay()});}
+ function record(isCorrect){attempted++;if(isCorrect){correct++;const missed=get('gym-misses:'+l,[]);if(missed.includes(pack[at].id))set('gym-misses:'+l,missed.filter(id=>id!==pack[at].id))}else{const misses=get('gym-misses:'+l,[])||[];set('gym-misses:'+l,[...new Set([...misses,pack[at].id])].slice(-1000))}set('gym-record:'+l,{attempted:((get('gym-record:'+l,{attempted:0})||{}).attempted||0)+1,last:localDay()});}
  function render(){
   $('#gymStats').textContent=all.length.toLocaleString()+' questions available at '+l+' · Round '+attempted+' answered · '+correct+' correct';
   if(!pack.length){$stage.innerHTML='<div class="paper"><h2>No matching questions</h2><p>Choose another practice mode or level.</p></div>';return}
@@ -33,7 +33,7 @@ export async function gym(){
   function feedback(x,yes){$('#gymFeedback').innerHTML='<div class="callout"><strong>'+(yes?'Correct.':'Review this answer.')+'</strong><p lang="de">'+h(x.german)+'</p><p>'+h(x.reference_english||x.english)+'</p><p>'+h(explanation)+'</p></div>';$('#gymMove').insertAdjacentHTML('beforeend','<button class="primary" id="gymContinue">Continue</button>');$('#gymContinue').onclick=()=>{at++;render()};$('#gymStats').textContent=all.length.toLocaleString()+' questions at '+l+' · '+attempted+' answered · '+correct+' correct'}
   function rate(yes){record(yes);at++;render()}
  }
- $('#gymFresh').onclick=newPack;$('#gymMode').onchange=newPack;$('#gymSize').onchange=newPack;newPack();
+ if(params.has('missed'))$('#gymMode').value='missed';$('#gymFresh').onclick=newPack;$('#gymMode').onchange=newPack;$('#gymSize').onchange=newPack;newPack();
 }
 
 function german(n){if(n===100)return 'einhundert';const ones=['','eins','zwei','drei','vier','fünf','sechs','sieben','acht','neun'],special={10:'zehn',11:'elf',12:'zwölf',13:'dreizehn',14:'vierzehn',15:'fünfzehn',16:'sechzehn',17:'siebzehn',18:'achtzehn',19:'neunzehn'},tens={20:'zwanzig',30:'dreißig',40:'vierzig',50:'fünfzig',60:'sechzig',70:'siebzig',80:'achtzig',90:'neunzig'};if(n<10)return ones[n];if(n<20)return special[n];if(n%10===0)return tens[n];return (n%10===1?'ein':ones[n%10])+'und'+tens[Math.floor(n/10)*10]}

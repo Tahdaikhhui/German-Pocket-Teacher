@@ -6,6 +6,7 @@ const routes = fs
   .filter((p) => p.endsWith(".html"))
   .map((p) => p.replace(/index.html$/, ""));
 const more = [
+ "academy/?review=1","academy/?start=1",...require("../data/academy.json").modules.map(m=>"academy/?lab="+m.id),
   ...require("../data/scenarios.json").flatMap(u=>[1,2].map(n=>"scenarios/?id="+u.id+"&round="+n)),
   "pre-a1/?lab=alphabet",
   "pre-a1/?lab=numbers",
@@ -27,6 +28,7 @@ const more = [
       "skills",
       "gym",
       "exams",
+      "academy",
     ].map((k) => k + "/?level=" + level),
   ),
 ];
@@ -65,7 +67,7 @@ const more = [
         try {
           await p.goto(root + url, { waitUntil: "load", timeout: 12000 });
           await p.waitForTimeout(230);
-          let sizes = full ? [320, 360, 390, 768, 1024, 1440] : [360];
+          let sizes = full ? [320, 360, 390, 414, 768, 1024, 1440] : [360];
           const res = (results[url] = {});
           for (let width of sizes) {
             await p.setViewportSize({ width, height: 850 });
