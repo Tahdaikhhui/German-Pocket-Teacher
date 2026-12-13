@@ -135,6 +135,7 @@ const run = async () => {
     await is("#gpt-start");
     assert((await p.getAttribute("#gpt-start", "href")).includes("B1-02"));
     await goto("courses/B1/");
+    await is(".course-layout");
     await click("#recent-btn");
     await is('#recent-pop a[href*="B1-01"]');
   });

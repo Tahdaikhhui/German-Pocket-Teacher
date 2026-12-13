@@ -143,9 +143,14 @@ function resources() {
         a = document.createElement("a");
       a.href = url;
       a.download = "german-pocket-teacher-progress.json";
+      const status=$("#backupState");
+      a.textContent="Save the backup again";
+      status.replaceChildren("Backup created. ",a);
       a.click();
-      setTimeout(() => URL.revokeObjectURL(url), 1500);
-      $("#backupState").textContent = "Backup created.";
+      setTimeout(() => {
+        URL.revokeObjectURL(url);
+        if (a.isConnected) status.textContent="Select Download progress for a fresh copy.";
+      }, 60000);
     } catch {
       $("#backupState").textContent = "Progress storage is unavailable.";
     }
@@ -263,7 +268,12 @@ async function load() {
       ]();
     } else if (page === "resources") {
       resources();
-      await (await import("./unified.js")).resources();
+      try {
+        await (await import("./unified.js?v=studio14")).resources();
+      } catch {
+        dest.insertAdjacentHTML("beforeend", '<p role="status">The study guides are unavailable. You can still back up and restore progress.</p><button id="retryGuides">Retry study guides</button>');
+        $("#retryGuides").onclick=()=>location.reload();
+      }
     } else if (page === "plus") plus();
     if (hash && (page !== "home" || !Object.hasOwn(oldRoutes, hash)))
       document.getElementById(hash)?.scrollIntoView();

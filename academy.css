@@ -802,6 +802,8 @@ body:not(:has(.mast)) > main {
     padding-bottom: calc(68px + env(safe-area-inset-bottom));
   }
   .dock {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
     display: flex;
     bottom: 0;
     left: 0;
@@ -814,8 +816,12 @@ body:not(:has(.mast)) > main {
     z-index: 18;
     box-shadow: 0 -3px 18px #102b2510;
   }
+  .dock a:focus-visible { outline-offset:-4px }
   .dock a {
-    flex: 1;
+    flex: 1 0 auto;
+    white-space: nowrap;
+    min-width: 44px;
+    padding-inline: .2rem;
     justify-content: center;
     flex-direction: column;
     font-size: 0.74rem;
