@@ -17,7 +17,9 @@ export function records() {
 }
 export function suggested(study) {
   const p = get("atlas:v20:plan", {}),
-    stage = study.stages.find((x) => x.l === (p.level || (!study.current && get("level"))));
+    stage = study.stages.find(
+      (x) => x.l === (p.level || (!study.current && get("level"))),
+    );
   if (!stage) return study.first;
   return (
     study.recent.find((x) => x.level === stage.l && !x.done) ||

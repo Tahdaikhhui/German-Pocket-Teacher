@@ -423,7 +423,50 @@ async function notebook(study, modules) {
     `<section class="paper"><h2>Ready for review</h2><p>${a.due.length} lesson and conversation checks · ${vocab.length} vocabulary cards due</p><div class="actions">${a.due.length ? link(base + "scenarios/?review=1", "Review due checks") : ""}${vocab.length ? link(vocab[0].url, "Review a due word") : ""}${link(campus, "Academy modules")}</div></section>
  <section class="paper"><h2>Practise again</h2><p class="fine">Lessons and conversations return after ten minutes. Other items show your latest checked answer.</p>${rows.length ? `<label>Filter by skill<select id="type31"><option>All</option>${[...new Set(rows.map((r) => r.type))].map((s) => `<option>${s}</option>`).join("")}</select></label>` : ""}<div id="miss31"></div></section>
  <section class="paper"><h2>Your evidence</h2><p>${a.seen} lessons and conversations opened · ${a.total} checks attempted · ${a.correct} correct · ${a.later} correct on a later review</p><p>${study.complete} lessons marked complete · ${complete} challenges self-reviewed · ${dayCount} days with recorded study</p>${badges.map((b) => `<span class="award31">${icon("check")} ${b}</span>`).join("")}<p class="fine">Repeated checks count as attempts. These milestones do not assign a CEFR level.</p></section>
- <section class="paper"><h2>Preparing for an exam</h2><p>${examsDone.length} timed or practice records submitted or expired across levels. Review the result for each skill. Repeat a weak task without hints before starting a fresh paper.</p><div class="actions">${link(exams(l), l + " practice and results")}${link(base + "planner/", "Set a study goal")}</div></section>`;
+ <section class="paper"><h2>Preparing for an exam</h2>
+ <p>${examsDone.length} submitted or expired records across levels, including practice. Review the result for each skill before starting another set.</p>
+ <details id="skills31"><summary>${l} · Check my four skills</summary><div id="evidence31" role="status"></div></details>
+ <div class="actions">${link(exams(l), l + " practice")}${l.startsWith("A") ? link(base + "certification/dashboard/?level=" + l, "Review " + l + " results") : ""}${link(base + "planner/", "Set a study goal")}</div></section>`;
+  let loaded = false;
+  $("#skills31").ontoggle = async () => {
+    if (!$("#skills31").open || loaded) return;
+    const box = $("#evidence31");
+    box.textContent = "Checking local practice…";
+    loaded = true;
+    try {
+      const skills = ["Reading", "Listening", "Writing", "Speaking"];
+      const focus = [
+        "Find the exact sentence that supports your answer.",
+        "Listen once without a transcript, then replay the clue.",
+        "Cover each task point and check your register and verb endings.",
+        "Speak without the model. Check clarity, detail and a follow-up question.",
+      ];
+      const evidence = await Promise.all(
+        skills.map(async (skill, i) => {
+          const source = await data(skill.toLowerCase() + "-v10");
+          const units = source.items.filter((x) => x.level === l);
+          const count = units.filter(
+            (x) => get("lesson:v10:" + x.id, false) === true,
+          ).length;
+          return {
+            skill,
+            count,
+            total: units.length,
+            tip: focus[i],
+            url: base + skill.toLowerCase() + "/?level=" + l,
+          };
+        }),
+      );
+      const next = evidence.reduce((a, b) =>
+        a.count / a.total <= b.count / b.total ? a : b,
+      );
+      box.innerHTML = `<p>${next.count === next.total ? "You marked all four collections complete. Test yourself with a new timed task." : "Next suggestion · " + next.skill + ". This is one of your least practised skills by completion rate."}</p><ul>${evidence.map((x) => `<li><a href="${x.url}">${x.skill}</a> · ${x.count}/${x.total} marked complete. ${x.tip}</li>`).join("")}</ul><p class="fine">These are activity counts from the skill studios. They cannot predict a pass or measure fluency.</p>`;
+    } catch {
+      loaded = false;
+      box.textContent =
+        "The skill lists could not load. Close and reopen to retry.";
+    }
+  };
   function render() {
     const type = $("#type31")?.value || "All";
     $("#miss31").innerHTML = rows.length

@@ -1,4 +1,4 @@
-import {$,$$,h,data,params,level,levels,activeLevel,get,set,localDay,shuffle,sectionHead,listen,icon,message} from './core.js';
+import {$,$$,h,data,params,level,levels,activeLevel,get,set,localDay,shuffle,sectionHead,listen,listenEnglish,icon,message} from './core.js';
 const root=$('#app');
 const tabbar=(l,base)=>'<div class="leveltabs" aria-label="German level">'+levels.map(v=>'<a href="/German-Pocket-Teacher/'+base+'/?level='+v+'" '+(l===v?'aria-current="page"':'')+'>'+v+'</a>').join('')+'</div>';
 const buttonLink=(url,text)=>'<a class="button" href="'+h(url)+'">'+h(text)+'</a>';
@@ -25,7 +25,7 @@ export async function gym(){
   // Each question gets its own answer guard, including after a skip.
   let choiceDone=false,showAnswer=false;
   const explanation=(q.explanation||'').replace(/([.?!])\.$/,'$1');
-  const context=q.context&&q.entryId?'<div class="gym-context"><h3>In context</h3><p lang="de">'+h(q.context.de)+'</p><p>'+h(q.context.en)+'</p><div class="actions">'+listen(q.context.de,'Hear the example')+'<a href="/German-Pocket-Teacher/practice/?card='+encodeURIComponent(q.entryId)+'">Practise this word</a></div></div>':'';
+  const context=q.context&&q.entryId?'<div class="gym-context"><h3>In context</h3><p lang="de">'+h(q.context.de)+'</p><p>'+h(q.context.en)+'</p><div class="actions">'+listen(q.context.de,'Hear the example','normal')+listen(q.context.de,'Slow','slow')+listenEnglish(q.context.en)+'<a href="/German-Pocket-Teacher/practice/?card='+encodeURIComponent(q.entryId)+'">Practise this word</a></div></div>':'';
   const options=Array.isArray(q.options)&&q.options.length;
   $stage.innerHTML='<section class="paper practice-focus"><div class="boxhead"><span class="pill">'+l+' · '+h(q.mode)+'</span><span class="fine">'+(at+1)+' / '+pack.length+'</span></div><h2>'+h(q.prompt)+'</h2>'+revealFirst+'<div id="gymInput">'+(options?'<div class="choices">'+q.options.map((o,i)=>'<button data-gym-choice="'+i+'" type="button">'+h(o)+'</button>').join('')+'</div>':'<label class="field">Your answer<textarea rows="3" id="gymTyped" placeholder="Write your answer, then compare with the model."></textarea></label><button id="gymReveal">Reveal model answer</button>')+'</div><div id="gymFeedback" role="status"></div><div class="actions sectiongap" id="gymMove"><button id="gymSkip">Skip / next</button></div></section>';
   $('#gymSkip').onclick=()=>{at++;render()};

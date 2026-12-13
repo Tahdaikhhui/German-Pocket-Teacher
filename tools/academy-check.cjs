@@ -69,6 +69,15 @@ const modules = require("../data/academy.json").modules;
         "Grüße aus Köln! <Beispiel> & ß",
       );
     }
+    for (const width of [320, 360, 390, 414, 768, 1024, 1440]) {
+      await p.setViewportSize({ width, height: 760 });
+      const overflow = await p.evaluate(() => {
+        document.documentElement.style.fontSize = "200%";
+        return document.documentElement.scrollWidth - innerWidth;
+      });
+      assert(overflow <= 1, "Text zoom overflow at " + width + "px");
+    }
+    await p.setViewportSize({ width: 360, height: 780 });
     await go("reading/?level=A1");
     await click(".v10-study>summary");
     await click("[data-answer=Austria]");
@@ -89,6 +98,9 @@ const modules = require("../data/academy.json").modules;
     await click("[data-submit-answer]");
     await go("academy/?review=1");
     await p.waitForSelector("#miss31");
+    await click("#skills31 summary");
+    await p.waitForSelector("#evidence31 li");
+    assert.equal(await p.locator("#evidence31 li").count(), 4);
     assert.equal(await p.locator('a.miss31[href*="r10-a1-01"]').count(), 0);
     await go("grammar/?level=A1#g1");
     await click('[data-assemble="g1"]');
@@ -101,6 +113,32 @@ const modules = require("../data/academy.json").modules;
     );
     await p.waitForSelector(
       '#entry-v10-lex-0003 [data-word-audio="I have a headache today."]',
+    );
+    // An isolated profile with one missed word exercises the whole retry loop.
+    const bank = JSON.parse(
+      require("node:zlib").gunzipSync(
+        require("node:fs").readFileSync(
+          require("node:path").join(__dirname, "../data/gym-A1.json.gz"),
+        ),
+      ),
+    );
+    const item = bank.questions.find((q) => q.mode === "meaning" && q.entryId);
+    await p.evaluate(
+      (id) =>
+        localStorage.setItem("pocket2:gym-misses:A1", JSON.stringify([id])),
+      item.id,
+    );
+    await go("academy/?review=1");
+    await click('.miss31[href*="gym"]');
+    await click('[data-gym-choice="' + item.correct + '"]');
+    assert((await p.innerText(".gym-context")).includes(item.context.de));
+    await p.waitForSelector('.gym-context [data-speech-pace="slow"]');
+    await play(".gym-context [data-say-en]");
+    assert.deepEqual(
+      await p.evaluate(() =>
+        JSON.parse(localStorage.getItem("pocket2:gym-misses:A1")),
+      ),
+      [],
     );
     assert.deepEqual(errors, []);
     console.log(

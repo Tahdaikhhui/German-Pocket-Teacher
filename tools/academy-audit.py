@@ -100,6 +100,9 @@ print(len(grammar),"grammar topics", count(grammar,"example"),"distinct examples
 patterns=read("patterns-v10")["items"]
 print(len(patterns),"pattern variants",count(patterns,"sourceId"),"source IDs", count(patterns,"de"),"distinct outputs")
 gym=sum((read("gym-"+l)["questions"] for l in ["A1","A2","B1","B2"]),[])
+usage = read("usage31")
+speech = read("speech-map")
+print("Additional context cues", {k:len(v) for k,v in usage.items()})
 sentences = {x["id"]:x for x in ref["sentences"]}
 cards = {x["id"]:x for x in lex}
 for x in lex:
@@ -113,6 +116,10 @@ for q in gym:
             assert q["options"][q["correct"]] == s["en"]
     if q.get("entryId"):
         assert q["context"] == cards[q["entryId"]]["example"]
+        for lang in ["de","en"]:
+            text = q["context"][lang]
+            assert (text in usage[lang] or text in clips[lang] or text in speech["recordings"][lang]
+                    or (lang=="de" and text in speech["core"])), text
     if q["options"]:
         multiple(q)
 print(sum(q["mode"].startswith("sentence") for q in gym),"aligned sentence exercises",sum("entryId" in q for q in gym),"context links")

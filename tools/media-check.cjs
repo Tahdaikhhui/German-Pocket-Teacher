@@ -39,6 +39,8 @@ const fs = require("fs"),
         answers = 0,
         papers = 0,
         tracks = 0;
+      const {pagesFetch} = await import(url("pages-data"));
+      const usage = await (await pagesFetch(root + "data/usage31.json")).json();
       const maps = await Promise.all(
         ["core", "gym", "pattern", "domain", "dialogue"].map(async (k) => ({
           de: (await import(url("sound-" + k))).default,
@@ -71,7 +73,7 @@ const fs = require("fs"),
         if (!i && peak >= 1) rawOver++;
         if (i) peakOut = Math.max(peakOut, peak);
       }
-      for (const table of [clips, neuralClips, recordings, (await import(url("scene-clips"))).sceneClips, (await import(url("academy-clips"))).academyClips, ...maps])
+      for (const table of [usage, clips, neuralClips, recordings, (await import(url("scene-clips"))).sceneClips, (await import(url("academy-clips"))).academyClips, ...maps])
         for (const lang of ["en", "de"])
           for (const [key, x] of Object.entries(table[lang]))
             for (const [name, offset, len] of Array.isArray(x)

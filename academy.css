@@ -1151,3 +1151,15 @@ html:has(.player:not([hidden])){scroll-padding-bottom:170px}
  .step31 details{padding:0 10px}
  .entry31 label{align-items:flex-start}
 }
+
+/* Allow navigation to grow with larger text without losing a control. */
+.trail {flex-wrap:wrap;row-gap:0}
+.trail>a,.trail>button{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.wordmark,.wordmark span,.mainnav{min-width:0}
+.wordmark {flex-shrink:1;overflow-wrap:anywhere}
+.mainnav{flex-wrap:wrap;row-gap:0;justify-content:center}
+.mainnav a,.mainnav button{height:auto;min-height:44px;align-self:stretch;overflow-wrap:anywhere}
+@media (max-width:990px) {
+ .wordmark img{flex:none}
+ .heading{flex-wrap:wrap;gap:8px}
+}

@@ -460,7 +460,7 @@ async function loadIndexes() {
       if (["gym", "daily", "review"].includes(section)) tables.push("gym");
       if (["patterns", "review"].includes(section)) tables.push("pattern");
       if (section === "certification") tables.push("dialogue");
-      const [old, ...fresh] = await Promise.all([
+      const [old, examples, ...fresh] = await Promise.all([
         pagesFetch("/German-Pocket-Teacher/data/speech-map.json")
           .then((r) => {
             if (!r.ok) throw Error();
@@ -477,10 +477,17 @@ async function loadIndexes() {
             ]);
             return { recordings: index?.recordings, core: sound?.default };
           }),
+        ["library","gym","practice"].includes(section)
+          ? pagesFetch("/German-Pocket-Teacher/data/usage31.json")
+              .then(r=>r.ok?r.json():{}).catch(()=>({}))
+          : {},
         ...tables.map((t) =>
           import("./sound-" + t + ".js?v=academy31").catch(() => null),
         ),
       ]);
+      for (const lang of ["de","en"]) {
+        if (examples[lang]) scenes[lang] = {...examples[lang], ...scenes[lang]};
+      }
       extra = old?.recordings || {};
       studio = Object.assign(
         {},

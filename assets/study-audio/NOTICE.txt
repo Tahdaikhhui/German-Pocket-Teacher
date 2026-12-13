@@ -25,3 +25,7 @@ Academy Edition (academy31-de-* and academy31-en-*). Generated locally with
 the same German Kerstin medium and US English LJSpeech high models credited
 above. Sentence cues cover module demonstrations, responses, vocabulary
 examples and reading evidence. The voices are synthetic.
+
+Vocabulary contexts (usage31-de-* and usage31-en-*). These sentence pairs
+use the same two Piper models. The reference text and native example
+credits are unchanged. Independent pronunciation review remains pending.

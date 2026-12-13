@@ -1,6 +1,7 @@
 // Explicit gzip payloads avoid transferring uncompressed curriculum bundles.
 const packed = new Set([
   "speech-map",
+  "usage31",
   "certification-mocks",
   "domains-v11",
   "domains-v12",

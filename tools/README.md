@@ -5,7 +5,7 @@ The root of the gh-pages branch is the published build. There is no runtime pack
 For local checks, install Playwright and axe-core in the parent directory and install the Playwright browsers. Run the scripts from outside the checkout so the generated reports and failed-test screenshots remain local. CHROME_PATH optionally selects a local Chromium executable.
 
 - The browser-check.cjs suite uses a fresh browser context, memory-only microphone simulation in Chromium, and no learner profile. Set ENGINE to chromium, firefox or webkit.
-- The routes-check.cjs suite covers static files and selected parameterised learning routes at six viewport widths.
+- The routes-check.cjs suite covers static files and selected parameterised learning routes at seven viewport widths.
 - The accessibility-check.cjs suite checks both themes with axe-core. Manual keyboard and assistive technology testing still matters.
 - The media-check.cjs suite decodes the local MP3 collection, checks cue bounds and sample peaks, runs each exam preflight, compares answer keys and tests score and timer boundaries. It does not assess pronunciation or translation quality.
 
@@ -35,6 +35,8 @@ Run `node German-Pocket-Teacher/tools/dictation-backup-check.cjs` for a download
 The `mock-recovery-check.cjs` test simulates a temporary server error on first load and a longer outage during a timed exam. It verifies that the initial read retries only once and that resuming keeps the original deadline and selected answer.
 
 
-See the [production review](RELEASE-REVIEW.md) and the [curriculum map](CURRICULUM-MAP.md). Run `node German-Pocket-Teacher/tools/scenarios-check.cjs` from the parent directory for both situations in all ten units. Use a disposable profile. The script creates synthetic learner records and tests an interrupted request locally.
+Start with the [Academy Edition resumption record](ACADEMY-PLAN.md), the [future access design](ACADEMY-ACCESS.md) and the [curriculum](CURRICULUM-MAP.md). Run `python3 tools/academy-audit.py` to validate course coverage, sentence and voice mappings, stable question keys and the sitemap. The Academy browser suite also checks level choice, exam routing, the five final projects, saved work, word order, 200% text, quoted reading feedback and corrections. The optional `--origin https://your-domain.example` flag for the root exporter sets canonical and sitemap URLs.
+
+See the [previous production review](RELEASE-REVIEW.md) and the [curriculum map](CURRICULUM-MAP.md). Run `node German-Pocket-Teacher/tools/scenarios-check.cjs` from the parent directory for both situations in all ten units. Use a disposable profile. The script creates synthetic learner records and tests an interrupted request locally.
 
 After changing `js/journey-clips.js` or `js/sound-core.js`, rebuild the packed lookup with `python3 tools/pack-speech.py` from the checkout. Ship `js/scene-clips.js`, the matching scene audio and `data/scenarios.json` together. Bump the associated cache versions when changing clips.

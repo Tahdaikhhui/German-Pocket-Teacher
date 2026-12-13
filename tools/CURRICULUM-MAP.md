@@ -1,5 +1,37 @@
 # German Pocket Teacher curriculum map
 
+## Academy challenges
+
+Work through each row from left to right. The lesson numbers refer to the level in that row. The sequence is a suggestion. Each level finishes with an independent writing and speaking project. Self-review is separate from lesson completion.
+
+| Level | Lessons | Challenge | What you can practise |
+| --- | --- | --- | --- |
+| Pre-A1 | 1–4 | [First sounds](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=pre-a1-lab-1) | Distinguish letters and say a short number. |
+| Pre-A1 | 5–8 | [Meet someone](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=pre-a1-lab-2) | Give a name and a country, then greet a partner. |
+| Pre-A1 | 9–12 | [My day](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=pre-a1-lab-3) | Name everyday things and say when you need them. |
+| Pre-A1 | 13–16 | [First exchange](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=pre-a1-lab-4) · Final project | Ask a question about a place and answer it. |
+| A1 | 1–7 | [A personal profile](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=a1-lab-1) | Spell a name, give contact details and say where you live. |
+| A1 | 8–14 | [Food and plans](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=a1-lab-2) | Order for a friend and agree on a time. |
+| A1 | 15–21 | [Getting around](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=a1-lab-3) | Find a route and describe a journey. |
+| A1 | 22–28 | [Making arrangements](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=a1-lab-4) · Final project | Invite a friend, give a reason and suggest a different day. |
+| A2 | 1–5 | [Tell a short story](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=a2-lab-1) | Sequence a routine and a past event. |
+| A2 | 6–10 | [Navigate a change](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=a2-lab-2) | Describe a location and arrange a meeting. |
+| A2 | 11–15 | [Compare and explain](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=a2-lab-3) | Justify a choice and describe a condition. |
+| A2 | 16–20 | [Get help politely](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=a2-lab-4) | Make a polite request in a service conversation. |
+| A2 | 21–25 | [Keep in touch](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=a2-lab-5) · Final project | Explain a change of plan in a short message. |
+| B1 | 1–5 | [Explain a decision](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=b1-lab-1) | Tell a story with a purpose and a contrast. |
+| B1 | 6–10 | [Describe precisely](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=b1-lab-2) | Identify a person using a relative clause. |
+| B1 | 11–15 | [Professional enquiries](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=b1-lab-3) | Ask a potential employer for details. |
+| B1 | 16–20 | [Problems and solutions](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=b1-lab-4) | Propose a remedy while acknowledging a constraint. |
+| B1 | 21–25 | [Report the main point](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=b1-lab-5) · Final project | Summarize a source in your own words. |
+| B2 | 1–5 | [Report with care](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=b2-lab-1) | Separate a claim from a verified fact. |
+| B2 | 6–10 | [Qualify a finding](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=b2-lab-2) | Express a precise condition without overstating the result. |
+| B2 | 11–15 | [Evaluate a proposal](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=b2-lab-3) | Weigh a policy advantage against its cost. |
+| B2 | 16–20 | [Disagree tactfully](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=b2-lab-4) | Concede a useful point and contest an inference. |
+| B2 | 21–25 | [Reach a compromise](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?lab=b2-lab-5) · Final project | Negotiate a conditional agreement and make the next step explicit. |
+
+## Lesson map
+
 Each row links to a live unit. The word column lists German targets. Lesson cards give their English meanings. A suggested starting point is optional. A spoken or written response is evidence for self-checking or teacher review. A correct multiple-choice answer alone does not show fluency.
 
 ## Pre-A1
