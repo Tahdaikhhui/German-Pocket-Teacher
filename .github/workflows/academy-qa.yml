@@ -12,14 +12,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: e529d6a9b68020b8444bcd0d0737660d97a1a77b
           path: German-Pocket-Teacher
           persist-credentials: false
       - name: Prepare the test browsers
         run: |
           npm install --no-save --ignore-scripts --no-fund --no-audit playwright@1.56.1 axe-core@4.10.3
           ./node_modules/.bin/playwright install --with-deps chromium firefox webkit
-      - name: Check routes, accessibility, sound, exam scoring and learner workflows
+      - name: Check multi-question rounds, printable papers, accessibility and routes
         shell: bash
         run: |
           python3 -m http.server 8321 --bind 127.0.0.1 >server.log 2>&1 &
@@ -42,10 +41,12 @@ jobs:
             done
             echo "::endgroup::"
           }
-          for suite in routes accessibility media; do run_suite "$suite" chromium; done
           for browser in chromium firefox webkit; do
-            for suite in browser sound output; do run_suite "$suite" "$browser"; done
+            run_suite rounds-and-papers "$browser"
           done
+          run_suite routes chromium
+          node German-Pocket-Teacher/tools/accessibility-check.cjs gym/ 'gym/?level=B2' certification/materials/ 'certification/materials/?level=A2&test=2' 'certification/materials/?level=A1&test=2' >printable-access.log 2>&1 || errors=$((errors+1))
+          cat printable-access.log
           exit "$errors"
       - name: Keep test output for review
         if: always()
@@ -58,4 +59,3 @@ jobs:
             ./*.jpg
             ./routes-check.json
             ./axe.json
-            ./audio-scan.json
