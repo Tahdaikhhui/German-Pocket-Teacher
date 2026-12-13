@@ -1,3 +1,4 @@
+import {audioReady} from '/German-Pocket-Teacher/js/study-audio.js';
 import {pagesFetch} from '../../js/pages-data.js';
 import {voicePanelHTML,mountVoiceChoice,bindVoicePlayers,stopGerman} from '/German-Pocket-Teacher/js/voice-v182.js';
 import {readingParts,listeningParts,durationMinutes} from '../mock/exam-model.js';
@@ -13,6 +14,8 @@ app.innerHTML=`<div class="cp-panel v17-no-print"><a href="/German-Pocket-Teache
 app.insertAdjacentHTML("afterbegin",voicePanelHTML());mountVoiceChoice(app.querySelector(".voice-v191-panel"));bindVoicePlayers(app,m.hoer_tracks,{practice:true});app.querySelector('#v17Print').onclick=()=>window.print();const button=app.querySelector('#v17ShowAnswers'),answer=app.querySelector('#v17AnswerReview');button.onclick=()=>{answer.hidden=!answer.hidden;button.setAttribute('aria-expanded',String(!answer.hidden));button.textContent=answer.hidden?'Reveal answer review':'Hide answer review';if(!answer.hidden)answer.scrollIntoView({block:'start'})};
 }
 async function loadMaterials(){
+  await audioReady;
+
   // Use the same individual paper as the timed exam so scripts, tasks and keys stay together.
   const paper=lv!=='all' && Number.isInteger(num) && num>=1 && num<=50;
   const path=paper?'exams/'+lv.toLowerCase()+'-'+num:'certification-packages';

@@ -1,3 +1,4 @@
+import {audioReady} from '/German-Pocket-Teacher/js/study-audio.js';
 import {hasStudyClip,outputReady,prepareStudyClips,playStudyClip,stopStudyAudio} from '/German-Pocket-Teacher/js/study-audio.js';
 import {pagesFetch} from '../../js/pages-data.js';
 import {voicePanelHTML,mountVoiceChoice,bindVoicePlayers,stopGerman} from '/German-Pocket-Teacher/js/voice-v182.js';
@@ -224,6 +225,8 @@ async function loadPaper(){
   throw Error('Exam paper unavailable');
 }
 async function boot(){
+  await audioReady;
+
   if(!valid){
     app.innerHTML='<div class="cp-panel"><h1>Choose an A1 or A2 mock</h1><a class="cp-button" href="/German-Pocket-Teacher/certification/">Open exam packages</a></div>';
     return;

@@ -18,7 +18,7 @@ const app = $("#app"),
   root = base + "scenarios/";
 const link = (u, n = 1) => root + "?id=" + u.id + (n === 2 ? "&round=2" : "");
 const art = (u) =>
-  `<img width="360" height="245" src="${base}assets/illustrations/lesson-${u.art}.webp" alt="">`;
+  `<img loading="lazy" width="360" height="245" src="${base}assets/${u.art}.webp" alt="">`;
 const back = `<a class="textlink" href="${root}">← All scenarios</a>`;
 const progress = (u, n) => get("scene:" + u.id + "-" + n, {}).done === true;
 const listen = (key, label, slow = false) =>
@@ -77,12 +77,15 @@ function show(el) {
 function choices(opts, choose) {
   const list = $("#scene-options");
   list.innerHTML = opts
-    .map((o, i) => `<button data-choice="${i}">${h(o)}</button>`)
+    .map(
+      (o, i) =>
+        `<button aria-pressed="false" data-choice="${i}">${h(o)}</button>`,
+    )
     .join("");
   list.onclick = (e) => {
     const b = e.target.closest("[data-choice]");
     if (!b) return;
-    for (const el of list.children) el.removeAttribute("aria-pressed");
+    for (const el of list.children) el.setAttribute("aria-pressed", "false");
     b.setAttribute("aria-pressed", "true");
     choose(Number(b.dataset.choice));
   };
@@ -110,6 +113,7 @@ function run(units, u, n) {
       : conflict
         ? "Another tab changed this answer. Copy your work before reloading."
         : "Storage unavailable. Copy your work before leaving.";
+    return ok;
   }
   visit(id);
   document.title = u.title + " · " + u.level + " | German Pocket Teacher";
@@ -191,7 +195,12 @@ function run(units, u, n) {
   }
   choices(r.options, (i) => {
     const ok = i === r.answer;
-    check(id, 0, ok, assisted);
+    check(
+      id,
+      0,
+      ok,
+      assisted || $("#transcript").open || !$("#scene-help").hidden,
+    );
     stopGerman();
     $("#scene-feedback").textContent =
       (ok ? "Correct. " : "Try again. ") + r.feedback[i];
@@ -227,12 +236,21 @@ function run(units, u, n) {
   }
   finish.onclick = () => {
     s.done = true;
-    save();
-    logEvent("scene:" + id);
+    const saved = save();
+    if (saved) logEvent("scene:" + id);
     onward();
+    if (!saved)
+      $("#next p").textContent =
+        "Practised but not saved. Copy any work before leaving.";
     show($("#next"));
   };
-  if (s.passed && s.done) onward();
+  if (s.passed && s.done) {
+    for (const box of $$("#model input")) {
+      box.checked = true;
+      box.disabled = true;
+    }
+    onward();
+  }
 }
 async function review(units) {
   const pool = activity().due,
@@ -288,7 +306,7 @@ async function review(units) {
     if (r) $("#transcript").ontoggle = () => (helped = true);
     choices(q.options, (i) => {
       const ok = i === q.correct;
-      check(id, k, ok, helped);
+      check(id, k, ok, helped || !!$("#transcript")?.open);
       $("#scene-feedback").textContent =
         (ok ? "Correct. " : "Try again in ten minutes. ") +
         (r

@@ -7,7 +7,7 @@
     "task": "Help the receptionist match a spoken surname to a badge.",
     "focus": "I or E?",
     "tip": "The German letter I sounds like “ee” in see. E sounds closer to the vowel in say, without the glide.",
-    "art": "A1-01",
+    "art": "illustrations/classroom",
     "rounds": [
       {
         "context": "At the language school, choose the badge for the new student.",
@@ -83,7 +83,7 @@
     "task": "Listen for the number immediately after Gleis.",
     "focus": "Drei and zwei",
     "tip": "Gleis means platform or track. Drei begins with a d sound. Zwei begins with ts.",
-    "art": "A1-20",
+    "art": "alpine-express-sm",
     "rounds": [
       {
         "context": "A friend is waiting at the station. Point to the right platform sign.",
@@ -155,7 +155,7 @@
     "task": "Order at the counter. Ask a polite question before paying.",
     "focus": "Ein or einen?",
     "tip": "Kaffee is masculine. After ich möchte say einen Kaffee. For das Brötchen say ein Brötchen.",
-    "art": "A1-11",
+    "art": "illustrations/cafe",
     "rounds": [
       {
         "context": "You want a roll and a coffee. Listen to the offer.",
@@ -227,7 +227,7 @@
     "task": "Agree on a time and place with a new classmate.",
     "focus": "Half past",
     "tip": "Halb vier is halfway to four, so it means 3.30. At a specific time use um.",
-    "art": "A1-26",
+    "art": "illustrations/lesson-A1-26",
     "rounds": [
       {
         "context": "A classmate introduces herself after class.",
@@ -299,7 +299,7 @@
     "task": "Help a travelling companion find the next connection.",
     "focus": "Statt von",
     "tip": "The words after statt von give the platform being replaced. Use von for the departure platform and um for the time.",
-    "art": "A2-09",
+    "art": "alpine-express-sm",
     "rounds": [
       {
         "context": "Your train has been cancelled. Listen for where the new connection leaves.",
@@ -371,7 +371,7 @@
     "task": "Use formal Sie with the property manager.",
     "focus": "Am and zwischen",
     "tip": "Use am for days and zwischen … und … for an arrival window. In das Wasser läuft aus, aus moves to the end.",
-    "art": "A2-20",
+    "art": "illustrations/online",
     "rounds": [
       {
         "context": "You reported water under the sink. Listen to the manager’s message.",
@@ -437,7 +437,7 @@
     "task": "Separate what was agreed from what you assumed. Propose a concrete next step.",
     "focus": "Reported expectations",
     "tip": "Ich war davon ausgegangen, dass … describes an earlier assumption. Put the conjugated verb at the end of the dass clause.",
-    "art": "B1-14",
+    "art": "illustrations/online",
     "rounds": [
       {
         "context": "Your teammate expected a file. You thought only the figures were due.",
@@ -503,7 +503,7 @@
     "task": "Weigh two priorities and explain which matters more to you.",
     "focus": "Comparisons with als",
     "tip": "Use als after a comparative. Günstiger als means cheaper than. Use obwohl to acknowledge a drawback.",
-    "art": "B1-15",
+    "art": "berlin-tram-sm",
     "rounds": [
       {
         "context": "You need to save money but travel to work daily.",
@@ -569,7 +569,7 @@
     "task": "Make a precise counterproposal. Distinguish an essential deliverable from a preference.",
     "focus": "Conditional offers",
     "tip": "Mit … könnten wir … makes a tentative offer. Use sofern to make a condition explicit and keep Sie throughout a formal exchange.",
-    "art": "B2-21",
+    "art": "illustrations/lesson-B2-21",
     "rounds": [
       {
         "context": "Your client needs an update for a board meeting. The full report will take two extra days.",
@@ -635,7 +635,7 @@
     "task": "Distinguish a reported view from evidence and state what would change your decision.",
     "focus": "Concession and evidence",
     "tip": "Zwar … aber sets out a concession. Laut signals the source of a claim. Use könnte for a possible effect that has not been measured.",
-    "art": "B2-17",
+    "art": "berlin-tram-sm",
     "rounds": [
       {
         "context": "A town is considering a car-free trial. You are preparing advice for the council.",

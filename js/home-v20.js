@@ -25,7 +25,8 @@ export async function academyHome() {
       : current
         ? "Continue learning"
         : "Start learning";
-  $("#app").innerHTML = `<section class="landscape">
+  const frame=document.createElement("template");
+  frame.innerHTML = `<section class="landscape">
  <img class="scenery" srcset="${base}assets/alpine-express-sm.webp 800w, ${base}assets/alpine-express.webp 1774w" sizes="(max-width: 760px) 106vw, (min-width: 1350px) 880px, 66vw" src="${base}assets/alpine-express.webp" width="1774" height="887" fetchpriority="high" alt="">
  <div class="welcome">
  <div class="kicker"><i class="flag-de"></i> German from Pre-A1 to B2</div>
@@ -42,4 +43,12 @@ export async function academyHome() {
  ${practiceLink()}
  <section class="landing" id="skills"><div class="heading"><h2>Practise a skill</h2><a href="${base}daily/">Daily practice ${arrow}</a></div><div class="toolgrid">${tools.map(([name, path, g, sub]) => `<a href="${base + path}/?level=${path === "certification" && activeLevel().startsWith("B") ? "A1" : activeLevel()}"><i>${icon(g, 24)}</i><div><b>${name}</b><small>${sub}</small></div></a>`).join("")}</div></section>
  <section class="city"><img src="${base}assets/berlin-tram-sm.webp" loading="lazy" width="790" height="527" alt="A yellow tram on a Berlin street"><div><div class="kicker">German in context</div><h2>From the café to the classroom</h2><p>Explore 36 everyday topics. Listen to a conversation, learn the words you need, then practise responding.</p><a class="button primary" href="${base}domains/?level=${activeLevel()}">Explore topics ${arrow}</a></div></section>`;
+  const root=$("#app"), landscape=root.querySelector(".landscape");
+  if(landscape?.querySelector("img.scenery")){
+    const firstView=frame.content.querySelector(".landscape");
+    landscape.querySelector(".welcome").replaceWith(firstView.querySelector(".welcome"));
+    firstView.remove();
+    while(landscape.nextSibling)landscape.nextSibling.remove();
+    root.append(frame.content);
+  }else root.replaceChildren(frame.content);
 }

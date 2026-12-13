@@ -4,68 +4,13 @@ import { neuralClips } from "./neural-audio-index.js?v=verified-slow-dec13";
 
 // The welcome page uses the small original phrase bank. Other surfaces also load
 // the expanded lookup index. Audio bytes are fetched only on demand.
-import { extract, joinClips, wavURL } from "./speech-dsp.js";
+import { extract, joinClips, wavURL } from "./speech-dsp.js?v=studio14";
 let scenes = {},
   extra = {},
   studio = {};
 const section = location.pathname
   .replace("/German-Pocket-Teacher/", "")
   .split("/")[0];
-if (
-  section &&
-  ![
-    "index.html",
-    "courses",
-    "resources",
-    "about",
-    "privacy",
-    "terms",
-    "planner",
-    "insights",
-    "method",
-    "contact",
-    "plus",
-    "sitemap",
-  ].includes(section)
-) {
-  try {
-    if (section === "scenarios")
-      scenes = (await import("./scene-clips.js?v=studio14")).sceneClips;
-    const tables = [];
-    if (
-      ["sentences", "domains", "mission", "review", "daily"].includes(section)
-    )
-      tables.push("domain");
-    if (["gym", "daily", "review"].includes(section)) tables.push("gym");
-    if (["patterns", "review"].includes(section)) tables.push("pattern");
-    if (section === "certification") tables.push("dialogue");
-    const [old, ...fresh] = await Promise.all([
-      pagesFetch("/German-Pocket-Teacher/data/speech-map.json")
-        .then((r) => {
-          if (!r.ok) throw Error();
-          return r.json();
-        })
-        .then((map) => {
-          if (!map.core || !map.recordings) throw Error();
-          return map;
-        })
-        .catch(async () => {
-          const [index, sound] = await Promise.all([
-            import("./journey-clips.js").catch(() => null),
-            import("./sound-core.js").catch(() => null),
-          ]);
-          return { recordings: index?.recordings, core: sound?.default };
-        }),
-      ...tables.map((t) => import("./sound-" + t + ".js").catch(() => null)),
-    ]);
-    extra = old?.recordings || {};
-    studio = Object.assign({}, old.core, ...fresh.map((t) => t?.default || {}));
-    if (!old.core || !old.recordings || fresh.includes(null))
-      console.warn("Some audio indexes could not load.");
-  } catch {
-    console.warn("Additional recordings unavailable");
-  }
-}
 export function announce(text, status) {
   document.dispatchEvent(
     new CustomEvent("studyplay", { detail: { text, status } }),
@@ -98,7 +43,17 @@ export function resolveAudio(text, lang = "de", slow = false) {
     one = direct(key, lang, slow);
   if (one) return [one];
   if (lang !== "de") return null;
-  // Only recombine complete clauses from the authored domain exercises.
+  // Paired recall uses the original, complete sentences and an audible pause.
+  // The older clause format is still supported for saved material.
+  if (
+    ["domains", "sentences", "mission", "review", "daily"].includes(section)
+  ) {
+    const pair = key.split(/(?<=[.!?]) +/u);
+    if (pair.length === 2) {
+      const cues = pair.map((s) => direct(s, lang, slow));
+      if (cues.every(Boolean)) return cues;
+    }
+  }
   let parts;
   const quote = key.match(/^([^„]+:) „([^“]+)“$/u);
   if (quote) parts = [quote[1], quote[2]];
@@ -435,6 +390,7 @@ function play(cues, lang, options, human = false) {
           samples = joinClips(
             parts.map((x) => x.samples),
             hz,
+            options.separate ? 0.42 : 0.115,
           );
         s.duration = samples.length / hz;
         if (!ok && context.state !== "running") {
@@ -452,7 +408,10 @@ function play(cues, lang, options, human = false) {
   return true;
 }
 export function playStudyClip(text, lang = "de", options = {}) {
-  return play(resolveAudio(text, lang, !!options.slow), lang, options);
+  return play(resolveAudio(text, lang, !!options.slow), lang, {
+    ...options,
+    separate: /[.!?] /.test(text),
+  });
 }
 export function playNativeClip(file, options = {}) {
   if (!/^[a-z0-9-]+\.mp3$/i.test(file)) return false;
@@ -463,3 +422,70 @@ export function playNativeClip(file, options = {}) {
     true,
   );
 }
+// Multiple page entry modules can share this module graph. Initialize every
+// player binding first, then make the same readiness promise available to all.
+async function loadIndexes() {
+  if (
+    section &&
+    ![
+      "index.html",
+      "courses",
+      "resources",
+      "about",
+      "privacy",
+      "terms",
+      "planner",
+      "insights",
+      "method",
+      "contact",
+      "plus",
+      "sitemap",
+    ].includes(section)
+  ) {
+    try {
+      if (section === "scenarios")
+        scenes = (await import("./scene-clips.js?v=studio14")).sceneClips;
+      const tables = [];
+      if (
+        ["sentences", "domains", "mission", "review", "daily"].includes(section)
+      )
+        tables.push("domain");
+      if (["gym", "daily", "review"].includes(section)) tables.push("gym");
+      if (["patterns", "review"].includes(section)) tables.push("pattern");
+      if (section === "certification") tables.push("dialogue");
+      const [old, ...fresh] = await Promise.all([
+        pagesFetch("/German-Pocket-Teacher/data/speech-map.json")
+          .then((r) => {
+            if (!r.ok) throw Error();
+            return r.json();
+          })
+          .then((map) => {
+            if (!map.core || !map.recordings) throw Error();
+            return map;
+          })
+          .catch(async () => {
+            const [index, sound] = await Promise.all([
+              import("./journey-clips.js").catch(() => null),
+              import("./sound-core.js").catch(() => null),
+            ]);
+            return { recordings: index?.recordings, core: sound?.default };
+          }),
+        ...tables.map((t) =>
+          import("./sound-" + t + ".js?v=studio14").catch(() => null),
+        ),
+      ]);
+      extra = old?.recordings || {};
+      studio = Object.assign(
+        {},
+        old.core,
+        ...fresh.map((t) => t?.default || {}),
+      );
+      if (!old.core || !old.recordings || fresh.includes(null))
+        console.warn("Some audio indexes could not load.");
+    } catch {
+      console.warn("Additional recordings unavailable");
+    }
+  }
+}
+export const audioReady = loadIndexes();
+await audioReady;

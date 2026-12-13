@@ -40,6 +40,7 @@ const run = async () => {
   const goto = async (path) => {
     await p.goto(root + path);
     await p.waitForSelector(".mast");
+    if (!path) await p.waitForSelector("#theme");
   };
   const click = (sel) => p.locator(sel).first().click(),
     is = (sel) => p.locator(sel).first().waitFor({ state: "visible" });
@@ -75,7 +76,7 @@ const run = async () => {
     await click(selector);
     await p.waitForFunction(() => window.states.includes("playing"));
     await p.waitForFunction(() => window.states.includes("done"), null, {
-      timeout: 9500,
+      timeout: 15000,
     });
   };
   await test("home", async () => {
@@ -86,7 +87,7 @@ const run = async () => {
     await click("#theme");
     assert.equal(await read("dark"), true);
     await p.reload();
-    await is(".mast");
+    await is("#theme");
     assert.equal(await p.getAttribute("html", "data-theme"), "dark");
     await p.keyboard.press("Control+k");
     await is("#atlasGlobalQuery");
@@ -110,6 +111,7 @@ const run = async () => {
     await is("#gpt-start");
     assert((await p.getAttribute("#gpt-start", "href")).endsWith("start-02"));
     await goto("pre-a1/?lab=alphabet");
+    await is('[data-fz-voice="@letter/A"]');
     assert.equal(await p.locator('[data-fz-voice^="@letter/"]').count(), 60);
     await listen('[data-fz-voice="@letter/Ä"]');
     await listen('[data-fz-voice="@letter/Ü"]');

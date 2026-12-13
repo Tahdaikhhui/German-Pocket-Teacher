@@ -119,9 +119,9 @@ export function extract(
   );
   return slow ? slower(clean, hz) : clean;
 }
-export function joinClips(parts, hz) {
+export function joinClips(parts, hz, pause = 0.115) {
   if (parts.length === 1) return parts[0];
-  const gap = Math.round(0.115 * hz);
+  const gap = Math.round(pause * hz);
   const audio = new Float32Array(
     parts.reduce((n, a) => n + a.length + gap, -gap),
   );

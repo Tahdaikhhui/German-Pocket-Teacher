@@ -17,4 +17,3 @@ tables = {
 }
 raw = json.dumps(tables, ensure_ascii=False, separators=(",", ":")).encode()
 (root / "data/speech-map.json.gz").write_bytes(gzip.compress(raw, mtime=0))
-

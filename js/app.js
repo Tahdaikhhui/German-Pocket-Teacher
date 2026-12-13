@@ -1,3 +1,4 @@
+import {audioReady} from '/German-Pocket-Teacher/js/study-audio.js';
 import "./shell.js?v=studio14";
 import { $, path, levels, read, sectionHead, empty } from "./core.js";
 const dest = $("#app"),
@@ -152,7 +153,7 @@ function resources() {
   $("#restore").onchange = async (e) => {
     const f = e.target.files[0];
     if (!f) return;
-    const added = [];
+    const added = new Map();
     try {
       if (f.size > 24e6) throw Error();
       const d = JSON.parse(await f.text());
@@ -165,6 +166,12 @@ function resources() {
       )
         throw Error();
       for (const [k, v] of Object.entries(d.storage)) {
+        if(k.startsWith("pocket2:scene:") &&
+           (!/^pocket2:scene:[a-z-]{1,40}-[12]$/.test(k) || !v || typeof v.draft!=="string" || v.draft.length>6000 ||
+            !["passed","compared","done"].every(f=>typeof v[f]==="boolean") || (v.done&&(!v.passed||!v.compared))))continue;
+        if(k.startsWith("pocket2:recall:") &&
+           (!v || !Number.isSafeInteger(v.viewed) || !v.items || Array.isArray(v.items) || typeof v.items!=="object" ||
+            Object.keys(v.items).length>100))continue;
         if (!valid(k) || localStorage.getItem(k) !== null) continue;
         if (
           ["pocket2:dark", "pocket2:slow", "pocket2:reading"].includes(k) &&
@@ -213,13 +220,16 @@ function resources() {
         const raw = JSON.stringify(v);
         if (raw.length > 5e6) continue;
         localStorage.setItem(k, raw);
-        added.push(k);
+        added.set(k,raw);
       }
-      if (added.some((k) => /^gpt-(bookmarks|known|sr-v1)/.test(k)))
+      if ([...added.keys()].some((k) => /^gpt-(bookmarks|known|sr-v1)/.test(k)))
         localStorage.removeItem("pocket2:migrated-items");
-      $("#backupState").textContent = added.length + " missing records added.";
+      $("#backupState").textContent = added.size + " missing records added.";
     } catch {
-      for (const k of added) localStorage.removeItem(k);
+      for (const [k,value] of added) {
+        try { if(localStorage.getItem(k)===value)localStorage.removeItem(k) }
+        catch { $("#backupState").textContent="Import interrupted. Check the records in this browser before trying again.";return }
+      }
       $("#backupState").textContent =
         "Could not import this file. Choose a German Pocket Teacher progress backup.";
     }
@@ -236,6 +246,8 @@ function plus() {
   form.replaceWith(notice);
 }
 async function load() {
+  await audioReady;
+
   try {
     if (page === "pre-a1") {
       const view = await import("./foundation.js?v=studio14");

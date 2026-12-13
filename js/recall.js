@@ -86,7 +86,7 @@ export function activity() {
 }
 export function practiceLink(level = "", stats = false) {
   const a = activity();
-  return `<div class="practice-invite">${stats ? `<h2>Recent study evidence</h2><p>${a.seen} lessons or situations opened · ${a.total} answers checked · ${a.correct} correct · ${a.done} units marked complete · ${a.later} correct on a later review.</p><p class="fine">Counts begin with your first visit after the update. Repeated attempts count separately. Earlier completions still count on your course page.</p>` : ""}<a href="${base}scenarios/${level ? "?level=" + level : ""}">Practise everyday scenarios${level ? " · " + level : ""}</a>${a.due.length ? `<a href="${base}scenarios/?review=1">Review ${a.due.length} due · ${a.due[0].miss ? "retry a tricky question" : "recall earlier learning"}</a>` : ""}</div>`;
+  return `<div class="practice-invite">${stats ? `<h2>Your learning activity</h2><p>${a.seen} lessons or situations opened · ${a.total} answers checked · ${a.correct} correct · ${a.done} units marked complete · ${a.later} correct on a later review.</p><p class="fine">Counts begin with your first visit after the update. Repeated attempts count separately. Earlier completions still count on your course page.</p>` : ""}<a href="${base}scenarios/${level ? "?level=" + level : ""}">Practise everyday scenarios${level ? " · " + level : ""}</a>${a.due.length ? `<a href="${base}scenarios/?review=1">Review ${a.due.length} due · ${a.due[0].miss ? "retry a tricky question" : "recall earlier learning"}</a>` : ""}</div>`;
 }
 export function learningPlan(u) {
   const p = u.plan;
