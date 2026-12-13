@@ -1,3 +1,4 @@
+import {practiceLink} from './recall.js?v=studio14';
 import { $, h, icon, activeLevel } from "./core.js";
 import { journey, stageList, base, meter, arrow } from "./journey.js";
 const tools = [
@@ -38,6 +39,7 @@ export async function academyHome() {
  ${stageList(study)}
  ${current ? `<a class="today" href="${base}insights/"><b>${complete} of ${all.length} lessons complete</b>${meter(complete, all.length, "Lessons")} My progress ${arrow}</a>` : ""}
  </section>
+ ${practiceLink()}
  <section class="landing" id="skills"><div class="heading"><h2>Practise a skill</h2><a href="${base}daily/">Daily practice ${arrow}</a></div><div class="toolgrid">${tools.map(([name, path, g, sub]) => `<a href="${base + path}/?level=${path === "certification" && activeLevel().startsWith("B") ? "A1" : activeLevel()}"><i>${icon(g, 24)}</i><div><b>${name}</b><small>${sub}</small></div></a>`).join("")}</div></section>
  <section class="city"><img src="${base}assets/berlin-tram-sm.webp" loading="lazy" width="790" height="527" alt="A yellow tram on a Berlin street"><div><div class="kicker">German in context</div><h2>From the café to the classroom</h2><p>Explore 36 everyday topics. Listen to a conversation, learn the words you need, then practise responding.</p><a class="button primary" href="${base}domains/?level=${activeLevel()}">Explore topics ${arrow}</a></div></section>`;
 }

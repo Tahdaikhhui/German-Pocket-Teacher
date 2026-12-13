@@ -1,10 +1,10 @@
 // Explicit gzip payloads avoid transferring uncompressed curriculum bundles.
-const packed = new Set(["certification-mocks", "domains-v11", "domains-v12", "domains-v13", "domains-v14", "gym-A1", "gym-A2", "gym-B1", "gym-B2", "lessons.v2", "lexicon.v2", "patterns-v10", "reference.v2", "voice.v2"]);
+const packed = new Set(["speech-map","certification-mocks", "domains-v11", "domains-v12", "domains-v13", "domains-v14", "gym-A1", "gym-A2", "gym-B1", "gym-B2", "lessons.v2", "lexicon.v2", "patterns-v10", "reference.v2", "voice.v2"]);
 export async function pagesFetch(url,options) {
  const name=/\/data\/([^/]+)\.json$/.exec(String(url))?.[1];
  if(!packed.has(name)) return fetch(url,options);
  if(typeof DecompressionStream!=='function')throw new Error('Please update your browser to load the academy curriculum.');
- const response=await fetch(String(url)+'.gz',options);
+ const response=await fetch(String(url)+'.gz'+(['speech-map','lessons.v2'].includes(name)?'?v=studio14':''),options);
  if(!response.ok)return response;
  // Some static hosts already decode .gz responses based on Content-Encoding.
  const bytes=new Uint8Array(await response.arrayBuffer());

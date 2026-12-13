@@ -24,3 +24,12 @@ The player trims excess silence and balances active speech before playback. Its 
 For a manual release check, start with an unused browser profile. Test an umlaut, 42, an English translation, a joined domain sentence, a listening clue and a line in each of the five levels. Check a failed file, a blocked audio device and a working device. Confirm the sample greeting plays before the timed exam. Refresh after selecting an answer. The clock must continue from the original deadline. No real learner data is needed.
 
 Run render-study-start.cjs against a local build in a clean checkout after changing public lesson titles or page layouts. It refreshes the opening view for all guided lessons and five skill libraries without including learner-specific answers, bookmarks or progress.
+
+
+Run `node German-Pocket-Teacher/tools/rounds-and-papers-check.cjs` from the parent directory using the same server. This suite checks full Gym rounds at each level, answer counts, skips, the course inventory and printable exam scripts. Chromium checks every paper. Firefox and WebKit repeat the five previously divergent papers with `ENGINE=firefox` or `ENGINE=webkit`.
+
+Use `node German-Pocket-Teacher/tools/advanced-check.cjs` with the same engine settings to test all eight B1 and B2 listening sets. This check simulates a stalled audio clock, verifies the untimed transcript, and confirms that the working attempt keeps its deadline and answer after reload. The Linux workflow provides a virtual PulseAudio output for playback. Device speakers, microphone quality and pronunciation still need a human check.
+
+Run `node German-Pocket-Teacher/tools/dictation-backup-check.cjs` for a download and restore with synthetic dictation records in an isolated profile. It compares all restored rows with the exported values and checks how the importer handles newer local notes and malformed records.
+
+The `mock-recovery-check.cjs` test simulates a temporary server error on first load and a longer outage during a timed exam. It verifies that the initial read retries only once and that resuming keeps the original deadline and selected answer.

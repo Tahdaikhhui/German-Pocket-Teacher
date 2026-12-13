@@ -11,7 +11,7 @@ const { chromium } = require("playwright"),
   if (!pages.length)
     pages = [
       "",
-      "courses/",
+      "courses/", "scenarios/", "scenarios/?id=rail-change", "scenarios/?id=reception",
       "pre-a1/",
       "pre-a1/?unit=start-01",
       "courses/B1/",

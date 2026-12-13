@@ -29,7 +29,7 @@ const sections = [
     "Practice",
     "layers",
     "skills/",
-    "speaking reading listening writing grammar workshop domains mission dictation sentences patterns gym daily",
+    "speaking reading listening writing grammar workshop domains mission dictation sentences patterns gym daily scenarios",
   ],
   [
     "library",
@@ -60,6 +60,7 @@ const groups = [
   [
     "Practise",
     [
+      ["Everyday scenarios", "scenarios"],
       ["Four skills", "skills"],
       ["Reading", "reading"],
       ["Listening", "listening"],

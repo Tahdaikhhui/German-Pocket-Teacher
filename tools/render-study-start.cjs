@@ -74,9 +74,9 @@ const pages = [
           html.match(/<section class="paper">.*?<\/section>/s)?.[0] || "";
         const module = book ? "courses" : "v10";
         const preload = [
-          "core.js?v=studio13",
-          "study-audio.js?v=studio13",
-          module + ".js?v=studio13",
+          "core.js?v=studio14",
+          "study-audio.js?v=studio14",
+          module + ".js?v=studio14",
         ]
           .map(
             (n) =>
@@ -88,12 +88,12 @@ const pages = [
           )
           .join("");
         const data = book
-          ? "lessons.v2.json.gz"
+          ? "lessons.v2.json.gz?v=studio14"
           : route === "patterns"
             ? "patterns-v10.json.gz"
             : route +
               "-v10.json" +
-              (route === "listening" ? "?v=studio13" : "");
+              (route === "listening" ? "?v=studio14" : "");
         html = html
           .replace(/<link data-study-preload[^>]*>/g, "")
           .replace(

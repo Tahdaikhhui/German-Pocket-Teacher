@@ -1,3 +1,4 @@
+import {visit,check,learningPlan} from './recall.js?v=studio14';
 import {earTraining} from './ear-training.js';
 import {remember,meter} from './journey.js';
 import {hasStudyClip,playStudyClip} from './study-audio.js';
@@ -36,7 +37,7 @@ export async function lessons(){
   return;
  }
 
- remember(u.id);const us=units.filter(x=>x.level===u.level),i=us.indexOf(u);set('last:'+u.level,u.id);set('level',u.level);
+ remember(u.id);visit(u.id);const us=units.filter(x=>x.level===u.level),i=us.indexOf(u);set('last:'+u.level,u.id);set('level',u.level);
  const answersKey='lesson-answers:'+u.id,answers=get(answersKey,{})||{};
  const passage=u.reading.map(x=>x.de).join(' '), hasPassage=hasStudyClip(passage);
  dest.innerHTML='<div class="learncol reading-content">'+sectionHead('Lesson '+(i+1)+' of '+us.length+' · '+u.minutes+' minutes',u.title,u.goal)+'<span class="fine">Before you begin · '+h(u.prerequisite)+'</span><section class="paper"><h2>Understand it</h2><p>'+h(u.intro)+'</p><p>'+h(u.explanation)+'</p>'+lessonPair(u.example)+(u.extra?lessonPair(u.extra):'')+'<aside class="callout"><b>Watch for this</b><br>'+h(u.mistake)+'</aside></section><section class="paper"><h2>Words to keep</h2>'+u.vocabulary.map(lessonPair).join('')+'<a class="textlink" href="/German-Pocket-Teacher/library/?level='+u.level+'">Explore the '+u.level+' word bank</a></section><section class="paper"><h2>'+(hasPassage?'Listen, then speak':'Reading passage')+'</h2>'+(hasPassage?'<p>'+h(u.listening)+'</p><div class="actions gpt-sentence-pace" role="group" aria-label="Passage playback speed">'+listen(passage,'Normal','normal')+listen(passage,'Slow','slow')+'<p class="fine" role="status" data-study-playback-status></p></div>':'<p class="fine" data-lesson-transcript-fallback>Audio is not available here yet. Read the German passage and its English translation below.</p>')+'<details'+(hasPassage?'':' open')+'><summary>Read the passage and translation</summary>'+u.reading.map(lessonPair).join('')+'</details><h3 class="sectiongap">Say it aloud</h3><p>'+h(u.speaking)+'</p></section><section class="paper"><h2>Try writing</h2><label class="field">'+h(u.writing)+'<textarea id="draft" maxlength="6000" placeholder="Write in German…"></textarea></label><div class="actions sectiongap"><button id="saveDraft" type="button">Save writing draft</button><span class="fine" id="draftStatus" role="status">Draft is stored only in this browser.</span></div></section><section class="paper"><h2>Lesson check</h2><p class="fine">Choose an answer for every question and press Check answer. Then finish the lesson to save your progress.</p><div id="checks"></div><p class="callout">'+h(u.revision)+'</p><div class="actions"><button class="primary" id="complete"></button><button id="retry">Retry questions</button></div><p id="lessonStatus" class="fine" role="status"></p></section><div class="navrow">'+(i?'<a href="'+lessonURL(us[i-1].id)+'">Previous lesson</a>':'')+'<a href="'+courseURL(u.level)+'">Course overview</a>'+(i+1<us.length?'<a href="'+lessonURL(us[i+1].id)+'">Next lesson</a>':'<a href="/German-Pocket-Teacher/exams/?level='+u.level+'">Level assessment</a>')+'</div></div>';
@@ -54,6 +55,7 @@ export async function lessons(){
   menu.insertAdjacentHTML('beforeend',`<a href="#${s.id}"><span>${j+1}</span>${titles[j]}</a>`)
  })
  head.after(menu)
+ menu.insertAdjacentHTML("afterend",learningPlan(u))
  earTraining(sections[2],u.id,u.reading);
  const ear=sections[2].querySelector('.ear');
  if(ear)sections[2].querySelector('details:not(.ear)').before(ear);
@@ -63,7 +65,7 @@ export async function lessons(){
  sections[4].querySelector('h2').insertAdjacentHTML('afterend',meter(0,u.questions.length,'Questions checked'))
  bindLessonEnglish();
  $('#draft').value=get('draft:'+u.id,'');
- $('#draft').oninput=e=>{if(set('draft:'+u.id,e.target.value))$('#draftStatus').textContent='Draft autosaved in this browser.'};
+ $('#draft').oninput=e=>{$('#draftStatus').textContent=set('draft:'+u.id,e.target.value)?'Draft autosaved in this browser.':'Could not save. Copy your draft before leaving.'};
  $('#saveDraft').onclick=()=>{$('#draftStatus').textContent=set('draft:'+u.id,$('#draft').value)?'Writing draft saved on this device.':'Could not save draft. Check browser storage.'};
  const button=$('#complete'),status=$('#lessonStatus');
  function update(){
@@ -71,7 +73,7 @@ export async function lessons(){
   sections[4].querySelector('progress').value=count;button.textContent=done?'Completed · reopen lesson':'Save & finish lesson';button.disabled=false;
   status.textContent=done?'Lesson recorded as completed on this device.':attempted?'All '+count+' answers checked. Press Save & finish lesson to complete.':count+' of '+u.questions.length+' answers checked. Choose and check the remaining '+(u.questions.length-count)+' answer(s) before finishing.';
  }
- function attachChecks(){bindQuestions($('#checks'),u.questions,answers,()=>{set(answersKey,answers);update()})}attachChecks();
+ function attachChecks(){bindQuestions($('#checks'),u.questions,answers,(idx,choice)=>{check(u.id,idx,choice===u.questions[idx].correct);set(answersKey,answers);update()})}attachChecks();
  button.onclick=()=>{
   if(!finished(u.id)&&!u.questions.every((q,i)=>Number.isInteger(answers[i]))){
    status.textContent='Lesson not yet submitted: check each remaining answer before finishing.';

@@ -1,0 +1,696 @@
+[
+  {
+    "level": "Pre-A1",
+    "id": "reception",
+    "title": "A name at reception",
+    "goal": "spell a name and check a form",
+    "task": "Help the receptionist match a spoken surname to a badge.",
+    "focus": "I or E?",
+    "tip": "The German letter I sounds like “ee” in see. E sounds closer to the vowel in say, without the glide.",
+    "art": "A1-01",
+    "rounds": [
+      {
+        "context": "At the language school, choose the badge for the new student.",
+        "de": "Mein Name ist Lind. Ich buchstabiere: L, I, N, D.",
+        "en": "My name is Lind. I’ll spell it out. L, I, N, D.",
+        "question": "Which badge belongs to the student?",
+        "options": [
+          "Lend",
+          "Lind",
+          "Link"
+        ],
+        "answer": 1,
+        "feedback": [
+          "E is different from the long ee sound. Replay the second letter.",
+          "The second letter is I and the last letter is D.",
+          "Listen to the last sound. D has a soft start, unlike K."
+        ],
+        "ask": "Say the name and spell it for the receptionist.",
+        "model": "Lind. L, I, N, D.",
+        "translation": "Lind. L, I, N, D.",
+        "criteria": [
+          "I said the name.",
+          "I pronounced the four German letter names in order."
+        ],
+        "order": [
+          "L",
+          "I",
+          "N",
+          "D"
+        ],
+        "clue": 1
+      },
+      {
+        "context": "Another visitor needs a pass at the library.",
+        "de": "Guten Tag. Ich heiße Kern. K, E, R, N.",
+        "en": "Hello. My name is Kern. K, E, R, N.",
+        "question": "Which surname goes on the pass?",
+        "options": [
+          "Kirn",
+          "Kern",
+          "Fern"
+        ],
+        "answer": 1,
+        "feedback": [
+          "Listen for the long vowel in the German letter E. Kirn would have the letter I.",
+          "You heard K followed by E, then R and N.",
+          "The first letter is K, pronounced kah."
+        ],
+        "ask": "Introduce yourself as the visitor and spell the name.",
+        "model": "Ich heiße Kern. K, E, R, N.",
+        "translation": "My name is Kern. K, E, R, N.",
+        "criteria": [
+          "I used a greeting or introduction.",
+          "I spelled the name with German E."
+        ],
+        "order": [
+          "K",
+          "E",
+          "R",
+          "N"
+        ],
+        "clue": 2
+      }
+    ],
+    "prior": "start-02",
+    "sound": "German letter names and ich heiße"
+  },
+  {
+    "level": "Pre-A1",
+    "id": "platform",
+    "title": "Find the platform",
+    "goal": "identify a platform number in an announcement",
+    "task": "Listen for the number immediately after Gleis.",
+    "focus": "Drei and zwei",
+    "tip": "Gleis means platform or track. Drei begins with a d sound. Zwei begins with ts.",
+    "art": "A1-20",
+    "rounds": [
+      {
+        "context": "A friend is waiting at the station. Point to the right platform sign.",
+        "de": "Achtung! Der Zug nach Bonn fährt von Gleis drei.",
+        "en": "Attention! The train to Bonn leaves from platform three.",
+        "question": "Which sign should you follow?",
+        "options": [
+          "2",
+          "3",
+          "7"
+        ],
+        "answer": 1,
+        "feedback": [
+          "Zwei starts with ts. Listen for the d in drei.",
+          "Drei means three. Follow sign 3.",
+          "Sieben has two syllables. The number you heard has one."
+        ],
+        "ask": "Tell your friend the platform number.",
+        "model": "Gleis drei.",
+        "translation": "Platform three.",
+        "criteria": [
+          "I said Gleis.",
+          "I used the number drei."
+        ],
+        "order": [
+          "Gleis",
+          "drei"
+        ],
+        "clue": 1
+      },
+      {
+        "context": "At a different station, the next train is leaving soon.",
+        "de": "Der Zug nach Mainz fährt von Gleis zwei. Abfahrt um vier Uhr.",
+        "en": "The train to Mainz leaves from platform two. Departure is at four.",
+        "question": "Where do you wait?",
+        "options": [
+          "4",
+          "3",
+          "2"
+        ],
+        "answer": 2,
+        "feedback": [
+          "Vier Uhr tells you when the train leaves.",
+          "Drei begins with d. Listen for the ts in zwei.",
+          "Zwei follows Gleis. Four is the departure time."
+        ],
+        "ask": "Tell a traveller the platform, then the time if you can.",
+        "model": "Gleis zwei. Um vier Uhr.",
+        "translation": "Platform two. At four o’clock.",
+        "criteria": [
+          "I said Gleis zwei.",
+          "I kept the time separate from the platform."
+        ],
+        "order": [
+          "Gleis",
+          "zwei"
+        ],
+        "clue": 0
+      }
+    ],
+    "prior": "start-04",
+    "sound": "ei in Gleis and zwei"
+  },
+  {
+    "level": "A1",
+    "id": "breakfast",
+    "title": "Breakfast at the café",
+    "goal": "order breakfast and confirm the total price",
+    "task": "Order at the counter. Ask a polite question before paying.",
+    "focus": "Ein or einen?",
+    "tip": "Kaffee is masculine. After ich möchte say einen Kaffee. For das Brötchen say ein Brötchen.",
+    "art": "A1-11",
+    "rounds": [
+      {
+        "context": "You want a roll and a coffee. Listen to the offer.",
+        "de": "Ein Brötchen kostet zwei Euro. Mit Kaffee kostet das Frühstück vier Euro fünfzig.",
+        "en": "A roll costs two euros. With coffee the breakfast costs four euros fifty.",
+        "question": "How much is the complete breakfast?",
+        "options": [
+          "€2.00",
+          "€4.15",
+          "€4.50"
+        ],
+        "answer": 2,
+        "feedback": [
+          "Two euros buys the roll alone.",
+          "Fünfzehn means fifteen. Listen for the ending of fünfzig.",
+          "Vier Euro fünfzig is four euros and fifty cents."
+        ],
+        "ask": "Order the two items, then check the total.",
+        "model": "Ich möchte ein Brötchen und einen Kaffee, bitte. Kostet das zusammen vier Euro fünfzig?",
+        "translation": "I’d like a roll and a coffee, please. Is that four euros fifty altogether?",
+        "criteria": [
+          "I named both items politely.",
+          "I asked about the total using zusammen or another clear question."
+        ],
+        "order": [
+          "Ich",
+          "möchte",
+          "einen",
+          "Kaffee",
+          "bitte."
+        ],
+        "clue": 1
+      },
+      {
+        "context": "Your friend wants tea with a slice of cake. The sign is unclear.",
+        "de": "Der Kuchen kostet drei Euro. Tee und Kuchen zusammen kosten fünf Euro zwanzig.",
+        "en": "The cake costs three euros. Tea and cake together cost five euros twenty.",
+        "question": "What should you confirm at the till?",
+        "options": [
+          "€5.20",
+          "€3.00",
+          "€5.12"
+        ],
+        "answer": 0,
+        "feedback": [
+          "Zusammen introduces the price for both items.",
+          "Three euros is the price of the cake by itself.",
+          "Zwanzig means twenty. Twelve is zwölf."
+        ],
+        "ask": "Order the tea and cake and ask if you understood the price correctly.",
+        "model": "Ein Stück Kuchen und einen Tee, bitte. Sind das zusammen fünf Euro zwanzig?",
+        "translation": "A slice of cake and a tea, please. Is that five euros twenty in total?",
+        "criteria": [
+          "I made a polite order.",
+          "I checked the price of both items."
+        ],
+        "order": null,
+        "clue": 1
+      }
+    ],
+    "prior": "A1-11",
+    "sound": "ö in möchte"
+  },
+  {
+    "level": "A1",
+    "id": "meet",
+    "title": "Meet a classmate",
+    "goal": "introduce myself and arrange a meeting",
+    "task": "Agree on a time and place with a new classmate.",
+    "focus": "Half past",
+    "tip": "Halb vier is halfway to four, so it means 3.30. At a specific time use um.",
+    "art": "A1-26",
+    "rounds": [
+      {
+        "context": "A classmate introduces herself after class.",
+        "de": "Ich bin Sara. Hast du am Freitag um halb vier Zeit? Wir können uns vor der Bibliothek treffen.",
+        "en": "I’m Sara. Are you free at half past three on Friday? We could meet outside the library.",
+        "question": "When is Sara free?",
+        "options": [
+          "Friday, 3.30 pm",
+          "Friday, 4.30 pm",
+          "Thursday, 3.30 pm"
+        ],
+        "answer": 0,
+        "feedback": [
+          "Halb vier is half an hour before four.",
+          "Half past four would be halb fünf.",
+          "Freitag is Friday. Thursday is Donnerstag."
+        ],
+        "ask": "Introduce yourself and accept. Confirm where and when.",
+        "model": "Hallo Sara, ich bin Sam. Freitag um halb vier passt gut. Bis dann vor der Bibliothek!",
+        "translation": "Hi Sara, I’m Sam. Friday at half past three works well. See you outside the library!",
+        "criteria": [
+          "I introduced myself.",
+          "I confirmed Friday, the time and the library."
+        ],
+        "order": [
+          "Wir",
+          "treffen",
+          "uns",
+          "am",
+          "Freitag."
+        ],
+        "clue": 1
+      },
+      {
+        "context": "A new neighbour suggests a walk. You are busy until two.",
+        "de": "Ich heiße Ben. Treffen wir uns am Samstag um eins vor dem Park?",
+        "en": "My name is Ben. Shall we meet outside the park on Saturday at one?",
+        "question": "Which reply fits your schedule?",
+        "options": [
+          "Ja, um eins.",
+          "Geht es auch um drei?",
+          "Lieber um zwölf."
+        ],
+        "answer": 1,
+        "feedback": [
+          "One is still too early.",
+          "Three is after two. Geht es auch …? offers a new time politely.",
+          "Twelve is before one. You are still busy."
+        ],
+        "ask": "Introduce yourself, decline the first time and suggest another time after two.",
+        "model": "Hallo Ben, ich heiße Kim. Um eins kann ich leider nicht. Treffen wir uns um drei vor dem Park?",
+        "translation": "Hi Ben, I’m Kim. I can’t make one. Shall we meet outside the park at three?",
+        "criteria": [
+          "I introduced myself and declined politely.",
+          "I suggested a possible later time and a place."
+        ],
+        "order": null,
+        "clue": 1
+      }
+    ],
+    "prior": "A1-14",
+    "sound": "the final consonant in halb"
+  },
+  {
+    "level": "A2",
+    "id": "rail-change",
+    "title": "A cancelled train",
+    "goal": "explain a cancellation and a platform change",
+    "task": "Help a travelling companion find the next connection.",
+    "focus": "Statt von",
+    "tip": "The words after statt von give the platform being replaced. Use von for the departure platform and um for the time.",
+    "art": "A2-09",
+    "rounds": [
+      {
+        "context": "Your train has been cancelled. Listen for where the new connection leaves.",
+        "de": "Ihre Verbindung fällt aus. Der Zug nach Köln fährt heute von Gleis sieben statt von Gleis drei.",
+        "en": "Your connection has been cancelled. The train to Cologne leaves today from platform seven instead of platform three.",
+        "question": "Which platform should you use?",
+        "options": [
+          "Gleis drei",
+          "Gleis sieben",
+          "Gleis zehn"
+        ],
+        "answer": 1,
+        "feedback": [
+          "Statt von means “instead of”. Gleis drei is the old platform. Replay the sentence and listen for the number before statt.",
+          "Von Gleis sieben gives the new platform. Statt von Gleis drei identifies the one it replaces.",
+          "No platform ten is mentioned. Find the number before statt."
+        ],
+        "ask": "Explain the change to your friend. Include the destination and both platforms.",
+        "model": "Wir müssen zu Gleis sieben. Der Zug nach Köln fährt heute nicht von Gleis drei.",
+        "translation": "We need to go to platform seven. The train to Cologne isn’t leaving from platform three today.",
+        "criteria": [
+          "I gave Cologne and platform seven as the new route.",
+          "I made clear that platform three is no longer correct."
+        ],
+        "order": [
+          "Der Zug",
+          "nach Köln",
+          "fährt",
+          "von Gleis sieben",
+          "statt von Gleis drei."
+        ],
+        "clue": 1
+      },
+      {
+        "context": "You are in Hamburg with a colleague. The original service is cancelled.",
+        "de": "Der Regionalzug nach Kiel fällt aus. Bitte nehmen Sie den nächsten Zug nach Kiel von Gleis vier statt von Gleis acht.",
+        "en": "The regional train to Kiel is cancelled. Please take the next train to Kiel from platform four instead of platform eight.",
+        "question": "Your colleague is on platform eight. What should they do?",
+        "options": [
+          "Stay on eight",
+          "Go to four",
+          "Go to six"
+        ],
+        "answer": 1,
+        "feedback": [
+          "Acht follows statt von. It is the platform being replaced.",
+          "The next train leaves from four. Eight was the old platform.",
+          "Sechs is absent. Listen for the new platform after von Gleis."
+        ],
+        "ask": "Tell your colleague what happened and where to go. Use your own words.",
+        "model": "Unser Zug nach Kiel fällt aus. Wir nehmen den nächsten von Gleis vier, nicht von Gleis acht.",
+        "translation": "Our train to Kiel is cancelled. We’ll take the next one from platform four, not eight.",
+        "criteria": [
+          "I explained the cancellation or the change of train.",
+          "I directed my colleague to four instead of eight."
+        ],
+        "order": null,
+        "clue": 1
+      }
+    ],
+    "prior": "A2-09",
+    "sound": "long ie in sieben and vier"
+  },
+  {
+    "level": "A2",
+    "id": "repair",
+    "title": "Arrange a repair",
+    "goal": "report a fault and agree on a visit",
+    "task": "Use formal Sie with the property manager.",
+    "focus": "Am and zwischen",
+    "tip": "Use am for days and zwischen … und … for an arrival window. In das Wasser läuft aus, aus moves to the end.",
+    "art": "A2-20",
+    "rounds": [
+      {
+        "context": "You reported water under the sink. Listen to the manager’s message.",
+        "de": "Der Handwerker kann am Dienstag zwischen neun und elf Uhr kommen. Können Sie dann zu Hause sein?",
+        "en": "The repair person can come on Tuesday between nine and eleven. Can you be home then?",
+        "question": "When do you need to be home?",
+        "options": [
+          "Tuesday, 9–11",
+          "Tuesday at 11 only",
+          "Thursday, 9–11"
+        ],
+        "answer": 0,
+        "feedback": [
+          "Zwischen neun und elf gives a two-hour window.",
+          "Elf is the end of the window. They could arrive earlier.",
+          "Dienstag is Tuesday. Donnerstag is Thursday."
+        ],
+        "ask": "Describe the leak and confirm you can let the repair person in.",
+        "model": "Unter der Spüle tropft es. Am Dienstag bin ich von neun bis elf zu Hause und kann die Tür öffnen.",
+        "translation": "There’s a drip under the sink. I’ll be home on Tuesday from nine to eleven and can open the door.",
+        "criteria": [
+          "I described the problem and its location.",
+          "I confirmed the full appointment window."
+        ],
+        "order": null,
+        "clue": 0
+      },
+      {
+        "context": "Your heating is cold. You work until four on Thursday.",
+        "de": "Wegen der Heizung können wir am Donnerstag um drei oder am Freitag um zehn vorbeikommen.",
+        "en": "We can come by about the heating on Thursday at three or Friday at ten.",
+        "question": "Which visit can you accept?",
+        "options": [
+          "Thursday at 3",
+          "Friday at 3",
+          "Friday at 10"
+        ],
+        "answer": 2,
+        "feedback": [
+          "You work until four that day.",
+          "Three was offered for Thursday.",
+          "Freitag um zehn is the available alternative."
+        ],
+        "ask": "Write a short formal reply explaining the fault, declining Thursday and accepting Friday.",
+        "model": "Guten Tag, die Heizung bleibt kalt. Am Donnerstag arbeite ich bis vier. Könnten Sie bitte am Freitag um zehn kommen?",
+        "translation": "Hello, the heating stays cold. On Thursday I work until four. Could you please come on Friday at ten?",
+        "criteria": [
+          "I explained why Thursday does not work.",
+          "I asked politely for Friday at ten using Sie."
+        ],
+        "order": null,
+        "clue": 0
+      }
+    ],
+    "prior": "A2-20",
+    "sound": "the stressed first syllable of Dienstag"
+  },
+  {
+    "level": "B1",
+    "id": "handover",
+    "title": "Clear up a misunderstanding",
+    "goal": "clarify a misunderstanding at work without blaming anyone",
+    "task": "Separate what was agreed from what you assumed. Propose a concrete next step.",
+    "focus": "Reported expectations",
+    "tip": "Ich war davon ausgegangen, dass … describes an earlier assumption. Put the conjugated verb at the end of the dass clause.",
+    "art": "B1-14",
+    "rounds": [
+      {
+        "context": "Your teammate expected a file. You thought only the figures were due.",
+        "de": "Ich habe die Zahlen bekommen, danke. Eigentlich wollte ich aber schon heute den fertigen Bericht an die Kundin schicken. Können wir das noch schaffen?",
+        "en": "Thanks, I got the figures. I actually wanted to send the finished report to the client today. Can we still manage that?",
+        "question": "What is still missing?",
+        "options": [
+          "The figures",
+          "The completed report",
+          "The client’s address"
+        ],
+        "answer": 1,
+        "feedback": [
+          "The speaker confirms receipt of the figures in the first sentence.",
+          "Aber signals a contrast. The colleague needs the finished report today.",
+          "The customer is mentioned, but nobody asks for an address."
+        ],
+        "ask": "Explain your assumption, acknowledge the impact and offer a time for the report.",
+        "model": "Ich dachte, dass du heute nur die Zahlen brauchst. Tut mir leid, dass du jetzt warten musst. Ich schicke dir den Bericht bis drei.",
+        "translation": "I thought you only needed the figures today. Sorry to keep you waiting. I’ll send you the report by three.",
+        "criteria": [
+          "I used a neutral first-person explanation.",
+          "I acknowledged the delay and promised a specific next step."
+        ],
+        "order": null,
+        "clue": 1
+      },
+      {
+        "context": "A colleague calls about tomorrow’s workshop. You thought they were booking the room.",
+        "de": "Ich habe die Gäste eingeladen. Du hattest doch gesagt, du kümmerst dich um den Raum. Im Kalender steht noch nichts.",
+        "en": "I invited the guests. I thought you said you would take care of the room. There’s nothing in the calendar yet.",
+        "question": "What would move the conversation forward?",
+        "options": [
+          "Send the invitations again",
+          "Insist it was their fault",
+          "Check availability and confirm who will book"
+        ],
+        "answer": 2,
+        "feedback": [
+          "The invitations have already gone out.",
+          "Blame does not resolve the missing reservation.",
+          "Kümmerst dich um den Raum identifies the action that needs an owner."
+        ],
+        "ask": "Respond tactfully. State the misunderstanding, take one action and ask for confirmation.",
+        "model": "Da haben wir uns wohl missverstanden. Ich prüfe gleich, welcher Raum frei ist. Kannst du mir kurz die Teilnehmerzahl bestätigen?",
+        "translation": "It seems we misunderstood each other. I’ll check which room is free. Can you confirm the number of participants?",
+        "criteria": [
+          "I clarified the misunderstanding without accusing anyone.",
+          "I assigned a next step and asked a useful question."
+        ],
+        "order": null,
+        "clue": 1
+      }
+    ],
+    "prior": "B1-14",
+    "sound": "the consonants in schicken and schon"
+  },
+  {
+    "level": "B1",
+    "id": "flats",
+    "title": "Choose an apartment",
+    "goal": "compare two homes and justify a choice",
+    "task": "Weigh two priorities and explain which matters more to you.",
+    "focus": "Comparisons with als",
+    "tip": "Use als after a comparative. Günstiger als means cheaper than. Use obwohl to acknowledge a drawback.",
+    "art": "B1-15",
+    "rounds": [
+      {
+        "context": "You need to save money but travel to work daily.",
+        "de": "Die Wohnung am Markt kostet achthundert Euro im Monat. Die am Stadtrand ist hundert Euro günstiger, aber der Arbeitsweg dauert dort eine halbe Stunde länger.",
+        "en": "The flat by the market costs eight hundred euros a month. The one on the outskirts is a hundred euros cheaper, but the commute takes half an hour longer.",
+        "question": "What is the trade-off on the outskirts?",
+        "options": [
+          "Lower rent, longer commute",
+          "Higher rent, shorter commute",
+          "Same rent, larger flat"
+        ],
+        "answer": 0,
+        "feedback": [
+          "Günstiger points to the saving, länger to the extra journey time.",
+          "That describes the flat by the market.",
+          "The rent differs, and the size is not given."
+        ],
+        "ask": "Choose one apartment. Compare the rent and commute and explain your priority.",
+        "model": "Obwohl die Wohnung am Markt teurer ist, würde ich sie nehmen. Ich spare jeden Tag Zeit und habe abends mehr Ruhe.",
+        "translation": "Although the flat by the market is more expensive, I’d take it. I save time every day and have calmer evenings.",
+        "criteria": [
+          "I compared the two locations or rents.",
+          "I explained my choice and acknowledged a disadvantage."
+        ],
+        "order": null,
+        "clue": 1
+      },
+      {
+        "context": "Now you work from home and need quiet for calls.",
+        "de": "Die Altbauwohnung hat ein separates Arbeitszimmer, liegt aber an einer lauten Straße. Die kleinere Wohnung im Hof ist ruhig und hat einen Balkon, aber kein Arbeitszimmer.",
+        "en": "The period flat has a separate study but faces a noisy street. The smaller courtyard flat is quiet and has a balcony, but no study.",
+        "question": "Which claim is supported?",
+        "options": [
+          "Both have a study",
+          "The quiet flat lacks a study",
+          "The quiet flat is larger"
+        ],
+        "answer": 1,
+        "feedback": [
+          "Only the Altbauwohnung has a separate study.",
+          "Kein Arbeitszimmer explicitly rules out a study in the courtyard flat.",
+          "Die kleinere Wohnung is the quiet one."
+        ],
+        "ask": "Recommend one flat and propose a practical solution for its main drawback.",
+        "model": "Ich würde die ruhigere Wohnung im Hof wählen, weil ich häufig telefoniere. Für die Arbeit könnte ich im Wohnzimmer eine Ecke abtrennen.",
+        "translation": "I would choose the quieter courtyard flat because I often make calls. I could partition off a corner of the living room for work.",
+        "criteria": [
+          "I related the choice to working from home.",
+          "I proposed a way to manage a drawback."
+        ],
+        "order": null,
+        "clue": 1
+      }
+    ],
+    "prior": "B1-15",
+    "sound": "the unstressed ending in günstiger"
+  },
+  {
+    "level": "B2",
+    "id": "deadline",
+    "title": "Renegotiate a deadline",
+    "goal": "negotiate a revised deadline while protecting a client’s priorities",
+    "task": "Make a precise counterproposal. Distinguish an essential deliverable from a preference.",
+    "focus": "Conditional offers",
+    "tip": "Mit … könnten wir … makes a tentative offer. Use sofern to make a condition explicit and keep Sie throughout a formal exchange.",
+    "art": "B2-21",
+    "rounds": [
+      {
+        "context": "Your client needs an update for a board meeting. The full report will take two extra days.",
+        "de": "Für die Vorstandssitzung am Montag benötigen wir unbedingt die Kennzahlen. Den ausführlichen Bericht könnten Sie gegebenenfalls am Mittwoch nachreichen, sofern die Zahlen bis Freitag vorliegen.",
+        "en": "For Monday’s board meeting we absolutely need the key figures. You could potentially send the full report on Wednesday, provided the figures are available by Friday.",
+        "question": "What is the condition for the extension?",
+        "options": [
+          "Move the board meeting",
+          "Deliver the full report on Friday",
+          "Provide the key figures by Friday"
+        ],
+        "answer": 2,
+        "feedback": [
+          "The meeting remains on Monday.",
+          "The full report can follow on Wednesday.",
+          "Sofern introduces the condition, and bis Freitag fixes the cutoff."
+        ],
+        "ask": "Make a formal proposal in two or three sentences. Confirm both deliverables and ask for agreement.",
+        "model": "Wir könnten Ihnen die Kennzahlen bis Freitagmittag übermitteln und den vollständigen Bericht am Mittwoch nachreichen. Wäre diese Aufteilung für Sie akzeptabel?",
+        "translation": "We could send you the key figures by Friday noon and follow up with the full report on Wednesday. Would that arrangement be acceptable to you?",
+        "criteria": [
+          "I distinguished the figures from the complete report and gave both deadlines.",
+          "I invited agreement in a consistent formal register."
+        ],
+        "order": null,
+        "clue": 1
+      },
+      {
+        "context": "Your designer can send a draft tomorrow, but the client needs a reviewed version.",
+        "de": "Ein Entwurf allein genügt uns leider nicht. Wenn Sie die rechtlich geprüfte Kurzfassung bis Donnerstag zusichern, können wir die Veröffentlichung der Langfassung um eine Woche verschieben.",
+        "en": "A draft alone is unfortunately insufficient. If you can guarantee the legally reviewed summary by Thursday, we can postpone publication of the long version by one week.",
+        "question": "Which offer satisfies the client?",
+        "options": [
+          "A reviewed summary by Thursday",
+          "An unreviewed draft tomorrow",
+          "Both versions one week later"
+        ],
+        "answer": 0,
+        "feedback": [
+          "Rechtlich geprüft is essential, and the deadline applies to the summary.",
+          "The client explicitly rejects a draft alone.",
+          "Only the long version can be delayed."
+        ],
+        "ask": "Reply formally. Clarify the review requirement, offer a timetable and specify how you will handle any risk.",
+        "model": "Wir sichern Ihnen die rechtlich geprüfte Kurzfassung bis Donnerstag zu. Die Langfassung liefern wir eine Woche später. Sollte sich bei der Prüfung ein Problem ergeben, informieren wir Sie umgehend.",
+        "translation": "We guarantee the legally reviewed summary by Thursday. We’ll deliver the long version one week later. If an issue arises during review, we’ll inform you immediately.",
+        "criteria": [
+          "I committed to the reviewed summary and named the revised deadline.",
+          "I described a contingency without promising an unreviewed draft."
+        ],
+        "order": null,
+        "clue": 1
+      }
+    ],
+    "prior": "B2-21",
+    "sound": "the stress in benötigen"
+  },
+  {
+    "level": "B2",
+    "id": "recommendation",
+    "title": "Weigh conflicting views",
+    "goal": "write a balanced recommendation based on competing claims",
+    "task": "Distinguish a reported view from evidence and state what would change your decision.",
+    "focus": "Concession and evidence",
+    "tip": "Zwar … aber sets out a concession. Laut signals the source of a claim. Use könnte for a possible effect that has not been measured.",
+    "art": "B2-17",
+    "rounds": [
+      {
+        "context": "A town is considering a car-free trial. You are preparing advice for the council.",
+        "de": "Der Handel befürchtet sinkende Umsätze. Laut einer Befragung würden viele Anwohner häufiger zu Fuß einkaufen. Tatsächliche Verkaufszahlen aus vergleichbaren Vierteln liegen jedoch noch nicht vor.",
+        "en": "Retailers fear falling sales. According to a survey, many residents would shop on foot more often. Actual sales figures from comparable districts are not yet available.",
+        "question": "Which conclusion is justified?",
+        "options": [
+          "Sales have already fallen",
+          "The survey proves sales will rise",
+          "The effect on sales is still uncertain"
+        ],
+        "answer": 2,
+        "feedback": [
+          "Befürchtet describes a fear, not a measured loss.",
+          "An intention to walk does not predict spending with certainty.",
+          "Jedoch and noch nicht identify the missing evidence."
+        ],
+        "ask": "Write a recommendation that represents both views and proposes a measurable test.",
+        "model": "Zwar befürchtet der Handel Einbußen, doch viele Anwohner würden laut Umfrage öfter vor Ort einkaufen. Ich empfehle einen befristeten Versuch. Wir sollten die Umsätze mit denen eines ähnlichen Viertels vergleichen.",
+        "translation": "Retailers fear losses, yet many residents say they would shop locally more often. I recommend a limited trial. We should compare sales with a similar district.",
+        "criteria": [
+          "I attributed both positions accurately.",
+          "I proposed a measurable test and avoided claiming certainty."
+        ],
+        "order": null,
+        "clue": 2
+      },
+      {
+        "context": "Your company is debating a four-day week. Write to the staff council.",
+        "de": "Im Pilotteam gingen die Fehlzeiten zurück. Der Kundenservice warnt allerdings vor längeren Wartezeiten. Da gleichzeitig zusätzliches Personal eingestellt wurde, ist die Ursache des Rückgangs unklar.",
+        "en": "Absences fell in the pilot team. Customer service warns of longer waits. Since additional staff were hired at the same time, the reason for the decline is unclear.",
+        "question": "What weakens the causal claim?",
+        "options": [
+          "The pilot measured absences",
+          "Staffing changed at the same time",
+          "Longer waits were proven"
+        ],
+        "answer": 1,
+        "feedback": [
+          "Measuring absence is relevant. Look for another change in the same period.",
+          "Gleichzeitig identifies an alternative explanation for the drop.",
+          "A warning about waiting times is a prediction, not a recorded result."
+        ],
+        "ask": "Write three or four sentences recommending a decision. Include the competing concern, a limitation and a review criterion.",
+        "model": "Die Fehlzeiten sind zwar gesunken, doch auch die Neueinstellungen könnten dazu beigetragen haben. Um die Bedenken des Kundenservice zu berücksichtigen, würde ich den Versuch verlängern. Eine Ausweitung käme für mich nur infrage, wenn die Wartezeiten stabil blieben.",
+        "translation": "Absences have fallen, yet the new hires may also have contributed. To address the concerns of customer service, I would extend the trial. I would only consider expansion if waiting times stayed stable.",
+        "criteria": [
+          "I treated the extra staff as a possible explanation.",
+          "I linked a decision to the service concern and a measurable condition."
+        ],
+        "order": null,
+        "clue": 2
+      }
+    ],
+    "prior": "B2-17",
+    "sound": "ch in tatsächlich and gleichzeitig"
+  }
+]

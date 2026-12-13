@@ -1,10 +1,12 @@
+import { pagesFetch } from "./pages-data.js";
 import { clips } from "./study-audio-index.js";
 import { neuralClips } from "./neural-audio-index.js?v=verified-slow-dec13";
 
 // The welcome page uses the small original phrase bank. Other surfaces also load
 // the expanded lookup index. Audio bytes are fetched only on demand.
 import { extract, joinClips, wavURL } from "./speech-dsp.js";
-let extra = {},
+let scenes = {},
+  extra = {},
   studio = {};
 const section = location.pathname
   .replace("/German-Pocket-Teacher/", "")
@@ -27,7 +29,9 @@ if (
   ].includes(section)
 ) {
   try {
-    const tables = ["core"];
+    if (section === "scenarios")
+      scenes = (await import("./scene-clips.js?v=studio14")).sceneClips;
+    const tables = [];
     if (
       ["sentences", "domains", "mission", "review", "daily"].includes(section)
     )
@@ -36,12 +40,27 @@ if (
     if (["patterns", "review"].includes(section)) tables.push("pattern");
     if (section === "certification") tables.push("dialogue");
     const [old, ...fresh] = await Promise.all([
-      import("./journey-clips.js").catch(() => null),
+      pagesFetch("/German-Pocket-Teacher/data/speech-map.json")
+        .then((r) => {
+          if (!r.ok) throw Error();
+          return r.json();
+        })
+        .then((map) => {
+          if (!map.core || !map.recordings) throw Error();
+          return map;
+        })
+        .catch(async () => {
+          const [index, sound] = await Promise.all([
+            import("./journey-clips.js").catch(() => null),
+            import("./sound-core.js").catch(() => null),
+          ]);
+          return { recordings: index?.recordings, core: sound?.default };
+        }),
       ...tables.map((t) => import("./sound-" + t + ".js").catch(() => null)),
     ]);
     extra = old?.recordings || {};
-    studio = Object.assign({}, ...fresh.map((t) => t?.default || {}));
-    if (!old || fresh.includes(null))
+    studio = Object.assign({}, old.core, ...fresh.map((t) => t?.default || {}));
+    if (!old.core || !old.recordings || fresh.includes(null))
       console.warn("Some audio indexes could not load.");
   } catch {
     console.warn("Additional recordings unavailable");
@@ -59,6 +78,8 @@ const Context = () => globalThis.AudioContext || globalThis.webkitAudioContext;
 const lookup = (obj, k) => (obj && Object.hasOwn(obj, k) ? obj[k] : null);
 const neuralFor = (k, l) => lookup(neuralClips[l], k);
 function direct(key, lang, slow) {
+  const scene = lookup(scenes[lang], key);
+  if (scene) return [...scene, slow];
   const current = lang === "de" && lookup(studio, key);
   if (current) return [...current, slow];
   const neural = neuralFor(key, lang);
@@ -96,12 +117,12 @@ export function hasStudyClip(text, lang = "de") {
   return Boolean(Context() && resolveAudio(text, lang));
 }
 
-
 // Verify actual bundled media without playing or exposing the listening content.
 export async function prepareStudyClips(texts, lang = "de") {
   const Ctx = Context(),
     passages = texts.map((text) => resolveAudio(text, lang));
-  if (!Ctx || !passages.length || passages.some((parts) => !parts?.length)) return false;
+  if (!Ctx || !passages.length || passages.some((parts) => !parts?.length))
+    return false;
   // A stitched passage can span several files. Validate every part and retain
   // every decoded buffer so no later network fetch is needed to finish it.
   const cues = passages.flat();
@@ -227,22 +248,40 @@ function elapsed(s) {
 // Called in the Start button's user gesture. File decoding alone cannot
 // establish that the audio clock will run. Never play an exam cue here.
 export async function outputReady() {
+  let probe;
   try {
     const Ctx = Context();
     if (!Ctx) return false;
     if (!context || context.state === "closed") context = new Ctx();
     const c = context;
-    if (c.state !== "running")
-      await Promise.race([c.resume(), new Promise((r) => setTimeout(r, 1600))]);
-    if (c.state !== "running") return false;
     const before = c.currentTime;
-    for (let i = 0; i < 10; i++) {
-      await new Promise((r) => setTimeout(r, 45));
-      if (c.currentTime > before) return true;
+    // Some engines leave an idle graph sleeping even after resume(). Give
+    // it a short, silent source in the click gesture, without playing a cue.
+    probe = c.createBufferSource();
+    probe.buffer = c.createBuffer(
+      1,
+      Math.ceil(c.sampleRate / 10),
+      c.sampleRate,
+    );
+    probe.connect(c.destination);
+    probe.start();
+    if (c.state !== "running") void c.resume().catch(() => {});
+    // Allow cold devices time to wake up, but never accept a stalled clock.
+    for (let i = 0; i < 50; i++) {
+      await new Promise((r) => setTimeout(r, 50));
+      if (c.state === "running" && c.currentTime > before) return true;
+      if (c.state === "closed") return false;
     }
     return false;
   } catch {
     return false;
+  } finally {
+    if (probe) {
+      try {
+        probe.stop();
+      } catch {}
+      probe.disconnect();
+    }
   }
 }
 export function position() {

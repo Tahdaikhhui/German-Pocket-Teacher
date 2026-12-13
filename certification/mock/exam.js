@@ -196,7 +196,51 @@ function renderResults(){preparedAudio=null;let g=grade(mock,state.answers);let 
  const retry=document.querySelector('#cpRetry');retry.textContent='Archive score and start a new attempt';retry.closest('p').nextElementSibling.textContent='The current auto-marked score is kept in history (up to 20). Export a backup first if you want to retain written drafts.';
  retry.onclick=()=>{if(confirm('Archive this score and start again? Export a backup first to preserve drafts.')){try{localStorage.setItem(historyKey,JSON.stringify([{endedAt:state.endedAt||now(),points:g.readingPoints+g.listeningPoints},...getHistory()].slice(0,20)));localStorage.removeItem(key)}catch{alert('Storage unavailable. Current attempt has not been reset.');return}state=null;startScreen();window.scrollTo({top:0})}};
 }
-async function boot(){if(!valid){app.innerHTML=`<div class="cp-panel"><h1>Choose an A1 or A2 mock</h1><a class="cp-button" href="/German-Pocket-Teacher/certification/">Open exam packages</a></div>`;return}try{const r=await pagesFetch('/German-Pocket-Teacher/data/exams/'+id+'.json');if(!r.ok)throw Error();mock=await r.json();if(mock.lvl!==level||mock.n!==test)throw Error();if(!mock)throw Error();state=loadState();if(!state)startScreen();else if(clockOn()&&state.status==='running'&&secondsRemaining(state)===0)submitExam(true);else if(state.status==='running')renderExam();else renderResults()}catch(e){app.innerHTML=`<section class="cp-panel"><h1>Mock-test data unavailable</h1><p>Check that the complete academy website and its data files are deployed.</p><a href="/German-Pocket-Teacher/certification/">Back to exam packages</a></section>`}}
+async function loadPaper(){
+  const path='/German-Pocket-Teacher/data/exams/'+id+'.json';
+  // Retry only the read. Do not start a timer or replay a submission.
+  for(let attempt=0;attempt<2;attempt++){
+    const abort=new AbortController();
+    const limit=setTimeout(()=>abort.abort(),9000);
+    try{
+      const response=await pagesFetch(path,{signal:abort.signal,cache:attempt?'reload':'default'});
+      if(!response.ok){
+        if(response.status>=400&&response.status<500&&![408,429].includes(response.status))
+          break;
+        throw Error('Paper request returned '+response.status);
+      }
+      const paper=await response.json();
+      if(paper?.lvl!==level||paper.n!==test||!Array.isArray(paper.hoer_tracks))
+        throw Error('Unexpected exam paper');
+      return paper;
+    }catch(error){
+      if(attempt)throw error;
+      console.warn('Retrying the exam paper request',id,error.message);
+    }finally{
+      clearTimeout(limit);
+    }
+    await new Promise(resolve=>setTimeout(resolve,350));
+  }
+  throw Error('Exam paper unavailable');
+}
+async function boot(){
+  if(!valid){
+    app.innerHTML='<div class="cp-panel"><h1>Choose an A1 or A2 mock</h1><a class="cp-button" href="/German-Pocket-Teacher/certification/">Open exam packages</a></div>';
+    return;
+  }
+  try{
+    mock=await loadPaper();
+    state=loadState();
+    if(!state)startScreen();
+    else if(clockOn()&&state.status==='running'&&secondsRemaining(state)===0)submitExam(true);
+    else if(state.status==='running')renderExam();
+    else renderResults();
+  }catch(error){
+    console.error('Mock exam could not open',id,error.name,error.message);
+    app.innerHTML='<section class="cp-panel"><h1>Could not open this mock exam</h1><p role="alert">Check your connection and try again. A timed attempt already in progress keeps its original deadline.</p><div class="cp-row"><button class="cp-button" type="button" id="retryPaper">Try again</button><a href="/German-Pocket-Teacher/certification/">Back to exam packages</a></div></section>';
+    app.querySelector('#retryPaper').onclick=()=>location.reload();
+  }
+}
 boot();
 
 window.addEventListener('storage',e=>{if(e.key===key&&state?.status==='running'){clearInterval(timerId);stopListening();preparedAudio=null;cleanRecord();state=null;app.innerHTML='<section class="cp-panel"><h1>Attempt updated in another tab</h1><p>Reload to continue from the saved state and deadline.</p><button class="cp-button" id="reloadExam">Reload exam</button></section>';app.querySelector('button').onclick=()=>location.reload()}});

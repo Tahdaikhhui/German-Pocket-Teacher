@@ -27,7 +27,7 @@ export function logEvent(key){set('event:'+localDay()+':'+key,true)}
 export function eventsToday(){try{return Object.keys(localStorage).filter(k=>k.startsWith('pocket2:event:'+localDay()+':')).map(k=>k.split(':').slice(3).join(':'))}catch{return []}}
 const cache=new Map();
 export function data(name){
- if(!cache.has(name)) cache.set(name,pagesFetch('/German-Pocket-Teacher/data/'+name+'.json'+(name==="listening-v10"?"?v=studio13":"")).then(r=>{if(!r.ok)throw Error('Data unavailable');return r.json()}).catch(err=>{cache.delete(name);throw err}));
+ if(!cache.has(name)) cache.set(name,pagesFetch('/German-Pocket-Teacher/data/'+name+'.json'+(["listening-v10","foundation-v16","scenarios","catalog.v2"].includes(name)?"?v=studio14":"")).then(r=>{if(!r.ok)throw Error('Data unavailable');return r.json()}).catch(err=>{cache.delete(name);throw err}));
  return cache.get(name)
 }
 let timer;

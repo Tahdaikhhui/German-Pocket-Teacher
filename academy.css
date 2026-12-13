@@ -1067,3 +1067,8 @@ html:has(.player:not([hidden])){scroll-padding-bottom:170px}
  .player:has(.sound-time:not([hidden]))>span:before{font-size:.72rem}
  .player .sound-actions button{padding-inline:7px}
 }
+
+.practice-invite,.lesson-plan {margin: 1rem auto; padding: 1rem 1.25rem; background:var(--paper); border:1px solid var(--line);border-radius:16px;overflow-wrap:anywhere}
+.practice-invite {display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;justify-content:space-between}
+.practice-invite :is(p,h2){margin:0;width:100%}
+.practice-invite a,.lesson-plan summary {font-weight:700;cursor:pointer;padding:.5rem 0}

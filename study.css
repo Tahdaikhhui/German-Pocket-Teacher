@@ -884,11 +884,11 @@ button.wrong,
 .entry {
   padding: 19px;
 }
-.entry h3,
-.entry h3 button {
+.entry :is(h2,h3),
+.entry :is(h2,h3) button {
   font-size: 1.42rem;
 }
-.entry h3 button {
+.entry :is(h2,h3) button {
   padding: 0;
   border: 0;
   justify-content: start;

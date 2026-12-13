@@ -1,4 +1,4 @@
-import "./shell.js?v=studio13";
+import "./shell.js?v=studio14";
 import { $, path, levels, read, sectionHead, empty } from "./core.js";
 const dest = $("#app"),
   page = path[0] || "home";
@@ -18,6 +18,7 @@ const routes = {
   sounds: "reference",
   exams: "reference",
   workshop: "reference",
+  scenarios: "scenarios",
   gym: "unified",
   numbers: "unified",
   skills: "skills-v15",
@@ -77,6 +78,29 @@ function safeImport(v, depth = 0) {
     );
   return false;
 }
+// Dictation stores one array of checked attempts per domain.
+function validDictation(key, rows) {
+  if (!Array.isArray(rows) || rows.length > 100) return false;
+  const domain = key.slice("pocket2:atlas:dictation:".length);
+  const seen = new Set();
+  for (const row of rows) {
+    if (
+      !row ||
+      typeof row.id !== "string" ||
+      !row.id.startsWith(domain + "-") ||
+      !/^\d+$/.test(row.id.slice(domain.length + 1)) ||
+      seen.has(row.id) ||
+      typeof row.draft !== "string" ||
+      row.draft.length > 400 ||
+      typeof row.exact !== "boolean" ||
+      !Number.isInteger(row.coverage) ||
+      row.coverage < 0 || row.coverage > 100 ||
+      !Number.isFinite(row.time) || row.time < 0
+    ) return false;
+    seen.add(row.id);
+  }
+  return true;
+}
 function resources() {
   dest.innerHTML =
     '<p><a href="/German-Pocket-Teacher/library/">Explore the study vocabulary</a> · <a href="/German-Pocket-Teacher/notebook/">My vocabulary notebook</a></p>' +
@@ -87,7 +111,7 @@ function resources() {
     ) +
     '<section class="paper" id="backupPanel"><h2>Your progress backup</h2><p>Move your saved learning work to another device using a private JSON file. Import adds records not already saved in this browser.</p><div class="actions"><button id="export">Download progress</button><label class="field">Import progress<input type="file" id="restore" accept=".json,application/json"></label></div><p id="backupState" role="status"></p></section>';
   const valid = (k) =>
-    /^pocket2:(?:mastery|notebook|certification|skills-v15|mission|sentences|atlas|save|note|review|lesson|lesson-answers|sound|answer-v10|event|exam|draft|gram|last|gram-reviewed|gram-draft|gym-history|gym-misses|gym-record|daily-unified|skill-draft|skill-answer|domain):[\w:-]{1,150}$/.test(
+    /^pocket2:(?:recall|scene|mastery|notebook|certification|skills-v15|mission|sentences|atlas|save|note|review|lesson|lesson-answers|sound|answer-v10|event|exam|draft|gram|last|gram-reviewed|gram-draft|gym-history|gym-misses|gym-record|daily-unified|skill-draft|skill-answer|domain):[\w:-]{1,150}$/.test(
       k,
     ) ||
     /^pocket2:(?:goal|level|reading|slow|dark|audio-bundled|daily-length|voice-id|voice-approved-v192|basic-fallback|voice-legacy-backup-v182)$/.test(
@@ -169,8 +193,7 @@ function resources() {
           k.startsWith("pocket2:gram-draft:") ||
           k.startsWith("pocket2:foundation:draft:") ||
           k.startsWith("pocket2:foundation:typed:") ||
-          /^pocket2:domain:[\w-]+:draft$/.test(k) ||
-          /^pocket2:atlas:dictation:[\w-]+$/.test(k)
+          /^pocket2:domain:[\w-]+:draft$/.test(k)
         ) {
           if (typeof v !== "string" || v.length > 16000) continue;
         }
@@ -183,6 +206,8 @@ function resources() {
                 !/^(?:start|[AB][12])-\d{2}$/.test(id),
             ))
         )
+          continue;
+        if (k.startsWith("pocket2:atlas:dictation:") && !validDictation(k, v))
           continue;
         if (!safeImport(v)) continue;
         const raw = JSON.stringify(v);
@@ -213,10 +238,10 @@ function plus() {
 async function load() {
   try {
     if (page === "pre-a1") {
-      const view = await import("./foundation.js?v=studio13");
+      const view = await import("./foundation.js?v=studio14");
       await view.foundation();
     } else if (Object.hasOwn(routes, page)) {
-      const view = await import("./" + routes[page] + ".js?v=studio13");
+      const view = await import("./" + routes[page] + ".js?v=studio14");
       await view[
         page === "home"
           ? "academyHome"

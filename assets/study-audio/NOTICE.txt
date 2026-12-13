@@ -16,3 +16,7 @@ alphabet recordings use phonemes from the published foundation material.
 Practice dialogue models use a single generated voice. Transport speed and
 level adjustments are made in the browser. The original native examples
 remain separately credited.
+
+Everyday scenarios (scene-de-* and scene-en-*). Original texts, generated
+locally with the German Kerstin medium and US English LJSpeech high models
+credited above. Each script and response has complete sentence cues.

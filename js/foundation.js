@@ -1,3 +1,4 @@
+import {visit,check,learningPlan} from './recall.js?v=studio14';
 import {earTraining,linesOf} from './ear-training.js';
 import {logEvent} from './core.js';
 import {remember} from './journey.js';
@@ -67,7 +68,7 @@ function attachNumbers(){
  $$('.fz-number-picks [data-pick-number]',app).forEach(b=>b.onclick=()=>show(+b.dataset.pickNumber));
  $id('fzNumberPlay').onclick=()=>playFoundationVoice(curriculum.numbers[shown].de);
 }
-function describeUnit(u,i){remember(u.id);
+function describeUnit(u,i){remember(u.id);visit(u.id);
  if(!get('foundation:done:'+u.id,false))set('foundation:last-unit',u.id);
  const listened=u.listening.de,listenAvailable=hasStudyClip(listened);
  const examples=u.examples.map((s,j)=>`<article class="fz-sentence"><div class="fz-sentence-row"><span class="fz-line-num">${String(j+1).padStart(2,'0')}</span><strong lang="de">${linkGermanWords(s.de)}</strong></div><p>${E(s.en)}</p>${playbackPair(s.de)}${englishPlayback(s.en)}</article>`).join('');
@@ -83,7 +84,7 @@ function describeUnit(u,i){remember(u.id);
  const answers=get('foundation:answers:'+u.id,{})||{};
  const isComplete=get('foundation:done:'+u.id,false)===true;
  app.innerHTML=`<div class="fz-shell">${header()}${navTools()}<div class="fz-unit-layout"><aside class="fz-rail" aria-label="Your learning units"><b>YOUR FOUNDATION</b><p class="fz-rail-hint">Browse all 16 units; swipe sideways on smaller screens.</p><div class="fz-rail-list">${curriculum.units.map((x,n)=>`<a class="${x.id===u.id?'fz-active':''}" href="${href(x)}" ${x.id===u.id?'aria-current="page"':''}><span>${String(n+1).padStart(2,'0')}</span><span>${E(x.title)}</span>${get('foundation:done:'+x.id,false)?'✓':''}</a>`).join('')}</div><a href="${prefix}">← Full pathway</a></aside><div class="fz-unit-main"><div class="fz-unit-intro"><div><span class="fz-tag">START FROM ZERO · UNIT ${String(i+1).padStart(2,'0')} OF 16</span><h1>${E(u.title)}</h1><p>${E(u.goal)}</p><span class="fz-unit-state" id="fzUnitBadge">${isComplete?'✓ Unit completed':'Beginner friendly · ~15–25 minutes'}</span></div><img src="/German-Pocket-Teacher/assets/illustrations/${u.art}.webp" alt="Cartoon illustration supporting the ${E(u.title)} lesson" width="450" height="310"></div>
- <div class="fz-stepper"><span>Learn</span><span>Listen</span><span>Practise</span><span>Speak</span><span>Continue</span></div>
+ ${learningPlan(u)}<div class="fz-stepper"><span>Learn</span><span>Listen</span><span>Practise</span><span>Speak</span><span>Continue</span></div>
  <section class="fz-paper"><h2>1. Understand the idea</h2><p>${E(u.kicker)}</p><div class="fz-tip"><b>Teacher’s note</b><p>${E(u.tip)}</p></div></section>
  ${deviceOnly?recordingNote:''}
  ${special}
@@ -95,7 +96,7 @@ function describeUnit(u,i){remember(u.id);
  <section class="fz-paper"><h2>7. Say it aloud</h2><p>${E(u.speaking.prompt)}</p><div class="fz-dialogue" lang="de">${E(u.speaking.model)}</div><div class="fz-actions">${playbackPair(u.speaking.model,'speaking model')}<button id="fzSpoken" class="fz-voice" type="button" aria-pressed="${get('foundation:spoken:'+u.id,false)?'true':'false'}">${get('foundation:spoken:'+u.id,false)?'✓ Speaking practised':'Mark speaking practised'}</button></div><div id="fzRecorder"></div></section>
  <section class="fz-paper fz-completion" id="fzFinish"><h2>8. Complete this unit</h2><p id="fzCompletionMessage" role="status"></p><button type="button" id="fzComplete" class="fz-primary">${isComplete?'✓ Unit completed':'Finish this unit'}</button><div class="fz-bottom-nav"><a href="${i?href(curriculum.units[i-1]):prefix}">← ${i?'Previous unit':'Course overview'}</a>${i+1<curriculum.units.length?`<a class="fz-primary" id="fzNext" href="${href(curriculum.units[i+1])}">Continue → Unit ${i+2} ${icon('play',16)}</a>`:`<a class="fz-primary" href="/German-Pocket-Teacher/courses/A1/">Continue → Start A1 ${icon('play',16)}</a>`}</div><p class="fz-hint">Your progress stays on this device. To transfer it, use <a href="/German-Pocket-Teacher/resources/">Download progress</a>.</p></section>
  </div></div></div>`;
- const qs=$id('fzQuestions');bindQuestions(qs,u.questions,answers,()=>{set('foundation:answers:'+u.id,answers);status()});
+ const qs=$id('fzQuestions');bindQuestions(qs,u.questions,answers,(idx,choice)=>{check(u.id,idx,choice===u.questions[idx].correct);set('foundation:answers:'+u.id,answers);status()});
  const panel=$id('fzListen');
  earTraining(panel,u.id,linesOf(listened).map(de=>({de})));
  if(panel.querySelector('.ear'))panel.querySelector('details:not(.ear)').before(panel.querySelector('.ear'));

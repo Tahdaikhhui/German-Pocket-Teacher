@@ -26,6 +26,15 @@ const run = async () => {
   const p = await context.newPage();
   p.setDefaultTimeout(6500);
   const errors = [];
+  const trace = (page) => {
+    page.on("console", m => {
+      if (["error", "warning"].includes(m.type())) console.log(m.type(), m.text().slice(0,300));
+    });
+    page.on("requestfailed", r => {
+      if (r.url().includes("/data/exams/")) console.log("Paper fetch", r.url(), r.failure());
+    });
+  };
+  trace(p);
   p.on("pageerror", (e) => errors.push(e.message));
   p.on("dialog", (d) => d.accept());
   const goto = async (path) => {
@@ -43,6 +52,7 @@ const run = async () => {
     } catch (e) {
       fail.push(name);
       console.log("FAIL", name, e.message.slice(0, 400));
+      console.log("Page", p.url(), (await p.locator("body").innerText()).slice(0, 450));
       await p.screenshot({ path: "failure-" + name + ".jpg" });
     }
   };
@@ -199,23 +209,45 @@ const run = async () => {
     }
   });
   await test("bad-audio", async () => {
-    await p.route("**/*.mp3", (r) => r.fulfill({ body: "broken" }));
+    // Papers 48 and 49 share a recording. Isolate the simulated failure from
+    // the healthy exam in the main learner profile, including the HTTP cache.
+    const broken = await b.newPage({ viewport: { width: 390, height: 850 } });
+    trace(broken);
+    broken.setDefaultTimeout(12000);
+    let intercepted = 0;
     try {
-      await goto("certification/mock/?level=A1&test=49");
-      await click("#cpBegin");
-      await p.waitForFunction(() =>
-        document
-          .querySelector("#cpAudioReadiness")
-          ?.innerText.includes("not load"),
+      await broken.goto(root + "certification/mock/?level=A1&test=49");
+      await broken.waitForSelector("#cpBegin");
+      await broken.route("**/*.mp3", (r) => {
+        intercepted++;
+        return r.fulfill({
+          contentType: "audio/mpeg",
+          headers: { "cache-control": "no-store" },
+          body: "broken",
+        });
+      });
+      await broken.click("#cpBegin");
+      await broken.waitForFunction(() =>
+        document.querySelector("#cpAudioReadiness")?.innerText.includes("not load"),
       );
-      assert.equal(await read("certification:a1-49:v19"), null);
+      assert(intercepted > 0, "corrupt recording was never requested");
+      assert.equal(await broken.evaluate(() =>
+        localStorage.getItem("pocket2:certification:a1-49:v19")), null);
+      assert.equal(await broken.locator("#cpClock").count(), 0);
     } finally {
-      await p.unroute("**/*.mp3");
+      await broken.close();
     }
   });
   await test("mock", async () => {
     await goto("certification/mock/?level=A1&test=48");
     await click("#cpBegin");
+    await p.waitForFunction(() =>
+      document.querySelector("#cpClock") ||
+      document.querySelector("#cpAudioReadiness")?.textContent.includes("timer has not started"),
+      null, { timeout: 12000 }
+    );
+    const failure = await p.locator("#cpAudioReadiness").allTextContents();
+    assert.equal(await p.locator("#cpClock").count(), 1, failure.join(" "));
     await is("#cpClock");
     const id = "certification:a1-48:v19",
       a = await read(id);
