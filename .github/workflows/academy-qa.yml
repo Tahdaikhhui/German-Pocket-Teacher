@@ -26,7 +26,10 @@ jobs:
           pactl load-module module-null-sink sink_name=academy rate=44100
           pactl set-default-sink academy
           pactl list short sinks
-          python3 -m http.server 8321 --bind 127.0.0.1 >server.log 2>&1 &
+          python3 -c 'from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler as Handler
+          ThreadingHTTPServer.request_queue_size = 128
+          Handler.protocol_version = "HTTP/1.1"
+          ThreadingHTTPServer(("127.0.0.1", 8321), Handler).serve_forever()' >server.log 2>&1 &
           server=$!
           trap 'kill "$server" || true' EXIT
           curl -fsS --retry 5 --retry-connrefused http://127.0.0.1:8321/German-Pocket-Teacher/ -o /dev/null
@@ -52,7 +55,7 @@ jobs:
             mkdir -p "reports/$1"
             cd "reports/$1"
             errors=0
-            for suite in browser sound output advanced rounds-and-papers dictation-backup; do
+            for suite in browser mock-recovery sound output advanced rounds-and-papers dictation-backup; do
               run_suite "$suite" "$1"
             done
             exit "$errors"

@@ -31,3 +31,5 @@ Run `node German-Pocket-Teacher/tools/rounds-and-papers-check.cjs` from the pare
 Use `node German-Pocket-Teacher/tools/advanced-check.cjs` with the same engine settings to test all eight B1 and B2 listening sets. This check simulates a stalled audio clock, verifies the untimed transcript, and confirms that the working attempt keeps its deadline and answer after reload. The Linux workflow provides a virtual PulseAudio output for playback. Device speakers, microphone quality and pronunciation still need a human check.
 
 Run `node German-Pocket-Teacher/tools/dictation-backup-check.cjs` for a download and restore with synthetic dictation records in an isolated profile. It compares all restored rows with the exported values and checks how the importer handles newer local notes and malformed records.
+
+The `mock-recovery-check.cjs` test simulates a temporary server error on first load and a longer outage during a timed exam. It verifies that the initial read retries only once and that resuming keeps the original deadline and selected answer.

@@ -26,6 +26,15 @@ const run = async () => {
   const p = await context.newPage();
   p.setDefaultTimeout(6500);
   const errors = [];
+  const trace = (page) => {
+    page.on("console", m => {
+      if (["error", "warning"].includes(m.type())) console.log(m.type(), m.text().slice(0,300));
+    });
+    page.on("requestfailed", r => {
+      if (r.url().includes("/data/exams/")) console.log("Paper fetch", r.url(), r.failure());
+    });
+  };
+  trace(p);
   p.on("pageerror", (e) => errors.push(e.message));
   p.on("dialog", (d) => d.accept());
   const goto = async (path) => {
@@ -203,6 +212,7 @@ const run = async () => {
     // Papers 48 and 49 share a recording. Isolate the simulated failure from
     // the healthy exam in the main learner profile, including the HTTP cache.
     const broken = await b.newPage({ viewport: { width: 390, height: 850 } });
+    trace(broken);
     broken.setDefaultTimeout(12000);
     let intercepted = 0;
     try {
