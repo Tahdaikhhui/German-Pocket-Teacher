@@ -12,7 +12,6 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          fetch-depth: 2
           path: German-Pocket-Teacher
           persist-credentials: false
       - name: Prepare the test browsers
@@ -34,7 +33,7 @@ jobs:
           errors=0
           run_suite() {
             echo "::group::$1 in $2"
-            if ENGINE="$2" timeout 300s node "German-Pocket-Teacher/tools/$1-check.cjs" >"$1-$2.log" 2>&1
+            if ENGINE="$2" timeout 300s node "$GITHUB_WORKSPACE/German-Pocket-Teacher/tools/$1-check.cjs" >"$1-$2.log" 2>&1
             then
               echo "PASS $1 in $2" >> "$GITHUB_STEP_SUMMARY"
             else
@@ -47,18 +46,26 @@ jobs:
             done
             echo "::endgroup::"
           }
-          for browser in chromium firefox webkit; do
-            run_suite dictation-backup "$browser"
-          done
-          # A backup-only patch still runs the existing learner journey, import,
-          # exam and malformed-file tests. Other changes run every suite.
-          if git -C German-Pocket-Teacher diff --quiet HEAD^ HEAD -- . ':!js/app.js' ':!resources/index.html' ':!tools/dictation-backup-check.cjs' ':!tools/README.md' ':!.github/workflows/academy-qa.yml' && ! git -C German-Pocket-Teacher diff --quiet HEAD^ HEAD -- tools/dictation-backup-check.cjs; then
-            run_suite browser chromium
+          # Each engine gets isolated logs and screenshots, and uses its own
+          # temporary browser profiles. Keep the media scan separate.
+          run_browser() (
+            mkdir -p "reports/$1"
+            cd "reports/$1"
+            errors=0
+            for suite in browser sound output advanced rounds-and-papers dictation-backup; do
+              run_suite "$suite" "$1"
+            done
             exit "$errors"
-          fi
-          for browser in firefox webkit chromium; do
-            for suite in browser sound output advanced rounds-and-papers; do run_suite "$suite" "$browser"; done
+          )
+          jobs=()
+          for browser in chromium firefox webkit; do
+            run_browser "$browser" >"$browser.log" 2>&1 &
+            jobs+=("$!")
           done
+          for pid in "${jobs[@]}"; do
+            wait "$pid" || errors=$((errors+1))
+          done
+          cat chromium.log firefox.log webkit.log
           for suite in routes accessibility media; do run_suite "$suite" chromium; done
           mv axe.json base-axe.json
           node German-Pocket-Teacher/tools/accessibility-check.cjs gym/ 'gym/?level=B2' certification/materials/ 'certification/materials/?level=A2&test=2' 'certification/materials/?level=A1&test=2' 'certification/advanced/session/?level=B2&set=1&module=listening' >extra-access.log 2>&1 || errors=$((errors+1))
@@ -72,6 +79,7 @@ jobs:
           retention-days: 7
           path: |
             ./*.log
+            ./reports/
             ./*.jpg
             ./routes-check.json
             ./*axe.json

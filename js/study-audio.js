@@ -224,22 +224,34 @@ function elapsed(s) {
 // Called in the Start button's user gesture. File decoding alone cannot
 // establish that the audio clock will run. Never play an exam cue here.
 export async function outputReady() {
+  let probe;
   try {
     const Ctx = Context();
     if (!Ctx) return false;
     if (!context || context.state === "closed") context = new Ctx();
     const c = context;
-    if (c.state !== "running")
-      await Promise.race([c.resume(), new Promise((r) => setTimeout(r, 1600))]);
-    if (c.state !== "running") return false;
     const before = c.currentTime;
-    for (let i = 0; i < 10; i++) {
-      await new Promise((r) => setTimeout(r, 45));
-      if (c.currentTime > before) return true;
+    // Some engines leave an idle graph sleeping even after resume(). Give
+    // it a short, silent source in the click gesture, without playing a cue.
+    probe = c.createBufferSource();
+    probe.buffer = c.createBuffer(1, Math.ceil(c.sampleRate / 10), c.sampleRate);
+    probe.connect(c.destination);
+    probe.start();
+    if (c.state !== "running") void c.resume().catch(() => {});
+    // Allow cold devices time to wake up, but never accept a stalled clock.
+    for (let i = 0; i < 50; i++) {
+      await new Promise((r) => setTimeout(r, 50));
+      if (c.state === "running" && c.currentTime > before) return true;
+      if (c.state === "closed") return false;
     }
     return false;
   } catch {
     return false;
+  } finally {
+    if (probe) {
+      try { probe.stop(); } catch {}
+      probe.disconnect();
+    }
   }
 }
 export function position() {
