@@ -101,6 +101,9 @@
   position: absolute;
   right: 3%;
   bottom: 7%;
+  max-width: 39%;
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
   padding: 12px 17px 12px 12px;
   text-align: left;
   border: 0;
@@ -116,12 +119,20 @@
 }
 .say-hi small {
   display: block;
-  color: #536862;
+  color: #496159;
+  margin-top: 4px;
   font-size: 0.84rem;
   font-weight: 510;
 }
 .say-hi b {
-  font-size: 1.03rem;
+  display: block;
+  margin-bottom: 2px;
+  font-size: 1.05rem;
+}
+.say-hi span[lang] {
+  display: block;
+  font-size: 0.93rem;
+  font-weight: 550;
 }
 .say-hi i,
 .toolgrid i {
@@ -134,10 +145,15 @@
   place-items: center;
   flex-shrink: 0;
 }
+.say-hi i {
+  color: white;
+  background: #09664e;
+}
 .say-hi > svg {
+  flex-shrink: 0;
   color: #338466;
 }
-.say-hi[data-playing] > svg {
+.say-hi[data-active] > svg {
   animation: pulse 0.55s alternate infinite;
 }
 .landing,
@@ -283,6 +299,9 @@
   .city {
     grid-template-columns: 0.8fr 1fr;
   }
+  .say-hi {
+    max-width: 35%;
+  }
   .say-hi > svg {
     display: none;
   }
@@ -293,7 +312,8 @@
     margin-top: 16px;
     border-radius: 21px;
     background: #fff4e1;
-    padding-bottom: 49vw;
+    --view-height: max(53vw, calc(35vw + 7.75rem));
+    padding-bottom: calc(var(--view-height) - 4vw);
   }
   .welcome {
     max-width: none;
@@ -328,12 +348,12 @@
     inset: auto 0 0 auto;
     width: 114%;
     max-width: none;
-    height: 53vw;
-    object-position: 90% 70%;
+    height: var(--view-height);
+    object-position: 69% 70%;
   }
   .landscape:after {
     inset: auto 0 0;
-    height: 54vw;
+    height: calc(var(--view-height) + 1vw);
     background: linear-gradient(#fff4e1 3%, transparent 30%);
   }
   [data-theme="dark"] .landscape:after {
@@ -342,19 +362,23 @@
   .say-hi {
     bottom: 12px;
     right: 12px;
+    max-width: calc(100% - 24px);
     gap: 8px;
     padding: 7px 12px 7px 8px;
     border-radius: 12px;
   }
   .say-hi b {
-    font-size: 0.86rem;
+    font-size: 0.94rem;
   }
   .say-hi i {
     width: 33px;
     height: 33px;
   }
+  .say-hi span[lang] {
+    font-size: 0.85rem;
+  }
   .say-hi small {
-    font-size: 0.74rem;
+    font-size: 0.78rem;
   }
   .landing,
   .city {

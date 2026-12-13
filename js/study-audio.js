@@ -3,7 +3,7 @@ import { clips } from "./study-audio-index.js";
 import { neuralClips } from "./neural-audio-index.js?v=verified-slow-dec13";
 
 // The welcome page uses the small original phrase bank. Other surfaces also load
-// the expanded lookup index. Audio bytes are fetched only on demand.
+// the expanded lookup index. Only the first welcome can play automatically.
 import { extract, joinClips, wavURL } from "./speech-dsp.js?v=academy31";
 let scenes = {},
   extra = {},
@@ -361,8 +361,12 @@ function play(cues, lang, options, human = false) {
     offset: 0,
     paused: false,
   });
-  s.send("Loading " + desc + "…", "loading");
-  s.timeout = setTimeout(() => fail(s), 12000);
+  // A blocked welcome is a normal first visit. Leave the play button ready
+  // without showing an error, requesting a fallback or waiting for a click.
+  const cancelWelcome = () => finish(s, "stopped", "");
+  const failed = options.automatic ? cancelWelcome : () => fail(s);
+  if (!options.automatic) s.send("Loading " + desc + "…", "loading");
+  s.timeout = setTimeout(failed, options.automatic ? 3000 : 12000);
   try {
     if (!context || context.state === "closed") context = new Ctx();
     const unlocked =
@@ -373,8 +377,11 @@ function play(cues, lang, options, human = false) {
               .resume()
               .then(() => context.state === "running")
               .catch(() => false),
-            new Promise((r) => setTimeout(() => r(false), 1050)),
+            new Promise((r) => setTimeout(() => r(false), options.automatic ? 200 : 1050)),
           ]);
+    if (options.automatic) unlocked.then(ok => {
+      if (!ok) cancelWelcome();
+    });
     const files = new Map();
     for (const [f] of cues)
       if (!files.has(f)) files.set(f, readFile(f, s, options.prepared));
@@ -399,6 +406,7 @@ function play(cues, lang, options, human = false) {
           );
         s.duration = samples.length / hz;
         if (!ok && context.state !== "running") {
+          if (options.automatic) return cancelWelcome();
           fallback(s, samples, hz);
           return;
         }
@@ -406,9 +414,9 @@ function play(cues, lang, options, human = false) {
         s.buffer.copyToChannel(samples, 0);
         startSource(s);
       })
-      .catch(() => fail(s));
+      .catch(failed);
   } catch {
-    fail(s);
+    failed();
   }
   return true;
 }
@@ -417,6 +425,10 @@ export function playStudyClip(text, lang = "de", options = {}) {
     ...options,
     separate: /[.!?] /.test(text),
   });
+}
+export function playWelcomeClip(period, options) {
+  if (!/^(morning|day|afternoon|evening|night)$/.test(period)) return false;
+  return play([[`welcome-${period}.mp3`, 0, undefined, options.slow]], "de", options);
 }
 export function playNativeClip(file, options = {}) {
   if (!/^[a-z0-9-]+\.mp3$/i.test(file)) return false;

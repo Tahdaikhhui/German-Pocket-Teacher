@@ -7,6 +7,7 @@ The root of the gh-pages branch is the published build. There is no runtime pack
 For local checks, install Playwright and axe-core in the parent directory and install the Playwright browsers. Run the scripts from outside the checkout so the generated reports and failed-test screenshots remain local. CHROME_PATH optionally selects a local Chromium executable.
 
 - The browser-check.cjs suite uses a fresh browser context, memory-only microphone simulation in Chromium, and no learner profile. Set ENGINE to chromium, firefox or webkit.
+- The welcome-check.cjs suite checks local day periods, time changes, autoplay denial, keyboard replay and returning visits. Run it directly in Chromium to also exercise permitted autoplay. It accepts SITE_ROOT for a live or exported site.
 - The routes-check.cjs suite covers static files and selected parameterised learning routes at seven viewport widths.
 - The accessibility-check.cjs suite checks both themes with axe-core. Manual keyboard and assistive technology testing still matters.
 - The media-check.cjs suite decodes the local MP3 collection, checks cue bounds and sample peaks, runs each exam preflight, compares answer keys and tests score and timer boundaries. It does not assess pronunciation or translation quality.
@@ -42,3 +43,10 @@ Start with the [Academy Edition resumption record](ACADEMY-PLAN.md), the [future
 See the [previous production review](RELEASE-REVIEW.md) and the [curriculum map](CURRICULUM-MAP.md). Run `node German-Pocket-Teacher/tools/scenarios-check.cjs` from the parent directory for both situations in all ten units. Use a disposable profile. The script creates synthetic learner records and tests an interrupted request locally.
 
 After changing `js/journey-clips.js` or `js/sound-core.js`, rebuild the packed lookup with `python3 tools/pack-speech.py` from the checkout. Ship `js/scene-clips.js`, the matching scene audio and `data/scenarios.json` together. Bump the associated cache versions when changing clips.
+
+
+## Homepage welcome
+
+Use the learner’s device clock. Morning starts at 05:00, daytime at 11:00, afternoon at 14:00, evening at 18:00 and night at 22:00. An open homepage checks each minute and when the tab returns. No location or timezone service is needed.
+
+The homepage attempts the spoken German welcome once per browser profile. It records the attempt with `pocket2:welcome-seen`, separate from learning progress and backups. If storage or autoplay is denied, learners can still play the current greeting. A hidden tab waits until visible. The five `assets/study-audio/welcome-*.mp3` files use the German Kerstin voice. Each contains both German lines in `js/welcome.js`. Update the paired audio and text together and change the homepage cache versions when replacing either.

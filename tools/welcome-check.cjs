@@ -1,0 +1,171 @@
+// Compare the same instant around the world, including fractional UTC offsets.
+const assert = require("node:assert/strict");
+const instant = new Date("2026-07-06T09:00:00Z");
+const examples = [
+  ["America/Los_Angeles", "night", "Hallo, Nachteule!", "Hello, night owl!"],
+  ["America/New_York", "morning", "Guten Morgen!", "Good morning!"],
+  ["Europe/Berlin", "day", "Guten Tag!", "Good day!"],
+  [
+    "Asia/Kathmandu",
+    "afternoon",
+    "Einen schönen Nachmittag!",
+    "Good afternoon!",
+  ],
+  ["Asia/Tokyo", "evening", "Guten Abend!", "Good evening!"],
+];
+
+async function checkWelcome(browser, root, engine) {
+  const errors = [];
+  for (const [timezoneId, slot, de, en] of examples) {
+    const p = await browser.newPage({
+      timezoneId,
+      viewport: { width: 320, height: 740 },
+    });
+    try {
+      p.setDefaultTimeout(15000);
+      p.on("pageerror", (e) => errors.push(e.message));
+      await p.clock.setFixedTime(instant);
+      // Simulate a browser where autoplay is denied until the learner presses play.
+      await p.addInitScript(() => {
+        const Real = window.AudioContext || window.webkitAudioContext;
+        window.AudioContext = class extends Real {
+          get state() {
+            return window.allowSound ? super.state : "suspended";
+          }
+          resume() {
+            return window.allowSound
+              ? super.resume()
+              : Promise.reject(new DOMException("Blocked", "NotAllowedError"));
+          }
+        };
+        window.states = [];
+        document.addEventListener("studyplay", (e) =>
+          states.push(e.detail.status),
+        );
+      });
+      const requests = [];
+      p.on("request", (r) => {
+        if (r.url().includes("/welcome-") && r.url().endsWith(".mp3"))
+          requests.push(r.url());
+      });
+      await p.goto(root);
+      const card = p.locator(".say-hi");
+      await card.waitFor();
+      assert.equal(await card.locator("b").innerText(), de);
+      assert.ok((await card.locator("small").innerText()).startsWith(en));
+      assert.ok((await card.locator("span[lang=de]").innerText()).length > 8);
+      assert.equal(
+        await p.evaluate(
+          () => document.documentElement.scrollWidth <= innerWidth,
+        ),
+        true,
+      );
+      await p.waitForFunction(
+        () => states.filter((x) => x === "stopped").length >= 2,
+      );
+      assert.ok(await p.locator(".player").isHidden());
+      assert.ok(await p.locator("#status").isHidden());
+      assert.ok(
+        await p.evaluate(
+          () => !states.includes("playing") && !states.includes("error"),
+        ),
+      );
+      await p.evaluate(() => {
+        window.allowSound = true;
+      });
+      await card.focus();
+      await p.keyboard.press("Enter");
+      await p.waitForSelector('.player[data-phase="playing"]');
+      assert.equal(await card.getAttribute("title"), "Stop greeting");
+      assert.ok(
+        requests.length &&
+          requests.every((url) => url.endsWith("/welcome-" + slot + ".mp3")),
+      );
+      await card.click();
+      await p.waitForSelector(".player", { state: "hidden" });
+      assert.equal(await card.getAttribute("title"), "Listen in German");
+      requests.length = 0;
+      await p.reload();
+      await p.waitForSelector("#gpt-start");
+      assert.equal(await p.locator(".say-hi").count(), 1);
+      assert.deepEqual(requests, []);
+      if (slot === "morning") {
+        // Change the device clock while the page stays open. The greeting must
+        // update with no fresh audio attempt or navigation.
+        for (const [hour, greeting] of [
+          [4, 0],
+          [5, 1],
+          [10, 1],
+          [11, 2],
+          [13, 2],
+          [14, 3],
+          [17, 3],
+          [18, 4],
+          [21, 4],
+          [22, 0],
+        ]) {
+          await p.clock.setFixedTime(
+            new Date(instant.valueOf() + (hour - 5) * 3600000),
+          );
+          await p.evaluate(() => window.dispatchEvent(new Event("focus")));
+          assert.equal(
+            await card.locator("b").innerText(),
+            examples[greeting][2],
+          );
+        }
+        assert.deepEqual(requests, []);
+      }
+    } finally {
+      await p.close();
+    }
+  }
+  assert.deepEqual(errors, []);
+  console.log(
+    "PASS",
+    engine,
+    "five local greetings, clock changes, blocked autoplay, keyboard playback, stop and silent return",
+  );
+}
+
+module.exports = checkWelcome;
+if (require.main === module)
+  (async () => {
+    const engine = process.env.ENGINE || "chromium";
+    const b = await require("playwright")[engine].launch(
+      engine === "chromium"
+        ? {
+            executablePath: process.env.CHROME_PATH,
+            args: ["--autoplay-policy=no-user-gesture-required"],
+          }
+        : {},
+    );
+    try {
+      const root =
+        process.env.SITE_ROOT || "http://127.0.0.1:8321/German-Pocket-Teacher/";
+      await checkWelcome(b, root, engine);
+      if (engine === "chromium") {
+        const page = await b.newPage({ timezoneId: "Asia/Tokyo" });
+        await page.clock.setFixedTime(instant);
+        await page.goto(root);
+        await page.waitForSelector('.player[data-phase="playing"]');
+        await page.waitForFunction(
+          () => document.querySelector(".player").dataset.phase === "done",
+        );
+        assert.equal(
+          await page.locator(".say-hi").getAttribute("title"),
+          "Listen in German",
+        );
+        await page.reload();
+        await page.waitForSelector("#gpt-start");
+        assert.ok(await page.locator(".player").isHidden());
+        console.log(
+          "PASS audible autoplay permitted, finished and idle on reload",
+        );
+      }
+    } finally {
+      await b.close();
+    }
+  })().catch((e) => {
+    console.error(e);
+    process.exitCode = 1;
+  });
