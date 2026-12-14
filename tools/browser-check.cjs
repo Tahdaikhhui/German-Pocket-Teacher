@@ -135,6 +135,7 @@ const run = async () => {
     await is("#domainCards a");
   });
   await test("welcome", () => require("./welcome-check.cjs")(b, root, engine));
+  await test("placement, practice and papers", () => require("./excellence-check.cjs")(b, root, engine));
   await test("advanced courses", () => require("./seminars-check.cjs")(b, root, engine));
   await test("foundation", async () => {
     await goto("pre-a1/?unit=start-01");

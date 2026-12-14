@@ -1,4 +1,5 @@
 import {practiceLink} from './recall.js?v=academy31';
+import {applicationStats} from "./application.js";
 import {overview} from './overview.js';
 import {$,h,data,params,level,levels,activeLevel,get,set,sectionHead,localDay} from './core.js';
 
@@ -17,9 +18,19 @@ export async function insights(){
  const domains=(await data('domains-v14')).domains;let l=level(params.get('level')||activeLevel());
  const actions=activity(localDay()),dailyGoal=Number(get('atlas:activity-goal',3))||3;
  const reviewedAll=(()=>{let n=0;try{for(const k of Object.keys(localStorage))if(k.startsWith('pocket2:atlas:card:'))n++}catch{}return n})();
+ const application=applicationStats(),point=get('atlas:starting-point',{}),choice=['Pre-A1',...levels,'C1'].includes(point.level)?point.level:null;
+ const papers=['B1-1','B1-2','B2-1','B2-2','C1-1','C1-2'].map(id=>{
+  const state=get("atlas:paper:"+id,{});
+  if(!['running','expired','submitted'].includes(state.state))return '';
+  const [level,n]=id.split('-');
+  return '<a href="/German-Pocket-Teacher/academy/?papers='+level+'&paper='+id+'">'+level+' · Paper '+n+(state.state==='running'?' · Open':' · Results')+'</a>'
+ }).join('');
  const totalSections=domains.reduce((s,d)=>s+progress(d),0);
  root.innerHTML=sectionHead('Saved on this device','My progress','Follow your course, review recent practice and pick up where you left off.')+await overview()+
- `<h2>Practice history</h2><section class="v13-stat-grid">
+ `<div class="twocol"><section class="paper"><h2>Independent practice</h2><p>${application.solved} answered without help · ${application.remembered} recalled on a later day · ${application.due.length} due now</p>
+ <div class="actions"><a href="/German-Pocket-Teacher/academy/?review=1">Mistake notebook</a><a href="/German-Pocket-Teacher/academy/?place=1">${choice?'Placement · '+choice:'Find my level'}</a></div></section>
+ <section class="paper"><h2>Four-skill papers</h2><p>${papers?'Return to your latest attempts.':'Practise reading, listening, writing and speaking in a single session.'}</p><div class="actions">${papers}<a href="/German-Pocket-Teacher/academy/?papers=B1">Browse B1–C1 papers</a></div></section></div>
+ <h2>Practice history</h2><section class="v13-stat-grid">
  <article class="v13-stat"><span>DOMAIN PRACTICE SECTIONS</span><strong>${totalSections}<small> / ${domains.length*5}</small></strong><p>Five skills tracked per domain</p></article>
  <article class="v13-stat"><span>MISSIONS COMPLETED</span><strong>${missionsDone(domains)}</strong><p>Guided multi-skill sessions</p></article>
  <article class="v13-stat"><span>REVIEW CARDS STARTED</span><strong>${reviewedAll}</strong><p>Distinct scheduled card IDs</p></article>

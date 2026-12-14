@@ -434,6 +434,10 @@ export function playWelcomeClip(period, options) {
     inline: true,
   });
 }
+export function playEvaluation(clip, options = {}) {
+  if (!/^evaluate-(?:[ab][12]|c1)(?:-[12])?$/.test(clip)) return false;
+  return play([[clip + ".mp3", 0, undefined, !!options.slow]], "de", options);
+}
 export function playSeminar(clip, options = {}) {
   if (!/^seminar-\d{2}\.mp3$/.test(clip)) return false;
   return play([[clip, 0, undefined, !!options.slow]], "de", options);

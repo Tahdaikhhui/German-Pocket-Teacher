@@ -1,5 +1,5 @@
 import { mountWelcome } from "./welcome.js?v=1";
-import {desk,suggested,exams} from "./desk.js?v=academy31";
+import {desk,bindDay,suggested,exams} from "./desk.js?v=academy31";
 import {practiceLink} from './recall.js?v=academy31';
 import { $, h, icon, activeLevel } from "./core.js";
 import { journey, stageList, base, meter, arrow } from "./journey.js";
@@ -47,7 +47,7 @@ export async function academyHome() {
  ${current ? `<a class="today" href="${base}insights/"><b>${complete} of ${all.length} lessons complete</b>${meter(complete, all.length, "Lessons")} My progress ${arrow}</a>` : ""}
  </section>
  ${c1?`<div class="practice-invite"><a href="${base}courses/C1/">Browse C1 lessons</a><a href="${base}courses/C1/?practice=phrases">Review C1 phrases</a><a href="${base}academy/?review=1">Mistake notebook</a></div>`:practiceLink()}
- <section class="landing" id="skills"><div class="heading"><h2>Practise a skill${c1 ? " · A1–B2" : ""}</h2><a href="${base}daily/">Daily practice ${arrow}</a></div><div class="toolgrid">${tools.map(([name, path, g, sub]) => `<a href="${path==="certification"?exams(activeLevel()):base+path+"/?level="+activeLevel()}"><i>${icon(g, 24)}</i><div><b>${name}</b><small>${path==="certification"&&activeLevel().startsWith("B")?"Practise "+activeLevel()+" exam modules":sub}</small></div></a>`).join("")}</div></section>`;
+ <section class="landing" id="skills"><div class="heading"><h2>Practise a skill${c1 ? " · A1–B2" : ""}</h2><div class="ed-links"><a href="${base}academy/?papers=${["B2","C1"].includes(first.level)?first.level:"B1"}">B1–C1 papers ${arrow}</a><a href="${base}daily/">Daily practice ${arrow}</a></div></div><div class="toolgrid">${tools.map(([name, path, g, sub]) => `<a href="${path==="certification"?exams(activeLevel()):base+path+"/?level="+activeLevel()}"><i>${icon(g, 24)}</i><div><b>${name}</b><small>${path==="certification"&&activeLevel().startsWith("B")?"Practise "+activeLevel()+" exam modules":sub}</small></div></a>`).join("")}</div></section>`;
   // Keep one copy of the tram and its working link, even during a slow start.
   const topics = root.querySelector(".city");
   if (topics) {
@@ -64,4 +64,5 @@ export async function academyHome() {
     root.replaceChildren(frame.content);
     mountWelcome($(".landscape"));
   }
+  bindDay();
 }

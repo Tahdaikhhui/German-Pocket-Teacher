@@ -1,0 +1,644 @@
+{
+  "B1-1": {
+    "level": "B1",
+    "title": "Ein Garten für alle",
+    "clip": "evaluate-b1-1",
+    "reading": "Der Verein Stadtgrün sucht neue Mitglieder für einen Gemeinschaftsgarten. Wer mitmachen möchte, kommt am Samstag, dem achten Mai, um zehn Uhr zum Kennenlernen. Eine Anmeldung ist nur für den anschließenden Mittagstisch nötig. Die Besichtigung kostet nichts. Wer später ein Beet übernimmt, zahlt pro Jahr dreißig Euro. Im ersten Monat arbeiten alle gemeinsam an Wegen und Zäunen. Erst danach verteilt der Verein die freien Beete. Die Mitglieder gießen im Sommer abwechselnd auch die Pflanzen der anderen. Wer verreist, tauscht seinen Dienst rechtzeitig mit einer anderen Person. Für Kinder gibt es einen eigenen Bereich neben dem Eingang. Hunde dürfen wegen der frei laufenden Hühner leider nicht mitkommen.",
+    "listening": "Hallo, hier spricht Anna vom Gartenverein. Schön, dass du ab Juni dabei bist. Am kommenden Wochenende möchten wir die alten Bänke streichen. Eigentlich wollten wir den ganzen Samstag dafür nutzen. Am Nachmittag soll es aber regnen, deshalb fangen wir schon um acht an und machen um zwölf Schluss. Bring bitte alte Kleidung mit. Pinsel haben wir genug. Was noch fehlt, sind leere Gläser für die Farbe. Falls du welche hast, wären zwei oder drei sehr hilfreich. Den Seiteneingang können wir diesmal nicht benutzen. Wir treffen uns direkt am großen Tor gegenüber der Schule. Ruf mich bitte nur an, wenn du später kommst. Ansonsten sehen wir uns am Samstag.",
+    "questions": [
+      {
+        "prompt": "Wofür ist eine Voranmeldung erforderlich?",
+        "options": [
+          "Für den Besuch mit Kindern.",
+          "Für das gemeinsame Essen.",
+          "Für die kostenlose Besichtigung."
+        ],
+        "correct": 1,
+        "why": "Nur für den Mittagstisch muss man sich anmelden."
+      },
+      {
+        "prompt": "Wer zahlt den Jahresbeitrag?",
+        "options": [
+          "Alle Gäste am Samstag.",
+          "Kinder beim ersten Besuch.",
+          "Personen, die ein Beet übernehmen."
+        ],
+        "correct": 2,
+        "why": "Die Zahlung ist an die spätere Übernahme eines Beets gebunden."
+      },
+      {
+        "prompt": "Was steht in den ersten Wochen im Mittelpunkt?",
+        "options": [
+          "Gemeinsame Arbeiten auf dem Gelände.",
+          "Die Auswahl des eigenen Beets.",
+          "Der Verkauf der ersten Ernte."
+        ],
+        "correct": 0,
+        "why": "Erst nach der Arbeit an Wegen und Zäunen folgt die Verteilung."
+      },
+      {
+        "prompt": "Was soll man vor einer Reise tun?",
+        "options": [
+          "Das Beet sofort zurückgeben.",
+          "Eine Vertretung zum Gießen vereinbaren.",
+          "Einen zusätzlichen Beitrag zahlen."
+        ],
+        "correct": 1,
+        "why": "Seinen Dienst tauschen heißt, mit jemandem einen anderen Termin zu vereinbaren."
+      },
+      {
+        "prompt": "Welches Vorhaben hat die Gruppe?",
+        "options": [
+          "Sie möchte Pflanzen kaufen.",
+          "Sie möchte einen Zaun bauen.",
+          "Sie möchte Bänke streichen."
+        ],
+        "correct": 2,
+        "why": "Streichen und die Hinweise zu Pinseln und Farbe gehören zusammen."
+      },
+      {
+        "prompt": "Was hat die Wettervorhersage verändert?",
+        "options": [
+          "Die Gruppe trifft sich in der Schule.",
+          "Die Gruppe arbeitet nur am Vormittag.",
+          "Die Arbeit findet am Sonntag statt."
+        ],
+        "correct": 1,
+        "why": "Um acht beginnt die Arbeit und um zwölf ist Schluss."
+      },
+      {
+        "prompt": "Was fehlt noch?",
+        "options": [
+          "Behälter für die Farbe.",
+          "Arbeitskleidung für Anna.",
+          "Pinsel für die Gruppe."
+        ],
+        "correct": 0,
+        "why": "Anna bittet um leere Gläser und hat bereits genug Pinsel."
+      },
+      {
+        "prompt": "Wann soll man Anna anrufen?",
+        "options": [
+          "In jedem Fall am Freitag.",
+          "Wenn man keine Gläser hat.",
+          "Falls man nicht pünktlich sein kann."
+        ],
+        "correct": 2,
+        "why": "Nur wenn du später kommst schränkt die Bitte ein."
+      }
+    ],
+    "writing": {
+      "task": "Sie können erst um neun Uhr kommen. Schreiben Sie Anna eine Nachricht. Nennen Sie den Grund, fragen Sie nach dem Treffpunkt und bieten Sie Material an.",
+      "rubric": [
+        "Entschuldigen Sie die Verspätung und erklären Sie sie.",
+        "Fragen Sie konkret nach dem richtigen Eingang.",
+        "Bieten Sie an, etwas Passendes mitzubringen."
+      ],
+      "model": "Hallo Anna, es tut mir leid, dass ich am Samstag erst um neun kommen kann. Ich muss vorher meine Tochter zum Bahnhof bringen. Soll ich auch um neun noch zum großen Tor gehen oder direkt zu den Bänken kommen? Ich kann drei leere Gläser für die Farbe mitbringen. Wegen der Verspätung rufe ich dich heute Abend noch an. Bis Samstag!"
+    },
+    "speaking": {
+      "task": "Planen Sie mit einem Mitglied eine Woche Gartenarbeit. Verteilen Sie zwei Aufgaben und lösen Sie einen Terminkonflikt.",
+      "rubric": [
+        "Schlagen Sie einen Termin vor.",
+        "Bieten Sie einen Tausch an.",
+        "Fassen Sie die Vereinbarung zusammen."
+      ],
+      "model": "Ich könnte am Montag gießen und am Mittwoch die Wege kehren. Hast du am Montag keine Zeit für die Wege? Dann tauschen wir doch. Ich übernehme beide Aufgaben am Montag und du kümmerst dich am Mittwoch um alles."
+    }
+  },
+  "B1-2": {
+    "level": "B1",
+    "title": "Die mobile Bücherei",
+    "clip": "evaluate-b1-2",
+    "reading": "Seit September hält der Bücherbus jeden zweiten Dienstag am Sportplatz. Zwischen fünfzehn und siebzehn Uhr kann man Bücher und Hörspiele ausleihen. Während der Schulferien fährt der Bus nur einmal im Monat. Die genauen Termine stehen im Schaukasten am Rathaus. Ausweise der Stadtbibliothek gelten auch im Bus. Wer noch keinen hat, kann direkt vor Ort einen beantragen und muss dazu einen Ausweis mit Foto mitbringen. Bestellungen sind telefonisch bis Freitag vor dem nächsten Besuch möglich. Eine Rückgabe ist auch außerhalb der Haltezeiten möglich, allerdings nur in der zentralen Bibliothek. Bei verspäteter Rückgabe fallen Gebühren an. Schulklassen können für den Vormittag eine eigene Lesung buchen.",
+    "listening": "Guten Tag, hier ist die Stadtbibliothek. Sie hatten zwei Reiseführer über die Schweiz bestellt. Den ersten können Sie morgen im Bus abholen. Den zweiten hat eine Leserin gerade verlängert. Er wird voraussichtlich erst Ende des Monats wieder da sein. Wir haben aber einen neueren Reiseführer über die Region Bern gefunden. Wenn Sie heute bis vier Uhr anrufen, legen wir ihn noch für morgen dazu. Übrigens steht der Bus wegen eines Fußballturniers diesmal nicht am Sportplatz, sondern auf dem Parkplatz hinter der Post. Die Uhrzeit bleibt gleich. Für die Rückgabe Ihrer Hörspiele haben Sie noch eine Woche Zeit.",
+    "questions": [
+      {
+        "prompt": "Wie oft kommt der Bus während der Schulferien?",
+        "options": [
+          "Jeden zweiten Freitag.",
+          "Jeden Dienstag.",
+          "Einmal im Monat."
+        ],
+        "correct": 2,
+        "why": "Für die Ferien gilt eine Ausnahme vom normalen Rhythmus."
+      },
+      {
+        "prompt": "Was gilt für einen vorhandenen Bibliotheksausweis?",
+        "options": [
+          "Er muss am Rathaus getauscht werden.",
+          "Er kann im Bus verwendet werden.",
+          "Er gilt nur für Schulklassen."
+        ],
+        "correct": 1,
+        "why": "Die Ausweise der Stadtbibliothek gelten ausdrücklich auch im Bus."
+      },
+      {
+        "prompt": "Wann endet die Frist für eine telefonische Bestellung?",
+        "options": [
+          "Am Freitag vor dem Besuch.",
+          "Am Dienstag um fünfzehn Uhr.",
+          "Am Morgen der Lesung."
+        ],
+        "correct": 0,
+        "why": "Bis Freitag bezieht sich auf die Bestellung und nicht auf die Rückgabe."
+      },
+      {
+        "prompt": "Wo kann man Bücher abgeben, wenn der Bus nicht da ist?",
+        "options": [
+          "In der zentralen Bibliothek.",
+          "Im Briefkasten des Rathauses.",
+          "Am Sportplatz beim Trainer."
+        ],
+        "correct": 0,
+        "why": "Außerhalb der Haltezeiten ist die Rückgabe nur in der Zentrale möglich."
+      },
+      {
+        "prompt": "Wie viele der ursprünglich bestellten Bücher sind morgen verfügbar?",
+        "options": [
+          "Keines.",
+          "Beide.",
+          "Eines."
+        ],
+        "correct": 2,
+        "why": "Die Ausleihe des zweiten Reiseführers wurde verlängert."
+      },
+      {
+        "prompt": "Was bietet die Mitarbeiterin zusätzlich an?",
+        "options": [
+          "Ein anderes Buch über Bern.",
+          "Eine Eintrittskarte zum Turnier.",
+          "Eine Verlängerung für den ersten Reiseführer."
+        ],
+        "correct": 0,
+        "why": "Die Alternative ist ein neuerer Reiseführer über die Region Bern."
+      },
+      {
+        "prompt": "Warum sollte die Person heute zurückrufen?",
+        "options": [
+          "Damit sie keine Gebühr für Hörspiele zahlen muss.",
+          "Damit das Ersatzbuch morgen mitkommt.",
+          "Damit der Bus länger wartet."
+        ],
+        "correct": 1,
+        "why": "Nur die Mitnahme des Ersatzbuchs hängt vom Anruf bis vier Uhr ab."
+      },
+      {
+        "prompt": "Was ist beim nächsten Besuch anders?",
+        "options": [
+          "Die Öffnungszeit.",
+          "Der Standort.",
+          "Die Dauer der Ausleihe."
+        ],
+        "correct": 1,
+        "why": "Der Bus steht hinter der Post. Die Uhrzeit bleibt gleich."
+      }
+    ],
+    "writing": {
+      "task": "Sie fahren bald in die Schweiz. Antworten Sie der Bibliothek. Reagieren Sie auf das Angebot, nennen Sie Ihre Reisezeit und stellen Sie eine Frage zur Ausleihe.",
+      "rubric": [
+        "Nehmen Sie das Angebot an oder lehnen Sie begründet ab.",
+        "Geben Sie einen konkreten Zeitraum an.",
+        "Stellen Sie eine höfliche Frage."
+      ],
+      "model": "Guten Tag, vielen Dank für Ihre Nachricht. Da wir nächste Woche nach Bern fahren, nehme ich den neueren Reiseführer sehr gern. Wir bleiben vom dritten bis zum achtzehnten Oktober in der Schweiz. Könnte ich die beiden Bücher bis zum nächsten Besuch des Busses nach unserer Rückkehr behalten? Ich melde mich gleich noch telefonisch. Vielen Dank für Ihre Hilfe!"
+    },
+    "speaking": {
+      "task": "Stellen Sie den Bücherbus im Wohnviertel vor. Erklären Sie einen Vorteil, eine Schwierigkeit und einen Verbesserungsvorschlag.",
+      "rubric": [
+        "Nennen Sie eine konkrete Zielgruppe.",
+        "Belegen Sie die Schwierigkeit mit einem Beispiel.",
+        "Schlagen Sie eine realistische Änderung vor."
+      ],
+      "model": "Für Familien ohne Auto ist der Bus sehr praktisch. Wer bis sechs arbeitet, verpasst ihn aber regelmäßig. Ich würde deshalb einmal im Monat eine spätere Haltezeit ausprobieren und danach die Besucher fragen, ob ihnen das hilft."
+    }
+  },
+  "B2-1": {
+    "level": "B2",
+    "title": "Die Vier-Tage-Woche im Betrieb",
+    "clip": "evaluate-b2-1",
+    "reading": "Ein mittelständischer Betrieb hat seine Arbeitswoche versuchsweise umgestellt. Für ein halbes Jahr verteilte das Entwicklungsteam die bisherige Arbeitszeit auf vier längere Tage. Die Kundenberatung blieb dagegen an fünf Tagen erreichbar, weil die Beschäftigten dort unterschiedliche freie Tage wählten. Im Abschlussbericht ist von weniger kurzfristigen Krankmeldungen die Rede. Während der Versuch lief, stellte der Betrieb jedoch auch zwei zusätzliche Kräfte ein, die besonders in Spitzenzeiten einsprangen. Auf die Frage nach der Vereinbarkeit von Beruf und Familie fielen die Antworten unterschiedlich aus. Manche Eltern konnten einen ganzen Tag mit ihren Kindern verbringen. Andere mussten an den längeren Arbeitstagen zusätzliche Betreuung organisieren. Der Betriebsrat schlägt deshalb vor, beide Modelle zur Wahl zu stellen. Die Geschäftsführung möchte zunächst wissen, welche Kosten durch die parallele Planung entstehen würden. Eine Entscheidung soll erst nach der nächsten Haushaltsrunde fallen.",
+    "listening": "Ich habe die Umstellung damals selbst mit angestoßen. Dass ich heute ein paar kritische Punkte anspreche, mag Sie deshalb überraschen. Der freie Montag ist für mich eine große Hilfe, weil ich meine Mutter zu ihren Arztterminen begleiten kann. Was mir vorher allerdings nicht klar war, ist der Aufwand für die Übergabe. Wenn ich am Dienstag ins Büro komme, hat die Kollegin, die meinen Montag abdeckt, schon ihren freien Tag. Anfangs haben wir uns deshalb in unserer Freizeit angerufen. Inzwischen halten wir offene Fragen in einer gemeinsamen Datei fest. Damit klappt es meistens gut. Wenn es um einen schwierigen Kunden geht, würde ich mir aber eine halbe Stunde wünschen, in der wir beide im Dienst sind. Dafür würde ich sogar auf einen Teil meiner flexiblen Anfangszeit verzichten. Ganz zum alten Modell zurück möchte ich auf keinen Fall.",
+    "questions": [
+      {
+        "prompt": "Was änderte sich im Entwicklungsteam?",
+        "options": [
+          "Die Dauer des Arbeitsvertrags.",
+          "Die Verteilung der Stunden auf die Woche.",
+          "Die vereinbarte Wochenstundenzahl."
+        ],
+        "correct": 1,
+        "why": "Die bisherige Arbeitszeit wurde auf weniger Tage verteilt."
+      },
+      {
+        "prompt": "Wie blieb die Beratung an fünf Tagen erreichbar?",
+        "options": [
+          "Die freien Tage waren gestaffelt.",
+          "Alle arbeiteten täglich kürzer.",
+          "Das Entwicklungsteam übernahm den Freitag."
+        ],
+        "correct": 0,
+        "why": "Die Beschäftigten wählten unterschiedliche freie Tage."
+      },
+      {
+        "prompt": "Was erschwert die Bewertung der Krankmeldungen?",
+        "options": [
+          "Der Versuch wurde vorzeitig abgebrochen.",
+          "Zur selben Zeit kam zusätzliches Personal hinzu.",
+          "Die Meldungen wurden überhaupt nicht erfasst."
+        ],
+        "correct": 1,
+        "why": "Zusätzliches Personal könnte die Belastung ebenfalls reduziert haben."
+      },
+      {
+        "prompt": "Weshalb ist die Entscheidung noch offen?",
+        "options": [
+          "Der Betriebsrat lehnt jede Wahlmöglichkeit ab.",
+          "Es fehlen Rückmeldungen von Eltern.",
+          "Die Kosten zweier paralleler Modelle sind zu klären."
+        ],
+        "correct": 2,
+        "why": "Die Geschäftsführung will den organisatorischen Aufwand finanziell abschätzen."
+      },
+      {
+        "prompt": "Welche Haltung vertritt die Sprecherin?",
+        "options": [
+          "Sie fordert eine Rückkehr für das gesamte Team.",
+          "Sie bereut ihre frühere Zustimmung vollständig.",
+          "Sie unterstützt das Modell mit Änderungen."
+        ],
+        "correct": 2,
+        "why": "Kritik an einzelnen Punkten und Unterstützung für das Modell bestehen nebeneinander."
+      },
+      {
+        "prompt": "Wo liegt die Schwierigkeit am Dienstag?",
+        "options": [
+          "Die Sprecherin begleitet ihre Mutter.",
+          "Die zuständige Kollegin ist nicht im Dienst.",
+          "Der Kundendienst bleibt geschlossen."
+        ],
+        "correct": 1,
+        "why": "Die zeitlich versetzten freien Tage erschweren die persönliche Übergabe."
+      },
+      {
+        "prompt": "Was hat die Situation bereits verbessert?",
+        "options": [
+          "Eine gemeinsame Dokumentation.",
+          "Eine zusätzliche halbe Stunde gemeinsamer Dienst.",
+          "Eine allgemeine Urlaubssperre."
+        ],
+        "correct": 0,
+        "why": "Die Datei wird schon genutzt, die gemeinsame halbe Stunde ist nur ein Wunsch."
+      },
+      {
+        "prompt": "Welche Gegenleistung bietet die Sprecherin an?",
+        "options": [
+          "Regelmäßige Telefonate in der Freizeit.",
+          "Verzicht auf den freien Montag.",
+          "Weniger Spielraum beim Arbeitsbeginn."
+        ],
+        "correct": 2,
+        "why": "Sie würde einen Teil der flexiblen Anfangszeit aufgeben."
+      }
+    ],
+    "writing": {
+      "task": "Schreiben Sie dem Betriebsrat eine Stellungnahme. Erläutern Sie zwei unterschiedliche Folgen für Familien, beurteilen Sie die Aussagekraft der Krankmeldungen und schlagen Sie eine Regel für Übergaben vor.",
+      "rubric": [
+        "Unterscheiden Sie zwischen Wochenstunden und Arbeitstagen.",
+        "Nennen Sie eine alternative Erklärung für die Entwicklung.",
+        "Begründen Sie eine organisatorische Lösung."
+      ],
+      "model": "Liebes Betriebsratsteam, ich würde die Wahl zwischen beiden Arbeitszeitmodellen begrüßen. Zwar bleibt die Zahl der Wochenstunden gleich, doch für Familien kommt es auf deren Verteilung an. Wer seine Mutter regelmäßig zum Arzt begleitet, kann dafür einen freien Vormittag nutzen. Wer täglich ein Kind von der Kita abholt, müsste an vier längeren Arbeitstagen womöglich zusätzliche Betreuung bezahlen. Auch die geringere Zahl kurzfristiger Krankmeldungen lässt sich schwer einordnen. Die beiden neuen Kräfte haben das Team gerade in besonders anstrengenden Wochen entlastet. Für die Kundenberatung schlage ich vor, bei jedem Wechsel eine halbe Stunde gemeinsame Dienstzeit einzuplanen. Einfache Fälle lassen sich in der Datei dokumentieren. Bei schwierigen Anfragen können beide Beteiligten offene Fragen direkt klären, ohne in ihrer Freizeit telefonieren zu müssen."
+    },
+    "speaking": {
+      "task": "Vertreten Sie in einer Teamsitzung die Interessen der Kundenberatung. Reagieren Sie auf den Vorschlag, den Betrieb freitags vollständig zu schließen.",
+      "rubric": [
+        "Benennen Sie die Folgen für den Kundenkontakt.",
+        "Gehen Sie konstruktiv auf das Gegenargument ein.",
+        "Vereinbaren Sie ein überprüfbares Ziel."
+      ],
+      "model": "Ein gemeinsamer freier Freitag würde die Übergabe erleichtern. Allerdings wäre die Beratung an einem Werktag nicht erreichbar. Ich schlage versetzte freie Tage mit einer gemeinsamen Kernzeit vor. Nach acht Wochen könnten wir prüfen, wie viele Kundenanfragen länger als einen Tag offenbleiben."
+    }
+  },
+  "B2-2": {
+    "level": "B2",
+    "title": "Ein zweites Leben für Geräte",
+    "clip": "evaluate-b2-2",
+    "reading": "Die Kommune erstattet seit Jahresbeginn die Hälfte der Kosten einer Reparatur, höchstens jedoch achtzig Euro pro Haushalt und Jahr. Wer einen Zuschuss beantragen möchte, muss vor der Reparatur einen digitalen Gutschein anfordern. Er wird direkt bei einer teilnehmenden Werkstatt eingelöst. Nach drei Monaten war bereits ein Großteil des Jahresbudgets in Form von Gutscheinen reserviert. Die tatsächlichen Auszahlungen lagen deutlich darunter. Manche Haushalte hatten vorsorglich einen Gutschein angefordert, ohne einen Termin vereinbart zu haben. Andere fanden in ihrer Umgebung keinen passenden Betrieb. Nun plant die Stadt, die Gültigkeit der Gutscheine von acht auf vier Wochen zu verkürzen. Die Handwerkskammer warnt, dass gerade kleine Werkstätten häufig längere Wartezeiten hätten. Sie befürwortet stattdessen eine Verlängerung bei nachgewiesener Terminbuchung. Nicht eingelöste Gutscheine sollen automatisch in den gemeinsamen Topf zurückfließen.",
+    "listening": "Wir haben uns lange überlegt, ob wir bei der Aktion mitmachen. Der zusätzliche Papierkram hielt sich dann zum Glück in Grenzen. Schwierig ist etwas anderes. Viele Leute rufen an und fragen, ob wir ihre Kaffeemaschine bis nächsten Freitag reparieren können. Wenn das Ersatzteil vorrätig ist, geht das manchmal. Oft wissen wir aber erst nach der Untersuchung, welches Teil wir überhaupt bestellen müssen. Deshalb trennen wir seit Kurzem die erste Untersuchung von der eigentlichen Reparatur. Für die Untersuchung reservieren wir jeden Morgen zwei kurze Termine. Das hat die Warteliste verkürzt, zumindest für die erste Einschätzung. Ich würde mir wünschen, dass schon diese Einschätzung als Nachweis für die Verlängerung des Gutscheins gilt. Einen festen Abholtermin kann ich zu diesem Zeitpunkt nämlich selten versprechen.",
+    "questions": [
+      {
+        "prompt": "Wie hoch ist der Zuschuss bei einer ersten Reparatur für 200 Euro?",
+        "options": [
+          "80 Euro.",
+          "40 Euro.",
+          "100 Euro."
+        ],
+        "correct": 0,
+        "why": "Die Hälfte wären 100 Euro, doch die Obergrenze beträgt 80 Euro."
+      },
+      {
+        "prompt": "Welcher Schritt muss vor der Reparatur erfolgen?",
+        "options": [
+          "Der Betrieb muss den Zuschuss zurückzahlen.",
+          "Die Rechnung muss an die Stadt geschickt werden.",
+          "Der Gutschein muss angefordert werden."
+        ],
+        "correct": 2,
+        "why": "Der Gutschein wird vorab beantragt und später in der Werkstatt eingelöst."
+      },
+      {
+        "prompt": "Warum sind reservierte Mittel und Auszahlungen verschieden?",
+        "options": [
+          "Die Stadt hat das Jahresbudget verdoppelt.",
+          "Ein Teil der Gutscheine wurde noch nicht genutzt.",
+          "Alle Werkstätten verzichten auf die Erstattung."
+        ],
+        "correct": 1,
+        "why": "Eine Reservierung führt erst bei Einlösung zu einer Zahlung."
+      },
+      {
+        "prompt": "Wem könnte die kürzere Frist besonders schaden?",
+        "options": [
+          "Kunden kleiner Betriebe mit langen Wartezeiten.",
+          "Betrieben, die keine Gutscheine annehmen.",
+          "Haushalten mit einem Termin am selben Tag."
+        ],
+        "correct": 0,
+        "why": "Die Frist könnte ablaufen, bevor ein verfügbarer Termin stattfindet."
+      },
+      {
+        "prompt": "Welche Befürchtung hat sich kaum bestätigt?",
+        "options": [
+          "Es gebe keine Nachfrage.",
+          "Ersatzteile würden kostenlos geliefert.",
+          "Der Verwaltungsaufwand sei sehr hoch."
+        ],
+        "correct": 2,
+        "why": "Der Papierkram hielt sich in Grenzen, war also überschaubar."
+      },
+      {
+        "prompt": "Warum ist ein fester Abholtermin schwierig?",
+        "options": [
+          "Die Werkstatt schließt nächste Woche.",
+          "Der Bedarf an Ersatzteilen steht oft erst nach der Untersuchung fest.",
+          "Alle Maschinen werden im Ausland untersucht."
+        ],
+        "correct": 1,
+        "why": "Die erste Diagnose entscheidet darüber, was bestellt werden muss."
+      },
+      {
+        "prompt": "Was hat die Werkstatt bereits geändert?",
+        "options": [
+          "Sie garantiert eine Reparatur am Freitag.",
+          "Sie verlängert selbstständig alle Gutscheine.",
+          "Sie bietet jeden Morgen kurze Diagnosetermine an."
+        ],
+        "correct": 2,
+        "why": "Die Untersuchung wird von der eigentlichen Reparatur getrennt."
+      },
+      {
+        "prompt": "Was soll nach dem Wunsch der Sprecherin für eine Verlängerung reichen?",
+        "options": [
+          "Die erste Einschätzung der Werkstatt.",
+          "Eine bereits vollständig bezahlte Reparatur.",
+          "Ein unverbindlicher Anruf beim Hersteller."
+        ],
+        "correct": 0,
+        "why": "Die Diagnose liegt früher vor als ein verbindlicher Abholtermin."
+      }
+    ],
+    "writing": {
+      "task": "Verfassen Sie eine Empfehlung an die Stadt. Erklären Sie den Unterschied zwischen Reservierung und Auszahlung und schlagen Sie eine faire Fristenregelung vor. Berücksichtigen Sie Ersatzteilprobleme.",
+      "rubric": [
+        "Beschreiben Sie das Haushaltsproblem präzise.",
+        "Beziehen Sie die Sicht der Werkstätten ein.",
+        "Nennen Sie einen überprüfbaren Nachweis."
+      ],
+      "model": "Sehr geehrte Damen und Herren, sobald die Stadt einen Gutschein ausstellt, steht der entsprechende Betrag anderen Haushalten vorläufig nicht mehr zur Verfügung. Geld fließt aber erst, wenn eine Werkstatt den Gutschein einlöst. Die hohe Summe der Reservierungen sagt deshalb wenig darüber aus, wie viele Geräte bereits repariert wurden. Ich empfehle, den Gutschein zunächst für vier Wochen auszustellen. Wer bis dahin einen Termin nachweist, sollte ihn auch dann nutzen können, wenn die Werkstatt erst später Zeit hat. Fehlt nach der Untersuchung ein Ersatzteil, könnte der Betrieb die Bestellbestätigung mit einem voraussichtlichen Lieferdatum einreichen. In diesem Fall würde ich die Frist einmalig bis zwei Wochen nach diesem Datum verlängern. Ungenutzte Beträge sollten anschließend automatisch wieder für andere Haushalte verfügbar sein."
+    },
+    "speaking": {
+      "task": "Diskutieren Sie mit einem Ratsmitglied, ob die Förderung auch vor Ort beantragt werden können sollte. Antworten Sie auf den Einwand zusätzlicher Kosten.",
+      "rubric": [
+        "Begründen Sie den Bedarf an einem zweiten Zugang.",
+        "Erkennen Sie den Verwaltungsaufwand an.",
+        "Formulieren Sie einen begrenzten Versuch."
+      ],
+      "model": "Ein rein digitaler Antrag kann Haushalte ohne Internet ausschließen. Zusätzliche Beratung kostet zwar Zeit, ließe sich aber zunächst einmal wöchentlich in der Bibliothek erproben. Danach könnten Antragszahlen und Personalaufwand verglichen werden."
+    }
+  },
+  "C1-1": {
+    "level": "C1",
+    "title": "Wenn Erfolg unsichtbar bleibt",
+    "clip": "evaluate-c1-1",
+    "reading": "Ob sich die Finanzierung der kommunalen Schuldnerberatung auszahlt, soll künftig an der Zahl abgeschlossener Fälle gemessen werden. Der Vorschlag besticht zunächst durch seine Übersichtlichkeit. Wo der Haushalt kaum Spielraum lässt, erscheint ein Maßstab, der verschiedene Beratungsstellen vergleichbar macht, durchaus verlockend. Gerade die scheinbare Eindeutigkeit der Kennzahl bereitet der wissenschaftlichen Begleitung jedoch Schwierigkeiten. Als abgeschlossen gilt ein Vorgang bereits dann, wenn drei Monate lang kein weiterer Kontakt dokumentiert wurde. Hinter einem solchen Eintrag können sich eine dauerhafte Einigung mit den Gläubigern, ein Umzug oder der resignierte Rückzug der betroffenen Person verbergen. Hinzu kommt ein Anreiz, dessen Wirkung sich erst nach Einführung der neuen Vergabepraxis zeigen dürfte. Wer für zahlreiche Abschlüsse belohnt wird, könnte unkomplizierte Anliegen bevorzugen und ausgerechnet den zeitaufwendigen Fällen weniger Aufmerksamkeit widmen. Die Forschenden plädieren deshalb dafür, eine zufällig ausgewählte Gruppe mit deren Zustimmung nach einem halben Jahr erneut zu befragen. Selbst diese Ergänzung löst das Problem allerdings nur teilweise. Wer erneut in Schwierigkeiten geraten ist, könnte einer Befragung eher ausweichen. Dass eine lückenhafte Auswertung dennoch aufschlussreich sein kann, hängt wesentlich davon ab, wie offen die Stellen die Grenzen der Erhebung darstellen.",
+    "listening": "Ich möchte an einen Fall erinnern, der in unserer Statistik ausgesprochen ungünstig aussieht. Eine Frau kam über ein Jahr hinweg zunächst jede Woche, später einmal im Monat zu uns. Als sich die Lage stabilisiert hatte, vereinbarten wir, dass sie sich vor größeren Anschaffungen noch einmal melden könne. Von diesem Angebot hat sie zweimal Gebrauch gemacht. Wer jetzt fragt, weshalb wir den Vorgang nicht längst abgeschlossen hätten, übersieht, dass die seltenen Rückfragen gerade ein Zeichen gewachsener Selbstständigkeit sein können. Umgekehrt würde ich davor warnen, jeden langen Kontakt als Erfolg zu deuten. Es gibt Situationen, in denen wir uns früher hätten eingestehen müssen, dass jemand anderswo besser aufgehoben wäre. Ich würde deshalb gern einige Verläufe gemeinsam mit Kolleginnen aus einer anderen Beratungsstelle besprechen. Selbstverständlich müssten die Angaben zuvor so bearbeitet werden, dass niemand erkennbar ist. Der Sinn dieser Gespräche bestünde für mich vor allem darin, die eigenen Entscheidungen zu hinterfragen. Sollten die Ergebnisse unmittelbar über die Höhe unserer Zuschüsse entscheiden, wäre es mit der dafür nötigen Offenheit vermutlich schnell vorbei.",
+    "questions": [
+      {
+        "prompt": "Weshalb erscheint die Kennzahl zunächst attraktiv?",
+        "options": [
+          "Sie bildet individuelle Verläufe differenziert ab.",
+          "Sie verspricht einen leicht nachvollziehbaren Vergleich.",
+          "Sie macht Rückfragen bei den Beratungsstellen überflüssig."
+        ],
+        "correct": 1,
+        "why": "Der Text erkennt die Übersichtlichkeit als Vorteil an, bevor er ihre Grenzen untersucht."
+      },
+      {
+        "prompt": "Welche Unterscheidung geht im Merkmal „abgeschlossen“ verloren?",
+        "options": [
+          "Die zwischen drei und sechs Monaten Beratungsdauer.",
+          "Die zwischen gelöstem Problem und bloß abgebrochenem Kontakt.",
+          "Die zwischen unterschiedlichen Dokumentationsfristen der Stellen."
+        ],
+        "correct": 1,
+        "why": "Mehrere sehr unterschiedliche Verläufe führen zum gleichen Eintrag."
+      },
+      {
+        "prompt": "Wie ordnet der Text die Bevorzugung unkomplizierter Anliegen ein?",
+        "options": [
+          "Als nachgewiesene Ursache der bisherigen Abschlüsse.",
+          "Als ausdrückliche Vorgabe der wissenschaftlichen Begleitung.",
+          "Als möglichen künftigen Fehlanreiz."
+        ],
+        "correct": 2,
+        "why": "Könnte und erst nach Einführung markieren eine Prognose, keinen festgestellten Befund."
+      },
+      {
+        "prompt": "Warum genügt auch eine zufällige Auswahl allein nicht?",
+        "options": [
+          "Die Bereitschaft zur Antwort könnte mit dem Ergebnis zusammenhängen.",
+          "Eine Zufallsauswahl schließt alle umgezogenen Menschen zwingend aus.",
+          "Die vorgeschlagene Befragung findet vor der Beratung statt."
+        ],
+        "correct": 0,
+        "why": "Der Ausfall bestimmter Antwortgruppen kann selbst eine zufällig gezogene Stichprobe verzerren."
+      },
+      {
+        "prompt": "Welche Funktion erfüllt der Fall zu Beginn?",
+        "options": [
+          "Er dient der Berechnung eines durchschnittlichen Zeitbedarfs.",
+          "Er stellt die Gleichsetzung von raschem Abschluss und Erfolg infrage.",
+          "Er belegt die Überlegenheit einer wöchentlichen Beratung."
+        ],
+        "correct": 1,
+        "why": "Die gelegentliche Rückkehr könnte Selbstständigkeit anzeigen, obwohl der Vorgang offen bleibt."
+      },
+      {
+        "prompt": "Welche Grenze setzt die Sprecherin ihrer eigenen Argumentation?",
+        "options": [
+          "Auch ein langer Kontakt kann auf eine versäumte Weitervermittlung hindeuten.",
+          "Seltene Rückfragen sollen nicht mehr dokumentiert werden.",
+          "Jede Weitervermittlung bedeutet ein Scheitern der Beratung."
+        ],
+        "correct": 0,
+        "why": "Der Perspektivwechsel nach umgekehrt verhindert eine bloße Umkehrung der problematischen Kennzahl."
+      },
+      {
+        "prompt": "Wozu soll der Austausch mit anderen Stellen in erster Linie dienen?",
+        "options": [
+          "Zur Veröffentlichung vollständiger Lebensgeschichten.",
+          "Zur gegenseitigen Zuteilung von Fördermitteln.",
+          "Zur kritischen Überprüfung fachlicher Entscheidungen."
+        ],
+        "correct": 2,
+        "why": "Es geht um kollegiales Lernen anhand anonymisierter Verläufe."
+      },
+      {
+        "prompt": "Was könnte die Offenheit der Gespräche gefährden?",
+        "options": [
+          "Die Beteiligung einer anderen Beratungsstelle.",
+          "Die Anonymisierung persönlicher Angaben.",
+          "Eine unmittelbare finanzielle Folge der besprochenen Fehler."
+        ],
+        "correct": 2,
+        "why": "Wenn Zuschüsse unmittelbar davon abhängen, könnte das Eingestehen von Fehlern riskant erscheinen."
+      }
+    ],
+    "writing": {
+      "task": "Verfassen Sie eine Empfehlung für den Sozialausschuss. Entwickeln Sie ein Bewertungsverfahren, das Zahlen und Fallbesprechungen verbindet. Begründen Sie, welche Informationen über die Mittelvergabe entscheiden dürfen, und benennen Sie eine verbleibende Unsicherheit.",
+      "rubric": [
+        "Trennen Sie Kontaktende, Selbstständigkeit und dauerhafte Problemlösung.",
+        "Erörtern Sie eine mögliche Verzerrung bei der Nachbefragung.",
+        "Schützen Sie den offenen fachlichen Austausch mit einer konkreten Regel."
+      ],
+      "model": "Dem Sozialausschuss empfehle ich, bei der Verteilung der Mittel zunächst den regionalen Beratungsbedarf und den dokumentierten Aufwand je Fall zu berücksichtigen. Eine Vergütung pro Abschluss dürfte gerade jene Stellen benachteiligen, die besonders schwierige Fälle übernehmen. Drei Monate ohne Kontakt lassen offen, ob eine Einigung Bestand hat oder jemand resigniert aufgegeben hat. Umgekehrt kann eine gelegentliche Rückfrage vor einer größeren Anschaffung durchaus dafür sprechen, dass die betreffende Person ihren Alltag inzwischen selbstständig bewältigt. Um diese Unterschiede sichtbar zu machen, sollten die Stellen den Anlass des Kontaktendes festhalten und nach einem halben Jahr eine zufällig ausgewählte Gruppe mit deren Einwilligung erneut befragen. Auszuweisen wäre dabei auch die Rücklaufquote. Falls gerade Menschen mit erneuten Zahlungsschwierigkeiten seltener antworten, könnte selbst eine sorgfältig gezogene Stichprobe ein zu günstiges Bild vermitteln. Auffällige Abweichungen sollten den Anlass bieten, anonymisierte Verläufe mit einer zweiten Beratungsstelle zu besprechen. Die beteiligten Teams könnten daraus gemeinsame Fortbildungsziele ableiten. Einzelne Einschätzungen aus diesen Gesprächen sollten der Vergabestelle jedoch unzugänglich bleiben. Wer finanzielle Einbußen befürchten muss, wird eigene Fehlentscheidungen kaum offen zur Diskussion stellen."
+    },
+    "speaking": {
+      "task": "Stellen Sie in einer Anhörung ein Bewertungskriterium vor. Ein Ausschussmitglied wendet ein, nur eine einzige Zahl sei der Öffentlichkeit zu vermitteln. Reagieren Sie und bieten Sie einen Kompromiss an.",
+      "rubric": [
+        "Formulieren Sie eine klar erkennbare Position.",
+        "Entkräften Sie den Einwand mit einem konkreten Fall.",
+        "Schlagen Sie eine verständliche Darstellung samt Einschränkung vor."
+      ],
+      "model": "Eine Zahl ist leicht zu merken, aber eine abgebrochene Beratung und eine tragfähige Einigung sähen darin gleich aus. Ich würde drei klar benannte Anteile nebeneinanderstellen und bei unbekanntem Ausgang ausdrücklich eine Lücke ausweisen. Damit bliebe die Darstellung knapp, ohne Gewissheit vorzutäuschen."
+    }
+  },
+  "C1-2": {
+    "level": "C1",
+    "title": "Die Stadt als Übersetzerin",
+    "clip": "evaluate-c1-2",
+    "reading": "Als die Stadtverwaltung beschloss, Bauvorhaben zusätzlich in allgemein verständlicher Sprache zu erläutern, galt dies zunächst als rein redaktionelle Aufgabe. Die erste öffentliche Anhörung belehrte die Verantwortlichen eines Besseren. In der Kurzfassung war von einem neuen Platz mit Bäumen die Rede. Die Planzeichnung wies an derselben Stelle eine Fläche aus, auf der unter bestimmten Voraussetzungen auch ein unterirdisches Parkhaus zulässig wäre. Dass aus einer rechtlichen Möglichkeit längst keine Bauabsicht folgt, steht außer Frage. Wer die Möglichkeit verschweigt, nimmt den Anwohnern allerdings die Gelegenheit, sich gerade zu diesem Punkt zu äußern. Der Vorschlag, jede Einzelheit in die Kurzfassung aufzunehmen, würde wiederum deren Zweck unterlaufen. Eine Arbeitsgruppe empfiehlt nun, zwischen bereits getroffenen Festlegungen, offenen Varianten und bloß zulässigen Nutzungen zu unterscheiden. Zu jeder Kategorie soll ein Verweis auf die einschlägige Stelle im vollständigen Plan führen. Ein Streitpunkt bleibt die Auswahl der Beispiele. Was Fachleuten als seltene Ausnahme erscheint, kann für einen einzelnen Haushalt den Ausschlag geben. Die Verwaltung erwägt daher, den Entwurf der nächsten Kurzfassung vorab von einer wechselnden Gruppe aus dem Viertel kommentieren zu lassen. Ein Vetorecht über den Bauplan ist damit ausdrücklich nicht verbunden.",
+    "listening": "Bei unserem ersten Versuch haben wir die Leute gebeten, nach der Lektüre auf einer Skala anzugeben, wie verständlich sie die Seite fanden. Fast alle kreuzten einen der beiden besten Werte an. Das hätte uns eigentlich freuen können. Dann bat eine Kollegin die Teilnehmenden, einer Nachbarin in eigenen Worten zu erklären, was sie jetzt noch beeinflussen könnten. Da zeigte sich, dass mehrere Personen die Zeichnung auf der Titelseite für den endgültigen Entwurf hielten. Dabei war gerade diese Zeichnung nur eine von drei Varianten. Wir haben daraufhin alle drei nebeneinandergestellt. Das war schon besser. Allerdings kamen zu unserem zweiten Termin fast ausschließlich Menschen, die seit Jahren in Bürgerinitiativen mitarbeiten. Ob die neue Darstellung auch jemandem hilft, der zum ersten Mal einen solchen Plan sieht, wissen wir also noch nicht. Beim nächsten Mal würde ich gern mit der Stadtbibliothek zusammenarbeiten. Dort könnten wir auch Menschen ansprechen, die gar nicht zur Anhörung kommen würden. Für die Teilnahme sollte es eine Aufwandsentschädigung geben. Wer sich für uns eine Stunde freihält, darf dadurch keinen finanziellen Nachteil haben.",
+    "questions": [
+      {
+        "prompt": "Was zeigt das Beispiel des Parkhauses?",
+        "options": [
+          "Die Verwaltung hatte den Bau bereits verbindlich beschlossen.",
+          "Kurzfassungen besitzen dieselbe Rechtswirkung wie Baupläne.",
+          "Eine für die Beteiligung relevante Möglichkeit kann bei der Vereinfachung verloren gehen."
+        ],
+        "correct": 2,
+        "why": "Die mögliche Nutzung und die tatsächliche Bauabsicht sind auseinanderzuhalten."
+      },
+      {
+        "prompt": "Worauf verweist „deren Zweck“?",
+        "options": [
+          "Auf die Aufgabe der Anhörung, den Plan abschließend zu genehmigen.",
+          "Auf die Funktion der Kurzfassung, den Zugang zu erleichtern.",
+          "Auf die wirtschaftliche Funktion eines Parkhauses."
+        ],
+        "correct": 1,
+        "why": "Jede Einzelheit zu übernehmen würde die verdichtete Darstellung aufheben."
+      },
+      {
+        "prompt": "Worin liegt der Nutzen der drei Kategorien?",
+        "options": [
+          "Sie verdeutlichen unterschiedliche Grade der Verbindlichkeit.",
+          "Sie ersetzen die Prüfung des vollständigen Plans.",
+          "Sie ordnen die Anwohner nach Betroffenheit."
+        ],
+        "correct": 0,
+        "why": "Festlegung, Variante und rechtliche Möglichkeit haben unterschiedlichen Status."
+      },
+      {
+        "prompt": "Welche Rolle ist der Gruppe aus dem Viertel zugedacht?",
+        "options": [
+          "Sie kann einzelne Vorhaben verbindlich streichen.",
+          "Sie darf den vollständigen Plan durch ein eigenes Gutachten ersetzen.",
+          "Sie soll die Verständlichkeit und Auswahl vor der Veröffentlichung kommentieren."
+        ],
+        "correct": 2,
+        "why": "Die Beteiligung betrifft zunächst die Kurzfassung und umfasst kein Vetorecht."
+      },
+      {
+        "prompt": "Was brachte die Schwäche der ersten Fassung ans Licht?",
+        "options": [
+          "Eine Aufgabe, bei der die Beteiligten ihre Handlungsmöglichkeiten erklären sollten.",
+          "Eine formale Beschwerde der Nachbarin.",
+          "Die schlechten Bewertungen auf der Skala."
+        ],
+        "correct": 0,
+        "why": "Erst die Wiedergabe in eigenen Worten deckte den Unterschied zwischen empfundenem und tatsächlichem Verständnis auf."
+      },
+      {
+        "prompt": "Welche Fehlinterpretation löste die Titelseite aus?",
+        "options": [
+          "Drei Entwürfe wurden für drei getrennte Bauplätze gehalten.",
+          "Eine Variante erschien als bereits beschlossen.",
+          "Der gesamte Plan wurde für unverbindlich gehalten."
+        ],
+        "correct": 1,
+        "why": "Die einzelne Zeichnung vermittelte einen höheren Grad der Verbindlichkeit als beabsichtigt."
+      },
+      {
+        "prompt": "Warum ist der zweite Versuch nur begrenzt aussagekräftig?",
+        "options": [
+          "Die Bibliothek ließ keine neuen Besucher zu.",
+          "Die Gruppe verfügte überwiegend über einschlägige Erfahrung.",
+          "Es wurde wieder nur eine Zeichnung verwendet."
+        ],
+        "correct": 1,
+        "why": "Das Vorwissen der Teilnehmenden könnte die Verständlichkeit für Neulinge überschätzen lassen."
+      },
+      {
+        "prompt": "Was soll die Aufwandsentschädigung bewirken?",
+        "options": [
+          "Die Bürgerinitiativen sollen die Druckkosten übernehmen.",
+          "Die Stadt möchte mehr positive Bewertungen erhalten.",
+          "Die Teilnahme soll niemanden finanziell benachteiligen."
+        ],
+        "correct": 2,
+        "why": "Die Sprecherin verweist auf den Zeitaufwand und die daraus möglichen finanziellen Nachteile."
+      }
+    ],
+    "writing": {
+      "task": "Verfassen Sie ein Konzept für die nächste Planerläuterung. Verbinden Sie die drei Kategorien des Textes mit einem Prüfverfahren aus dem Hörbeitrag. Gehen Sie auf die Auswahl der Testgruppe und eine Grenze der Vereinfachung ein.",
+      "rubric": [
+        "Unterscheiden Sie rechtliche Möglichkeit und tatsächliche Absicht.",
+        "Beschreiben Sie eine überprüfbare Verständnisaufgabe.",
+        "Begründen Sie die Auswahl der Teilnehmenden und benennen Sie eine Grenze."
+      ],
+      "model": "Für die nächste Anhörung schlage ich eine Kurzfassung vor, die jede Fläche unter drei Gesichtspunkten beschreibt. Was ist bereits beschlossen? Zwischen welchen Varianten kann noch gewählt werden? Welche Nutzungen wären rechtlich zulässig, ohne dass die Stadt sie derzeit anstrebt? Beim geplanten Platz müsste beispielsweise auch die Möglichkeit einer Tiefgarage erwähnt werden. Aus der Überschrift sollte hervorgehen, dass ein entsprechender Bauantrag bislang lediglich denkbar wäre. Alle zur Wahl stehenden Entwürfe sollten auf der Titelseite gleich viel Raum erhalten. Vor der Veröffentlichung bitten wir die Testpersonen, einer fiktiven Nachbarin zu erklären, wozu sie noch Stellung nehmen kann. Anschließend sollen sie anhand des vollständigen Plans begründen, ob mit dem Bau der Garage bereits zu rechnen ist. So erkennen wir, wo eine scheinbar verständliche Darstellung falsche Gewissheit erzeugt. Neben erfahrenen Mitgliedern örtlicher Initiativen würde ich über die Bibliothek gezielt Personen einladen, die erstmals an einer Anhörung teilnehmen. Eine Aufwandsentschädigung könnte die Teilnahme erleichtern. Auch diese Gruppe wird einzelne Interessen übersehen. Deshalb sollte jeder Abschnitt direkt auf die betreffende Stelle im vollständigen Plan verweisen und eine Ansprechperson für Rückfragen nennen."
+    },
+    "speaking": {
+      "task": "Verteidigen Sie vor dem Planungsteam eine Änderung der Titelseite. Reagieren Sie auf die Sorge, mehrere Bilder würden die Leser überfordern, und formulieren Sie eine Bedingung für die Veröffentlichung.",
+      "rubric": [
+        "Erklären Sie eine visuelle Ursache des Missverständnisses.",
+        "Würdigen Sie den Einwand und bieten Sie eine Alternative an.",
+        "Formulieren Sie ein konkretes Erfolgskriterium."
+      ],
+      "model": "Ein einzelnes großes Bild wirkt schnell wie eine Entscheidung. Drei gleichwertige Skizzen mit knappen Bildunterschriften könnten diese Wirkung vermeiden. Falls das zu dicht erscheint, würde ich zunächst eine Übersicht mit drei eindeutig bezeichneten Verweisen testen. Veröffentlichen sollten wir die Seite erst, wenn auch neue Leser erklären können, welche Varianten offen sind."
+    }
+  }
+}

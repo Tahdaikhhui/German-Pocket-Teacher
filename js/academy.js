@@ -1,3 +1,4 @@
+import {applicationStats,reviewApplications} from "./application.js";
 import {
   $,
   $$,
@@ -30,11 +31,13 @@ const reviewed = (m) =>
   typeof saved(m).draft === "string" &&
   saved(m).draft.trim().length > 0;
 const nav = (l) =>
-  `<nav class="nav31" aria-label="Academy levels">${levels.map((x) => `<a href="${href(x)}" ${l === x ? 'aria-current="page"' : ""}>${x}</a>`).join("")}<a href="${campus}?review=1">Mistake notebook</a></nav>`;
+  `<nav class="nav31" aria-label="Academy levels">${levels.map((x) => `<a href="${href(x)}" ${l === x ? 'aria-current="page"' : ""}>${x}</a>`).join("")}<a href="${campus}?review=1">Mistake notebook</a><a href="${campus}?papers=${l==="B2"||l==="C1"?l:"B1"}">B1–C1 papers</a></nav>`;
 const link = (url, label) =>
   `<a class="button" href="${h(url)}">${h(label)} ${arrow}</a>`;
 const over = (s) => `<div class="cap31">${h(s)}</div>`;
 export async function academy() {
+  if (params.has("place")) return (await import("./placement.js")).place();
+  if (params.has("papers")) return (await import("./paper-room.js")).paperRoom();
   const [study, { modules }] = await Promise.all([journey(), data("academy")]);
   const target = modules.find((m) => m.id === params.get("lab"));
   if (params.has("start")) return orientation(modules);
@@ -69,7 +72,7 @@ export async function academy() {
       })
       .join(
         "",
-      )}</div><aside><section class="paper"><h2>How to study</h2><p>Start with the next lesson or try a challenge first. If you need help, revisit the linked examples. Come back tomorrow and try again without hints.</p>${meter(stage.count, stage.total, level)}<div class="actions">${link(campus + "?start=1", "Find my level")}${link(base + "planner/", "Plan my week")}</div></section>
+      )}</div><aside><section class="paper"><h2>How to study</h2><p>Start with the next lesson or try a challenge first. If you need help, revisit the linked examples. Come back tomorrow and try again without hints.</p>${meter(stage.count, stage.total, level)}<div class="actions">${link(campus + "?place=1", "Find my level")}${link(base + "planner/", "Plan my week")}</div></section>
  <section class="paper"><h2>Use your German</h2>${level.startsWith("B")?link(base+"courses/"+level+"/?workshop=all",level+" four-skill workshops"):""}<p>Try a conversation with support, then respond to a new speaker on your own.</p>${link(base + "scenarios/?level=" + level, "Everyday scenarios")}${level !== "Pre-A1" ? `<p>${level.startsWith("A") ? "Try a timed paper after practising all four skills." : "Work on one exam skill at a time."}</p>${link(exams(level), level + " exam practice")}` : ""}</section></aside></div>`;
 }
 function orientation(modules) {
@@ -98,7 +101,7 @@ function orientation(modules) {
       "Find your starting point",
       "Read each task and say a reply before opening the example. Tick the things you can do independently. This self-check does not certify a level.",
     ) +
-    `<section class="paper entry31">${tasks.map(([q, s], i) => `<div><label><input type="checkbox" data-can="${i}"><b>${h(q)}</b></label><details><summary>One possible reply</summary><p lang="de">${h(s)}</p>${listen(s, "Hear the reply")}</details></div>`).join("")}<button type="button" class="primary" id="suggest31">Show a starting point</button><div id="suggestion31" role="status"></div></section>` +
+    `<p><a href="${campus}?place=1">Try the reading, listening and language check →</a></p><section class="paper entry31">${tasks.map(([q, s], i) => `<div><label><input type="checkbox" data-can="${i}"><b>${h(q)}</b></label><details><summary>One possible reply</summary><p lang="de">${h(s)}</p>${listen(s, "Hear the reply")}</details></div>`).join("")}<button type="button" class="primary" id="suggest31">Show a starting point</button><div id="suggestion31" role="status"></div></section>` +
     nav("");
   $("#suggest31").onclick = () => {
     const gap = $$("[data-can]").findIndex((c) => !c.checked),
@@ -423,13 +426,14 @@ async function notebook(study, modules) {
       "Mistake notebook",
       "Return to an answer you missed or used help with. A retry updates your practice record. It never changes a submitted exam score.",
     ) +
-    `<section class="paper"><h2>Ready for review</h2><p>${a.due.length} lesson and conversation checks · ${vocab.length} vocabulary cards due</p><div class="actions">${a.due.length ? link(base + "scenarios/?review=1", "Review due checks") : ""}${vocab.length ? link(vocab[0].url, "Review a due word") : ""}${link(campus, "Academy modules")}</div></section>
+    `<section class="paper"><h2>Ready for review</h2><p>${a.due.length} lesson and conversation checks · ${vocab.length} vocabulary cards · ${applicationStats().due.length} independent exercises due</p><div class="actions">${a.due.length ? link(base + "scenarios/?review=1", "Review due checks") : ""}${vocab.length ? link(vocab[0].url, "Review a due word") : ""}${link(campus, "Academy modules")}</div></section>
+ ${reviewApplications(study)}
  <section class="paper"><h2>Practise again</h2><p class="fine">Lessons and conversations return after ten minutes. Other items show your latest checked answer.</p>${rows.length ? `<label>Filter by skill<select id="type31"><option>All</option>${[...new Set(rows.map((r) => r.type))].map((s) => `<option>${s}</option>`).join("")}</select></label>` : ""}<div id="miss31"></div></section>
  <section class="paper"><h2>Your evidence</h2><p>${a.seen} lessons and conversations opened · ${a.total} checks attempted · ${a.correct} correct · ${a.later} correct on a later review</p><p>${study.complete} lessons marked complete · ${complete} challenges self-reviewed · ${dayCount} days with recorded study</p>${badges.map((b) => `<span class="award31">${icon("check")} ${b}</span>`).join("")}<p class="fine">Repeated checks count as attempts. These milestones do not assign a CEFR level.</p></section>
  <section class="paper"><h2>Preparing for an exam</h2>
  <p>${examsDone.length} submitted or expired records across levels, including practice. Review the result for each skill before starting another set.</p>
  <details id="skills31"><summary>${l} · Check my four skills</summary><div id="evidence31" role="status"></div></details>
- <div class="actions">${link(exams(l), l + " practice")}${l.startsWith("A") ? link(base + "certification/dashboard/?level=" + l, "Review " + l + " results") : ""}${link(base + "planner/", "Set a study goal")}</div></section>`;
+ <div class="actions">${link(exams(l), l + " practice")}${link(campus+"?papers=B1","B1–C1 papers")}${l.startsWith("A") ? link(base + "certification/dashboard/?level=" + l, "Review " + l + " results") : ""}${link(base + "planner/", "Set a study goal")}</div></section>`;
   let loaded = false;
   $("#skills31").ontoggle = async () => {
     if (!$("#skills31").open || loaded) return;

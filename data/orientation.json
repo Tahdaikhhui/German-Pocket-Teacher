@@ -1,0 +1,277 @@
+{
+  "A1": [
+    {
+      "skill": "Read",
+      "source": "Heute öffnet die Praxis erst um zehn. Ab morgen sind wir wieder ab acht Uhr für Sie da.",
+      "prompt": "When can you first go in today?",
+      "options": [
+        "Tomorrow only",
+        "10:00",
+        "08:00"
+      ],
+      "correct": 1,
+      "why": "Heute and erst um zehn belong together. Eight o’clock applies from tomorrow.",
+      "unit": "A1-14"
+    },
+    {
+      "skill": "Listen",
+      "source": "Hallo Nina, hier ist Ben. Ich stehe vor der Bäckerei. Der Bus ist schon weg. Komm bitte zum Bahnhof, ich gehe jetzt dorthin.",
+      "prompt": "Where should Nina meet Ben?",
+      "options": [
+        "At the bakery",
+        "On the bus",
+        "At the station"
+      ],
+      "correct": 2,
+      "why": "Komm bitte zum Bahnhof gives the meeting point. The bakery is where Ben is now.",
+      "unit": "A1-18",
+      "clip": "evaluate-a1"
+    },
+    {
+      "skill": "Language",
+      "source": "Mara hat Hunger. Sie möchte ___ Salat.",
+      "prompt": "Complete the order for one salad.",
+      "options": [
+        "einen",
+        "einem",
+        "ein"
+      ],
+      "correct": 0,
+      "why": "Der Salat is masculine and the object of möchte. Use the accusative einen.",
+      "unit": "A1-11"
+    },
+    {
+      "skill": "Language",
+      "source": "Du und dein Bruder, ___ ihr heute zu Hause?",
+      "prompt": "Complete the question using sein.",
+      "options": [
+        "sind",
+        "seid",
+        "bist"
+      ],
+      "correct": 1,
+      "why": "Ihr addresses two people and takes seid. Du alone takes bist.",
+      "unit": "A1-04"
+    }
+  ],
+  "A2": [
+    {
+      "skill": "Read",
+      "source": "Die Werkstatt ist montags geschlossen. Räder für Dienstag bitte schon am Samstag abgeben. Am Dienstag selbst nehmen wir nur Räder mit einem Termin für Mittwoch an.",
+      "prompt": "Wann soll ich mein Rad für eine Reparatur am Dienstag abgeben?",
+      "options": [
+        "Am Samstag.",
+        "Am Montag.",
+        "Am Dienstag."
+      ],
+      "correct": 0,
+      "why": "Für Dienstag bezeichnet den Reparaturtag. Die Aufforderung zur Abgabe nennt den Samstag.",
+      "unit": "A2-10"
+    },
+    {
+      "skill": "Listen",
+      "source": "Die Wanderung am Sonntag fällt nicht aus. Aber weil es so heiß wird, treffen wir uns schon um sieben und nicht um neun. Der Treffpunkt bleibt der Brunnen am Markt.",
+      "prompt": "Was ändert sich?",
+      "options": [
+        "Der Tag.",
+        "Die Uhrzeit.",
+        "Der Treffpunkt."
+      ],
+      "correct": 1,
+      "why": "Schon um sieben und nicht um neun zeigt die Änderung. Bleibt signalisiert, dass der Ort gleich ist.",
+      "unit": "A2-24",
+      "clip": "evaluate-a2"
+    },
+    {
+      "skill": "Language",
+      "source": "Sie bleibt länger, weil sie den Bericht ___.",
+      "prompt": "Welche Form passt?",
+      "options": [
+        "abzuschließen muss",
+        "muss abschließen",
+        "abschließen muss"
+      ],
+      "correct": 2,
+      "why": "Im weil-Satz steht das gebeugte Modalverb nach dem Infinitiv.",
+      "unit": "A2-13"
+    },
+    {
+      "skill": "Language",
+      "source": "Gestern ___ wir an der falschen Haltestelle ausgestiegen.",
+      "prompt": "Welches Hilfsverb passt?",
+      "options": [
+        "werden",
+        "haben",
+        "sind"
+      ],
+      "correct": 2,
+      "why": "Aussteigen beschreibt einen Ortswechsel. Das Perfekt wird hier mit sein gebildet.",
+      "unit": "A2-04"
+    }
+  ],
+  "B1": [
+    {
+      "skill": "Read",
+      "source": "Das Jugendzentrum sucht Freiwillige. Wer einmal pro Monat helfen kann, ist willkommen. Nur wer selbst einen Kurs leiten möchte, muss vorher an der Schulung teilnehmen.",
+      "prompt": "Für wen ist die Schulung verpflichtend?",
+      "options": [
+        "Für alle Freiwilligen.",
+        "Nur für die monatlichen Gäste.",
+        "Für künftige Kursleitungen."
+      ],
+      "correct": 2,
+      "why": "Nur wer … leiten möchte grenzt die Pflicht ein. Gelegentliche Hilfe allein reicht dafür nicht aus.",
+      "unit": "B1-17"
+    },
+    {
+      "skill": "Listen",
+      "source": "Eigentlich wollte ich das Zimmer nehmen. Die Miete wäre auch in Ordnung. Aber wenn ich abends von der Arbeit komme, fährt kein Bus mehr. Ich schaue also weiter.",
+      "prompt": "Warum sucht die Person weiter?",
+      "options": [
+        "Weil das Zimmer bereits vergeben ist.",
+        "Wegen der fehlenden Verbindung am Abend.",
+        "Wegen der hohen Miete."
+      ],
+      "correct": 1,
+      "why": "Auf aber folgt der entscheidende Einwand. Die Miete wird ausdrücklich akzeptiert.",
+      "unit": "B1-15",
+      "clip": "evaluate-b1"
+    },
+    {
+      "skill": "Language",
+      "source": "Die Kollegin, mit ___ ich das Projekt betreue, ist krank.",
+      "prompt": "Welches Relativpronomen passt?",
+      "options": [
+        "der",
+        "die",
+        "deren"
+      ],
+      "correct": 0,
+      "why": "Mit verlangt den Dativ. Die feminine Singularform lautet der.",
+      "unit": "B1-07"
+    },
+    {
+      "skill": "Language",
+      "source": "Ich plane, mich noch heute bei der Firma ___.",
+      "prompt": "Wie endet der Satz?",
+      "options": [
+        "zu bewerben",
+        "zu beworben",
+        "bewerben zu"
+      ],
+      "correct": 0,
+      "why": "Bei planen folgt eine Infinitivgruppe. Bewerben ist nicht trennbar, daher steht zu davor.",
+      "unit": "B1-08"
+    }
+  ],
+  "B2": [
+    {
+      "skill": "Read",
+      "source": "Die neue Regelung soll angeblich alle Beschäftigten entlasten. In der vorliegenden Auswertung wurden allerdings nur Abteilungen mit festen Arbeitszeiten berücksichtigt. Für den Schichtdienst liegen keine Rückmeldungen vor.",
+      "prompt": "Welche Schlussfolgerung ist angemessen?",
+      "options": [
+        "Die Regelung schadet Beschäftigten im Schichtdienst.",
+        "Die Aussage über alle Beschäftigten reicht über die Daten hinaus.",
+        "Alle Abteilungen wurden in gleichem Umfang befragt."
+      ],
+      "correct": 1,
+      "why": "Fehlende Rückmeldungen erlauben weder eine positive noch eine negative Aussage zum Schichtdienst.",
+      "unit": "B2-11"
+    },
+    {
+      "skill": "Listen",
+      "source": "Ich bestreite keineswegs, dass sich der Aufwand gelohnt hat. Ob wir das Verfahren aber auf alle Standorte übertragen sollten, hängt für mich davon ab, ob dort ebenfalls geschultes Personal zur Verfügung steht.",
+      "prompt": "Wie bewertet die Sprecherin die Ausweitung?",
+      "options": [
+        "Sie knüpft sie an eine personelle Voraussetzung.",
+        "Sie lehnt das bisherige Verfahren ab.",
+        "Sie fordert eine sofortige Einführung an allen Standorten."
+      ],
+      "correct": 0,
+      "why": "Keineswegs bestreiten erkennt den bisherigen Nutzen an. Hängt davon ab leitet die Bedingung ein.",
+      "unit": "B2-22",
+      "clip": "evaluate-b2"
+    },
+    {
+      "skill": "Language",
+      "source": "Die Geschäftsführerin erklärte, das Ergebnis ___ noch nicht fest.",
+      "prompt": "Geben Sie die Aussage im Konjunktiv I wieder.",
+      "options": [
+        "stand",
+        "stände",
+        "stehe"
+      ],
+      "correct": 2,
+      "why": "Stehe ist Konjunktiv I von stehen. Die Form kennzeichnet die Aussage als Bericht.",
+      "unit": "B2-05"
+    },
+    {
+      "skill": "Language",
+      "source": "Die Zahl der Anträge stieg von 200 auf 250.",
+      "prompt": "Welche Formulierung stimmt?",
+      "options": [
+        "Sie stieg auf ein Viertel.",
+        "Sie stieg um ein Viertel.",
+        "Sie stieg um ein Fünftel."
+      ],
+      "correct": 1,
+      "why": "Der Zuwachs von 50 wird auf den Ausgangswert 200 bezogen. 50 geteilt durch 200 ergibt 25 Prozent.",
+      "unit": "B2-12"
+    }
+  ],
+  "C1": [
+    {
+      "skill": "Read",
+      "source": "Die Jury lobte die handwerkliche Sorgfalt des Entwurfs ausführlich. Zur Frage, ob er sich in das bestehende Stadtbild einfüge, hieß es lediglich, daran werde man sich gewöhnen. Den Auftrag erhielt ein anderes Büro.",
+      "prompt": "Welche Lesart wird durch den Kontext am ehesten gestützt?",
+      "options": [
+        "Die beiläufige Bemerkung lässt einen gestalterischen Vorbehalt erkennen.",
+        "Die Jury hielt die technische Ausführung für mangelhaft.",
+        "Die Jury sah in der städtebaulichen Wirkung die größte Stärke."
+      ],
+      "correct": 0,
+      "why": "Sich daran gewöhnen müssen deutet hier auf anfängliches Unbehagen hin. Der Text belegt keinen eindeutigen Ablehnungsgrund.",
+      "unit": "C1-08"
+    },
+    {
+      "skill": "Listen",
+      "source": "Als Erfolg wird gern verbucht, dass die Zahl der Einsprüche nach Einführung des digitalen Formulars zurückgegangen ist. Mich würde allerdings interessieren, wie viele Personen das Formular geöffnet, aber nicht abgeschickt haben. Solange wir das nicht wissen, wäre ich mit dem Schluss, die Entscheidungen würden inzwischen auf größere Zustimmung stoßen, ausgesprochen vorsichtig.",
+      "prompt": "Welche Annahme stellt die Sprecherin infrage?",
+      "options": [
+        "Das Formular werde von der Verwaltung digital bereitgestellt.",
+        "Die Verwaltung kenne die Zahl der eingegangenen Einsprüche.",
+        "Weniger eingereichte Einsprüche ließen auf mehr Zustimmung schließen."
+      ],
+      "correct": 2,
+      "why": "Die Sprecherin unterscheidet die beobachtete Zahl abgeschickter Formulare von einer nicht erhobenen Einstellung.",
+      "unit": "C1-25",
+      "clip": "evaluate-c1"
+    },
+    {
+      "skill": "Language",
+      "source": "___ die Vergleichsgruppe von Anfang an einbezogen worden, ließe sich der Effekt heute genauer beziffern.",
+      "prompt": "Wie wird die nicht erfüllte Voraussetzung ausgedrückt?",
+      "options": [
+        "Würde",
+        "Wäre",
+        "Hätte"
+      ],
+      "correct": 1,
+      "why": "Wäre einbezogen worden bildet das irreale Passiv der Vergangenheit. Die Folge bezieht sich auf die Gegenwart.",
+      "unit": "C1-22"
+    },
+    {
+      "skill": "Language",
+      "source": "Die Zusage erfolgte vorbehaltlich einer erneuten Prüfung.",
+      "prompt": "Welche Paraphrase wahrt den Grad der Verbindlichkeit?",
+      "options": [
+        "Mit der Zusage wurde jede weitere Prüfung ausgeschlossen.",
+        "Die erneute Prüfung war bei der Zusage bereits abgeschlossen.",
+        "Die Zusage stand unter dem Vorbehalt einer weiteren Prüfung."
+      ],
+      "correct": 2,
+      "why": "Vorbehaltlich schränkt die Verbindlichkeit ein. Der Ausdruck nimmt das Ergebnis der Prüfung nicht vorweg.",
+      "unit": "C1-18"
+    }
+  ]
+}

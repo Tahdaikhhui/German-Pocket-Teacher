@@ -89,6 +89,7 @@ const groups = [
       ["Preparation", "certification/roadmap"],
       ["Exam guide", "certification/guidelines"],
       ["B1 & B2 practice", "certification/advanced"],
+      ["Four-skill papers", "academy/?papers=B1"],
       ["Checkpoints", "exams"],
     ],
   ],
@@ -120,7 +121,7 @@ const anchors = (links) =>
   links
     .map(
       ([label, to]) =>
-        `<a href="${base + to}${to.includes("#") ? "" : "/"}">${label}</a>`,
+        `<a href="${base + to}${/[#?]/.test(to) ? "" : "/"}">${label}</a>`,
     )
     .join("");
 const brand = `<a class="wordmark" href="${base}"><img src="${base}assets/pocket.svg" alt="" width="48" height="45"><span>German Pocket Teacher</span></a>`;

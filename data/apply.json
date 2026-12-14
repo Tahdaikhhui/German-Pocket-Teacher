@@ -1,0 +1,1288 @@
+{
+  "start-01": {
+    "line": "A, B, ___, D, E",
+    "answers": [
+      "C"
+    ],
+    "cue": "Write the missing letter.",
+    "reason": "C comes between B and D. The German letter name sounds like “tseh”."
+  },
+  "start-02": {
+    "line": "A, O, U → Ä, ___, Ü",
+    "answers": [
+      "Ö"
+    ],
+    "cue": "Add the two dots to O.",
+    "reason": "Ö is a letter with its own sound. In a name, copy the two dots carefully."
+  },
+  "start-03": {
+    "line": "___ule (school)",
+    "answers": [
+      "Sch"
+    ],
+    "cue": "Write the first three letters for the sound “sh”.",
+    "reason": "Sch spells a single sound in Schule, Schuh and Fisch."
+  },
+  "start-04": {
+    "line": "neun, zehn, ___, zwölf",
+    "answers": [
+      "elf"
+    ],
+    "cue": "Write 11 in German.",
+    "reason": "Elf and zwölf have their own forms. The regular ending -zehn starts with dreizehn."
+  },
+  "start-05": {
+    "line": "34 = ___",
+    "answers": [
+      "vierunddreißig"
+    ],
+    "cue": "Write the number in one word.",
+    "reason": "Say the four first, then und, then thirty. Dreißig takes ß."
+  },
+  "start-06": {
+    "line": "Auf ___, Frau Weber!",
+    "answers": [
+      "Wiedersehen"
+    ],
+    "cue": "Complete a polite goodbye in person.",
+    "reason": "Auf Wiedersehen is for meeting again. On the phone, use Auf Wiederhören."
+  },
+  "start-07": {
+    "line": "Ich ___ aus Peru.",
+    "answers": [
+      "komme"
+    ],
+    "cue": "Use kommen with ich.",
+    "reason": "Drop -en from kommen and add -e. Aus introduces your place of origin."
+  },
+  "start-08": {
+    "line": "___ Fenster ist offen.",
+    "answers": [
+      "Das"
+    ],
+    "cue": "Give the definite article for Fenster.",
+    "reason": "Learn the pair das Fenster. Compare die Tür and der Tisch."
+  },
+  "start-09": {
+    "line": "Das ist ___ Schwester.",
+    "answers": [
+      "meine"
+    ],
+    "cue": "Say “my” before Schwester.",
+    "reason": "Die Schwester takes meine. Compare mein Bruder."
+  },
+  "start-10": {
+    "line": "Ein Stuhl und ___ Lampe stehen hier.",
+    "answers": [
+      "eine"
+    ],
+    "cue": "Give the indefinite article for Lampe.",
+    "reason": "The two things are subjects. Die Lampe becomes eine Lampe."
+  },
+  "start-11": {
+    "line": "Ich ___ bitte Wasser.",
+    "answers": [
+      "möchte"
+    ],
+    "cue": "Use the polite form meaning “would like”.",
+    "reason": "Ich möchte makes a request sound gentler than ich will."
+  },
+  "start-12": {
+    "line": "Wir lernen am Mittwoch ___ neun Uhr.",
+    "answers": [
+      "um"
+    ],
+    "cue": "Give the preposition before a clock time.",
+    "reason": "Use um for the hour and am for the day."
+  },
+  "start-13": {
+    "line": "___ ist die Apotheke? – Neben der Bank.",
+    "answers": [
+      "Wo"
+    ],
+    "cue": "Ask for the location.",
+    "reason": "Wo asks where something is. Wohin asks where someone is going."
+  },
+  "start-14": {
+    "line": "Du ___ heute Deutsch.",
+    "answers": [
+      "lernst"
+    ],
+    "cue": "Use lernen with du.",
+    "reason": "Add -st to lern-. With wir the form is lernen."
+  },
+  "start-15": {
+    "line": "Wie ___ du? – Ich heiße Lara.",
+    "answers": [
+      "heißt"
+    ],
+    "cue": "Ask for a name using heißen.",
+    "reason": "After ß, add only -t in the du form. The verb follows Wie."
+  },
+  "start-16": {
+    "line": "Guten Tag! Ich bin Sam. Wie heißen ___?",
+    "answers": [
+      "Sie"
+    ],
+    "cue": "Use the formal word for “you”.",
+    "reason": "The polite form Sie is capitalised and takes heißen. With du use heißt."
+  },
+  "A1-01": {
+    "line": "L wie ___, M wie Maus.",
+    "answers": [
+      "Lampe"
+    ],
+    "cue": "Spell the German word for lamp.",
+    "reason": "The letter is called el. Giving a familiar L-word helps someone hear which letter you mean."
+  },
+  "A1-02": {
+    "line": "Frau Roth, wie geht es ___?",
+    "answers": [
+      "Ihnen"
+    ],
+    "cue": "Use the formal dative pronoun.",
+    "reason": "Wie geht es takes the person in the dative. Sie becomes Ihnen."
+  },
+  "A1-03": {
+    "line": "Mira und Jo kommen. ___ wohnen in Bonn.",
+    "answers": [
+      "Sie"
+    ],
+    "cue": "Replace both names with a pronoun.",
+    "reason": "Plural sie takes wohnen. At the beginning of a sentence it starts with a capital."
+  },
+  "A1-04": {
+    "line": "Ihr ___ heute viel Zeit.",
+    "answers": [
+      "habt"
+    ],
+    "cue": "Use haben with ihr.",
+    "reason": "The plural forms are wir haben, ihr habt and sie haben."
+  },
+  "A1-05": {
+    "line": "Meine Tochter ___ acht Jahre alt.",
+    "answers": [
+      "ist"
+    ],
+    "cue": "Give the form of sein for one child.",
+    "reason": "German uses sein to state age. Die Tochter is third person singular."
+  },
+  "A1-06": {
+    "line": "Er kommt ___ der Türkei.",
+    "answers": [
+      "aus"
+    ],
+    "cue": "Indicate origin.",
+    "reason": "Aus takes the dative. The country die Türkei keeps its article, which becomes der."
+  },
+  "A1-07": {
+    "line": "___ Zeitung liegt hier.",
+    "answers": [
+      "Die"
+    ],
+    "cue": "Give the definite article.",
+    "reason": "Nouns ending in -ung are feminine, so learn die Zeitung."
+  },
+  "A1-08": {
+    "line": "Ihr ___ am Samstag.",
+    "answers": [
+      "arbeitet"
+    ],
+    "cue": "Use arbeiten with ihr.",
+    "reason": "The stem ends in t. Add -et to keep the ending pronounceable."
+  },
+  "A1-09": {
+    "line": "___ ihr heute Zeit? – Ja.",
+    "answers": [
+      "Habt"
+    ],
+    "cue": "Turn Ihr habt Zeit into a yes-or-no question.",
+    "reason": "Put the conjugated verb before the subject. No extra question verb is needed."
+  },
+  "A1-10": {
+    "line": "Das sind ___ Eltern.",
+    "answers": [
+      "unsere"
+    ],
+    "cue": "Say “our” before a plural noun.",
+    "reason": "The nominative plural takes -e, as in unsere Eltern and unsere Freunde."
+  },
+  "A1-11": {
+    "line": "Ich möchte ___ Apfelsaft.",
+    "answers": [
+      "einen"
+    ],
+    "cue": "Order one drink, using the indefinite article.",
+    "reason": "Der Apfelsaft is the direct object. Masculine ein changes to einen."
+  },
+  "A1-12": {
+    "line": "Wir suchen ___ Bahnhof.",
+    "answers": [
+      "den"
+    ],
+    "cue": "Use the definite article for Bahnhof.",
+    "reason": "Suchen takes a direct object. Der becomes den in the accusative."
+  },
+  "A1-13": {
+    "line": "Ich habe heute ___ Zeit.",
+    "answers": [
+      "keine"
+    ],
+    "cue": "Negate the noun Zeit.",
+    "reason": "With a noun without an article use kein. Feminine Zeit gives keine Zeit."
+  },
+  "A1-14": {
+    "line": "Der Termin ist ___ Freitag um acht.",
+    "answers": [
+      "am"
+    ],
+    "cue": "Complete the day phrase.",
+    "reason": "Am combines an and dem. Use um for eight o’clock."
+  },
+  "A1-15": {
+    "line": "Ich arbeite jeden ___ im Büro.",
+    "answers": [
+      "Montag"
+    ],
+    "cue": "Use the word for Monday.",
+    "reason": "Jeden Montag describes a regular event. Days are nouns and take a capital."
+  },
+  "A1-16": {
+    "line": "Der Kurs fängt um neun ___.",
+    "answers": [
+      "an"
+    ],
+    "cue": "Finish the verb anfangen.",
+    "reason": "In a main clause the prefix moves to the end. Fängt shows the vowel change."
+  },
+  "A1-17": {
+    "line": "Mein Sohn muss früh ___.",
+    "answers": [
+      "aufstehen"
+    ],
+    "cue": "Use the verb meaning “get up”.",
+    "reason": "The modal muss carries the ending. Leave aufstehen together in the infinitive."
+  },
+  "A1-18": {
+    "line": "___ geht es zum Bahnhof? – Geradeaus.",
+    "answers": [
+      "Wie"
+    ],
+    "cue": "Ask how to get there.",
+    "reason": "Wie geht es zu … asks for directions. Zum combines zu and dem."
+  },
+  "A1-19": {
+    "line": "Ich fahre mit ___ Bus.",
+    "answers": [
+      "dem"
+    ],
+    "cue": "Use the definite article for Bus.",
+    "reason": "Mit always takes the dative, so der Bus becomes dem Bus."
+  },
+  "A1-20": {
+    "line": "Zwei Fahrkarten ___ Wien, bitte.",
+    "answers": [
+      "nach"
+    ],
+    "cue": "Give the destination preposition for a city.",
+    "reason": "Use nach with cities. Use zum for a specific place like the station."
+  },
+  "A1-21": {
+    "line": "Der Sessel steht ___ Wohnzimmer.",
+    "answers": [
+      "im"
+    ],
+    "cue": "Contract in and the dative article.",
+    "reason": "The chair is already there, so use in dem Wohnzimmer, shortened to im Wohnzimmer."
+  },
+  "A1-22": {
+    "line": "Bei Regen ___ du einen Mantel.",
+    "answers": [
+      "trägst"
+    ],
+    "cue": "Use tragen with du.",
+    "reason": "Tragen changes a to ä with du and er. The time or situation comes first, then the verb."
+  },
+  "A1-23": {
+    "line": "Wir haben gestern Suppe ___.",
+    "answers": [
+      "gekocht"
+    ],
+    "cue": "Use the participle of kochen.",
+    "reason": "Regular kochen forms ge-koch-t. The participle finishes the clause."
+  },
+  "A1-24": {
+    "line": "___ Sie morgen noch einen Termin frei?",
+    "answers": [
+      "Haben"
+    ],
+    "cue": "Ask a clinic about availability.",
+    "reason": "Haben Sie … frei asks whether a slot is available. The polite subject follows the verb."
+  },
+  "A1-25": {
+    "line": "Sie ___ an der Universität Medizin.",
+    "answers": [
+      "studiert"
+    ],
+    "cue": "Use studieren for one woman.",
+    "reason": "For a university subject use studieren. The singular ending is -t."
+  },
+  "A1-26": {
+    "line": "___ du am Sonntag mitkommen?",
+    "answers": [
+      "Möchtest"
+    ],
+    "cue": "Use möchten to invite a friend.",
+    "reason": "Möchtest carries the du ending. The second verb stays in the infinitive at the end."
+  },
+  "A1-27": {
+    "line": "Der Zug ist schneller ___ der Bus.",
+    "answers": [
+      "als"
+    ],
+    "cue": "Complete the unequal comparison.",
+    "reason": "Use als after a comparative. Equal comparisons use so … wie."
+  },
+  "A1-28": {
+    "line": "___ Sie mir bitte helfen?",
+    "answers": [
+      "Können"
+    ],
+    "cue": "Use können in a polite question.",
+    "reason": "The formal verb comes first and helfen stays at the end. Bitte softens the request."
+  },
+  "A2-01": {
+    "line": "Mit ___ fährst du zur Arbeit? – Mit meiner Schwester.",
+    "answers": [
+      "wem"
+    ],
+    "cue": "Ask about the person accompanying you.",
+    "reason": "The preposition mit requires dative, so wer becomes wem."
+  },
+  "A2-02": {
+    "line": "Nach dem Frühstück ___ ich die Kinder zur Schule.",
+    "answers": [
+      "bringe"
+    ],
+    "cue": "Use bringen.",
+    "reason": "The whole time phrase occupies position one. The finite verb must come before ich."
+  },
+  "A2-03": {
+    "line": "Ich habe die Rechnung schon ___.",
+    "answers": [
+      "bezahlt"
+    ],
+    "cue": "Use bezahlen in the perfect tense.",
+    "reason": "The inseparable prefix be- blocks ge-. Use bezahlt, never gebezahlt."
+  },
+  "A2-04": {
+    "line": "Die Gäste ___ spät angekommen.",
+    "answers": [
+      "sind"
+    ],
+    "cue": "Give the auxiliary for ankommen.",
+    "reason": "Ankommen describes reaching a destination and takes sein. The subject is plural."
+  },
+  "A2-05": {
+    "line": "Bitte ruf mich nach dem Kurs ___.",
+    "answers": [
+      "an"
+    ],
+    "cue": "Complete the imperative of anrufen.",
+    "reason": "The separated an goes to the end even in a direct request."
+  },
+  "A2-06": {
+    "line": "Hast du ___ Schlüssel gesehen?",
+    "answers": [
+      "meinen"
+    ],
+    "cue": "Say “my” for der Schlüssel.",
+    "reason": "The key is a masculine direct object, so mein takes -en."
+  },
+  "A2-07": {
+    "line": "Sie gibt ___ Nachbarin das Paket.",
+    "answers": [
+      "der"
+    ],
+    "cue": "Use the definite article.",
+    "reason": "The neighbour receives the package. In the dative die Nachbarin becomes der Nachbarin."
+  },
+  "A2-08": {
+    "line": "Ich lege das Handy auf ___ Tisch.",
+    "answers": [
+      "den"
+    ],
+    "cue": "Use the definite article for der Tisch.",
+    "reason": "The phone is being placed onto a surface. Compare Es liegt auf dem Tisch for its position."
+  },
+  "A2-09": {
+    "line": "In Ulm musst du in den Regionalzug ___.",
+    "answers": [
+      "umsteigen"
+    ],
+    "cue": "Give the infinitive for changing trains.",
+    "reason": "After musst use the full infinitive. Without the modal, say du steigst um."
+  },
+  "A2-10": {
+    "line": "Können wir den Termin ___ Montag verschieben?",
+    "answers": [
+      "auf"
+    ],
+    "cue": "Name the new day for the appointment.",
+    "reason": "Einen Termin auf Montag verschieben means moving it to Monday. Am Montag could describe when you make the change."
+  },
+  "A2-11": {
+    "line": "Diese Wohnung ist ___ als unsere.",
+    "answers": [
+      "größer"
+    ],
+    "cue": "Make groß comparative.",
+    "reason": "Groß adds -er and changes o to ö. Als introduces the comparison."
+  },
+  "A2-12": {
+    "line": "Von allen Strecken ist diese am ___.",
+    "answers": [
+      "kürzesten"
+    ],
+    "cue": "Use the superlative of kurz.",
+    "reason": "After am use kürzesten. The extra e makes the ending after z easier to pronounce."
+  },
+  "A2-13": {
+    "line": "Ich gehe zu Fuß, weil der Bus nicht ___.",
+    "answers": [
+      "kommt"
+    ],
+    "cue": "Use kommen in the present.",
+    "reason": "Weil sends the finite verb to the end, after nicht."
+  },
+  "A2-14": {
+    "line": "Wir wissen, dass du heute arbeiten ___.",
+    "answers": [
+      "musst"
+    ],
+    "cue": "Use müssen with du.",
+    "reason": "In the dass clause the conjugated modal follows the infinitive arbeiten."
+  },
+  "A2-15": {
+    "line": "Wenn es morgen regnet, ___ wir zu Hause.",
+    "answers": [
+      "bleiben"
+    ],
+    "cue": "Complete with bleiben.",
+    "reason": "The whole wenn clause fills the first slot. The next word is the finite main verb."
+  },
+  "A2-16": {
+    "line": "Ich interessiere ___ für Fotografie.",
+    "answers": [
+      "mich"
+    ],
+    "cue": "Supply the reflexive pronoun.",
+    "reason": "Sich interessieren für takes the accusative reflexive form mich with ich."
+  },
+  "A2-17": {
+    "line": "Du wirkst müde. Du ___ mehr schlafen.",
+    "answers": [
+      "solltest"
+    ],
+    "cue": "Give advice with sollen in Konjunktiv II.",
+    "reason": "Solltest gives advice. Musst would express a much stronger obligation."
+  },
+  "A2-18": {
+    "line": "___ Sie das Fenster bitte öffnen?",
+    "answers": [
+      "Könnten"
+    ],
+    "cue": "Use können in Konjunktiv II.",
+    "reason": "Könnten Sie … is a polite request. Use ö and the formal plural ending."
+  },
+  "A2-19": {
+    "line": "Meine Füße ___ weh.",
+    "answers": [
+      "tun"
+    ],
+    "cue": "Complete wehtun.",
+    "reason": "The feet are the plural subject. Compare mein Kopf tut weh."
+  },
+  "A2-20": {
+    "line": "Die Miete ist für uns ___ hoch.",
+    "answers": [
+      "zu"
+    ],
+    "cue": "Say it is too high, beyond our limit.",
+    "reason": "Zu marks an excessive amount. Sehr only describes intensity."
+  },
+  "A2-21": {
+    "line": "Ich schicke ___ die Unterlagen morgen.",
+    "answers": [
+      "Ihnen"
+    ],
+    "cue": "Address a customer formally in the dative.",
+    "reason": "The recipient takes Ihnen. Die Unterlagen is the direct object."
+  },
+  "A2-22": {
+    "line": "Danke für die Einladung. Leider muss ich ___.",
+    "answers": [
+      "absagen"
+    ],
+    "cue": "Use the verb for cancelling.",
+    "reason": "Absagen follows muss as a complete infinitive. Without muss say ich sage ab."
+  },
+  "A2-23": {
+    "line": "Zuerst habe ich eingekauft. Danach ___ ich nach Hause gegangen.",
+    "answers": [
+      "bin"
+    ],
+    "cue": "Give the auxiliary.",
+    "reason": "Danach occupies the first position. Gehen forms its perfect with sein."
+  },
+  "A2-24": {
+    "line": "Der Laden war geschlossen. ___ konnten wir kein Brot kaufen.",
+    "answers": [
+      "Deshalb",
+      "Darum",
+      "Deswegen",
+      "Daher"
+    ],
+    "cue": "Start the result sentence with the German word for “therefore” beginning with D.",
+    "reason": "Deshalb, darum, deswegen and daher point back to the reason. The conjugated verb konnten follows the connector."
+  },
+  "A2-25": {
+    "line": "Ich kann nicht kommen, ___ ich länger arbeiten muss.",
+    "answers": [
+      "weil"
+    ],
+    "cue": "Use the reason connector beginning with w.",
+    "reason": "Because the reason is in a subordinate clause, muss follows arbeiten."
+  },
+  "B1-01": {
+    "line": "Nachdem ich die Tür geschlossen ___, fiel mir der Schlüssel ein.",
+    "answers": [
+      "hatte"
+    ],
+    "cue": "Use the past perfect with haben.",
+    "reason": "The door was closed before the thought occurred. Hatte plus geschlossen marks the earlier event."
+  },
+  "B1-02": {
+    "line": "Ich bin der Meinung, ___ die Stadt mehr Radwege braucht.",
+    "answers": [
+      "dass"
+    ],
+    "cue": "Introduce the content of an opinion.",
+    "reason": "Dass introduces what you think. Braucht comes last. Das with one s would be an article or pronoun."
+  },
+  "B1-03": {
+    "line": "Die Heizung ist kaputt. Deshalb ___ ich heute den Hausmeister.",
+    "answers": [
+      "rufe"
+    ],
+    "cue": "Use rufen, without a separate prefix.",
+    "reason": "Deshalb occupies the first position and the finite verb comes next. Compare weil die Heizung kaputt ist."
+  },
+  "B1-04": {
+    "line": "___ sie kaum Zeit hatte, half sie uns.",
+    "answers": [
+      "Obwohl"
+    ],
+    "cue": "Concede an obstacle using the connector beginning with ob-.",
+    "reason": "Obwohl introduces a surprising contrast. The main clause starts with half because the first clause occupies position one."
+  },
+  "B1-05": {
+    "line": "Ich gehe früher los, um den Zug ___ erreichen.",
+    "answers": [
+      "zu"
+    ],
+    "cue": "Complete the purpose construction.",
+    "reason": "The same person leaves and catches the train. Use um … zu with the infinitive for this shared subject."
+  },
+  "B1-06": {
+    "line": "Das ist der Kollege, ___ mir gestern geholfen hat.",
+    "answers": [
+      "der"
+    ],
+    "cue": "Name the person doing the helping.",
+    "reason": "The relative pronoun is the subject of geholfen hat. Mir is already the dative recipient."
+  },
+  "B1-07": {
+    "line": "Hier steht der Tisch, an ___ wir gegessen haben.",
+    "answers": [
+      "dem"
+    ],
+    "cue": "Complete the relative clause describing a location.",
+    "reason": "The meal took place at the table. An takes the dative for location, and Tisch is masculine."
+  },
+  "B1-08": {
+    "line": "Sie hat versprochen, mich heute ___.",
+    "answers": [
+      "anzurufen"
+    ],
+    "cue": "Put anrufen into a zu infinitive.",
+    "reason": "For a separable verb, place zu between the prefix and the stem. An + zu + rufen becomes anzurufen."
+  },
+  "B1-09": {
+    "line": "Wenn ich mehr Zeit hätte, ___ ich öfter kochen.",
+    "answers": [
+      "würde"
+    ],
+    "cue": "Use the conditional form of werden.",
+    "reason": "Hätte sets up an imagined situation. Würde plus the infinitive gives its consequence."
+  },
+  "B1-10": {
+    "line": "Früher ___ wir kein Auto.",
+    "answers": [
+      "hatten"
+    ],
+    "cue": "Use haben in the simple past.",
+    "reason": "The past stem is hatt-. The plural subject wir takes -en."
+  },
+  "B1-11": {
+    "line": "Die Fenster ___ jeden Freitag gereinigt.",
+    "answers": [
+      "werden"
+    ],
+    "cue": "Complete the present passive.",
+    "reason": "The plural subject Fenster controls werden. Gereinigt names what is done to them."
+  },
+  "B1-12": {
+    "line": "Können Sie mir sagen, ___ der Zug heute fährt?",
+    "answers": [
+      "ob"
+    ],
+    "cue": "Turn Fährt der Zug heute? into an indirect yes-or-no question.",
+    "reason": "Ob introduces an embedded question without a question word. Fährt moves to the end."
+  },
+  "B1-13": {
+    "line": "Je früher wir buchen, ___ weniger zahlen wir.",
+    "answers": [
+      "desto"
+    ],
+    "cue": "Use the second half of je … desto.",
+    "reason": "The comparative weniger follows desto. Zahlen comes before wir in the main clause."
+  },
+  "B1-14": {
+    "line": "Ich bewerbe mich bei der Stadt ___ eine Stelle im Archiv.",
+    "answers": [
+      "um"
+    ],
+    "cue": "Give the preposition before the position sought.",
+    "reason": "Bei names the employer. Um introduces the job you want and takes the accusative."
+  },
+  "B1-15": {
+    "line": "Ich hätte lieber einen ___ Schreibtisch.",
+    "answers": [
+      "kleineren"
+    ],
+    "cue": "Use the comparative of klein with an ending.",
+    "reason": "Kleiner is the comparative stem. Add -en after einen for the masculine accusative."
+  },
+  "B1-16": {
+    "line": "Ich wäre Ihnen dankbar, wenn Sie das Gerät austauschen ___.",
+    "answers": [
+      "könnten"
+    ],
+    "cue": "Make a courteous request with können.",
+    "reason": "Könnten softens the request and comes after the infinitive in the wenn clause."
+  },
+  "B1-17": {
+    "line": "___ dem Bericht ist der Termin noch offen.",
+    "answers": [
+      "Laut"
+    ],
+    "cue": "Use a one-word source marker beginning with L.",
+    "reason": "Laut attributes the statement to a document. It does not say whether the writer verified it."
+  },
+  "B1-18": {
+    "line": "Ich nehme eine Trinkflasche mit, ___ jedes Mal Wasser zu kaufen.",
+    "answers": [
+      "statt",
+      "anstatt"
+    ],
+    "cue": "Introduce the alternative you avoid.",
+    "reason": "Statt or anstatt followed by zu plus the infinitive contrasts two actions by the same person."
+  },
+  "B1-19": {
+    "line": "Das gilt für viele, aber nicht ___ alle.",
+    "answers": [
+      "für"
+    ],
+    "cue": "Repeat the preposition to narrow the claim.",
+    "reason": "Für alle means for everyone. Nicht für alle limits the scope without denying the whole statement."
+  },
+  "B1-20": {
+    "line": "Die Straße, in ___ ich aufgewachsen bin, ist jetzt autofrei.",
+    "answers": [
+      "der"
+    ],
+    "cue": "Refer back to die Straße as a location.",
+    "reason": "In takes the dative here. For a feminine singular noun the dative relative pronoun is der."
+  },
+  "B1-21": {
+    "line": "Zunächst stelle ich das Problem vor. Anschließend ___ ich zwei Lösungen.",
+    "answers": [
+      "erläutere"
+    ],
+    "cue": "Use erläutern in the first person singular.",
+    "reason": "Anschließend tells the audience what comes next. As the first element, it pushes ich behind the finite verb."
+  },
+  "B1-22": {
+    "line": "Die Miete ist niedrig. ___ sind die Heizkosten hoch.",
+    "answers": [
+      "Allerdings"
+    ],
+    "cue": "Introduce a reservation with the adverb beginning with A.",
+    "reason": "Allerdings limits the positive point just made. The verb follows it directly."
+  },
+  "B1-23": {
+    "line": "Die Autorin weist ___ hin, dass viele Plätze frei bleiben.",
+    "answers": [
+      "darauf"
+    ],
+    "cue": "Complete auf etwas hinweisen before a dass clause.",
+    "reason": "Darauf stands in for the following clause. Hin stays with the main verb weist."
+  },
+  "B1-24": {
+    "line": "Die Dauer hängt ___ der Zahl der Anmeldungen ab.",
+    "answers": [
+      "von"
+    ],
+    "cue": "Supply the preposition in abhängen.",
+    "reason": "Use von plus the dative. Der Zahl is feminine singular dative, and ab closes the sentence."
+  },
+  "B1-25": {
+    "line": "Die Zahlen sprechen ___, dass sich ein zweiter Kurs lohnt.",
+    "answers": [
+      "dafür"
+    ],
+    "cue": "Complete für etwas sprechen before a clause.",
+    "reason": "Dafür links the evidence to the conclusion. It expresses support without claiming proof."
+  },
+  "B2-01": {
+    "line": "Diese These lässt sich ___ mehreren Beispielen belegen.",
+    "answers": [
+      "mit"
+    ],
+    "cue": "Use the preposition meaning “with”.",
+    "reason": "Etwas mit Beispielen belegen links a claim to support. Mit takes the dative plural mehreren Beispielen."
+  },
+  "B2-02": {
+    "line": "Die tatsächlichen Kosten ___ höher liegen als bisher angenommen.",
+    "answers": [
+      "dürften"
+    ],
+    "cue": "Use dürfen in Konjunktiv II to express probability.",
+    "reason": "Here dürften means are likely to, rather than permission. The subject Kosten is plural."
+  },
+  "B2-03": {
+    "line": "Nach der ___ des Antrags begann die Planung.",
+    "answers": [
+      "Genehmigung"
+    ],
+    "cue": "Turn genehmigen into a noun ending in -ung.",
+    "reason": "The verb becomes die Genehmigung. Nach takes the dative and des Antrags names what was approved."
+  },
+  "B2-04": {
+    "line": "Die gestern ___ Studie stößt auf Kritik.",
+    "answers": [
+      "veröffentlichte"
+    ],
+    "cue": "Use the participle of veröffentlichen as an adjective.",
+    "reason": "Veröffentlicht describes the study. Add -e after die in the feminine nominative."
+  },
+  "B2-05": {
+    "line": "Die Ministerin erklärte, sie ___ bereit zu verhandeln.",
+    "answers": [
+      "sei"
+    ],
+    "cue": "Report ich bin using Konjunktiv I.",
+    "reason": "Sei marks the reported claim as someone else’s statement. Wäre can suggest a hypothetical situation."
+  },
+  "B2-06": {
+    "line": "Der Text ___ sich problemlos kürzen.",
+    "answers": [
+      "lässt"
+    ],
+    "cue": "Use lassen to express that something can be done.",
+    "reason": "Lässt sich kürzen corresponds to kann gekürzt werden. The singular subject requires lässt."
+  },
+  "B2-07": {
+    "line": "Die Frist war knapp. ___ gelang es uns, pünktlich zu liefern.",
+    "answers": [
+      "Dennoch"
+    ],
+    "cue": "Introduce an unexpected result with the adverb beginning with D.",
+    "reason": "Dennoch takes position one, followed by gelang. Compare obwohl die Frist knapp war."
+  },
+  "B2-08": {
+    "line": "Die Zusage gilt nur, ___ die Finanzierung gesichert ist.",
+    "answers": [
+      "sofern"
+    ],
+    "cue": "Use the condition marker beginning with s.",
+    "reason": "Sofern means provided that and requires the finite verb at the end."
+  },
+  "B2-09": {
+    "line": "Die Maßnahme spart nicht nur Zeit, ___ auch Geld.",
+    "answers": [
+      "sondern"
+    ],
+    "cue": "Complete the paired connector.",
+    "reason": "Nicht nur … sondern auch joins parallel expressions. Both Zeit and Geld are objects of spart."
+  },
+  "B2-10": {
+    "line": "Es ___ festgestellt, dass die Werte schwankten.",
+    "answers": [
+      "wurde"
+    ],
+    "cue": "Use the simple past passive of feststellen.",
+    "reason": "Es wurde festgestellt reports a finding without identifying the observers. Festgestellt remains a participle."
+  },
+  "B2-11": {
+    "line": "Angeblich ___ die Mieten seit Januar gesunken.",
+    "answers": [
+      "sind"
+    ],
+    "cue": "Use the perfect tense of sinken in the indicative.",
+    "reason": "Angeblich signals an unverified claim. Sinken describes a change of state and uses sein."
+  },
+  "B2-12": {
+    "line": "Die Teilnehmerzahl stieg von 80 ___ 100, also um 20.",
+    "answers": [
+      "auf"
+    ],
+    "cue": "Mark the final value.",
+    "reason": "Auf gives the new total. Um gives the increase, which is 20 people or 25 percent here."
+  },
+  "B2-13": {
+    "line": "Eine Freigabe kommt nur ___ der Bedingung infrage, dass die Daten anonym bleiben.",
+    "answers": [
+      "unter"
+    ],
+    "cue": "Complete the noun phrase for a condition.",
+    "reason": "Unter der Bedingung, dass restricts an offer. Die Bedingung appears in the dative."
+  },
+  "B2-14": {
+    "line": "___ der hohen Kosten wurde das Vorhaben beschlossen.",
+    "answers": [
+      "Trotz"
+    ],
+    "cue": "Use the concessive preposition with genitive.",
+    "reason": "Trotz der hohen Kosten compresses obwohl die Kosten hoch waren into a noun phrase."
+  },
+  "B2-15": {
+    "line": "Ich bitte Sie ___ eine schriftliche Bestätigung.",
+    "answers": [
+      "um"
+    ],
+    "cue": "Use the preposition required by bitten.",
+    "reason": "Jemanden um etwas bitten takes two accusative elements. Sie names the person and um introduces the request."
+  },
+  "B2-16": {
+    "line": "Ich ___ einen anderen Ansatz für sinnvoller.",
+    "answers": [
+      "hielte"
+    ],
+    "cue": "Use halten in Konjunktiv II.",
+    "reason": "Hielte softens the disagreement. In etwas für sinnvoll halten the quality follows für."
+  },
+  "B2-17": {
+    "line": "Die Leitung räumt ___, dass Fragen offenbleiben.",
+    "answers": [
+      "ein"
+    ],
+    "cue": "Complete the separable verb for conceding a point.",
+    "reason": "Einräumen acknowledges a limitation. Its separated prefix closes the main clause before the comma."
+  },
+  "B2-18": {
+    "line": "___ folgt, dass wir die Annahme überprüfen müssen.",
+    "answers": [
+      "Daraus"
+    ],
+    "cue": "Use the pronominal adverb for aus diesem Befund.",
+    "reason": "Daraus folgt presents a logical consequence. Check that the evidence warrants such a strong connection."
+  },
+  "B2-19": {
+    "line": "___ die erste Studie Vorteile nennt, verweist die zweite auf Risiken.",
+    "answers": [
+      "Während"
+    ],
+    "cue": "Introduce the contrast with a connector also used for time.",
+    "reason": "Während contrasts these findings. The subordinate verb nennt goes last and verweist follows the comma."
+  },
+  "B2-20": {
+    "line": "Ich danke Ihnen für ___ Rückmeldung.",
+    "answers": [
+      "Ihre"
+    ],
+    "cue": "Use the formal possessive article before Rückmeldung.",
+    "reason": "Für takes the accusative. The formal possessive stays capitalised and ends in -e for a feminine noun."
+  },
+  "B2-21": {
+    "line": "Wir ___ Ihnen entgegenkommen, wenn Sie die Laufzeit verlängerten.",
+    "answers": [
+      "könnten"
+    ],
+    "cue": "Use können to make a conditional offer.",
+    "reason": "Konjunktiv II presents a negotiable possibility. Entgegenkommen stays together after the modal."
+  },
+  "B2-22": {
+    "line": "Die Prognose trifft nur ___ bestimmten Voraussetzungen zu.",
+    "answers": [
+      "unter"
+    ],
+    "cue": "Complete the fixed phrase for conditions.",
+    "reason": "Unter bestimmten Voraussetzungen qualifies the prediction. Zu belongs to zutreffen."
+  },
+  "B2-23": {
+    "line": "___ spricht vieles für den Umbau, andererseits fehlt das Geld.",
+    "answers": [
+      "Einerseits"
+    ],
+    "cue": "Open the first side of the argument.",
+    "reason": "Einerseits and andererseits frame competing considerations. Spricht comes directly after the opening adverb."
+  },
+  "B2-24": {
+    "line": "___ hinaus sollte die langfristige Wirkung berücksichtigt werden.",
+    "answers": [
+      "Darüber"
+    ],
+    "cue": "Complete the connector meaning “in addition”.",
+    "reason": "Darüber hinaus introduces a further argument. It does not signal a consequence like daher."
+  },
+  "B2-25": {
+    "line": "Zwar ist das Ziel sinnvoll, ___ der Weg dorthin bleibt umstritten.",
+    "answers": [
+      "aber",
+      "doch"
+    ],
+    "cue": "Use a coordinating contrast word.",
+    "reason": "Zwar prepares the concession. Aber or doch can link a second main clause without changing its subject-first order."
+  },
+  "C1-01": {
+    "line": "Über die Dauer des gesamten Verfahrens lässt sich daraus kein Schluss ___.",
+    "answers": [
+      "ziehen"
+    ],
+    "cue": "Ergänzen Sie die feste Verbindung mit Schluss.",
+    "reason": "Einen Schluss ziehen bedeutet eine Folgerung ableiten. Lässt sich verlangt hier den Infinitiv ohne zu."
+  },
+  "C1-02": {
+    "line": "Wer die Bibliothek morgens nutzt, blieb bei der Befragung weitgehend ___.",
+    "answers": [
+      "unberücksichtigt"
+    ],
+    "cue": "Bilden Sie mit berücksichtigen ein verneintes Partizip.",
+    "reason": "Unberücksichtigt bleiben benennt eine Lücke der Stichprobe. Der Satz sagt nichts über die Meinung der fehlenden Gruppe."
+  },
+  "C1-03": {
+    "line": "Der Temperaturunterschied ist nicht zwangsläufig ___ die Begrünung zurückzuführen.",
+    "answers": [
+      "auf"
+    ],
+    "cue": "Ergänzen Sie die Präposition vor der vermuteten Ursache.",
+    "reason": "Etwas auf eine Ursache zurückführen verlangt auf mit Akkusativ. Nicht zwangsläufig lässt andere Erklärungen offen."
+  },
+  "C1-04": {
+    "line": "Ein einziger Großbetrieb fällt bei diesem Mittelwert stark ins ___.",
+    "answers": [
+      "Gewicht"
+    ],
+    "cue": "Vervollständigen Sie die Wendung für besonders großen Einfluss.",
+    "reason": "Ins Gewicht fallen heißt hier, dass ein einzelner Wert das Gesamtbild erheblich beeinflusst."
+  },
+  "C1-05": {
+    "line": "Die Zahl der Einstiege hat sich verdoppelt, die Auslastung je Fahrt ___ nicht.",
+    "answers": [
+      "hingegen"
+    ],
+    "cue": "Verwenden Sie das nachgestellte Kontrastwort mit h.",
+    "reason": "Hingegen stellt zwei Bezugsgrößen gegenüber. Im zweiten Teil darf hat sich verdoppelt entfallen."
+  },
+  "C1-06": {
+    "line": "Die Behörde erklärte, über die Freigabe ___ erst am Montag entschieden.",
+    "answers": [
+      "werde"
+    ],
+    "cue": "Geben Sie die Aussage im Präsens des Konjunktivs I Passiv wieder.",
+    "reason": "Werde entschieden kennzeichnet die Angabe als fremde Aussage. Würde könnte auch eine Bedingung nahelegen."
+  },
+  "C1-07": {
+    "line": "Die Stiftung soll die Mittel bereits ___ haben.",
+    "answers": [
+      "zugesagt"
+    ],
+    "cue": "Setzen Sie zusagen in den Infinitiv Perfekt mit haben ein.",
+    "reason": "Soll plus Infinitiv Perfekt verweist auf eine Meldung über die Vergangenheit. Das Partizip steht vor haben."
+  },
+  "C1-08": {
+    "line": "Die Wegeführung ist alles andere ___ übersichtlich.",
+    "answers": [
+      "als"
+    ],
+    "cue": "Vervollständigen Sie die verstärkende Verneinung.",
+    "reason": "Alles andere als kehrt das Adjektiv um. Die Kritik ist deutlicher als bei nicht ganz übersichtlich."
+  },
+  "C1-09": {
+    "line": "Die Akten dürfen eingesehen werden, ___ keine Sperrfrist entgegensteht.",
+    "answers": [
+      "sofern",
+      "falls",
+      "wenn"
+    ],
+    "cue": "Formulieren Sie eine Bedingung mit einem einzigen Bindewort.",
+    "reason": "Der Zugang hängt vom Ausbleiben einer Sperrfrist ab. Die Bedingung begründet noch kein Recht zur Veröffentlichung."
+  },
+  "C1-10": {
+    "line": "Von einer endgültigen Entscheidung kann bislang keine ___ sein.",
+    "answers": [
+      "Rede"
+    ],
+    "cue": "Setzen Sie das Nomen in die Wendung zur Zurückweisung einer Behauptung ein.",
+    "reason": "Von etwas kann keine Rede sein weist die Formulierung zurück. Bislang beschränkt die Aussage auf den gegenwärtigen Stand."
+  },
+  "C1-11": {
+    "line": "___ die Genehmigung ausbleiben, verzichten wir auf das Bild.",
+    "answers": [
+      "Sollte"
+    ],
+    "cue": "Leiten Sie eine mögliche Bedingung ohne wenn mit sollen ein.",
+    "reason": "Sollte steht vor dem Subjekt. Der Infinitiv ausbleiben schließt den Bedingungssatz ab."
+  },
+  "C1-12": {
+    "line": "Wir geben zu ___, dass der Termin Schichtarbeitende benachteiligt.",
+    "answers": [
+      "bedenken"
+    ],
+    "cue": "Vervollständigen Sie die höfliche Einleitung eines Einwands.",
+    "reason": "Etwas zu bedenken geben fordert zur Prüfung eines Gesichtspunkts auf, ohne den ganzen Vorschlag abzulehnen."
+  },
+  "C1-13": {
+    "line": "Der Beirat behält ___ ein begründetes Einspruchsrecht vor.",
+    "answers": [
+      "sich"
+    ],
+    "cue": "Ergänzen Sie das Reflexivpronomen.",
+    "reason": "Sich etwas vorbehalten bezeichnet ein Recht, das man bei einer Übertragung von Aufgaben behält."
+  },
+  "C1-14": {
+    "line": "So berechtigt die Bitte auch ___, die Hausordnung gilt weiterhin.",
+    "answers": [
+      "sein mag"
+    ],
+    "cue": "Verwenden Sie sein und mögen für eine Einräumung.",
+    "reason": "So … auch sein mag erkennt den Grund an, ohne die daraus abgeleitete Forderung zu übernehmen."
+  },
+  "C1-15": {
+    "line": "Wir einigen uns ___ einen befristeten Versuch.",
+    "answers": [
+      "auf"
+    ],
+    "cue": "Welche Präposition führt das Verhandlungsergebnis ein?",
+    "reason": "Sich auf etwas einigen nennt das Ergebnis. Sich mit jemandem einigen nennt den Verhandlungspartner."
+  },
+  "C1-16": {
+    "line": "Der Nachweis ist innerhalb eines Monats ___.",
+    "answers": [
+      "einzureichen"
+    ],
+    "cue": "Verwenden Sie einreichen mit sein und zu.",
+    "reason": "Ist einzureichen drückt eine Pflicht aus. Bei einreichen steht zu zwischen Vorsilbe und Stamm."
+  },
+  "C1-17": {
+    "line": "Die Kabinen dürfen nur ___ Aufsicht genutzt werden.",
+    "answers": [
+      "unter"
+    ],
+    "cue": "Wie lautet die feste Verbindung mit Aufsicht?",
+    "reason": "Unter Aufsicht bezeichnet die Bedingung für die Nutzung. Nur macht sie zwingend."
+  },
+  "C1-18": {
+    "line": "Die Zusage erfolgt vorbehaltlich ___ endgültigen Freigabe.",
+    "answers": [
+      "der"
+    ],
+    "cue": "Ergänzen Sie den bestimmten Artikel im verlangten Fall.",
+    "reason": "Vorbehaltlich regiert hier den Genitiv. Die feminine Form der entspricht formal dem Dativ."
+  },
+  "C1-19": {
+    "line": "Ich bitte ___ erneute Prüfung des Übertragungsprotokolls.",
+    "answers": [
+      "um"
+    ],
+    "cue": "Ergänzen Sie das Präpositionalobjekt von bitten.",
+    "reason": "Um leitet den Gegenstand der Bitte im Akkusativ ein. Erneute Prüfung bezeichnet die gewünschte Handlung."
+  },
+  "C1-20": {
+    "line": "Eine Erstattung ist möglich, es ___ denn, Sie haben bereits teilgenommen.",
+    "answers": [
+      "sei"
+    ],
+    "cue": "Ergänzen Sie die formelhafte Ausnahme.",
+    "reason": "Es sei denn führt den Fall ein, in dem die vorangehende Regel nicht gilt. Das folgende Verb kann an zweiter Stelle stehen."
+  },
+  "C1-21": {
+    "line": "___ der Vorsprung anhält, ist noch ungeklärt.",
+    "answers": [
+      "Ob"
+    ],
+    "cue": "Leiten Sie die offene Ja-Nein-Frage ein.",
+    "reason": "Ob lässt das Ergebnis offen. Dass würde den Fortbestand als gegeben voraussetzen."
+  },
+  "C1-22": {
+    "line": "___ die Gruppen gleich groß gewesen, wäre der Vergleich aussagekräftiger.",
+    "answers": [
+      "Wären"
+    ],
+    "cue": "Beginnen Sie mit sein im Konjunktiv II der Vergangenheit.",
+    "reason": "Wären bezieht sich auf die Gruppen. Die nicht erfüllte Bedingung liegt in der Vergangenheit, ihre Folge gilt für die heutige Bewertung."
+  },
+  "C1-23": {
+    "line": "Wege innerhalb des Viertels bleiben bei der Auswertung außer ___.",
+    "answers": [
+      "Betracht"
+    ],
+    "cue": "Ergänzen Sie die Wendung für eine ausgeschlossene Größe.",
+    "reason": "Außer Betracht bleiben bedeutet, dass die Wege methodisch nicht erfasst werden. Über ihre Häufigkeit ist damit nichts gesagt."
+  },
+  "C1-24": {
+    "line": "Weniger Pendler und vollere Züge schließen ___ nicht aus.",
+    "answers": [
+      "einander",
+      "sich",
+      "sich gegenseitig"
+    ],
+    "cue": "Formulieren Sie, dass beide Befunde gleichzeitig zutreffen können.",
+    "reason": "Einander betont die wechselseitige Beziehung. Auch sich ist bei einem mehrteiligen Subjekt möglich."
+  },
+  "C1-25": {
+    "line": "Aus den Ergebnissen lässt sich nur bedingt ___ die Eignung des Programms schließen.",
+    "answers": [
+      "auf"
+    ],
+    "cue": "Ergänzen Sie die Zielpräposition der Folgerung.",
+    "reason": "Aus benennt die Grundlage, auf das Ziel der Schlussfolgerung. Nur bedingt schränkt ihre Reichweite ein."
+  },
+  "C1-26": {
+    "line": "Die Einladung zur Mitsprache steht ___ Widerspruch zum bereits gefassten Beschluss.",
+    "answers": [
+      "im"
+    ],
+    "cue": "Verwenden Sie die Kurzform mit dem bestimmten Artikel.",
+    "reason": "Im Widerspruch zu etwas stehen bezeichnet den Gegensatz. Zum verbindet zu mit dem."
+  },
+  "C1-27": {
+    "line": "Der freie Blick könnte ___ Sinnbild eines Verlusts gelesen werden.",
+    "answers": [
+      "als"
+    ],
+    "cue": "Markieren Sie die Funktion des Bildes mit einem Wort.",
+    "reason": "Etwas als etwas lesen kennzeichnet eine Deutung. Könnte lässt Platz für eine andere Lesart."
+  },
+  "C1-28": {
+    "line": "Der Slogan ist für ein Gutachten eine ___ zu salopp.",
+    "answers": [
+      "Spur"
+    ],
+    "cue": "Ergänzen Sie das Nomen für eine geringe Abstufung mit S.",
+    "reason": "Eine Spur mildert die negative Bewertung ab. Salopp bezieht sich auf die Stilebene, nicht auf den Wahrheitsgehalt."
+  },
+  "C1-29": {
+    "line": "Die Pause lässt offen, ___ auf die Frage überhaupt eine Antwort folgte.",
+    "answers": [
+      "ob"
+    ],
+    "cue": "Formulieren Sie eine indirekte Entscheidungsfrage.",
+    "reason": "Offenlassen plus ob hält beide Möglichkeiten aufrecht. Eine eindeutige Antwort wäre eine zusätzliche Annahme."
+  },
+  "C1-30": {
+    "line": "Bei der Übertragung gingen regionale Wendungen ___.",
+    "answers": [
+      "verloren"
+    ],
+    "cue": "Ergänzen Sie die Wendung mit gehen für den Verlust einer Nuance.",
+    "reason": "Verloren gehen beschreibt das Verschwinden. Anders als streichen legt es keine Absicht der Bearbeitenden nahe."
+  },
+  "C1-31": {
+    "line": "Eine Verlosung allein gewährleistet ___, dass alle Viertel vertreten sind.",
+    "answers": [
+      "nicht"
+    ],
+    "cue": "Verneinen Sie die behauptete Garantie.",
+    "reason": "Nicht steht vor dem Komma und verneint die Gewährleistung. Es bleibt dennoch möglich, dass alle Viertel vertreten sind."
+  },
+  "C1-32": {
+    "line": "Die Förderung kommt vor allem ___ zugute, die Geld vorstrecken können.",
+    "answers": [
+      "denen",
+      "denjenigen"
+    ],
+    "cue": "Verwenden Sie ein Demonstrativpronomen im Plural.",
+    "reason": "Zugutekommen verlangt den Dativ. Im folgenden Relativsatz ist die dagegen das Subjekt."
+  },
+  "C1-33": {
+    "line": "Für Lieferdienste ist der Zeitgewinn schnell ___, wenn der Fußweg länger wird.",
+    "answers": [
+      "dahin"
+    ],
+    "cue": "Ergänzen Sie das mit d beginnende Adverb für einen verlorenen Vorteil.",
+    "reason": "Dahin sein beschreibt, dass ein zuvor bestehender Vorteil entfällt. Der wenn-Satz nennt die Bedingung."
+  },
+  "C1-34": {
+    "line": "Über eine zeitweilige Sperrung ___ sich reden.",
+    "answers": [
+      "ließe"
+    ],
+    "cue": "Formulieren Sie eine vorsichtige Bereitschaft im Konjunktiv II.",
+    "reason": "Darüber ließe sich reden eröffnet Spielraum. Die Wendung ist keine verbindliche Zusage."
+  },
+  "C1-35": {
+    "line": "Die Vereinbarung gilt zunächst ___ Probe.",
+    "answers": [
+      "auf"
+    ],
+    "cue": "Markieren Sie die vorläufige Erprobung.",
+    "reason": "Auf Probe beschreibt eine Erprobungsphase. Auf Dauer würde die zeitliche Aussage ins Gegenteil verkehren."
+  },
+  "C1-36": {
+    "line": "Die Mehrkosten für die Verteilung sind vom Preisvorteil ___.",
+    "answers": [
+      "abzuziehen"
+    ],
+    "cue": "Bilden Sie die Konstruktion sein plus zu mit abziehen.",
+    "reason": "Abzuziehen enthält das trennbare ab und den Infinitiv mit zu. So wird aus dem Preisnachlass der verbleibende Vorteil."
+  },
+  "C1-37": {
+    "line": "___ schnellerer Bearbeitung wächst der Rückstand.",
+    "answers": [
+      "Trotz",
+      "Ungeachtet"
+    ],
+    "cue": "Verwenden Sie eine konzessive Präposition vor dem Nomen.",
+    "reason": "Die Präposition verbindet den Befund mit einer enttäuschten Erwartung. Wegen würde stattdessen eine Ursache behaupten."
+  },
+  "C1-38": {
+    "line": "Eine bessere Verständlichkeit geht nicht unbedingt ___ geringerer Lautstärke einher.",
+    "answers": [
+      "mit"
+    ],
+    "cue": "Ergänzen Sie die Präposition von einhergehen.",
+    "reason": "Mit etwas einhergehen bezeichnet ein gemeinsames Auftreten. Nicht unbedingt bestreitet den zwingenden Zusammenhang."
+  },
+  "C1-39": {
+    "line": "An dem Modell hielte ich nur fest, ___ das Angebot erhalten bliebe.",
+    "answers": [
+      "wenn",
+      "sofern",
+      "falls"
+    ],
+    "cue": "Leiten Sie den Vorbehalt mit einem Bedingungswort ein.",
+    "reason": "Hielte und bliebe stellen die Entscheidung zur Diskussion. Nur macht die Bedingung notwendig."
+  },
+  "C1-40": {
+    "line": "Je lückenhafter der Katalog, ___ weniger aussagekräftig ist die bisherige Nachfrage.",
+    "answers": [
+      "desto",
+      "umso"
+    ],
+    "cue": "Ergänzen Sie den zweiten Teil der proportionalen Gegenüberstellung.",
+    "reason": "Desto oder umso verbindet die beiden Steigerungen. Der fehlende Eintrag kann selbst der Grund für ausbleibende Anfragen sein."
+  }
+}

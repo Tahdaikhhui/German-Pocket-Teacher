@@ -37,10 +37,10 @@ export async function courses() {
         "Choose your level",
         "Start with letters and sounds or pick up at a familiar level. Every lesson is open to you.",
       ) +
-      stageList(study) + `<div class="practice-invite"><a href="${base}academy/">Browse academy modules</a><a href="${base}academy/?start=1">Find my level</a></div>` + practiceLink() +
+      stageList(study) + `<div class="practice-invite"><a href="${base}academy/">Browse academy modules</a><a href="${base}academy/?place=1">Find my level</a></div>` + practiceLink() +
       `<div class="twocol"><section class="paper"><h2>Where should I start?</h2>
    <p>Try a short checkpoint. Use the feedback on your reading, listening, writing and speaking to choose what to practise.</p>
-   <div class="actions"><a class="button primary" href="${base}exams/">Take a checkpoint</a><a href="${base}certification/">A1 & A2 mock exams</a></div></section>
+   <div class="actions"><a class="button primary" href="${base}exams/">Take a checkpoint</a><a href="${base}certification/">A1 & A2 mock exams</a><a href="${base}academy/?papers=B1">B1–C1 papers</a></div></section>
    <section class="paper"><h2>${study.recent.length ? "Recent lessons" : "Foundation and practice"}</h2>${
      recentList(study.recent) ||
      `<p>Hear German sounds, try counting or build a study routine.</p><div class="actions">${[

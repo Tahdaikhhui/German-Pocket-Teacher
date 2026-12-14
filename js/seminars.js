@@ -1,3 +1,4 @@
+import { mountApplication } from "./application.js";
 import {
   $,
   $$,
@@ -80,7 +81,8 @@ function directory(l, items) {
  <aside><section class="paper">${label("Your next step")}<h2>${h(next.title)}</h2><p>${h(next.goal)}</p>${meter(done, items.length, l + " lessons")}<a href="${next.url}">${done === items.length ? "Review" : "Open"} ${c ? "lesson" : "workshop"} ${num(next.number)} ${arrow}</a></section>
  <section class="paper"><h2>How to study</h2><p>Read the first source. Listen before opening the transcript. Compare the two viewpoints in your own words.</p><p class="fine">Original practice with generated German audio. Reading and listening have answer keys. You assess your writing and speaking against a model.</p>
  <a href="${base}academy/?review=1">Mistake notebook ${arrow}</a>
- <a href="${base}courses/">All course levels ${arrow}</a><a href="${base}planner/">Plan my study time ${arrow}</a>
+ <a href="${base}courses/">All course levels ${arrow}</a><a href="${base}academy/?papers=${l}">${l} four-skill papers ${arrow}</a>
+ <a href="${base}planner/">Plan my study time ${arrow}</a>
  ${c ? `<a href="${courseHome("B2")}">Warm up with B2 ${arrow}</a>` : `<a href="${base}certification/advanced/?level=${l}">Timed ${l} exam modules ${arrow}</a><a href="${base}courses/${l}/">All ${l} lessons ${arrow}</a>`}
  </section></aside></div>`,
   );
@@ -472,4 +474,10 @@ function lesson(u, items, unit) {
   back.onclick = () => show(current - 1, true);
   forward.onclick = () => show(current + 1, true);
   show(Math.max(0, steps.indexOf(params.get("step"))));
+  if (l === "C1") {
+    const box = document.createElement("div");
+    box.className = "paper";
+    $('[data-step-panel="2"]').prepend(box);
+    mountApplication(box, id);
+  }
 }

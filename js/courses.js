@@ -1,3 +1,4 @@
+import { mountApplication } from "./application.js";
 import {visit,check,learningPlan} from './recall.js?v=academy31';
 import {earTraining} from './ear-training.js';
 import {remember,meter} from './journey.js';
@@ -78,6 +79,10 @@ export async function lessons(){
  $('#draft').value=get('draft:'+u.id,'');
  $('#draft').oninput=e=>{$('#draftStatus').textContent=set('draft:'+u.id,e.target.value)?'Draft autosaved in this browser.':'Could not save. Copy your draft before leaving.'};
  $('#saveDraft').onclick=()=>{$('#draftStatus').textContent=set('draft:'+u.id,$('#draft').value)?'Writing draft saved on this device.':'Could not save draft. Check browser storage.'};
+ const example = document.createElement('div');
+ example.className = 'paper';
+ sections[4].before(example);
+ mountApplication(example,u.id);
  const button=$('#complete'),status=$('#lessonStatus');
  function update(){
   const done=finished(u.id),count=u.questions.filter((q,i)=>Number.isInteger(answers[i])).length,attempted=count===u.questions.length;
