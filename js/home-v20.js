@@ -46,8 +46,13 @@ export async function academyHome() {
  ${current ? `<a class="today" href="${base}insights/"><b>${complete} of ${all.length} lessons complete</b>${meter(complete, all.length, "Lessons")} My progress ${arrow}</a>` : ""}
  </section>
  ${practiceLink()}
- <section class="landing" id="skills"><div class="heading"><h2>Practise a skill</h2><a href="${base}daily/">Daily practice ${arrow}</a></div><div class="toolgrid">${tools.map(([name, path, g, sub]) => `<a href="${path==="certification"?exams(activeLevel()):base+path+"/?level="+activeLevel()}"><i>${icon(g, 24)}</i><div><b>${name}</b><small>${path==="certification"&&activeLevel().startsWith("B")?"Practise "+activeLevel()+" exam modules":sub}</small></div></a>`).join("")}</div></section>
- <section class="city"><picture style="display:contents"><source type="image/avif" srcset="${base}assets/berlin-tram-sm.avif"><img src="${base}assets/berlin-tram-sm.webp" loading="lazy" width="790" height="527" alt="A yellow tram on a Berlin street"></picture><div><div class="kicker">German in context</div><h2>From the café to the classroom</h2><p>Explore 36 everyday topics. Listen to a conversation, learn the words you need, then practise responding.</p><a class="button primary" href="${base}domains/?level=${activeLevel()}">Explore topics ${arrow}</a></div></section>`;
+ <section class="landing" id="skills"><div class="heading"><h2>Practise a skill</h2><a href="${base}daily/">Daily practice ${arrow}</a></div><div class="toolgrid">${tools.map(([name, path, g, sub]) => `<a href="${path==="certification"?exams(activeLevel()):base+path+"/?level="+activeLevel()}"><i>${icon(g, 24)}</i><div><b>${name}</b><small>${path==="certification"&&activeLevel().startsWith("B")?"Practise "+activeLevel()+" exam modules":sub}</small></div></a>`).join("")}</div></section>`;
+  // Keep one copy of the tram and its working link, even during a slow start.
+  const topics = root.querySelector(".city");
+  if (topics) {
+    topics.querySelector("a").href = base + "domains/?level=" + activeLevel();
+    frame.content.append(topics);
+  }
   if (existing) {
     const firstView=frame.content.querySelector(".landscape");
     landscape.querySelector(".welcome").replaceWith(firstView.querySelector(".welcome"));

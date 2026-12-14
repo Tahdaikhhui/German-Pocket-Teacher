@@ -160,30 +160,103 @@
 .city {
   margin-top: 38px;
 }
+/* Keep the picture together so its sources never occupy a grid column. */
 .city {
-  background: var(--soft);
+  --ticket-gap: clamp(18px, 2.5vw, 34px);
   display: grid;
-  grid-template-columns: 1fr 1.2fr;
-  border-radius: 24px;
+  grid-template-columns: 21% 1fr auto;
+  grid-template-areas: "tram copy action";
+  background: var(--soft);
+  border-radius: 20px;
   overflow: hidden;
 }
+.city picture {
+  grid-area: tram;
+  position: relative;
+}
 .city img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: 75% 46%;
 }
-.city > div {
-  padding: clamp(24px, 4vw, 56px);
+.city-copy {
+  grid-area: copy;
   align-self: center;
+  padding: 22px var(--ticket-gap);
 }
 .city .kicker {
   color: var(--accent);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  gap: 9px;
 }
 .city h2 {
-  margin: 12px 0;
+  font-size: clamp(1.5rem, 2.3vw, 1.9rem);
+  margin: 6px 0 4px;
 }
-.city .button {
-  margin-top: 20px;
+.city p {
+  color: var(--sub);
+  font-size: 0.96rem;
+  text-wrap: pretty;
+}
+.city-action {
+  grid-area: action;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px var(--ticket-gap);
+  border-left: 2px dashed color-mix(in srgb, var(--accent) 24%, transparent);
+}
+.city-action::before,
+.city-action::after {
+  content: "";
+  position: absolute;
+  left: -10px;
+  width: 18px;
+  height: 18px;
+  background: var(--bg);
+  border-radius: 50%;
+}
+.city-action::before { top: -9px; }
+.city-action::after { bottom: -9px; }
+@media (max-width: 760px) {
+  .city {
+    grid-template-columns: 29% 1fr;
+    grid-template-areas: "tram copy" "tram action";
+    border-radius: 16px;
+  }
+  .city-copy {
+    padding: 16px var(--ticket-gap) 0;
+  }
+  .city .kicker {
+    font-size: 0.66rem;
+    letter-spacing: 0.08em;
+  }
+  .city h2 {
+    font-size: clamp(1.24rem, 5vw, 1.5rem);
+  }
+  .city-action {
+    padding: 8px var(--ticket-gap) 15px;
+    border: 0;
+    justify-content: flex-start;
+  }
+  .city-action::before,
+  .city-action::after { display: none; }
+  .city .button {
+    font-size: 0.9rem;
+    padding: 8px 13px;
+  }
+}
+@media (max-width: 540px) {
+  .city { --ticket-gap: 14px; }
+  .city p { display: none; }
+}
+@media (max-width: 368px) {
+  .city .kicker svg { display: none; }
 }
 .toolgrid {
   display: grid;
@@ -296,9 +369,6 @@
       transparent 70%
     );
   }
-  .city {
-    grid-template-columns: 0.8fr 1fr;
-  }
   .say-hi {
     max-width: 35%;
   }
@@ -386,13 +456,6 @@
   }
   .heading {
     margin-bottom: 14px;
-  }
-  .city {
-    grid-template-columns: 1fr;
-  }
-  .city img {
-    aspect-ratio: 2.4;
-    height: auto;
   }
   .today {
     flex-wrap: wrap;

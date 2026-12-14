@@ -103,6 +103,37 @@ const run = async () => {
     assert.equal(await read("reading"), true);
     await p.keyboard.press("Escape");
   });
+  await test("homepage topics", async () => {
+    await is("#gpt-start");
+    const card = p.locator(".city");
+    assert.equal(await card.count(), 1);
+    await card.scrollIntoViewIfNeeded();
+    await card.locator("img").evaluate(img => img.decode());
+    const initial = p.viewportSize();
+    try {
+      for (const width of [320, 390, 768, 1330]) {
+        await p.setViewportSize({ width, height: 850 });
+        const shape = await card.evaluate(section => {
+          const box = section.getBoundingClientRect();
+          const image = section.querySelector("img").getBoundingClientRect();
+          const heading = section.querySelector("h2").getBoundingClientRect();
+          const link = section.querySelector("a").getBoundingClientRect();
+          return {
+            height: box.height,
+            fits: section.scrollWidth <= section.clientWidth + 1,
+            aligned: image.width > 0 && image.right <= heading.left + 1 &&
+              image.top <= heading.top && image.bottom >= link.bottom - 1,
+          };
+        });
+        assert.ok(shape.fits && shape.aligned && shape.height < 240,
+          JSON.stringify({ width, ...shape }));
+      }
+    } finally {
+      await p.setViewportSize(initial);
+    }
+    await card.getByRole("link", { name: "Explore topics" }).click();
+    await is("#domainCards a");
+  });
   await test("welcome", () => require("./welcome-check.cjs")(b, root, engine));
   await test("foundation", async () => {
     await goto("pre-a1/?unit=start-01");
