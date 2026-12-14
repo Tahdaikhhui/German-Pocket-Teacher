@@ -160,7 +160,7 @@ if (main) {
   main.before(header);
   const footer = document.createElement("footer");
   footer.className = "end";
-  footer.innerHTML = `<div>${brand}<nav aria-label="Site directory">${groups.map(([name, g]) => `<div><b>${name}</b>${anchors(g)}</div>`).join("")}</nav><details><summary>More study tools</summary><div class="links">${anchors(extra)}</div></details><small>German Pocket Teacher · Independent study for English speakers. Progress stays in this browser.</small></div>`;
+  footer.innerHTML = `<div>${brand}<nav aria-label="Site directory">${groups.map(([name, g]) => `<div><b>${name}</b>${anchors(g)}</div>`).join("")}</nav><details><summary>More study tools</summary><div class="links">${anchors(extra)}</div></details><small>German Pocket Teacher · Learn German at your own pace, anywhere in the world. Your progress is saved in this browser.</small></div>`;
   document.body.append(footer);
   document.body.insertAdjacentHTML(
     "beforeend",
