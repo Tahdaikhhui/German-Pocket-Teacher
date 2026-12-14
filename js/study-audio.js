@@ -23,6 +23,13 @@ const Context = () => globalThis.AudioContext || globalThis.webkitAudioContext;
 const lookup = (obj, k) => (obj && Object.hasOwn(obj, k) ? obj[k] : null);
 const neuralFor = (k, l) => lookup(neuralClips[l], k);
 function direct(key, lang, slow) {
+  // Letter names have independent, previously reviewed Normal and Slow takes.
+  // Keep the bundled alphabet as the fallback when a pair is not available.
+  if (lang === "de" && key.startsWith("@letter/")) {
+    const letter = neuralFor(key, lang);
+    if (letter?.normal && letter?.slow)
+      return [...(slow ? letter.slow : letter.normal), false];
+  }
   const scene = lookup(scenes[lang], key);
   if (scene) return [...scene, slow];
   const current = lang === "de" && lookup(studio, key);
