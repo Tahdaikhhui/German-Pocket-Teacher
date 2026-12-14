@@ -48,7 +48,25 @@ async function checkWelcome(browser, root, engine) {
         if (r.url().includes("/welcome-") && r.url().endsWith(".mp3"))
           requests.push(r.url());
       });
-      await p.goto(root);
+      // Delay the module in one case so an interaction can precede the card.
+      if (slot === "morning") {
+        let release;
+        const ready = new Promise((resolve) => {
+          release = resolve;
+        });
+        const url = "**/js/home-v20.js*";
+        await p.route(url, async (route) => {
+          await ready;
+          await route.continue();
+        });
+        try {
+          await p.goto(root, { waitUntil: "commit" });
+          await p.waitForSelector("[data-course-picker]");
+          await p.keyboard.press("Tab");
+        } finally {
+          release();
+        }
+      } else await p.goto(root);
       const card = p.locator(".say-hi");
       await card.waitFor();
       assert.equal(await card.locator("b").innerText(), de);

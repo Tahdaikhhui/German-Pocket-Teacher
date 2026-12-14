@@ -434,6 +434,7 @@ main {
   border-radius: 3px 3px 0 0;
 }
 .utilities {
+  flex-shrink: 0;
   gap: 3px;
 }
 body:not(:has(.mast)) > main {

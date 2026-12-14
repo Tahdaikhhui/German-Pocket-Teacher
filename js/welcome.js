@@ -113,12 +113,9 @@ export function mountWelcome(hero) {
     refresh();
     if (!visited) {
       visited = true;
-      if (
-        firstVisit() &&
-        !location.hash &&
-        !navigator.userActivation?.hasBeenActive
-      )
-        play(true);
+      // The audio engine handles the actual permission decision. An early
+      // interaction while the module loads can itself enable browser audio.
+      if (firstVisit() && !location.hash) play(true);
     }
     // Recheck at the next local minute even if the time zone changes in place.
     timer = setTimeout(update, 60000 - (Date.now() % 60000));
