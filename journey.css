@@ -97,44 +97,138 @@
 .ctas .button:not(.primary):hover {
   background: #fff;
 }
+/* The illustration and raised control are parts of one accessible button. */
 .say-hi {
+  --glow: #ffcf6a82;
+  --surface: #fffdf5;
+  --edge: #d8c49f;
+  --rim: #fff;
+  --title: #0c4337;
+  --caption: #53635d;
+  --art: 102px;
+  --control: 46px;
+  --inset: 114px;
   position: absolute;
-  right: 3%;
-  bottom: 7%;
-  max-width: 39%;
-  text-wrap: pretty;
-  overflow-wrap: anywhere;
-  padding: 12px 17px 12px 12px;
-  text-align: left;
-  border: 0;
-  background: #fffef8f7;
-  box-shadow: 0 6px 24px #0a241f40;
-  color: #143a32;
+  right: 2.6%;
+  bottom: 5.5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: min(442px, 40%);
+  padding: 15px 17px 15px var(--inset);
   gap: 12px;
-  border-radius: 17px;
+  text-align: left;
+  text-wrap: balance;
+  color: #273f37;
+  overflow-wrap: anywhere;
+  border: 1px solid var(--rim);
+  border-radius: 23px;
+  --lift: inset 0 2px 1px #fff6, inset 0 -3px 5px #96702b10,
+          0 4px 0 var(--edge), 0 7px 8px #17292030, 0 15px 25px #112a2540;
+  box-shadow: var(--lift);
 }
+.say-hi[data-period="day"] { --glow: #8ad8ff82; }
+.say-hi[data-period="afternoon"] { --glow: #ffc16882; }
+.say-hi[data-period="evening"] { --glow: #ffac9182; }
+.say-hi[data-period="night"] { --glow: #a6a4ff82; }
+.say-hi[data-period="night"],
+[data-theme="dark"] .say-hi {
+  --surface: #173b38;
+  --rim: #ffffff55;
+  --title: #fff5d8;
+  --caption: #cbded9;
+  --edge: #0a2726;
+  color: #fffef7;
+  --lift: inset 0 2px 2px #ffffff1c, inset 0 -3px 6px #0002,
+          0 4px 0 var(--edge), 0 7px 7px #08131260, 0 16px 28px #031b1959;
+}
+.say-hi[data-period="night"] {
+  --surface: #222f52;
+  --edge: #101c39;
+  --caption: #d1dbf7;
+}
+.say-hi,
 .say-hi:not(:disabled):hover {
-  background: #fff;
-  transform: translateY(-3px);
+  background:
+    radial-gradient(ellipse 36% 140% at 6% 8%, var(--glow), transparent 96%),
+    linear-gradient(165deg, #fff2, transparent 60%),
+    var(--surface);
+  border-color: var(--rim);
 }
-.say-hi small {
+.say-hi .sky {
+  position: absolute;
+  left: calc((var(--inset) - var(--art)) / 2);
+  top: 50%;
+  width: var(--art);
+  height: var(--art);
+  transform: translateY(-53%);
+  filter: drop-shadow(0 5px 3px #34425336);
+  pointer-events: none;
+  transition: transform 240ms ease;
+}
+.say-hi:has(.sky[hidden]) {
+  padding: 14px 16px;
+}
+.say-hi .greeting {
   display: block;
-  color: #496159;
-  margin-top: 4px;
-  font-size: 0.84rem;
-  font-weight: 510;
+  flex: 1;
 }
 .say-hi b {
   display: block;
-  margin-bottom: 2px;
-  font-size: 1.05rem;
+  font: 570 clamp(1.32rem, 1.8vw, 1.55rem)/1.12 var(--serif);
+  letter-spacing: -0.032em;
+  color: var(--title);
+  margin-bottom: 5px;
 }
 .say-hi span[lang] {
   display: block;
   font-size: 0.93rem;
-  font-weight: 550;
+  font-weight: 600;
 }
-.say-hi i,
+.say-hi small {
+  display: block;
+  margin-top: 3px;
+  color: var(--caption);
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+.say-hi i {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: var(--control);
+  height: var(--control);
+  color: white;
+  background: linear-gradient(155deg, #26a882, #047455 55%, #005442);
+  border-radius: 50%;
+  box-shadow: inset 0 2px 2px #ffffff77, inset 0 -2px 2px #0034265c,
+    0 3px 0 #003f30, 0 5px 7px #10382b45, 0 0 0 5px #5ab19321;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+.say-hi i svg {
+  width: 54%;
+  height: 54%;
+  filter: drop-shadow(0 1px 1px #062e2c52);
+}
+.say-hi:not([data-active]) i svg { margin-left: 4%; }
+.say-hi[data-active] i {
+  background: linear-gradient(145deg, #075246, #098465);
+  box-shadow: inset 0 3px 5px #0f403b99, 0 0 0 5px #46b59133;
+  transform: translateY(2px);
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .say-hi:not(:disabled):hover { transform: translateY(-2px); }
+  .say-hi:hover .sky { transform: translateY(-58%) rotate(-4deg); }
+}
+.say-hi:not(:disabled):active {
+  transform: translateY(2px);
+  box-shadow: inset 0 1px 3px #0001, 0 2px 0 var(--edge), 0 7px 14px #14291e50;
+}
+.say-hi:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 5px;
+  box-shadow: var(--lift), 0 0 0 6px #075841;
+}
 .toolgrid i {
   border-radius: 50%;
   background: #d9f2e6;
@@ -144,17 +238,6 @@
   display: grid;
   place-items: center;
   flex-shrink: 0;
-}
-.say-hi i {
-  color: white;
-  background: #09664e;
-}
-.say-hi > svg {
-  flex-shrink: 0;
-  color: #338466;
-}
-.say-hi[data-active] > svg {
-  animation: pulse 0.55s alternate infinite;
 }
 .landing,
 .city {
@@ -339,9 +422,13 @@
   background: #193b34da;
   border-color: #66897e;
 }
-@keyframes pulse {
-  to {
-    transform: scaleY(0.5);
+@media (min-width: 761px) and (max-width: 1110px) {
+  .say-hi {
+    --art: 80px;
+    --inset: 88px;
+    --control: 39px;
+    padding: 14px 13px 14px var(--inset);
+    gap: 8px;
   }
 }
 @media (max-width: 990px) {
@@ -369,22 +456,30 @@
       transparent 70%
     );
   }
+}
+@media (min-width: 761px) and (max-width: 990px) {
   .say-hi {
-    max-width: 35%;
+    width: 35%;
+    padding: 34px 14px 15px 16px;
+    border-radius: 19px;
   }
-  .say-hi > svg {
-    display: none;
+  .say-hi .sky {
+    left: 5px;
+    top: -5px;
   }
+  .say-hi b { font-size: 1.19rem; }
 }
 @media (max-width: 760px) {
   .landscape {
-    display: block;
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows: auto minmax(calc(var(--view-height) - 4vw), auto);
     margin-top: 16px;
     border-radius: 21px;
     background: #fff4e1;
     --view-height: max(53vw, calc(35vw + 7.75rem));
-    padding-bottom: calc(var(--view-height) - 4vw);
   }
+  .landscape picture source { display: none; }
   .welcome {
     max-width: none;
     padding: 25px 6% 0;
@@ -430,26 +525,27 @@
     background: linear-gradient(#142f2c 3%, transparent 30%);
   }
   .say-hi {
-    bottom: 12px;
-    right: 12px;
-    max-width: calc(100% - 24px);
-    gap: 8px;
-    padding: 7px 12px 7px 8px;
-    border-radius: 12px;
+    --art: 77px;
+    --inset: 85px;
+    --control: 39px;
+    width: min(385px, calc(100% - 24px));
+    position: relative;
+    grid-area: 2 / 1;
+    justify-self: end;
+    align-self: end;
+    right: auto;
+    bottom: auto;
+    margin: 18px 12px 16px;
+    padding: 12px 14px 12px var(--inset);
+    border-radius: 18px;
+    gap: 9px;
   }
   .say-hi b {
-    font-size: 0.94rem;
+    font-size: 1.23rem;
+    margin-bottom: 3px;
   }
-  .say-hi i {
-    width: 33px;
-    height: 33px;
-  }
-  .say-hi span[lang] {
-    font-size: 0.85rem;
-  }
-  .say-hi small {
-    font-size: 0.78rem;
-  }
+  .say-hi span[lang] { font-size: 0.85rem; }
+  .say-hi small { font-size: 0.78rem; }
   .landing,
   .city {
     margin-top: 26px;
@@ -484,6 +580,12 @@
   }
 }
 @media (max-width: 395px) {
+  .say-hi {
+    --art: 67px;
+    --inset: 74px;
+    --control: 35px;
+    gap: 6px;
+  }
   .ctas .button {
     padding: 8px;
     gap: 4px;

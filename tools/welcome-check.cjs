@@ -80,6 +80,12 @@ async function checkWelcome(browser, root, engine) {
       } else await p.goto(root);
       const card = p.locator(".say-hi");
       await card.waitFor();
+      const art = card.locator("img.sky");
+      await art.evaluate((img) => img.decode());
+      assert.ok(await art.isVisible());
+      assert.ok(
+        (await art.getAttribute("src")).endsWith(`/welcome-${slot}.webp`),
+      );
       assert.equal(await card.locator("b").innerText(), de);
       assert.ok((await card.locator("small").innerText()).startsWith(en));
       assert.ok((await card.locator("span[lang=de]").innerText()).length > 8);
@@ -150,6 +156,11 @@ async function checkWelcome(browser, root, engine) {
             await card.locator("b").innerText(),
             examples[greeting][2],
           );
+          assert.ok(
+            (await art.getAttribute("src")).endsWith(
+              `/welcome-${examples[greeting][1]}.webp`,
+            ),
+          );
         }
         assert.deepEqual(requests, []);
       }
@@ -161,7 +172,7 @@ async function checkWelcome(browser, root, engine) {
   console.log(
     "PASS",
     engine,
-    "five local greetings, clock changes, blocked autoplay, inline playback without a timeline, stop and silent return",
+    "five local greetings and illustrations, clock changes, blocked autoplay, inline playback without a timeline, stop and silent return",
   );
 }
 

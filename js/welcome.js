@@ -52,9 +52,16 @@ export function mountWelcome(hero) {
   const card = document.createElement("button");
   card.type = "button";
   card.className = "say-hi";
-  card.innerHTML = `<i aria-hidden="true"></i>
-    <span><b lang="de"></b><span lang="de"></span><small></small></span>
-    ${icon("sound", 24)}`;
+  card.innerHTML = `<img class="sky" alt="" width="112" height="112" fetchpriority="low">
+    <span class="greeting"><b lang="de"></b><span lang="de"></span><small></small></span>
+    <i aria-hidden="true"></i>`;
+  const art = card.querySelector(".sky");
+  art.onerror = () => {
+    art.hidden = true;
+  };
+  art.onload = () => {
+    art.hidden = false;
+  };
   let period,
     active = false,
     pending = false,
@@ -75,6 +82,11 @@ export function mountWelcome(hero) {
     if (period === next) return;
     if (active || pending) stopStudyAudio();
     period = next;
+    card.dataset.period = period;
+    art.src = new URL(
+      `../assets/illustrations/welcome-${period}.webp`,
+      import.meta.url,
+    );
     const [hello, line, translation] = greetings[period];
     card.querySelector("b").textContent = hello;
     card.querySelector("span[lang]").textContent = line;
