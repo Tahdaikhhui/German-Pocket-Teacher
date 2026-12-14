@@ -215,10 +215,22 @@ const run = async () => {
   await test("listening", async () => {
     await goto("listening/?level=A1");
     await click(".v10-study>summary");
+    // Stop once before decoding can finish, then separately test the
+    // expanded controls. The Stop button moves when the seek bar appears.
+    const earlyStop = await p.evaluate(() => {
+      const player = document.querySelector(".player");
+      document.querySelector("[data-play]").click();
+      const loading = player.dataset.phase;
+      player.querySelector(".v20-voice-stop").click();
+      return [loading, player.dataset.phase, player.hidden];
+    });
+    assert.deepEqual(earlyStop, ["loading", "stopped", true]);
+    assert.equal(await p.locator("[data-playing]").count(), 0);
     await click("[data-play]");
     await is(".player");
     await click("[data-slow]");
-    await is("[data-slow][data-playing]");
+    await is('[data-slow][data-playing="playing"]');
+    await is(".player .sound-time");
     assert.equal(await p.locator("[data-playing]").count(), 1);
     await click(".v20-voice-stop");
     assert.equal(await p.locator("[data-playing]").count(), 0);
