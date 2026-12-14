@@ -434,6 +434,10 @@ export function playWelcomeClip(period, options) {
     inline: true,
   });
 }
+export function playSeminar(clip, options = {}) {
+  if (!/^seminar-\d{2}\.mp3$/.test(clip)) return false;
+  return play([[clip, 0, undefined, !!options.slow]], "de", options);
+}
 export function playNativeClip(file, options = {}) {
   if (!/^[a-z0-9-]+\.mp3$/i.test(file)) return false;
   return play(

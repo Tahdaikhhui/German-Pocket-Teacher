@@ -131,3 +131,27 @@ for loc in locs:
     target=root / loc.text.split("/German-Pocket-Teacher/")[1] / "index.html"
     assert ('rel="canonical" href="'+loc.text+'"') in target.read_text()
 print(len(locs),"indexed addresses with canonical destinations")
+
+# Integrated C1 lessons and the B1/B2 four-skill workshops have their own
+# release bundle. Older course IDs must stay stable for existing progress.
+seminars = read("seminars")
+expected = [f"C1-{n:02}" for n in range(1, 41)] + [
+    f"B{level}-W{n}" for level in (1, 2) for n in range(1, 5)
+]
+assert list(seminars) == expected
+index = (root / "js/seminar-index.js").read_text()
+assert re.findall(r'id: "([^"]+)"', index) == expected
+assert not set(expected).intersection(u["id"] for u in all_units)
+for key, unit in seminars.items():
+    assert len(unit["questions"]) == 2 and unit["write"] and unit["speak"] and unit["model"]
+    for q in unit["questions"]:
+        multiple(q)
+        assert q["feedback"] and q["meaning"] and q["text"].count(q["phrase"]) == 1
+    assert re.fullmatch(r"seminar-\d\d\.mp3", unit["clip"])
+    assert (root / "assets/study-audio" / unit["clip"]).stat().st_size > 30000
+    if key.startswith("C1-") and int(key[-2:]) % 5 == 0:
+        assert unit["extension"] and len(unit["questions"][1]["text"].split()) >= 100
+questions = [q for s in seminars.values() for q in s["questions"]]
+assert count(questions, "text") == count(questions, "prompt") == 96
+assert count(seminars.values(), "clip") == count(seminars.values(), "model") == 48
+print("40 C1 lessons, 8 B1/B2 workshops and 96 evidence checks")

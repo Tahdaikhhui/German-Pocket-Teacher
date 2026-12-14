@@ -1,0 +1,457 @@
+.seminar {
+  margin: 0 auto 60px;
+  max-width: 1090px;
+  overflow-wrap: anywhere;
+}
+.seminar .paper {
+  margin: 0 0 18px;
+  padding: clamp(18px, 3vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  background: var(--paper);
+}
+.seminar h1 {
+  font: 570 clamp(2.1rem, 4.8vw, 3.6rem)/1.08 var(--serif);
+  letter-spacing: -0.047em;
+  margin: 10px 0;
+}
+.seminar h2 {
+  font: 570 clamp(1.25rem, 2vw, 1.65rem)/1.24 var(--serif);
+  letter-spacing: -0.025em;
+  margin: 0 0 12px;
+}
+.seminar .eyebrow {
+  color: var(--brand);
+  font:
+    bold 0.75rem/1.5 DM,
+    sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.095em;
+}
+.seminar p {
+  margin: 0.55em 0 1em;
+  line-height: 1.6;
+}
+.seminar small {
+  color: var(--sub);
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+.seminar a {
+  font-weight: 680;
+  text-decoration: none;
+}
+.seminar a:hover {
+  text-decoration: underline;
+}
+.seminar a svg:not(.stage-art) {
+  vertical-align: middle;
+}
+.seminar .actions,
+.sem-row,
+.sem-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 20px 0;
+}
+.seminar .actions {
+  justify-content: flex-start;
+}
+.sem-row h2 {
+  margin: 0;
+}
+.sem-row > span {
+  color: var(--sub);
+  font-size: 0.9rem;
+}
+.sem-cover {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 27%;
+  align-items: center;
+  gap: 24px;
+  overflow: hidden;
+  background: linear-gradient(110deg, var(--tint), var(--soft));
+  border: 1px solid var(--line);
+  padding: clamp(25px, 4vw, 52px);
+  border-radius: 26px;
+  margin-bottom: 26px;
+}
+.sem-cover:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: repeating-radial-gradient(
+    circle at 84% 50%,
+    transparent 0 35px,
+    color-mix(in srgb, var(--tone) 9%, transparent) 36px,
+    transparent 37px
+  );
+  mask-image: linear-gradient(90deg, transparent 46%, black);
+}
+.sem-head p,
+.sem-title p {
+  font-size: 1.09rem;
+  max-width: 53ch;
+  color: var(--sub);
+}
+.sem-head .actions {
+  margin: 22px 0 0;
+  gap: 20px;
+}
+.sem-emblem {
+  display: grid;
+  place-items: center;
+}
+.sem-emblem .stage-art {
+  width: min(99%, 215px);
+  height: auto;
+  filter: drop-shadow(0 12px 9px #09364017);
+}
+.sem-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 32%);
+  gap: clamp(18px, 3vw, 32px);
+}
+.sem-grid aside a {
+  display: block;
+  margin-top: 16px;
+}
+.sem-grid aside h2 {
+  margin-top: 8px;
+}
+.sem-grid .sem-row {
+  margin-top: 7px;
+}
+.sem-grid aside progress {
+  width: 100%;
+  accent-color: var(--brand);
+  height: 10px;
+}
+.sem-search {
+  position: relative;
+  display: block;
+}
+.sem-search svg {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 15px;
+}
+.sem-search input {
+  width: 100%;
+  padding-left: 44px;
+}
+.sem-group {
+  margin: 14px 0;
+  border-radius: 17px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  box-shadow: var(--shadow);
+}
+.sem-group summary,
+.sem-item,
+.seminar .sem-question button {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 16px;
+  align-items: center;
+  text-align: left;
+}
+.sem-group summary {
+  padding: 19px;
+  cursor: pointer;
+  font-size: 1.07rem;
+  font-weight: 730;
+  list-style: none;
+}
+.sem-group summary::-webkit-details-marker {
+  display: none;
+}
+.sem-group[open] summary > svg {
+  transform: rotate(180deg);
+}
+.sem-group small {
+  display: block;
+  margin-top: 3px;
+  font-weight: 450;
+}
+.sem-item {
+  border-top: 1px solid var(--line);
+  padding: 16px 20px;
+  margin: 0 6px;
+  color: var(--ink);
+}
+.sem-item > span:first-child {
+  min-width: 28px;
+  font-size: 0.9rem;
+  color: var(--sub);
+}
+.sem-item:hover {
+  background: var(--soft);
+}
+.sem-group .sem-mark {
+  color: var(--brand);
+  font-weight: 700;
+}
+.sem-code,
+.sem-question button span,
+.sem-steps button span {
+  background: var(--pale);
+  color: var(--brand);
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  min-width: 38px;
+  min-height: 38px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+.sem-title,
+.sem-links,
+.sem-steps,
+.sem-lesson,
+.sem-bottom,
+.sem-practice {
+  max-width: 815px;
+  margin-inline: auto !important;
+}
+.sem-title {
+  margin-block: 26px;
+}
+.sem-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-block: 18px;
+  scroll-margin-top: 24px;
+}
+.sem-steps button {
+  font-size: 0.94rem;
+  padding: 11px 6px;
+}
+.sem-steps button span {
+  min-width: 25px;
+  min-height: 25px;
+  border-radius: 50%;
+  font-size: 0.8rem;
+}
+.sem-steps button.checked span {
+  font-size: 0;
+}
+.sem-steps button.checked span:before {
+  content: "✓";
+  font-size: 1rem;
+}
+.sem-steps button[aria-current="step"],
+.sem-steps button[aria-current="step"]:hover {
+  background: var(--brand);
+  color: var(--on);
+  border-color: var(--brand);
+}
+.sem-lesson:focus {
+  outline: none;
+}
+.sem-lesson details {
+  padding: 14px 0;
+  margin: 10px 0;
+  border-block: 1px solid var(--line);
+}
+.seminar summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--brand);
+}
+.seminar .sem-text {
+  font-size: 1.13rem;
+  line-height: 1.75;
+}
+.sem-question {
+  padding-top: 18px;
+}
+.seminar .sem-question button {
+  grid-template-columns: auto minmax(0, 1fr);
+  width: 100%;
+  margin: 9px 0;
+  font-weight: 550;
+  padding: 11px 16px;
+}
+.sem-question button span {
+  min-width: 30px;
+  min-height: 30px;
+  border-radius: 9px;
+  background: var(--soft);
+  color: var(--sub);
+}
+.sem-question button[data-result="yes"],
+.sem-feedback[data-result="yes"] {
+  background: var(--pale);
+  border-color: var(--brand);
+}
+.sem-question button[data-result="no"],
+.sem-feedback[data-result="no"] {
+  background: var(--warm);
+  border-color: var(--focus);
+}
+.sem-feedback:not(:empty),
+.sem-example {
+  padding: 16px 20px;
+  border-radius: 14px;
+  margin: 17px 0 0;
+}
+.sem-example {
+  margin: 12px 0 18px;
+  background: var(--soft);
+}
+.sem-example p {
+  margin: 4px 0;
+}
+.sem-example p + p {
+  font-weight: 700;
+  color: var(--brand);
+}
+.sem-blank {
+  font-weight: 700;
+  color: var(--brand);
+  background: var(--pale);
+  padding-inline: 8px;
+}
+.sem-gap input,
+.sem-response textarea {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  resize: vertical;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.55;
+}
+.sem-gap label,
+.sem-response label {
+  display: block;
+  font-weight: 680;
+  margin-top: 16px;
+}
+.sem-gap small {
+  font-size: 1rem;
+}
+.sem-practice .sem-row:last-child {
+  margin-bottom: 0;
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+}
+.sem-practice .sem-row:first-child {
+  margin-top: 0;
+}
+.sem-checklist label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 12px 0;
+  cursor: pointer;
+}
+.sem-checklist input {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  accent-color: var(--brand);
+}
+.sem-checklist #sem-remaining {
+  margin: 18px 0;
+}
+.sem-response textarea {
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--ink);
+}
+.sem-row label,
+.sem-row select,
+.seminar audio {
+  max-width: 100%;
+}
+.seminar .recorder-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-block: 12px;
+}
+@media (max-width: 850px) {
+  .sem-grid {
+    grid-template-columns: 100%;
+  }
+  .sem-grid aside {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+}
+@media (max-width: 640px) {
+  .sem-cover {
+    grid-template-columns: 100%;
+    padding: 24px 20px 22px;
+    gap: 0;
+  }
+  .sem-cover:after {
+    display: none;
+  }
+  .sem-cover .eyebrow {
+    display: block;
+    padding-right: 64px;
+    min-height: 45px;
+  }
+  .sem-emblem {
+    position: absolute;
+    right: 12px;
+    top: 8px;
+    width: 69px;
+  }
+  .sem-cover .actions {
+    gap: 14px;
+  }
+  .sem-grid aside {
+    grid-template-columns: 100%;
+  }
+  .sem-group summary,
+  .sem-item {
+    padding: 14px 12px;
+    gap: 10px;
+  }
+  .sem-item > span:first-child {
+    min-width: 18px;
+  }
+  .sem-item small {
+    font-size: 0.86rem;
+  }
+  .sem-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+  }
+  .sem-steps button {
+    padding: 8px;
+  }
+  .seminar .sem-question button {
+    gap: 10px;
+    padding: 10px;
+  }
+  .seminar .sem-text {
+    font-size: 1.02rem;
+  }
+  .sem-links {
+    font-size: 0.9rem;
+  }
+  .sem-title {
+    margin-top: 18px;
+  }
+  .sem-head p,
+  .sem-title p {
+    font-size: 1rem;
+  }
+}

@@ -9,6 +9,7 @@ import {
   icon,
   levels,
 } from "./core.js";
+import { c1Lessons } from "./seminar-index.js";
 import { object } from "./objects.js";
 export const base = "/German-Pocket-Teacher/";
 export const names = {
@@ -18,7 +19,9 @@ export const names = {
   B1: "Independent German",
   B2: "Confident expression",
 };
+export const courseNames = {...names, C1: "Advanced German"};
 export const routes = {
+  C1: "courses/C1/",
   "Pre-A1": "pre-a1/",
   ...Object.fromEntries(levels.map((l) => [l, "courses/" + l + "/"])),
 };
@@ -47,8 +50,9 @@ export async function journey() {
       url: lessonURL(u.id),
       done: finished(u.id),
     })),
+    ...c1Lessons.map(u => ({...u, done:finished(u.id)})),
   ];
-  const stages = Object.keys(names).map((l) => {
+  const stages = Object.keys(courseNames).map((l) => {
     const items = all.filter((u) => u.level === l);
     return {
       l,
@@ -62,7 +66,7 @@ export async function journey() {
   const pins = [
     get("last:" + activeLevel()),
     get("foundation:last-unit"),
-    ...levels.map((l) => get("last:" + l)),
+    ...levels.map((l) => get("last:" + l)), get("last:C1"),
   ];
   const recent = [...new Set(history.length ? history : pins)]
     .map((id) => all.find((u) => u.id === id))
@@ -78,7 +82,7 @@ export async function journey() {
 export const meter = (n, total, title) =>
   `<progress max="${total}" value="${n}" aria-label="${h(title)} complete"></progress>`;
 export const stageList = ({ stages }) =>
-  `<div class="stages">${stages.map(({ l, count, total }) => `<a data-stage="${l}" class="station" href="${base + routes[l]}"><div class="artline">${object(l)}<span>${l}</span></div><strong>${names[l]}</strong><div class="stage-info">${count === total ? "Completed" : count ? count + " of " + total + " complete" : total + " lessons"}${count === total ? icon("check") : arrow}</div>${meter(count, total, l)}</a>`).join("")}</div>`;
+  `<div class="stages">${stages.map(({ l, count, total }) => `<a data-stage="${l}" class="station" href="${base + routes[l]}"><div class="artline">${object(l)}<span>${l}</span></div><strong>${courseNames[l]}</strong><div class="stage-info">${count === total ? "Completed" : count ? count + " of " + total + " complete" : total + " lessons"}${count === total ? icon("check") : arrow}</div>${meter(count, total, l)}</a>`).join("")}</div>`;
 export function recentList(items) {
   return items.length
     ? `<div class="recent-list">${items.map((u) => `<a href="${u.url}"><b>${u.level}</b> ${h(u.title)} ${u.done ? icon("check") : arrow}</a>`).join("")}</div>`

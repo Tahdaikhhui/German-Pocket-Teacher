@@ -1,0 +1,1642 @@
+{
+  "C1-01": {
+    "questions": [
+      {
+        "text": "Seit der Umstellung auf Online-Termine hat sich die Wartezeit im Bürgeramt laut Jahresbericht halbiert. Als Wartezeit gilt inzwischen allerdings nur die Spanne zwischen Anmeldung am Empfang und Aufruf. Wie viele Tage bis zum ersten freien Termin verstreichen, bleibt außer Betracht.",
+        "phrase": "bleibt außer Betracht",
+        "meaning": "is left out of account",
+        "prompt": "Welche Aussage wird durch den Bericht gestützt?",
+        "options": [
+          "Die Wartezeit vor Ort ist kürzer als der alte Vergleichswert.",
+          "Das gesamte Verfahren dauert halb so lange.",
+          "Der nächste Termin ist schneller verfügbar."
+        ],
+        "correct": 0,
+        "feedback": "„Inzwischen“ signalisiert einen Wechsel der Bezugsgröße. Beide Werte messen nicht unbedingt dasselbe."
+      },
+      {
+        "text": "Uns ist durchaus bewusst, dass manche erst in drei Wochen einen Termin bekommen. Ich würde deshalb zwei Zahlen veröffentlichen. Solange uns die alten Buchungsdaten fehlen, lässt sich der Gesamteffekt nur schwer beziffern.",
+        "phrase": "lässt sich der Gesamteffekt nur schwer beziffern",
+        "meaning": "the overall effect is hard to quantify",
+        "prompt": "Was schlägt die Sprecherin vor?",
+        "options": [
+          "Beide Zeitspannen getrennt ausweisen.",
+          "Die Umstellung rückgängig machen.",
+          "Die bisherigen Werte einfach addieren."
+        ],
+        "correct": 0,
+        "feedback": "Die fehlenden Buchungsdaten verhindern einen belastbaren Vergleich. „Lässt sich“ umschreibt hier eine Möglichkeit."
+      }
+    ],
+    "write": "Schreiben Sie eine Korrektur für den Jahresbericht. Erhalten Sie die belegte Aussage und benennen Sie die Lücke.",
+    "speak": "Eine Journalistin fragt, ob das Amt nun doppelt so schnell sei. Antworten Sie ohne Fachbegriffe.",
+    "model": "Der neue Wert erfasst lediglich die Wartezeit vor Ort. Ob Bürgerinnen und Bürger insgesamt schneller zum Ziel kommen, lässt sich mangels vergleichbarer Buchungsdaten derzeit nicht beziffern.",
+    "clip": "seminar-01.mp3"
+  },
+  "C1-02": {
+    "questions": [
+      {
+        "text": "Fast neun von zehn Befragten begrüßen die längeren Öffnungszeiten der Bibliothek. Der Fragebogen lag ausschließlich während der zusätzlichen Abendstunden aus. Der Stadtrat erwägt, zugunsten des Abendbetriebs vormittags eine Stunde später zu öffnen.",
+        "phrase": "zugunsten",
+        "meaning": "in favour of",
+        "prompt": "Worin besteht die Schwäche der Erhebung?",
+        "options": [
+          "Wer nur morgens kommt, hatte kaum Gelegenheit zur Teilnahme.",
+          "Nutzer konnten keine Uhrzeit wählen.",
+          "Die Abendstunden wurden noch nie erprobt."
+        ],
+        "correct": 0,
+        "feedback": "Entscheidend ist, wer überhaupt befragt werden konnte. Die hohe Zustimmung gilt zunächst für die erreichte Gruppe."
+      },
+      {
+        "text": "Den Erfolg am Abend will ich gar nicht bestreiten. Nur käme ich mit meinem Vater dann kaum noch her. Er ist auf den Fahrdienst angewiesen, der ihn mittags abholt. Wäre es nicht denkbar, die Gäste auch am Vormittag anzusprechen?",
+        "phrase": "Wäre es nicht denkbar",
+        "meaning": "would it be conceivable",
+        "prompt": "Wogegen richtet sich der Einwand?",
+        "options": [
+          "Gegen jede Abendöffnung.",
+          "Gegen eine Kürzung ohne Rücksprache mit den Betroffenen.",
+          "Gegen den bestehenden Fahrdienst."
+        ],
+        "correct": 1,
+        "feedback": "Die verneinte Frage im Konjunktiv II ist ein höflicher Vorschlag. Die Sprecherin erkennt den Erfolg ausdrücklich an."
+      }
+    ],
+    "write": "Empfehlen Sie dem Stadtrat eine weitere Erhebung. Begründen Sie die Wahl der Zeitfenster.",
+    "speak": "Würdigen Sie den Erfolg am Abend und vertreten Sie dann die Interessen der Morgengäste.",
+    "model": "Die Zustimmung der Abendgäste ist beachtlich. Bevor die Stadt jedoch die Vormittagsöffnung einschränkt, sollte sie auch diejenigen befragen, die auf den frühen Zugang angewiesen sind.",
+    "clip": "seminar-02.mp3"
+  },
+  "C1-03": {
+    "questions": [
+      {
+        "text": "In Straßen mit dichtem Baumbestand lag die Temperatur an heißen Tagen im Schnitt zwei Grad niedriger. Dass der Unterschied allein auf die Bäume zurückzuführen ist, geht aus der Messreihe nicht hervor. Die begrünten Straßen sind zugleich breiter und weniger dicht bebaut.",
+        "phrase": "auf die Bäume zurückzuführen ist",
+        "meaning": "is attributable to the trees",
+        "prompt": "Was ist unmittelbar belegt?",
+        "options": [
+          "Ein Kühleffekt von zwei Grad je Baum.",
+          "Eine geringere Bebauung infolge der Pflanzungen.",
+          "Ein Temperaturunterschied zwischen den untersuchten Straßen."
+        ],
+        "correct": 2,
+        "feedback": "„Im Schnitt“ beschreibt die Beobachtung. Mehrere Merkmale der Straßen unterscheiden sich gleichzeitig."
+      },
+      {
+        "text": "Wir könnten die Temperatur in derselben Straße vor und nach der Pflanzung messen. Damit uns ein ungewöhnlich kühler Sommer keinen Erfolg vorgaukelt, müssten wir parallel eine ähnlich bebaute Straße ohne neue Bäume zum Vergleich heranziehen.",
+        "phrase": "zum Vergleich heranziehen",
+        "meaning": "use for comparison",
+        "prompt": "Welchen Zweck hat die zweite Straße?",
+        "options": [
+          "Sie soll die Pflanzkosten senken.",
+          "Sie ersetzt die Messung vor der Pflanzung.",
+          "Sie hilft, allgemeine Wettereinflüsse zu erkennen."
+        ],
+        "correct": 2,
+        "feedback": "Der mit „damit“ eingeleitete Zweck erklärt, weshalb ein Vorher-nachher-Vergleich allein zu kurz greift."
+      }
+    ],
+    "write": "Formulieren Sie eine vorsichtige Schlagzeile und einen Absatz zum geplanten Versuch.",
+    "speak": "Erklären Sie einem skeptischen Anwohner, wozu die zweite Messstelle dient.",
+    "model": "Baumreiche Straßen im Sommer kühler. Welchen Anteil die Bäume daran haben, bleibt offen. Eine parallel beobachtete Vergleichsstraße könnte helfen, den Einfluss der Witterung einzugrenzen.",
+    "clip": "seminar-03.mp3"
+  },
+  "C1-04": {
+    "questions": [
+      {
+        "text": "Laut Förderbericht haben die Werkstätten im Mittel fünf neue Stellen geschaffen. Eine einzige Großwerkstatt stellte jedoch so viele Menschen ein wie die übrigen neun zusammen. In drei Betrieben blieb die Beschäftigtenzahl unverändert.",
+        "phrase": "blieb die Beschäftigtenzahl unverändert",
+        "meaning": "the number of employees remained unchanged",
+        "prompt": "Welche Folgerung ist zulässig?",
+        "options": [
+          "Eine Werkstatt schuf die Hälfte der neuen Stellen.",
+          "Alle Werkstätten stellten mindestens fünf Personen ein.",
+          "Drei Betriebe bauten Stellen ab."
+        ],
+        "correct": 0,
+        "feedback": "„So viele wie die übrigen zusammen“ verteilt den Gesamtzuwachs auf zwei gleich große Anteile."
+      },
+      {
+        "text": "Ich würde den Durchschnitt in der Broschüre stehen lassen, ihm aber eine Übersicht zur Seite stellen. Wer über den nächsten Zuschuss entscheidet, sollte auf einen Blick sehen, wie weit die Ergebnisse auseinanderliegen.",
+        "phrase": "auseinanderliegen",
+        "meaning": "vary from one another",
+        "prompt": "Wie steht die Sprecherin zum Mittelwert?",
+        "options": [
+          "Sie möchte ausschließlich den höchsten Wert nennen.",
+          "Sie bezweifelt die Rechnung.",
+          "Sie hält ihn für ergänzungsbedürftig."
+        ],
+        "correct": 2,
+        "feedback": "„Stehen lassen, aber“ verbindet Zustimmung mit einer Einschränkung. Der Einwand betrifft die Darstellung."
+      }
+    ],
+    "write": "Verfassen Sie eine Bildunterschrift, die den Mittelwert durch zwei konkrete Angaben ergänzt.",
+    "speak": "Begründen Sie im Ausschuss, wie Sie die Ergebnisse grafisch darstellen würden.",
+    "model": "Die zehn Werkstätten schufen im Mittel fünf Stellen. Allein auf den größten Betrieb entfielen 25 der 50 neuen Stellen, während drei Betriebe ihren Personalbestand hielten.",
+    "clip": "seminar-04.mp3"
+  },
+  "C1-05": {
+    "questions": [
+      {
+        "text": "Die Verkehrsbetriebe melden für die neue Nachtlinie eine Verdoppelung der Fahrgastzahl pro Woche. Im selben Zeitraum wurde die Zahl der Fahrten von zehn auf zwanzig erhöht. Die Redaktion möchte daraus auf eine höhere Auslastung je Fahrt schließen. Alle Busse haben gleich viele Plätze. Für die Berechnung wurden sämtliche Einstiege addiert. Wer die Linie an drei Abenden nutzt, geht dementsprechend dreimal in die Statistik ein. Die Zahl der verschiedenen Personen wurde nicht erhoben. Für eine erneute Ausweitung würden laut Kämmerei Mittel benötigt, die bisher für den Tagesverkehr eingeplant sind.",
+        "phrase": "je Fahrt",
+        "meaning": "per trip",
+        "prompt": "Was folgt aus den Angaben?",
+        "options": [
+          "Jede einzelne Fahrt ist gleich stark nachgefragt.",
+          "Der Anteil besetzter Plätze hat sich verdoppelt.",
+          "Im Schnitt fahren gleich viele Menschen pro Bus mit."
+        ],
+        "correct": 2,
+        "feedback": "Verdoppeln sich Zähler und Nenner, bleibt der Quotient gleich. Über einzelne Abfahrten ist damit nichts gesagt."
+      },
+      {
+        "text": "Wenn ich an die ersten Wochen zurückdenke, fällt mir eine Pflegerin ein, die jeden Freitag nach dem Spätdienst vor einem vollen Bus stand. Sie hat uns damals geschrieben, wir sollten wenigstens dazusagen, dass man auf dem Heimweg eine Stunde zusätzlich einplanen müsse. Inzwischen fährt kurz nach Schichtende ein zweiter Bus. Freitags lassen wir inzwischen kaum jemanden am Bahnhof zurück. Genau das war ja unser Ziel. Die letzte Fahrt am Dienstag ist dagegen fast leer. Bevor wir den Takt erneut verdichten, sollten wir die Nachfrage nach Wochentagen aufschlüsseln. Die Pflegerin interessiert sich vermutlich wenig für unsere Durchschnittswerte. Für sie zählt, dass sie sich auf die Verbindung verlassen kann. Für die Haushaltsberatung wiederum reicht eine einzelne Geschichte nicht aus. Dort sollten wir auch offenlegen, welche Verbindungen tagsüber entfallen müssten, wenn die zusätzlichen Nachtfahrten aus demselben Topf bezahlt würden.",
+        "phrase": "nach Wochentagen aufschlüsseln",
+        "meaning": "break down by day of the week",
+        "prompt": "Woran misst die Sprecherin den Erfolg am Freitag?",
+        "options": [
+          "Daran, dass fast alle Wartenden mitfahren können.",
+          "An der Einnahme pro Fahrgast.",
+          "An einer kürzeren Fahrt zum Bahnhof."
+        ],
+        "correct": 0,
+        "feedback": "„Kaum jemanden zurücklassen“ beschreibt den Zugang zum Angebot, nicht den Erlös oder die Reisezeit."
+      }
+    ],
+    "write": "Erstellen Sie für die Redaktion eine Kurzmeldung mit Überschrift, Kennzahlen und einer offenen Frage.",
+    "speak": "Verteidigen Sie die zusätzliche Freitagsfahrt und nennen Sie einen Vorbehalt zum weiteren Ausbau.",
+    "model": "Doppelt so viele Fahrgäste, gleich viele pro Bus. Die zusätzlichen Fahrten erleichtern offenbar freitags den Einstieg. Ob sich ein dichterer Takt auch dienstags lohnt, wäre gesondert zu prüfen.",
+    "clip": "seminar-05.mp3",
+    "extension": "Weshalb ist die Zahl der Einstiege nicht mit der Zahl der Personen gleichzusetzen? Erklären Sie, welche Rolle das Beispiel der Pflegerin in der Debatte spielen sollte."
+  },
+  "C1-06": {
+    "questions": [
+      {
+        "text": "Der Betreiber teilte mit, die Sanierung des Kinos sei abgeschlossen. Einer Eröffnung im Herbst stehe baulich nichts mehr im Wege. Eine Bestätigung der Brandschutzbehörde lag der Redaktion bei Redaktionsschluss noch nicht vor.",
+        "phrase": "sei abgeschlossen",
+        "meaning": "was complete, according to the source",
+        "prompt": "Was signalisiert „sei“?",
+        "options": [
+          "Die Redaktion gibt eine fremde Aussage wieder.",
+          "Die Sanierung beginnt erst im Herbst.",
+          "Die Redaktion widerlegt den Betreiber."
+        ],
+        "correct": 0,
+        "feedback": "Der Konjunktiv I markiert indirekte Rede. Er legt die Redaktion nicht auf die Wahrheit der Aussage fest."
+      },
+      {
+        "text": "Unsere Begehung findet erst am Montag statt. Dass wir den Termin vereinbart haben, heißt noch lange nicht, dass die Freigabe reine Formsache ist. Erst nach der Begehung können wir dazu etwas sagen.",
+        "phrase": "reine Formsache",
+        "meaning": "a mere formality",
+        "prompt": "Was weist die Behörde zurück?",
+        "options": [
+          "Die Behauptung, es gebe einen Termin.",
+          "Die Annahme, die Entscheidung stehe bereits fest.",
+          "Die Zuständigkeit für die Begehung."
+        ],
+        "correct": 1,
+        "feedback": "„Noch lange nicht“ bestreitet die Schlussfolgerung, nicht die Terminvereinbarung."
+      }
+    ],
+    "write": "Verfassen Sie eine Meldung mit beiden Quellen in indirekter Rede.",
+    "speak": "Ein Kinofan möchte Karten buchen. Erklären Sie, welche Zusage noch fehlt.",
+    "model": "Die Sanierung sei beendet, teilte der Betreiber mit. Die Behörde betonte hingegen, über die Freigabe könne sie erst nach der Begehung entscheiden.",
+    "clip": "seminar-06.mp3"
+  },
+  "C1-07": {
+    "questions": [
+      {
+        "text": "Die Stiftung soll zugesagt haben, das Atelier ein weiteres Jahr zu finanzieren. Die Leiterin will davon erst gestern erfahren haben. In den veröffentlichten Beschlüssen findet sich bislang lediglich ein Prüfauftrag.",
+        "phrase": "soll zugesagt haben",
+        "meaning": "is said to have agreed",
+        "prompt": "Wofür steht „will“ im zweiten Satz?",
+        "options": [
+          "Für eine Aussage der Leiterin über sich selbst.",
+          "Für eine Pflicht der Leiterin.",
+          "Für einen Wunsch der Stiftung."
+        ],
+        "correct": 0,
+        "feedback": "„Wollen“ mit Infinitiv Perfekt gibt hier eine Selbstauskunft wieder. „Sollen“ verweist dagegen auf fremde Berichte."
+      },
+      {
+        "text": "Wir haben Mittel zurückgelegt, damit wir schnell handeln können. Ob sie tatsächlich an das Atelier gehen, hängt davon ab, wie der Vorstand die Kostenaufstellung bewertet. Ich bedaure, dass die Rücklage als Zusage verstanden wurde.",
+        "phrase": "hängt davon ab",
+        "meaning": "depends on it",
+        "prompt": "Was ist bereits geschehen?",
+        "options": [
+          "Der Vorstand hat die Kosten genehmigt.",
+          "Die Stiftung hat Geld reserviert.",
+          "Das Atelier hat Geld erhalten."
+        ],
+        "correct": 1,
+        "feedback": "Eine Rücklage schafft Spielraum. Die mit „ob“ formulierte Frage der Verwendung bleibt offen."
+      }
+    ],
+    "write": "Korrigieren Sie die Behauptung, die Finanzierung sei sicher, ohne der Leiterin eine Täuschung vorzuwerfen.",
+    "speak": "Erläutern Sie einem Künstler den Unterschied zwischen Rücklage und Zusage.",
+    "model": "Die Stiftung hat nach eigenen Angaben Mittel reserviert. Eine verbindliche Förderzusage liegt bislang nicht vor. Die Vergabe hängt noch von der Prüfung des Vorstands ab.",
+    "clip": "seminar-07.mp3"
+  },
+  "C1-08": {
+    "questions": [
+      {
+        "text": "Im Gutachten zur Ausstellung heißt es, die räumliche Anordnung sei „nicht ganz unproblematisch“. Auf den folgenden drei Seiten beschreibt die Verfasserin Engstellen, fehlende Sitzplätze und unlesbare Wegweiser. Für die Eröffnung empfiehlt sie einen neuen Rundgang.",
+        "phrase": "nicht ganz unproblematisch",
+        "meaning": "not entirely free of problems",
+        "prompt": "Wie wirkt die Formulierung im Kontext?",
+        "options": [
+          "Sie bescheinigt der Planung kleine Schönheitsfehler ohne Folgen.",
+          "Sie mildert erhebliche Kritik sprachlich ab.",
+          "Sie lobt die Übersichtlichkeit."
+        ],
+        "correct": 1,
+        "feedback": "Die doppelte Verneinung wirkt zurückhaltend. Umfang und Konsequenzen der Kritik verraten ihr Gewicht."
+      },
+      {
+        "text": "Den Termin würde ich nur ungern verschieben. Wenn wir den Seiteneingang öffnen und den Rundgang umkehren, dürften wir die engste Stelle umgehen. An die Beschilderung müssen wir allerdings so oder so noch einmal ran.",
+        "phrase": "so oder so",
+        "meaning": "in any case",
+        "prompt": "Was gilt unabhängig vom gewählten Weg?",
+        "options": [
+          "Die Schilder müssen überarbeitet werden.",
+          "Die Eröffnung wird verschoben.",
+          "Der Seiteneingang bleibt zu."
+        ],
+        "correct": 0,
+        "feedback": "„Dürften“ kennzeichnet eine Vermutung. „So oder so“ macht die Beschilderung zur festen Aufgabe."
+      }
+    ],
+    "write": "Formulieren Sie die Kritik für ein internes Arbeitsprotokoll klar und sachlich.",
+    "speak": "Bitten Sie die Ausstellungsleitung diplomatisch um zwei Änderungen.",
+    "model": "Die Wegeführung verursacht Engpässe. Ein umgekehrter Rundgang könnte Abhilfe schaffen. Unabhängig davon sind die Wegweiser vor der Eröffnung lesbarer zu gestalten.",
+    "clip": "seminar-08.mp3"
+  },
+  "C1-09": {
+    "questions": [
+      {
+        "text": "„Das Archiv ist für alle zugänglich“, titelt die Zeitung. Im Gespräch hatte die Direktorin erklärt, das Archiv sei für alle zugänglich, sofern keine personenbezogenen Schutzfristen entgegenstünden. Für den Lesesaal genügt ein Ausweis.",
+        "phrase": "sofern",
+        "meaning": "provided that",
+        "prompt": "Was ging in der Überschrift verloren?",
+        "options": [
+          "Ein Verbot für Privatpersonen.",
+          "Eine Einschränkung bei der Einsicht in Unterlagen.",
+          "Die Pflicht zum Kauf einer Jahreskarte."
+        ],
+        "correct": 1,
+        "feedback": "Die Bedingung betrifft geschützte Unterlagen. Der Zugang zum Lesesaal ist davon zu unterscheiden."
+      },
+      {
+        "text": "Viele Besucher gehen davon aus, dass sie mit dem Ausweis auch jedes Dokument fotografieren dürfen. Das ist leider ein Missverständnis. Selbst wo die Einsicht erlaubt ist, bedarf es für eine Veröffentlichung mitunter einer gesonderten Genehmigung.",
+        "phrase": "bedarf es",
+        "meaning": "it requires",
+        "prompt": "Welche zusätzliche Unterscheidung ist wichtig?",
+        "options": [
+          "Einsicht und Veröffentlichung unterliegen unterschiedlichen Regeln.",
+          "Wer lesen darf, darf stets veröffentlichen.",
+          "Nur Fotografen brauchen einen Ausweis."
+        ],
+        "correct": 0,
+        "feedback": "„Mitunter“ bedeutet in manchen Fällen. „Bedürfen“ verlangt hier den Genitiv „einer Genehmigung“."
+      }
+    ],
+    "write": "Schreiben Sie einen Hinweis, der Lesesaal, Einsicht und Veröffentlichung auseinanderhält.",
+    "speak": "Beantworten Sie eine telefonische Anfrage nach einem Familienfoto für ein Buch.",
+    "model": "Ein Ausweis ermöglicht den Zutritt zum Lesesaal. Für einzelne Bestände gelten Schutzfristen. Wer ein einsehbares Dokument veröffentlichen möchte, benötigt unter Umständen eine weitere Genehmigung.",
+    "clip": "seminar-09.mp3"
+  },
+  "C1-10": {
+    "questions": [
+      {
+        "text": "Die Hochschule werde den Abendkurs streichen, meldete die Lokalzeitung unter Berufung auf ein internes Papier. In diesem werden drei Sparmodelle durchgespielt. Nur eines sieht den Wegfall des Kurses vor. Die Abstimmung ist für Juni angesetzt. In einem zweiten Modell bliebe das Angebot bei zusammengelegten Gruppen bestehen. Ein drittes sieht die Zusammenarbeit mit der Volkshochschule vor. In einer früheren Fassung hatte die Zeitung den internen Vermerk als Sitzungsprotokoll bezeichnet. An der Sitzung, aus der das Papier stammen soll, war nach Angaben des Senats noch gar nicht über den Haushalt beraten worden.",
+        "phrase": "unter Berufung auf",
+        "meaning": "citing",
+        "prompt": "Welchen Status hat die Streichung?",
+        "options": [
+          "Sie wurde einstimmig beschlossen.",
+          "Sie ist bereits ausgeschlossen.",
+          "Sie ist Bestandteil einer von mehreren Varianten."
+        ],
+        "correct": 2,
+        "feedback": "Ein Szenario in einem Arbeitspapier ist noch kein Beschluss. Der Abstimmungstermin liegt in der Zukunft."
+      },
+      {
+        "text": "Seit heute Morgen bekomme ich Mails von Leuten, die mir schreiben, sie hätten sich extra den Dienstag freigehalten. Einige haben sogar schon um eine andere Schicht gebeten. Ich verstehe also sehr gut, warum sich alle eine klare Antwort wünschen. Ich kann Ihnen heute weder den Fortbestand garantieren noch die Streichung bestätigen. Damit sich Berufstätige trotzdem anmelden können, halten wir bis zur Entscheidung Plätze frei. Gebühren werden erst danach fällig. Eine Reservierung ist noch keine Zusage für einen bestimmten Wochentag. Das möchte ich betonen, weil bei einer Kooperation mit der Volkshochschule auch deren Raumplanung zu berücksichtigen wäre. Sobald der Senat entschieden hat, schreiben wir alle Vorgemerkten persönlich an. Wer sich dann gegen den Kurs entscheidet, dem entstehen durch die Vormerkung keinerlei Kosten.",
+        "phrase": "erst danach fällig",
+        "meaning": "only fall due afterwards",
+        "prompt": "Welche Zusage macht die Hochschule?",
+        "options": [
+          "Sie reserviert vorläufig Plätze.",
+          "Sie verzichtet dauerhaft auf Gebühren.",
+          "Sie führt den Kurs in jedem Fall durch."
+        ],
+        "correct": 0,
+        "feedback": "„Weder … noch“ schließt beide verbindlichen Prognosen aus. Die Reservierung ist eine Übergangslösung."
+      }
+    ],
+    "write": "Schreiben Sie eine Richtigstellung mit Quellenangabe und praktischer Information für Interessierte.",
+    "speak": "Eine Kollegin will die Meldung vollständig dementieren. Erläutern Sie, warum auch das zu weit ginge.",
+    "model": "Anders als berichtet ist über das Kursangebot noch nicht entschieden. Eine Streichung steht im Juni zur Abstimmung. Laut Hochschule können sich Interessierte schon jetzt ohne sofortige Zahlung vormerken lassen.",
+    "clip": "seminar-10.mp3",
+    "extension": "Trennen Sie den tatsächlichen Verfahrensstand vom Eindruck der Zeitungsleser. Welche Planungsunsicherheit bleibt trotz der Reservierung bestehen?"
+  },
+  "C1-11": {
+    "questions": [
+      {
+        "text": "Der Verlag räumt der Autorin ein, Abbildungen nachzureichen, unter der Voraussetzung, dass die Bildrechte bis Monatsende geklärt sind. Für den Text gilt weiterhin der ursprüngliche Abgabetermin. Änderungen am Umfang bedürfen einer neuen Kalkulation.",
+        "phrase": "unter der Voraussetzung, dass",
+        "meaning": "on condition that",
+        "prompt": "Was wurde zugestanden?",
+        "options": [
+          "Eine spätere Lieferung der Bilder bei rechtzeitiger Rechteklärung.",
+          "Ein Aufschub für das gesamte Manuskript.",
+          "Eine kostenlose Erweiterung des Umfangs."
+        ],
+        "correct": 0,
+        "feedback": "Die Bedingung bezieht sich auf die Rechte, der Aufschub nur auf die Abbildungen."
+      },
+      {
+        "text": "Mit dem Text bin ich ohnehin fast durch. Was mir Sorgen macht, sind die Antworten der Museen. Sollte die letzte Genehmigung ausbleiben, würde ich lieber auf zwei Fotos verzichten, als den Druck zu gefährden.",
+        "phrase": "Sollte",
+        "meaning": "should, introducing a condition",
+        "prompt": "Was plant die Autorin für den Fall einer Verzögerung?",
+        "options": [
+          "Den Bildumfang verringern.",
+          "Den Text später liefern.",
+          "Die Fotos ohne Erlaubnis abdrucken."
+        ],
+        "correct": 0,
+        "feedback": "Der uneingeleitete Bedingungssatz mit „sollte“ stellt einen möglichen Fall dar. Die Alternative sichert den Zeitplan."
+      }
+    ],
+    "write": "Bestätigen Sie die Vereinbarung mit Frist, Ausnahme und Ersatzlösung.",
+    "speak": "Der Verlag verlangt Planungssicherheit. Handeln Sie eine letzte Rückmeldefrist aus.",
+    "model": "Der Text geht wie vereinbart ein. Sollten die Nutzungsrechte bis Monatsende ungeklärt bleiben, entfielen die beiden betreffenden Aufnahmen. So bliebe der Drucktermin gewahrt.",
+    "clip": "seminar-11.mp3"
+  },
+  "C1-12": {
+    "questions": [
+      {
+        "text": "Um Rückfragen zu bündeln, will die Verwaltung sämtliche Beratungen auf einen festen Wochentag legen. Das Team begrüßt die Entlastung, gibt aber zu bedenken, dass Ratsuchende mit wechselnden Schichten dann womöglich wochenlang keinen passenden Termin finden.",
+        "phrase": "zu bedenken",
+        "meaning": "asks others to consider",
+        "prompt": "Wie positioniert sich das Team?",
+        "options": [
+          "Es lehnt eine Entlastung ab.",
+          "Es fordert ausschließlich Beratung am Wochenende.",
+          "Es teilt das Ziel, bezweifelt aber die Eignung des Mittels."
+        ],
+        "correct": 2,
+        "feedback": "Das Verb „begrüßen“ gilt dem Ziel. Erst nach „aber“ folgt der Einwand zum Verfahren."
+      },
+      {
+        "text": "Mir wäre schon geholfen, wenn der Tag im Wechsel auf Montag und Donnerstag fiele. Das ließe sich für ein Vierteljahr im Voraus ankündigen. Eine zusätzliche Sprechstunde müsste man dafür gar nicht erst einrichten.",
+        "phrase": "gar nicht erst einrichten",
+        "meaning": "would not even have to set up",
+        "prompt": "Welche Kosten soll der Vorschlag vermeiden?",
+        "options": [
+          "Den Aufwand für einen weiteren Termin pro Woche.",
+          "Eine Verlängerung der Schichten.",
+          "Den Druck eines Kalenders."
+        ],
+        "correct": 0,
+        "feedback": "„Im Wechsel“ bedeutet hier einen Tag je Woche. Der Rhythmus ändert sich, die Zahl der Termine bleibt gleich."
+      }
+    ],
+    "write": "Antworten Sie der Verwaltung mit einer Anerkennung, einem konkreten Risiko und einer Alternative.",
+    "speak": "Überzeugen Sie einen Kollegen, der ständig wechselnde Termine befürchtet.",
+    "model": "Die Bündelung dürfte das Team entlasten. Zu bedenken wäre allerdings die Schichtarbeit vieler Ratsuchender. Ein früh veröffentlichter Wechsel zwischen zwei Wochentagen könnte beide Anliegen verbinden.",
+    "clip": "seminar-12.mp3"
+  },
+  "C1-13": {
+    "questions": [
+      {
+        "text": "Mit der Freigabe des Entwurfs geht die Koordination an die Agentur über. Der Beirat behält sich vor, in begründeten Fällen einzelne Motive abzulehnen. Seine Zustimmung zu jeder redaktionellen Änderung ist hingegen nicht erforderlich.",
+        "phrase": "behält sich vor",
+        "meaning": "reserves the right",
+        "prompt": "Was darf der Beirat weiterhin tun?",
+        "options": [
+          "Die Koordination automatisch übernehmen.",
+          "Jede Textänderung zwingend genehmigen.",
+          "Bestimmte Bilder mit Begründung zurückweisen."
+        ],
+        "correct": 2,
+        "feedback": "Ein vorbehaltenes Eingriffsrecht ist keine allgemeine Genehmigungspflicht."
+      },
+      {
+        "text": "Wenn wir jedes Komma zur Abstimmung stellen, schaffen wir die Frist nie. Lassen Sie uns doch bei strittigen Bildern eine kurze Begründung mitschicken. Dann könnte der Beirat, falls nötig, binnen zweier Werktage reagieren.",
+        "phrase": "falls nötig",
+        "meaning": "if necessary",
+        "prompt": "Welche Regel ist erst ein Vorschlag?",
+        "options": [
+          "Eine Reaktionszeit von zwei Werktagen.",
+          "Das Recht zur Ablehnung eines Motivs.",
+          "Die Freigabe als Beginn der Übergabe."
+        ],
+        "correct": 0,
+        "feedback": "„Könnte“ stellt das Zeitfenster zur Diskussion. Es steht noch nicht im Auftrag."
+      }
+    ],
+    "write": "Erstellen Sie eine Übergabenotiz, in der Beschlossenes und Vorgeschlagenes getrennt stehen.",
+    "speak": "Bitten Sie den Beirat, sich auf eine Antwortfrist festzulegen.",
+    "model": "Die Agentur übernimmt nach Freigabe die Koordination. Das begründete Vetorecht des Beirats bleibt bestehen. Für strittige Motive schlagen wir eine Rückmeldefrist von zwei Werktagen vor.",
+    "clip": "seminar-13.mp3"
+  },
+  "C1-14": {
+    "questions": [
+      {
+        "text": "So nachvollziehbar der Wunsch nach längeren Probenzeiten auch ist, der Mietvertrag gestattet nach zweiundzwanzig Uhr keine Musik. Das Foyer darf anschließend noch eine Stunde für Besprechungen genutzt werden. Der Schlüssel ist beim Verlassen abzugeben.",
+        "phrase": "So nachvollziehbar",
+        "meaning": "however understandable",
+        "prompt": "Welche Tätigkeit bleibt nach zehn erlaubt?",
+        "options": [
+          "Eine öffentliche Aufführung im Foyer.",
+          "Eine kurze Planungssitzung im Foyer.",
+          "Eine leise Musikprobe auf der Bühne."
+        ],
+        "correct": 1,
+        "feedback": "Die vorangestellte Einräumung relativiert das Musikverbot nicht. Die Ausnahme ist an Ort und Tätigkeit gebunden."
+      },
+      {
+        "text": "Wir verlieren am Anfang immer viel Zeit mit dem Aufbau. Könnten die Instrumente schon am Nachmittag geliefert werden, kämen wir mit der regulären Probezeit aus. Ich kläre gern, wer die Lieferung entgegennimmt.",
+        "phrase": "kämen wir mit der regulären Probezeit aus",
+        "meaning": "we would manage within the regular rehearsal time",
+        "prompt": "Was will die Sprecherin verändern?",
+        "options": [
+          "Den Zeitpunkt der Anlieferung.",
+          "Die Dauer des Mietvertrags.",
+          "Die Lautstärke nach zehn."
+        ],
+        "correct": 0,
+        "feedback": "Der irreale Bedingungssatz entwirft eine Lösung innerhalb der bestehenden Zeiten."
+      }
+    ],
+    "write": "Lehnen Sie den Wunsch nach einer Ausnahme freundlich ab und schlagen Sie eine organisatorische Lösung vor.",
+    "speak": "Vereinbaren Sie mit dem Ensemble, wer vor der Probe welche Aufgabe übernimmt.",
+    "model": "So verständlich Ihr Anliegen auch ist, eine spätere Probe lässt der Vertrag nicht zu. Mit einer Lieferung am Nachmittag ließe sich die verfügbare Probenzeit besser nutzen.",
+    "clip": "seminar-14.mp3"
+  },
+  "C1-15": {
+    "questions": [
+      {
+        "text": "Die Personalvertretung stimmt der neuen Sitzordnung auf Probe zu. Bedingung ist ein jederzeit zugänglicher Rückzugsraum für vertrauliche Gespräche. Nach sechs Wochen sollen die Beschäftigten anonym berichten, wie häufig sie vergeblich einen solchen Raum gesucht haben. Die bisherige Raumbuchung verzeichnet nur erfolgreiche Reservierungen. Wer nach mehreren erfolglosen Anläufen auf den Flur ausweicht, taucht in der Statistik nicht auf. Die Datenschutzbeauftragte hat darum gebeten, weder Namen noch Anlass oder Inhalt einzelner Termine zu erfassen. Über die Ausgestaltung der Auswertung sollen sich beide Seiten noch vor dem Umzug einigen.",
+        "phrase": "auf Probe",
+        "meaning": "on a trial basis",
+        "prompt": "Woran soll sich die Verfügbarkeit messen lassen?",
+        "options": [
+          "An erfolglosen Versuchen, einen Raum zu finden.",
+          "An der Gesamtzahl der Beschäftigten.",
+          "An der Zahl vertraulicher Gesprächsinhalte."
+        ],
+        "correct": 0,
+        "feedback": "Das Kriterium erfasst den unerfüllten Bedarf. Der Inhalt einzelner Gespräche spielt keine Rolle."
+      },
+      {
+        "text": "Aus den Buchungen des vergangenen Jahres könnte man schließen, dass wir gar kein Problem haben. Ich selbst habe aber mehrfach gesehen, wie Kolleginnen mit ihren Unterlagen von Tür zu Tür gingen und schließlich unverrichteter Dinge wieder an ihren Schreibtisch zurückkehrten. Ein Raum lässt sich sofort freihalten. Für einen zweiten müssten wir das Archiv verlegen. Ich möchte heute festhalten, ab wann wir das wirklich tun, damit wir in sechs Wochen nicht wieder über die Spielregeln streiten. Es macht nämlich einen Unterschied, ob fünf Leute jeweils einmal Pech hatten oder ob dieselbe Person fast täglich keinen Platz findet. Deshalb würde ich nach der Häufigkeit fragen und die Antwortmöglichkeiten grob abstufen. Eine Zuordnung zu einzelnen Abteilungen halte ich dagegen für entbehrlich. Gerade bei den kleinen Teams könnte man sonst womöglich doch auf die Person schließen.",
+        "phrase": "ab wann",
+        "meaning": "from what point onwards",
+        "prompt": "Was ist noch auszuhandeln?",
+        "options": [
+          "Ein Schwellenwert für den zweiten Raum.",
+          "Der Ort für vertrauliche Protokolle.",
+          "Ein späterer Start für die Befragung."
+        ],
+        "correct": 0,
+        "feedback": "Die Sprecherin möchte die Entscheidungsregel vor dem Versuch vereinbaren. Ein Zahlenwert wird noch nicht genannt."
+      }
+    ],
+    "write": "Entwerfen Sie eine Vereinbarung mit Laufzeit, Messgröße und einem ausdrücklich als Vorschlag markierten Schwellenwert.",
+    "speak": "Vermitteln Sie zwischen dem Wunsch nach Privatsphäre und den Kosten der Archivverlegung.",
+    "model": "Für sechs Wochen steht ein Rückzugsraum bereit. Wir schlagen vor, einen zweiten einzurichten, falls mehr als ein Zehntel der Befragten wiederholt keinen freien Raum findet.",
+    "clip": "seminar-15.mp3",
+    "extension": "Entwerfen Sie eine anonyme Frage, die zwischen einzelnen und wiederholten Schwierigkeiten unterscheidet, ohne kleine Teams identifizierbar zu machen."
+  },
+  "C1-16": {
+    "questions": [
+      {
+        "text": "Bei Inanspruchnahme des Zuschusses ist nach Abschluss der Maßnahme innerhalb von vier Wochen ein Nachweis über die zweckgebundene Verwendung der Mittel vorzulegen. Maßgeblich für die Frist ist der Eingang bei der Förderstelle.",
+        "phrase": "Inanspruchnahme",
+        "meaning": "use of a benefit",
+        "prompt": "Wann beginnt die Frist?",
+        "options": [
+          "Mit der ersten Überweisung.",
+          "Mit der Bewilligung des Zuschusses.",
+          "Mit Abschluss der Maßnahme."
+        ],
+        "correct": 2,
+        "feedback": "„Nach Abschluss“ setzt den Ausgangspunkt. „Eingang“ legt fest, wann die Frist als eingehalten gilt."
+      },
+      {
+        "text": "Ein Foto vom fertigen Garten freut uns natürlich. Für die Abrechnung brauchen wir aber vor allem die Rechnungen. Schicken Sie uns die ruhig digital. Auf dem Postweg geht bisweilen Zeit verloren, die Ihnen dann am Ende fehlt.",
+        "phrase": "am Ende fehlt",
+        "meaning": "is missing when it matters",
+        "prompt": "Warum empfiehlt die Mitarbeiterin die digitale Abgabe?",
+        "options": [
+          "Sie verlängert die Abgabefrist.",
+          "Sie befreit vom Nachweis der Ausgaben.",
+          "Sie verringert das Risiko eines verspäteten Eingangs."
+        ],
+        "correct": 2,
+        "feedback": "„Ruhig“ drückt hier Ermutigung aus. Der Übermittlungsweg ändert die Anforderungen nicht."
+      }
+    ],
+    "write": "Schreiben Sie den Bescheid in drei verständliche Handlungsanweisungen für einen Gartenverein um.",
+    "speak": "Erklären Sie am Telefon, warum ein Foto allein nicht genügt.",
+    "model": "Stellen Sie nach Projektende die Rechnungen zusammen. Senden Sie uns die Belege gern digital. Achten Sie darauf, dass sie spätestens vier Wochen nach Abschluss bei uns eingehen.",
+    "clip": "seminar-16.mp3"
+  },
+  "C1-17": {
+    "questions": [
+      {
+        "text": "Die Werkstatträume dürfen außerhalb der Öffnungszeiten nur von eingewiesenen Mitgliedern genutzt werden. Davon ausgenommen sind die Lackierkabinen, für die ausnahmslos die Anwesenheit einer Aufsicht erforderlich ist. Gäste haben ausschließlich während der Öffnungszeiten Zutritt.",
+        "phrase": "Davon ausgenommen sind",
+        "meaning": "excluded from this are",
+        "prompt": "Darf ein eingewiesenes Mitglied nachts allein lackieren?",
+        "options": [
+          "Ja, die Einweisung ersetzt jede Aufsicht.",
+          "Ja, sofern ein Gast mitkommt.",
+          "Nein, die Kabinen erfordern stets Aufsicht."
+        ],
+        "correct": 2,
+        "feedback": "Die Ausnahme hebt die Erlaubnis zur selbstständigen Nutzung für einen bestimmten Bereich auf."
+      },
+      {
+        "text": "Dass Sie den Kurs schon absolviert haben, sehe ich im System. Für Ihre Begleitung kann ich daraus allerdings keine Berechtigung ableiten. Wenn es Ihnen recht ist, reserviere ich Ihnen beiden für Samstagvormittag einen betreuten Platz während der Öffnungszeit.",
+        "phrase": "Wenn es Ihnen recht ist",
+        "meaning": "if that suits you",
+        "prompt": "Welche Hürde beseitigt der Vorschlag?",
+        "options": [
+          "Die Lackierkabine wird für Gäste gesperrt.",
+          "Betreuung und reguläre Öffnung fallen zusammen.",
+          "Die Begleitung erhält automatisch eine Einweisung."
+        ],
+        "correct": 1,
+        "feedback": "Die Reservierung berücksichtigt sowohl die Zugangszeit für Gäste als auch die Aufsichtspflicht."
+      }
+    ],
+    "write": "Verfassen Sie eine klar gegliederte Antwort auf die Anfrage eines Mitglieds mit Gast.",
+    "speak": "Erklären Sie auf Nachfrage, für wen die Einweisung gilt und wann ein gemeinsamer Besuch möglich ist.",
+    "model": "Ihre Einweisung gilt für Sie persönlich. Gäste dürfen während der Öffnungszeiten mitkommen. Für die Lackierkabine benötigen alle eine Aufsicht, die wir am Samstagvormittag anbieten können.",
+    "clip": "seminar-17.mp3"
+  },
+  "C1-18": {
+    "questions": [
+      {
+        "text": "Die Lieferung erfolgt vorbehaltlich der rechtzeitigen Materialfreigabe in der letzten Maiwoche. Der Auftraggeber erhält spätestens am fünfzehnten Mai eine verbindliche Auskunft über den Liefertermin. Die Montage wird gesondert vereinbart.",
+        "phrase": "vorbehaltlich",
+        "meaning": "subject to",
+        "prompt": "Was ist zeitlich fest zugesagt?",
+        "options": [
+          "Die Materialfreigabe in der letzten Maiwoche.",
+          "Der Abschluss der Montage im Mai.",
+          "Eine verbindliche Terminauskunft bis Mitte Mai."
+        ],
+        "correct": 2,
+        "feedback": "„Vorbehaltlich“ bindet die Lieferung an eine Bedingung. Für die Auskunft wird dagegen eine feste Frist genannt."
+      },
+      {
+        "text": "Ich würde ungern schon jetzt den Saal sperren lassen. Sobald Sie mir den Tag schriftlich bestätigen, setze ich mich mit dem Hausmeister in Verbindung. Bis dahin halte ich zwei Ausweichtermine frei.",
+        "phrase": "setze ich mich mit dem Hausmeister in Verbindung",
+        "meaning": "I will get in touch with the caretaker",
+        "prompt": "Womit wartet die Sprecherin noch?",
+        "options": [
+          "Mit dem Freihalten von Ersatzterminen.",
+          "Mit der Kontaktaufnahme zum Hausmeister.",
+          "Mit der Prüfung des Materials."
+        ],
+        "correct": 1,
+        "feedback": "„Sobald“ verknüpft die Kontaktaufnahme mit der noch ausstehenden Bestätigung."
+      }
+    ],
+    "write": "Bitten Sie um schriftliche Bestätigung und benennen Sie den noch separat zu planenden Schritt.",
+    "speak": "Begründen Sie gegenüber dem Hausmeister, weshalb der Saal noch nicht gesperrt wird.",
+    "model": "Bitte bestätigen Sie den Liefertag wie vereinbart bis zum fünfzehnten Mai schriftlich. Im Anschluss würden wir gern die Montage mit Ihnen abstimmen.",
+    "clip": "seminar-18.mp3"
+  },
+  "C1-19": {
+    "questions": [
+      {
+        "text": "Der Antrag wurde mit der Begründung abgelehnt, der erforderliche Nachweis sei nicht fristgerecht eingegangen. Die Antragstellerin verweist auf eine automatische Eingangsbestätigung vom Vortag. Darin sind zwar die Vorgangsnummer, nicht jedoch die Namen der Anhänge aufgeführt.",
+        "phrase": "verweist auf",
+        "meaning": "refers to",
+        "prompt": "Was belegt die Bestätigung eindeutig?",
+        "options": [
+          "Zum Vorgang ging vor Fristablauf eine Sendung ein.",
+          "Die Behörde hat den Antrag bewilligt.",
+          "Jede angeforderte Anlage wurde geprüft."
+        ],
+        "correct": 0,
+        "feedback": "„Zwar … nicht jedoch“ begrenzt die Beweiskraft der Bestätigung auf den Eingang einer Sendung."
+      },
+      {
+        "text": "Ich kann den Vorgang erneut öffnen und im Übertragungsprotokoll nachsehen. Schicken Sie mir dafür bitte die Nummer. Die Unterlagen noch einmal hochzuladen, wäre zum jetzigen Zeitpunkt wenig hilfreich, weil dabei ein neues Eingangsdatum entstünde.",
+        "phrase": "zum jetzigen Zeitpunkt",
+        "meaning": "at this stage",
+        "prompt": "Warum soll die Antragstellerin zunächst auf einen neuen Upload verzichten?",
+        "options": [
+          "Er würde den ursprünglichen Zeitpunkt nicht belegen.",
+          "Die Behörde besitzt bereits alle Nachweise.",
+          "Die Vorgangsnummer würde ungültig."
+        ],
+        "correct": 0,
+        "feedback": "Ein neuer Zeitstempel beantwortet die Frage nach dem ursprünglichen Eingang nicht."
+      }
+    ],
+    "write": "Bitten Sie schriftlich um erneute Prüfung. Unterscheiden Sie gesicherte Tatsachen und offene Fragen.",
+    "speak": "Nennen Sie am Telefon die vorliegenden Belege und fragen Sie nach dem nächsten Schritt.",
+    "model": "Die Bestätigung belegt den Eingang einer Sendung vor Fristablauf. Ob sie den verlangten Nachweis enthielt, bitte ich anhand des Übertragungsprotokolls unter der angegebenen Vorgangsnummer zu prüfen.",
+    "clip": "seminar-19.mp3"
+  },
+  "C1-20": {
+    "questions": [
+      {
+        "text": "Bei witterungsbedingtem Ausfall der Führung wird der gezahlte Betrag auf Antrag erstattet, es sei denn, die buchende Person hat bereits einen Ersatztermin wahrgenommen. Der Antrag ist bis zum Ende des Folgemonats zu stellen. Bezugspunkt ist der ursprünglich gebuchte Termin. Die Teilnahmebedingungen werden bei der Buchung in einer angehängten Datei verschickt. In der deutlich kürzeren Absage steht bisher lediglich, die Buchung werde automatisch auf den nächsten verfügbaren Termin übertragen. Die Beratungsstelle hat deshalb angeregt, den entscheidenden Hinweis künftig schon in die erste Nachricht über den Ausfall aufzunehmen.",
+        "phrase": "es sei denn",
+        "meaning": "unless",
+        "prompt": "Was schließt eine Erstattung aus?",
+        "options": [
+          "Die tatsächliche Teilnahme am Ersatztermin.",
+          "Das bloße Angebot eines Ersatztermins.",
+          "Ein wetterbedingter Ausfall."
+        ],
+        "correct": 0,
+        "feedback": "„Wahrgenommen“ setzt die Teilnahme voraus. Ein Angebot allein erfüllt diese Bedingung nicht."
+      },
+      {
+        "text": "Die Anrufe häufen sich besonders dann, wenn zwischen dem ausgefallenen Termin und der Ersatzführung mehrere Wochen liegen. Neulich wollte eine Familie erst nach der nächsten Führung entscheiden, ob sie das Angebot wahrnimmt. Zu diesem Zeitpunkt wäre die Frist für die Erstattung allerdings schon vorbei gewesen. Seit wir Ersatztermine automatisch verschicken, glauben viele, sie hätten damit ihren Anspruch verloren. Genau diesen Eindruck sollten wir ausräumen. Ein Beispiel mit einem konkreten Datum würde den Leuten außerdem die Rechnerei ersparen. Wir sollten den Hinweis gleich in die Betreffzeile aufnehmen und in der Nachricht das genaue Fristende nennen. Wer den Ersatztermin bereits wahrgenommen hat, soll natürlich ebenfalls verstehen, weshalb eine Auszahlung dann nicht mehr möglich ist. Mit einem bloßen Verweis auf das Kleingedruckte kommen wir da nicht weiter.",
+        "phrase": "die Rechnerei ersparen",
+        "meaning": "save people the calculation",
+        "prompt": "Welche Verbesserung regt die Sprecherin an?",
+        "options": [
+          "Ersatztermine nur auf Nachfrage versenden.",
+          "Rückzahlungen automatisch vornehmen.",
+          "Die Frist an einem Beispiel verdeutlichen."
+        ],
+        "correct": 2,
+        "feedback": "Die Sprecherin möchte die Regel verständlicher darstellen. Er schlägt keine Änderung des Verfahrens vor."
+      }
+    ],
+    "write": "Verfassen Sie eine kurze Kundeninformation für eine am zwölften März ausgefallene Führung. Erklären Sie Frist und Ausnahme.",
+    "speak": "Eine Besucherin hat einen Ersatztermin erhalten und möchte lieber ihr Geld zurück. Beraten Sie sie.",
+    "model": "Ihre Führung am zwölften März ist wetterbedingt ausgefallen. Sie können bis zum dreißigsten April eine Erstattung beantragen, sofern Sie keine Ersatzführung besucht haben. Das bloße Angebot ändert daran nichts.",
+    "clip": "seminar-20.mp3",
+    "extension": "Vergleichen Sie den Anhang der Buchung mit dem Inhalt der Absage. Wie könnte eine Familie die Erstattungsfrist versäumen, obwohl sie auf einen Ersatztermin wartet?"
+  },
+  "C1-21": {
+    "questions": [
+      {
+        "text": "Nach einer Woche mit täglichen Abrufübungen erinnerten sich die Teilnehmenden an mehr Wortpaare als die Vergleichsgruppe. Eine zweite Prüfung nach drei Monaten steht noch aus. Im Entwurf der Pressemitteilung ist bereits von einem dauerhaften Lernvorteil die Rede.",
+        "phrase": "steht noch aus",
+        "meaning": "put my carefully folded motion back in my pocket",
+        "prompt": "Was ist an der Meldung verfrüht?",
+        "options": [
+          "Die Angabe zur ersten Prüfung.",
+          "Die Erwähnung der Vergleichsgruppe.",
+          "Die Aussage zur Dauer des Effekts."
+        ],
+        "correct": 2,
+        "feedback": "Ein Vorteil nach einer Woche belegt noch keine langfristige Wirkung."
+      },
+      {
+        "text": "Einige wollen den zweiten Termin vorziehen, damit die Ergebnisse rechtzeitig zur Tagung vorliegen. Damit würden wir uns aber um die Antwort auf genau die Frage bringen, auf die es uns ankommt.",
+        "phrase": "auf die es uns ankommt",
+        "meaning": "that matters to us",
+        "prompt": "Warum wehrt sich die Forscherin gegen eine Vorverlegung?",
+        "options": [
+          "Die erste Prüfung müsste wiederholt werden.",
+          "Die Tagung könnte nicht stattfinden.",
+          "Der geplante zeitliche Abstand ginge verloren."
+        ],
+        "correct": 2,
+        "feedback": "„Sich um etwas bringen“ heißt hier, sich selbst eine Erkenntnismöglichkeit zu nehmen."
+      }
+    ],
+    "write": "Verfassen Sie einen vorsichtigen Ergebnisabsatz und grenzen Sie den Untersuchungszeitraum ab.",
+    "speak": "Überzeugen Sie die Tagungsleitung, einen Zwischenbericht zu akzeptieren.",
+    "model": "Der kurzfristige Vorteil beim Wortabruf ist belegt. Inwieweit er nach drei Monaten fortbesteht, wird erst die ausstehende Folgeerhebung zeigen.",
+    "clip": "seminar-21.mp3"
+  },
+  "C1-22": {
+    "questions": [
+      {
+        "text": "Die Seminare mit freiwilliger Schreibberatung weisen weniger Abbrüche auf. Allerdings wurden gerade diesen Gruppen zusätzlich kleinere Räume zugewiesen, wodurch auch die Teilnehmerzahl sank. Die Autorin führt den Rückgang in erster Linie auf die Beratung zurück.",
+        "phrase": "in erster Linie",
+        "meaning": "primarily",
+        "prompt": "Welche Alternative müsste geprüft werden?",
+        "options": [
+          "Auch kleinere Gruppen könnten Abbrüche verhindern.",
+          "Die Beratung wurde erst nach dem Seminar angeboten.",
+          "Die größeren Räume waren unbenutzbar."
+        ],
+        "correct": 0,
+        "feedback": "Neben der Beratung hat sich die Gruppengröße verändert. Beides könnte die Bindung an das Seminar stärken."
+      },
+      {
+        "text": "Hätten wir damals die Plätze unabhängig von der Beratung begrenzt, könnten wir die Effekte jetzt besser auseinanderhalten. Für das kommende Semester schlage ich deshalb vor, jeweils gleich große Gruppen mit und ohne Beratung gegenüberzustellen.",
+        "phrase": "gegenüberzustellen",
+        "meaning": "to compare side by side",
+        "prompt": "Was würde der neue Vergleich verbessern?",
+        "options": [
+          "Alle würden zur Beratung verpflichtet.",
+          "Die Zahl der Abbrüche wäre garantiert null.",
+          "Die Gruppengröße würde konstant gehalten."
+        ],
+        "correct": 2,
+        "feedback": "Der irreale Rückblick „Hätten wir“ erklärt den Konstruktionsfehler. Der Vorschlag korrigiert ihn für die Zukunft."
+      }
+    ],
+    "write": "Formulieren Sie einen methodischen Einwand und schlagen Sie einen verbesserten Vergleich vor.",
+    "speak": "Erklären Sie Studienanfängern den Denkfehler mit einem eigenen Beispiel.",
+    "model": "Wäre allein die Beratung verändert worden, ließe sich ihr Beitrag besser einschätzen. Ein Vergleich gleich großer Gruppen würde zumindest den Einfluss der Teilnehmerzahl begrenzen.",
+    "clip": "seminar-22.mp3"
+  },
+  "C1-23": {
+    "questions": [
+      {
+        "text": "Als „regelmäßig mobil“ gilt in der Studie, wer an mindestens vier Tagen pro Woche das Wohnviertel verlässt. Spaziergänge innerhalb des Viertels fließen nicht in die Auswertung ein. Der Titel des Berichts lautet „Wie viel bewegen wir uns?“",
+        "phrase": "fließen nicht in die Auswertung ein",
+        "meaning": "are not included in the analysis",
+        "prompt": "Wer kann trotz täglicher Bewegung außerhalb der Kategorie bleiben?",
+        "options": [
+          "Eine Person, die täglich auswärts arbeitet.",
+          "Eine Person, die jeden Tag im Viertel joggt.",
+          "Eine Person, die fünfmal pro Woche die Stadt verlässt."
+        ],
+        "correct": 1,
+        "feedback": "Die Kategorie misst Grenzübertritte an verschiedenen Tagen. Körperliche Aktivität ist dafür weder nötig noch ausreichend."
+      },
+      {
+        "text": "Für unsere Verkehrsplanung ist die Definition ausgesprochen nützlich. Mich stört nur, dass die Überschrift eine Aussage zur Fitness nahelegt. Da werden zwei Dinge in einen Topf geworfen, die wir sauber trennen sollten.",
+        "phrase": "in einen Topf geworfen",
+        "meaning": "lumped together",
+        "prompt": "Welche Änderung entspricht der Kritik?",
+        "options": [
+          "Sämtliche Daten verwerfen.",
+          "Fitness anhand von Autofahrten schätzen.",
+          "Den Titel auf Wege aus dem Viertel zuschneiden."
+        ],
+        "correct": 2,
+        "feedback": "„Mich stört nur“ grenzt die Kritik auf die öffentliche Darstellung ein."
+      }
+    ],
+    "write": "Entwerfen Sie einen präziseren Titel und eine kurze Definition für den Methodenanhang.",
+    "speak": "Erläutern Sie, warum dieselben Daten für Verkehr und Gesundheit unterschiedlich nützlich sind.",
+    "model": "Wege über die Viertelgrenze. Erfasst wird, an wie vielen Tagen Menschen ihr Wohnviertel verlassen. Über Dauer oder Intensität körperlicher Bewegung gibt die Kennzahl keine Auskunft.",
+    "clip": "seminar-23.mp3"
+  },
+  "C1-24": {
+    "questions": [
+      {
+        "text": "Eine Betriebsbefragung meldet weniger Pendelverkehr, während der regionale Bahnverbund von volleren Zügen berichtet. Die Befragung erfasst ausschließlich Beschäftigte großer Bürostandorte. In die Zählung der Bahn gehen unter anderem auch Studierende und Ausflügler ein.",
+        "phrase": "unter anderem",
+        "meaning": "among others",
+        "prompt": "Warum können beide Befunde zutreffen?",
+        "options": [
+          "Die erfassten Personengruppen decken sich nur teilweise.",
+          "Die Befragung schließt Büroangestellte aus.",
+          "Der Bahnverbund zählt nur Autofahrer."
+        ],
+        "correct": 0,
+        "feedback": "„Ausschließlich“ verengt die erste Gruppe, „unter anderem“ öffnet die zweite für weitere Reisende."
+      },
+      {
+        "text": "Wir haben außerdem den Fahrplan ausgedünnt. Selbst bei unveränderter Gesamtzahl der Reisenden würden die verbliebenen Züge voller. Ich würde daher die Zahl der Fahrgäste und die Zahl der Verbindungen getrennt ausweisen.",
+        "phrase": "getrennt ausweisen",
+        "meaning": "report separately",
+        "prompt": "Welcher zusätzliche Mechanismus erklärt vollere Züge?",
+        "options": [
+          "Die Befragung wurde eingestellt.",
+          "Es wurden ausschließlich längere Züge eingesetzt.",
+          "Es stehen weniger Verbindungen zur Verfügung."
+        ],
+        "correct": 2,
+        "feedback": "Die Auslastung pro Zug hängt auch vom Angebot ab. Der Konjunktiv beschreibt einen möglichen Verlauf."
+      }
+    ],
+    "write": "Führen Sie beide Befunde in einer kurzen Sachanalyse zusammen und nennen Sie zwei Prüfgrößen.",
+    "speak": "Reagieren Sie auf den Einwand, eine der beiden Quellen müsse falsch sein.",
+    "model": "Rückläufige Pendelwege der befragten Beschäftigten schließen vollere Züge keineswegs aus. Neben der Zusammensetzung der Fahrgäste wäre die Zahl der angebotenen Verbindungen zu berücksichtigen.",
+    "clip": "seminar-24.mp3"
+  },
+  "C1-25": {
+    "questions": [
+      {
+        "text": "Eine Auswertung digitaler Lernkarten berücksichtigt nur Personen, die sämtliche Übungstage abgeschlossen haben. Die Verfasser schließen aus deren guten Ergebnissen, das Programm eigne sich gerade für Lernende mit wenig Zeit. Über die Gründe für den vorzeitigen Abbruch liegen keine Angaben vor. Auffällig ist, dass ein großer Teil der Abbrüche auf den ersten Tag entfällt. An diesem Tag müssen die Teilnehmenden vor Beginn der Übungen ein umfangreiches Profil anlegen. Die Autorengruppe erwägt nun, alle Ausgeschiedenen zu einem halbstündigen Interview einzuladen. Ein Mitglied des Teams warnt, das Interview könne dieselbe Auswahlverzerrung noch verstärken.",
+        "phrase": "liegen keine Angaben vor",
+        "meaning": "no information is available",
+        "prompt": "Welche Schlussfolgerung ist am wenigsten abgesichert?",
+        "options": [
+          "Die Auswertung erfasst nur vollständige Durchläufe.",
+          "Das Programm sei besonders für zeitlich Belastete geeignet.",
+          "Unter den Absolventen wurden gute Ergebnisse beobachtet."
+        ],
+        "correct": 1,
+        "feedback": "Wer aus Zeitmangel früh abbrach, könnte in den Ergebnissen vollständig fehlen."
+      },
+      {
+        "text": "Ich habe nichts gegen ausführliche Interviews. Im Gegenteil, wenn wir verstehen wollen, wie jemand seinen Lerntag organisiert, brauchen wir Raum für Rückfragen. Aber überlegen Sie einmal, wer sich für ein halbstündiges Gespräch meldet, nachdem er schon die Anmeldung zum Kurs abgebrochen hat. Ein längeres Formular würde gerade die Menschen abschrecken, die wir bisher kaum erreichen. Wie wäre es mit einer einzigen freiwilligen Frage beim Ausstieg? Dann hätten wir wenigstens einen Anhaltspunkt, ohne die Hürde weiter zu erhöhen. Wir könnten etwa zwischen Zeitmangel, technischen Schwierigkeiten und anderen Gründen unterscheiden. Eine Antwort sollte ausdrücklich übersprungen werden können. Anschließend könnten wir ausweisen, wie viele Menschen wir mit dieser Frage überhaupt erreicht haben. Den Fehler, von den Antwortenden kurzerhand auf alle Ausgeschiedenen zu schließen, sollten wir kein zweites Mal machen.",
+        "phrase": "weiter zu erhöhen",
+        "meaning": "to raise further",
+        "prompt": "Welche Abwägung prägt den Vorschlag?",
+        "options": [
+          "Übungsdauer gegen Bildschirmgröße.",
+          "Erkenntnisgewinn gegen zusätzlichen Aufwand für Befragte.",
+          "Bessere Noten gegen höhere Kursgebühren."
+        ],
+        "correct": 1,
+        "feedback": "Die kurze Frage soll Hinweise liefern, ohne die Teilnahme durch zusätzlichen Aufwand zu erschweren."
+      }
+    ],
+    "write": "Schreiben Sie ein Gutachten mit einer Stärke, einer Einschränkung und einer umsetzbaren Nachbesserung.",
+    "speak": "Verteidigen Sie eine kurze Ausstiegsbefragung und benennen Sie deren wichtigste Grenze.",
+    "model": "Die Daten dokumentieren das Abschneiden der Absolventen. Zur Eignung bei Zeitmangel sagen sie wenig aus. Eine freiwillige Frage nach dem Abbruchgrund könnte erste Hinweise liefern, bliebe aber ebenfalls selektiv.",
+    "clip": "seminar-25.mp3",
+    "extension": "Erläutern Sie, weshalb der Abbruch am ersten Tag und eine geringe Beteiligung an Interviews zusammenhängen könnten. Welche Bezugsgröße sollte neben Prozentwerten stehen?"
+  },
+  "C1-26": {
+    "questions": [
+      {
+        "text": "„Bei uns wird niemand übergangen“, versicherte der Vorsitzende. Dann verlas er die einstimmig beschlossene Tagesordnung, zu der wir uns, wie er höflich hinzufügte, in der kommenden Sitzung gern äußern dürften. Ich steckte meinen sorgfältig gefalteten Antrag wieder ein.",
+        "phrase": "steckte meinen sorgfältig gefalteten Antrag wieder ein",
+        "meaning": "put my carefully folded motion back in my pocket",
+        "prompt": "Wodurch entsteht die Ironie?",
+        "options": [
+          "Die Sitzung beginnt ungewöhnlich früh.",
+          "Mitsprache wird erst nach dem Beschluss angeboten.",
+          "Der Erzähler kennt die Tagesordnung auswendig."
+        ],
+        "correct": 1,
+        "feedback": "Das Versprechen und die zeitliche Reihenfolge widersprechen einander. Eine ausdrückliche Wertung erübrigt sich."
+      },
+      {
+        "text": "Ich würde die letzte Zeile keinesfalls streichen. Man sieht förmlich, wie die Hand mit dem Papier unter dem Tisch verschwindet. Hieße es stattdessen, ich sei enttäuscht gewesen, ginge für mich der ganze Witz verloren.",
+        "phrase": "ginge für mich der ganze Witz verloren",
+        "meaning": "the whole point would be lost",
+        "prompt": "Was schätzt die Sprecherin an dem Schluss?",
+        "options": [
+          "Der Erzähler nennt sein Gefühl ausdrücklich.",
+          "Der Konflikt wird vollständig gelöst.",
+          "Eine Geste überlässt die Deutung dem Publikum."
+        ],
+        "correct": 2,
+        "feedback": "„Hieße es stattdessen“ entwirft eine schwächere Alternative. Die Geste führt vor, was sonst erklärt würde."
+      }
+    ],
+    "write": "Verfassen Sie eine kurze Interpretation mit zwei Textbelegen.",
+    "speak": "Lesen Sie die Passage erst neutral, dann ironisch. Erläutern Sie Ihre Betonung.",
+    "model": "Das nachträgliche Rederecht entlarvt die versprochene Offenheit als leere Geste. Dass der Erzähler den Antrag wieder einsteckt, zeigt seine Resignation, ohne sie ausdrücklich zu benennen.",
+    "clip": "seminar-26.mp3"
+  },
+  "C1-27": {
+    "questions": [
+      {
+        "text": "Vom Haus meiner Großmutter steht nur noch die Mauer zum Hof. Sie kam mir als Kind so hoch vor, dass ich hinter ihr das Meer vermutete. Heute kann ich über sie hinwegsehen. Ausgerechnet jetzt, da mir nichts mehr die Sicht versperrt, fehlt mir der Horizont.",
+        "phrase": "Ausgerechnet jetzt",
+        "meaning": "now of all times",
+        "prompt": "Wie lässt sich das Schlussbild verstehen?",
+        "options": [
+          "Die Mauer wurde nachweislich erhöht.",
+          "Der freie Blick geht mit einem Verlust an Vorstellungskraft einher.",
+          "Ein Neubau versperrt den Blick."
+        ],
+        "correct": 1,
+        "feedback": "Der Gegensatz zwischen freier Sicht und fehlendem Horizont legt eine übertragene Bedeutung nahe."
+      },
+      {
+        "text": "Beim ersten Lesen dachte ich an den Verlust der Kindheit. Inzwischen höre ich auch eine gewisse Erleichterung heraus. Die Erzählerin muss nicht mehr auf Zehenspitzen stehen. Das eine schließt das andere ja nicht aus.",
+        "phrase": "schließt das andere ja nicht aus",
+        "meaning": "does not rule out the other",
+        "prompt": "Was ändert sich in der zweiten Lesart?",
+        "options": [
+          "Das Meer wird zu einer geografischen Gewissheit.",
+          "Zur Trauer tritt eine mögliche Entlastung.",
+          "Die Kindheit verliert jede Bedeutung."
+        ],
+        "correct": 1,
+        "feedback": "„Auch“ erweitert die Deutung, ohne die erste zurückzunehmen."
+      }
+    ],
+    "write": "Vergleichen Sie beide Lesarten und markieren Sie die Grenze zwischen Text und eigener Deutung.",
+    "speak": "Begründen Sie im Lesekreis, welches Bild Sie am stärksten anspricht.",
+    "model": "Der fehlende Horizont lässt an verlorene Möglichkeiten denken. Dass die Erzählerin mühelos über die Mauer blickt, könnte zugleich Befreiung bedeuten. Ausdrücklich benannt wird keines der Gefühle.",
+    "clip": "seminar-27.mp3"
+  },
+  "C1-28": {
+    "questions": [
+      {
+        "text": "Das Museum wirbt auf einem Plakat mit „Komm mal rüber!“. Im Begleitheft ist dagegen von einer „Einladung zum grenzüberschreitenden Dialog“ die Rede. Beide Formulierungen spielen auf die ehemalige Grenze zwischen den Stadtteilen an.",
+        "phrase": "spielen auf die ehemalige Grenze zwischen den Stadtteilen an",
+        "meaning": "allude to the former boundary",
+        "prompt": "Was leistet „mal“ hier?",
+        "options": [
+          "Es macht die Aufforderung förmlicher.",
+          "Es legt einen festen Termin fest.",
+          "Es lässt die Aufforderung beiläufiger wirken."
+        ],
+        "correct": 2,
+        "feedback": "Als Modalpartikel nimmt „mal“ dem Imperativ etwas von seiner Schärfe. Das Begleitheft verwendet abstrakte Substantive."
+      },
+      {
+        "text": "Wir wollten die Leute an der Haltestelle in zwei Sekunden erreichen. Im Katalog dürfen sie länger verweilen. Dort wäre mir derselbe Spruch, ehrlich gesagt, eine Spur zu salopp.",
+        "phrase": "eine Spur zu salopp",
+        "meaning": "a touch too casual",
+        "prompt": "Woran orientiert sich die Wortwahl?",
+        "options": [
+          "Allein am Alter des Personals.",
+          "An der Lesesituation und der verfügbaren Zeit.",
+          "An einer vorgeschriebenen Höflichkeitsform."
+        ],
+        "correct": 1,
+        "feedback": "Der Gegensatz von Haltestelle und Katalog begründet die Registerwahl mit dem Medium."
+      }
+    ],
+    "write": "Entwerfen Sie je eine Einladung für ein Plakat und einen Förderantrag. Bewahren Sie das Grenzmotiv.",
+    "speak": "Verteidigen Sie das informelle Plakat gegenüber einem skeptischen Förderer.",
+    "model": "Plakat: Komm über die Grenze, gleich um die Ecke! Förderantrag: Die Ausstellung regt die Bewohner beider Stadtteile dazu an, die Geschichte ihrer früheren Trennung gemeinsam zu erkunden.",
+    "clip": "seminar-28.mp3"
+  },
+  "C1-29": {
+    "questions": [
+      {
+        "text": "Im Hörspiel bricht das Gespräch genau dort ab, wo die Tochter nach dem Brief fragt. Eine Minute lang hört man nur den Wasserkocher. Als die Stimmen wieder einsetzen, reden beide über das Wetter. Der Brief wird mit keinem Wort mehr erwähnt.",
+        "phrase": "mit keinem Wort mehr erwähnt",
+        "meaning": "never mentioned again",
+        "prompt": "Was erfahren wir sicher?",
+        "options": [
+          "Die Frage wird im hörbaren Gespräch nicht beantwortet.",
+          "Der Brief wurde verbrannt.",
+          "Die Tochter kennt den Inhalt des Briefes."
+        ],
+        "correct": 0,
+        "feedback": "Die Tonspur lässt eine Lücke. Eine konkrete Handlung während dieser Zeit wäre Spekulation."
+      },
+      {
+        "text": "Wir hatten zunächst eine Antwort aufgenommen. Sie klang in jeder Fassung wie eine Rechtfertigung. Erst als wir sie herausnahmen, kam die Spannung zur Geltung, die zwischen den beiden ohnehin schon da war.",
+        "phrase": "kam die Spannung zur Geltung",
+        "meaning": "the tension came to the fore",
+        "prompt": "Welche Funktion hat die Kürzung laut Regie?",
+        "options": [
+          "Sie macht den bestehenden Konflikt spürbar.",
+          "Sie beweist die Schuld eines Elternteils.",
+          "Sie verkürzt eine technische Störung."
+        ],
+        "correct": 0,
+        "feedback": "Die Antwort lag vor. Die Stille ist eine gestalterische Entscheidung."
+      }
+    ],
+    "write": "Schreiben Sie eine Rezension, die Beobachtung und vermutete Wirkung unterscheidet.",
+    "speak": "Beschreiben Sie der Regie eine alternative Geräuschkulisse und deren Wirkung.",
+    "model": "Der Wasserkocher füllt die Pause, ohne die Frage nach dem Brief zu klären. Gerade der anschließende Wechsel zum Wetter lässt das Schweigen der Figuren umso beredter wirken.",
+    "clip": "seminar-29.mp3"
+  },
+  "C1-30": {
+    "questions": [
+      {
+        "text": "Die Ausstellung zeigt Briefe einer Schneiderin, deren regionale Wendungen in der Übertragung ins heutige Standarddeutsch weitgehend verschwinden. Das Kuratorium erwägt, nur die modernisierte Fassung zu zeigen. Damit, so der Einwand einer Historikerin, ginge ein Stück Zeitgeschichte verloren. Auch die scheinbar nebensächlichen Anreden wechseln je nach Empfänger. So schreibt die Verfasserin an eine Kundin förmlich, verwendet aber gegenüber ihrer Schwester für dieselbe Arbeit eine spöttische Bezeichnung. Die Übertragung gibt beides mit dem neutralen Wort „Auftrag“ wieder. Im Ausstellungsraum reicht die Fläche nur für eine durchgehende Textfassung.",
+        "phrase": "ginge ein Stück Zeitgeschichte verloren",
+        "meaning": "a piece of social history would be lost",
+        "prompt": "Was steht laut Historikerin auf dem Spiel?",
+        "options": [
+          "Die zeitliche Reihenfolge der Briefe.",
+          "Die historische Aussagekraft der Sprachform.",
+          "Der rechtliche Besitz der Briefe."
+        ],
+        "correct": 1,
+        "feedback": "Die Kritik bezieht sich auf das Wie des Schreibens. Auch die Wortwahl kann historische Information tragen."
+      },
+      {
+        "text": "Im ersten Entwurf sollten sich die Gäste mit einem Vergrößerungsglas über die Briefe beugen. Das hat auf den Fotos wunderbar ausgesehen. Als wir es mit einer Schulklasse ausprobiert haben, merkte man aber schnell, dass die Größe der Buchstaben nur einen Teil des Problems ausmacht. Nicht alle können die Handschrift entziffern. Wir könnten einzelne Stellen einsprechen lassen und daneben eine gut lesbare Übertragung anbieten. So müsste niemand auf den Klang des Originals verzichten, nur weil das Schriftbild ungewohnt ist. Mir wäre dabei wichtig, die Aufnahmen als heutige Lesungen zu kennzeichnen. Wir wissen schließlich nicht, wie die Schneiderin tatsächlich gesprochen hat. Die regionalen Wendungen können wir aus den Briefen übernehmen. Eine vermeintlich authentische Stimme aus der Vergangenheit sollten wir den Gästen dagegen nicht vorspiegeln.",
+        "phrase": "auf den Klang des Originals verzichten",
+        "meaning": "forgo the sound of the original",
+        "prompt": "Welche Barriere soll die Aufnahme abbauen?",
+        "options": [
+          "Schwierigkeiten mit dem Schriftbild.",
+          "Fehlende Angaben zum Datum.",
+          "Zu hohe Eintrittspreise."
+        ],
+        "correct": 0,
+        "feedback": "Vorlesen macht die historischen Formulierungen akustisch zugänglich. Die heutige Fassung hilft beim Verständnis."
+      }
+    ],
+    "write": "Legen Sie dem Kuratorium ein begründetes Konzept mit zwei Zugängen zu den Briefen vor.",
+    "speak": "Stellen Sie das Konzept in einer Minute vor und reagieren Sie auf den Einwand, zwei Fassungen seien verwirrend.",
+    "model": "Die modernisierte Fassung erleichtert den Einstieg. Daneben sollten ausgewählte Passagen im ursprünglichen Wortlaut zu hören sein. Eindeutige Beschriftungen helfen, historische Stimme und heutige Übertragung auseinanderzuhalten.",
+    "clip": "seminar-30.mp3",
+    "extension": "Begründen Sie mit dem Beispiel der Anrede, was eine neutrale Übertragung verdecken kann. Wie vermeiden Sie den Eindruck einer historischen Tonaufnahme?"
+  },
+  "C1-31": {
+    "questions": [
+      {
+        "text": "Die Stadt verteilt Freikarten für das Theater nach dem Zeitpunkt der Online-Bestellung. Pro Haushalt sind zwei Karten vorgesehen. Obwohl das Angebot allen gleichermaßen offensteht, geht ein Großteil der Karten an wenige Straßenzüge mit besonders guter Netzanbindung.",
+        "phrase": "allen gleichermaßen offensteht",
+        "meaning": "is equally open to everyone",
+        "prompt": "Welcher Einwand liegt nahe?",
+        "options": [
+          "Es gibt keine Obergrenze pro Haushalt.",
+          "Die Vergabe kann schnelle Verbindungen begünstigen.",
+          "Der Eintritt ist für bestimmte Straßen teurer."
+        ],
+        "correct": 1,
+        "feedback": "Die Reihenfolge macht Geschwindigkeit relevant. Der räumliche Zusammenhang allein beweist die Ursache jedoch nicht."
+      },
+      {
+        "text": "Warum lassen wir die Anmeldung nicht drei Tage laufen und losen anschließend aus? Wer keine Verbindung hat, könnte sich in der Bücherei eintragen lassen. Natürlich wäre damit noch nicht gewährleistet, dass am Ende jedes Viertel vertreten ist.",
+        "phrase": "wäre damit noch nicht gewährleistet",
+        "meaning": "this would still not guarantee",
+        "prompt": "Welche Grenze erkennt die Sprecherin an?",
+        "options": [
+          "Die Registrierung müsste sofort schließen.",
+          "Ein Losverfahren sichert keine geografische Verteilung.",
+          "Einträge in der Bücherei wären ausgeschlossen."
+        ],
+        "correct": 1,
+        "feedback": "„Noch nicht gewährleistet“ schränkt die Reichweite der Lösung ein."
+      }
+    ],
+    "write": "Verfassen Sie eine Stellungnahme zum Vergabeverfahren mit einem Verbesserungsvorschlag.",
+    "speak": "Verteidigen Sie die Verlosung, ohne ihre Wirkung zu überschätzen.",
+    "model": "Ein mehrtägiges Anmeldefenster mit anschließender Verlosung würde den Zeitdruck mindern. Eine Anlaufstelle vor Ort könnte den Zugang zusätzlich erleichtern. Die Verteilung nach Vierteln bliebe zu beobachten.",
+    "clip": "seminar-31.mp3"
+  },
+  "C1-32": {
+    "questions": [
+      {
+        "text": "Wer sein Dach begrünt, erhält nach Vorlage der bezahlten Rechnung einen Zuschuss. Der Fonds war zuletzt binnen weniger Tage ausgeschöpft. Mieterverbände wenden ein, die Förderung komme vor allem denen zugute, die größere Beträge vorstrecken könnten.",
+        "phrase": "komme vor allem denen zugute",
+        "meaning": "primarily benefits those",
+        "prompt": "Welche Hürde wird angesprochen?",
+        "options": [
+          "Ein Verbot begrünter Mietshäuser.",
+          "Die notwendige Vorfinanzierung.",
+          "Eine nachträgliche Kürzung der Rechnungen."
+        ],
+        "correct": 1,
+        "feedback": "„Bezahlt“ und „vorstrecken“ weisen auf die zeitliche Lücke zwischen Ausgabe und Erstattung hin."
+      },
+      {
+        "text": "Ein Vorschuss wäre denkbar. Wir müssten allerdings regeln, wie wir das Geld zurückbekommen, falls eine Maßnahme gar nicht umgesetzt wird. Eine direkte Zahlung an den Fachbetrieb käme ebenfalls infrage.",
+        "phrase": "käme ebenfalls infrage",
+        "meaning": "would also be an option",
+        "prompt": "Welches Risiko nennt die Verwaltung?",
+        "options": [
+          "Geld könnte für ein nicht ausgeführtes Vorhaben ausgezahlt werden.",
+          "Die Dächer könnten zu früh fertig sein.",
+          "Der Fonds wäre nicht mehr gefragt."
+        ],
+        "correct": 0,
+        "feedback": "„Falls“ kennzeichnet einen möglichen Ausfall. Eine Direktzahlung wird als Alternative erwogen."
+      }
+    ],
+    "write": "Vergleichen Sie Vorschuss und Direktzahlung unter den Gesichtspunkten Zugang und Kontrolle.",
+    "speak": "Stellen Sie der Verwaltung eine Rückfrage, die für Haushalte mit wenig Geld entscheidend ist.",
+    "model": "Ein Vorschuss entlastet Haushalte frühzeitig, erfordert jedoch Regeln für die Rückforderung. Zahlt die Stadt nach bestätigter Ausführung direkt an den Betrieb, entfällt die Vorleistung für den geförderten Anteil.",
+    "clip": "seminar-32.mp3"
+  },
+  "C1-33": {
+    "questions": [
+      {
+        "text": "Ein geplanter Radweg soll den Markt umgehen. Der Entwurf verspricht kürzere Fahrzeiten und weniger Konflikte an den Ständen. Einige Händler fürchten Umsatzeinbußen. Ausgerechnet der Fahrradkurierverband fordert einen langsameren Abschnitt am Markt statt der Umfahrung.",
+        "phrase": "Ausgerechnet",
+        "meaning": "of all groups, unexpectedly",
+        "prompt": "Warum wirkt die Forderung überraschend?",
+        "options": [
+          "Der Verband betreibt alle Marktstände.",
+          "Der Entwurf verbietet Lieferungen.",
+          "Von Kurieren würde man eher Interesse an kurzen Fahrzeiten erwarten."
+        ],
+        "correct": 2,
+        "feedback": "„Ausgerechnet“ verweist auf eine enttäuschte Erwartung. Der Grund für die Forderung steht noch aus."
+      },
+      {
+        "text": "Für jemanden, der quer durch die Stadt fährt, mag die neue Strecke schneller sein. Wir müssen aber an den Ständen ausliefern. Wenn wir dafür zweimal absteigen und die Ware über den Platz tragen, ist der Zeitgewinn schnell dahin.",
+        "phrase": "schnell dahin",
+        "meaning": "quickly gone",
+        "prompt": "Welcher Unterschied ist entscheidend?",
+        "options": [
+          "Die Kuriere benutzen keine Fahrräder.",
+          "Morgens wird jede Straße gesperrt.",
+          "Durchgangsverkehr und Lieferverkehr haben verschiedene Ziele."
+        ],
+        "correct": 2,
+        "feedback": "Das Ziel der Fahrt bestimmt, ob die Umfahrung eine Abkürzung darstellt."
+      }
+    ],
+    "write": "Formulieren Sie eine Planungsvariante, die Durchfahrt und Anlieferung getrennt berücksichtigt.",
+    "speak": "Halten Sie einen kurzen Redebeitrag aus Sicht einer Markthändlerin, die auch an Sicherheit denkt.",
+    "model": "Die Umfahrung könnte den Durchgangsverkehr aufnehmen. Für Lieferungen wäre ergänzend ein zeitlich begrenzter Zugang bei Schrittgeschwindigkeit zu prüfen, damit die Stände erreichbar bleiben.",
+    "clip": "seminar-33.mp3"
+  },
+  "C1-34": {
+    "questions": [
+      {
+        "text": "Ein Unternehmen bietet an, die Pflege des Parks für fünf Jahre zu übernehmen. Im Gegenzug möchte es dort an zwölf Tagen jährlich Veranstaltungen ausrichten. Laut Entwurf bleibt der Park grundsätzlich frei zugänglich. Ob das auch für Veranstaltungstage gilt, wird nicht ausgeführt.",
+        "phrase": "grundsätzlich frei zugänglich",
+        "meaning": "generally accessible free of restrictions",
+        "prompt": "Was sollte vor Vertragsabschluss geklärt werden?",
+        "options": [
+          "Wer nach fünf Jahren Eigentümer aller Bäume wird.",
+          "Ob der Park bereits verkauft wurde.",
+          "Ob an Veranstaltungstagen Zugangsbeschränkungen gelten."
+        ],
+        "correct": 2,
+        "feedback": "„Grundsätzlich“ lässt Ausnahmen zu. Der Entwurf benennt deren Umfang nicht."
+      },
+      {
+        "text": "Es reicht mir nicht, wenn man weiterhin bis zum Tor kommt. Auch der Weg zur Schule muss offen bleiben. Über eine zeitweilige Sperrung der Festwiese ließe sich reden, solange die Wege benutzbar bleiben.",
+        "phrase": "ließe sich reden",
+        "meaning": "could be discussed",
+        "prompt": "Wo zeigt die Sprecherin Verhandlungsspielraum?",
+        "options": [
+          "Bei der vollständigen Schließung des Parks.",
+          "Beim dauerhaften Wegfall des Schulwegs.",
+          "Bei einer begrenzten Sperrung der Wiese."
+        ],
+        "correct": 2,
+        "feedback": "Die Formulierung öffnet eine Möglichkeit unter der Bedingung, dass die Wege frei bleiben."
+      }
+    ],
+    "write": "Entwerfen Sie eine Vertragsklausel mit einer klar begrenzten Ausnahme.",
+    "speak": "Erläutern Sie auf einer Bürgerversammlung die Grenze zwischen Zugang zum Park und Durchquerbarkeit.",
+    "model": "An höchstens zwölf Veranstaltungstagen pro Jahr darf die Festwiese vorübergehend gesperrt werden. Die Eingänge und der durchgehende Schulweg bleiben jederzeit öffentlich zugänglich.",
+    "clip": "seminar-34.mp3"
+  },
+  "C1-35": {
+    "questions": [
+      {
+        "text": "Die Stadt möchte den Wochenmarkt vom Samstag auf den Freitag verlegen. Für die Betriebe würde sich so die Anlieferung vereinfachen. Eine Befragung vor Ort ergab jedoch, dass ein Drittel der Kundschaft freitags arbeitet. Über die Arbeitszeiten der übrigen Haushaltsmitglieder ist nichts bekannt. Die Befragung fand ausschließlich an zwei trockenen Samstagen im Juni statt. Ein späterer Marktbeginn am Freitag wurde dabei nicht erwähnt. Der Bus, der den Markt mit den umliegenden Dörfern verbindet, fährt am Freitagabend seltener als am Samstagvormittag. Für einen befristeten Versuch wäre die Stadt bereit, eine zusätzliche Rückfahrt zu finanzieren.",
+        "phrase": "ist nichts bekannt",
+        "meaning": "nothing is known",
+        "prompt": "Was darf aus dem Anteil nicht abgeleitet werden?",
+        "options": [
+          "Dass ein Teil der Kunden freitags arbeitet.",
+          "Dass genau ein Drittel der Einkäufe ausfallen würde.",
+          "Dass die Befragung vor Ort stattfand."
+        ],
+        "correct": 1,
+        "feedback": "Berufstätigkeit allein sagt nichts über mögliche Einkaufszeiten oder Vertretungen aus."
+      },
+      {
+        "text": "Für den frühen Freitag spricht aus unserer Sicht vor allem die gemeinsame Anlieferung mit den Geschäften am Platz. Allerdings nützt mir das wenig, wenn viele meiner Stammkunden erst gegen sechs aus dem Büro kommen. Ein später Freitagsmarkt wäre für uns machbar, vorausgesetzt, wir können die Kühlwagen bis zum Abend nutzen. Das müssten wir erst mit dem Verleih klären. Auf einen Versuch ließe ich mich ein, auf Dauer möchte ich mich noch nicht festlegen. Zum Vergleich sollten wir uns auch die Zahl der Stände ansehen. Wenn es an einem der Freitage stark regnet und die Hälfte der Betriebe zu Hause bleibt, sagen die Besucherzahlen allein wenig aus. Und noch etwas: Die zusätzliche Busfahrt sollte im Kassenbericht als Aufwand auftauchen. Sonst sieht der Versuch günstiger aus, als er für die Stadt tatsächlich ist.",
+        "phrase": "auf Dauer",
+        "meaning": "in the long run",
+        "prompt": "Wozu ist die Händlerin bereit?",
+        "options": [
+          "Zu einem befristeten Versuch unter einer Bedingung.",
+          "Zum Verzicht auf Kühlung.",
+          "Zur sofortigen dauerhaften Verlegung."
+        ],
+        "correct": 0,
+        "feedback": "„Vorausgesetzt“ nennt die betriebliche Bedingung. „Noch nicht festlegen“ begrenzt die Dauer der Zusage."
+      }
+    ],
+    "write": "Verfassen Sie eine Beschlussvorlage mit Probezeit, Voraussetzung und zwei messbaren Kriterien.",
+    "speak": "Fassen Sie als Sitzungsleitung beide Interessen zusammen und legen Sie einen Zeitpunkt für die Auswertung fest.",
+    "model": "Sofern die Kühlung gesichert ist, regen wir vier späte Freitagsmärkte an. Danach sollten Besucherzahlen und Lieferkosten mit vier vergleichbaren Samstagen abgeglichen werden, bevor der Rat dauerhaft entscheidet.",
+    "clip": "seminar-35.mp3",
+    "extension": "Erklären Sie, wie Wetter, Zahl der Stände und die zusätzliche Busfahrt den Vergleich beeinflussen könnten. Benennen Sie eine verbleibende Unsicherheit."
+  },
+  "C1-36": {
+    "questions": [
+      {
+        "text": "Im Gespräch ist ein gemeinsamer Einkauf der Schulkantinen. Die Preisnachlässe greifen erst ab einer wöchentlichen Mindestmenge. Kleine Betriebe könnten sich zwar zu Liefergemeinschaften zusammenschließen, hätten dann aber zusätzliche Fahrten zu koordinieren. Eine Zusage steht noch aus.",
+        "phrase": "steht noch aus",
+        "meaning": "is still pending",
+        "prompt": "Wovon hängt der Preisvorteil unmittelbar ab?",
+        "options": [
+          "Von der Zahl der Küchenfenster.",
+          "Von der wöchentlichen Abnahmemenge.",
+          "Allein vom Sitz des Betriebs."
+        ],
+        "correct": 1,
+        "feedback": "„Erst ab“ kennzeichnet eine notwendige Schwelle. Die gemeinsame Bestellung allein sichert den Rabatt nicht."
+      },
+      {
+        "text": "Wir rechnen bisher nur mit dem Preis auf der Rechnung. Wenn die Ware erst in einem zentralen Lager sortiert und dann wieder verteilt werden muss, gehören auch diese Stunden in die Rechnung. Sonst sparen wir womöglich nur auf dem Papier.",
+        "phrase": "nur auf dem Papier",
+        "meaning": "only on paper",
+        "prompt": "Welche Ergänzung wird verlangt?",
+        "options": [
+          "Die Mindestmenge streichen.",
+          "Ausschließlich den Listenpreis vergleichen.",
+          "Den Arbeitsaufwand der Verteilung einrechnen."
+        ],
+        "correct": 2,
+        "feedback": "Die zweite Verwendung von „Rechnung“ bezeichnet eine Gesamtkalkulation, nicht das Rechnungsdokument."
+      }
+    ],
+    "write": "Verdichten Sie die Informationen zu einer Entscheidungshilfe mit genau drei Sätzen.",
+    "speak": "Erklären Sie dem Elternrat in dreißig Sekunden, warum ein Rabatt keine Ersparnis garantiert.",
+    "model": "Ein gemeinsamer Einkauf könnte ab einer Mindestmenge günstiger werden. Zusagen der Lieferbetriebe fehlen noch. Vor einer Entscheidung sind Sortier- und Verteilkosten gegenzurechnen.",
+    "clip": "seminar-36.mp3"
+  },
+  "C1-37": {
+    "questions": [
+      {
+        "text": "Die neue Software verringert laut Verwaltung die Bearbeitungszeit pro Antrag. Im selben Quartal sind die Rückstände dennoch gewachsen. Gleichzeitig wurde der Kreis der Antragsberechtigten erweitert. Wie viele Anträge deshalb zusätzlich eingingen, lässt sich bislang nicht ermitteln.",
+        "phrase": "lässt sich bislang nicht ermitteln",
+        "meaning": "cannot yet be determined",
+        "prompt": "Welche Erklärung ist mit den Angaben vereinbar?",
+        "options": [
+          "Die Software hat den Anspruch auf Förderung eingeführt.",
+          "Der Zugang neuer Anträge könnte die schnellere Bearbeitung übersteigen.",
+          "Die Bearbeitungszeit pro Antrag ist zwingend gestiegen."
+        ],
+        "correct": 1,
+        "feedback": "Eine kürzere Dauer pro Fall und ein größerer Bestand können gleichzeitig auftreten. Die Ursache bleibt ungeklärt."
+      },
+      {
+        "text": "Zu Beginn haben wir mehrere Kolleginnen für Schulungen freigestellt. Inzwischen sind fast alle wieder am Platz. Ich würde erst einmal sehen wollen, wie viele Fälle wir bei voller Besetzung innerhalb eines Monats bewältigen.",
+        "phrase": "innerhalb eines Monats bewältigen",
+        "meaning": "can handle within a month",
+        "prompt": "Welchen zeitweiligen Einfluss nennt die Mitarbeiterin?",
+        "options": [
+          "Weniger Personal in der laufenden Bearbeitung.",
+          "Eine monatliche Schließung des Amts.",
+          "Eine dauerhafte Kürzung der Stellen."
+        ],
+        "correct": 0,
+        "feedback": "„Inzwischen“ und „zu Beginn“ unterscheiden Einführungsphase und laufenden Betrieb."
+      }
+    ],
+    "write": "Schreiben Sie eine Antwort auf die Schlagzeile „Schnellere Software macht Amt langsamer“.",
+    "speak": "Verlangen Sie in einer Besprechung zwei Zahlen, mit denen sich Ihre Erklärung prüfen ließe.",
+    "model": "Die Rückstände erlauben keinen direkten Rückschluss auf das Tempo der Software. Zu prüfen wären die Zahl neu eingehender Anträge und die monatlich abgeschlossenen Fälle nach Ende der Schulungen.",
+    "clip": "seminar-37.mp3"
+  },
+  "C1-38": {
+    "questions": [
+      {
+        "text": "Das Gutachten zur Raumakustik empfiehlt, schallabsorbierende Flächen vorrangig an der Decke anzubringen. Eine höhere Sprachverständlichkeit sei selbst bei gleichbleibendem Geräuschpegel zu erwarten, da der Nachhall abnehme. Eine vollständige Abschirmung benachbarter Gruppen sei damit nicht verbunden.",
+        "phrase": "sei damit nicht verbunden",
+        "meaning": "would not result from this",
+        "prompt": "Welcher Effekt wird erwartet?",
+        "options": [
+          "Die Gruppen müssen leiser sprechen.",
+          "Nebenräume werden vollständig schalldicht.",
+          "Gesprochenes wird trotz ähnlicher Lautstärke klarer."
+        ],
+        "correct": 2,
+        "feedback": "Der geringere Nachhall verbessert das Verstehen. Eine allgemeine Lärmsenkung wird nicht zugesagt."
+      },
+      {
+        "text": "Die Eltern fragen vor allem, ob ihre Kinder die Lehrerin in der letzten Reihe verstehen werden. Mit einer Tabelle voller Messwerte werden wir sie kaum erreichen. Vielleicht spielen wir ihnen einfach zwei Aufnahmen zum direkten Vergleich vor.",
+        "phrase": "zum direkten Vergleich",
+        "meaning": "for a direct comparison",
+        "prompt": "Was soll die Demonstration leisten?",
+        "options": [
+          "Die erwartete Wirkung hörbar machen.",
+          "Einen garantierten Erfolg für jedes Kind beweisen.",
+          "Die Messwerte als falsch entlarven."
+        ],
+        "correct": 0,
+        "feedback": "Die Aufnahmen übersetzen eine abstrakte Aussage in einen Höreindruck. Sie ersetzen keinen Wirksamkeitsnachweis."
+      }
+    ],
+    "write": "Formulieren Sie eine Elterninformation ohne die Fachwörter „schallabsorbierend“ und „Sprachverständlichkeit“.",
+    "speak": "Kündigen Sie die beiden Aufnahmen an und erklären Sie, worauf die Eltern achten sollen.",
+    "model": "Die neue Decke soll verhindern, dass Stimmen lange nachklingen. Dadurch könnten Kinder die Lehrerin auch hinten besser verstehen. Gespräche am Nachbartisch werden weiterhin zu hören sein.",
+    "clip": "seminar-38.mp3"
+  },
+  "C1-39": {
+    "questions": [
+      {
+        "text": "Ein Kulturhaus plant, Eintrittspreise nach Selbsteinschätzung zu staffeln. Wer mehr zahlt, trägt günstigere Karten mit. Die Kalkulation setzt voraus, dass mindestens ein Viertel der Gäste freiwillig den höchsten Tarif wählt. Erfahrungswerte aus dem eigenen Haus fehlen bislang.",
+        "phrase": "fehlen bislang",
+        "meaning": "are lacking so far",
+        "prompt": "Was ist die zentrale ungesicherte Annahme?",
+        "options": [
+          "Alle Gäste können den günstigsten Preis bezahlen.",
+          "Der höchste Tarif ist gesetzlich vorgeschrieben.",
+          "Genügend Gäste wählen freiwillig den höchsten Preis."
+        ],
+        "correct": 2,
+        "feedback": "Die Kalkulation hängt von einem bestimmten Anteil ab. Aus dem eigenen Haus liegen dazu keine Beobachtungen vor."
+      },
+      {
+        "text": "Ich werbe seit Monaten für dieses Modell. Trotzdem würde ich es zurückziehen, wenn wir die Lücke nur durch weniger Veranstaltungen schließen könnten. Damit würden wir genau den Zugang beschneiden, den wir eigentlich erleichtern wollten.",
+        "phrase": "erleichtern wollten",
+        "meaning": "intended to make easier",
+        "prompt": "Wo zieht die Befürworterin eine Grenze?",
+        "options": [
+          "Bei einer Kürzung des Angebots zur Finanzierung.",
+          "Bei einem vorläufigen Versuch.",
+          "Bei jeder freiwilligen Mehrzahlung."
+        ],
+        "correct": 0,
+        "feedback": "Das eigene Ziel liefert den Einwand gegen eine mögliche Folge des Modells."
+      }
+    ],
+    "write": "Verfassen Sie ein Plädoyer, das den stärksten Einwand ernst nimmt und eine Abbruchbedingung enthält.",
+    "speak": "Reagieren Sie auf die Behauptung, ein Kurswechsel wäre ein Eingeständnis des Scheiterns.",
+    "model": "Eine freie Tarifwahl könnte Zugangsbarrieren senken. Sie wäre jedoch zu überdenken, falls die Einnahmen dauerhaft nur für ein kleineres Programm reichen. Deshalb plädiere ich für eine befristete Erprobung mit gesicherter Reserve.",
+    "clip": "seminar-39.mp3"
+  },
+  "C1-40": {
+    "questions": [
+      {
+        "text": "Das Stadtarchiv plant, private Zeitzeugeninterviews frei im Netz bereitzustellen. Die damaligen Einwilligungen beziehen sich überwiegend auf die Nutzung im Lesesaal. Eine nachträgliche Kontaktaufnahme dürfte bei einem Teil der Befragten scheitern. Die Projektgruppe warnt, eine Auswahl nach Erreichbarkeit könne das historische Bild einseitig verzerren. Gerade unter den ersten Gesprächspartnern finden sich viele ehemalige Beschäftigte eines inzwischen aufgelösten Betriebs, die nach der Schließung weggezogen sind. Ihre Stimmen würden in einer rein nach Erreichbarkeit zusammengestellten Sammlung vermutlich seltener vorkommen als die der später befragten Führungskräfte. Zugleich haben sich mehrere Angehörige für eine Veröffentlichung ausgesprochen, weil sie weit entfernt wohnen. Das Archiv verfügt im ersten Jahr nur über Mittel für die Erschließung eines Teils der Sammlung. Eine Bürgerinitiative schlägt deshalb vor, die meistnachgefragten Aufnahmen zuerst zu bearbeiten.",
+        "phrase": "einseitig verzerren",
+        "meaning": "skew in one direction",
+        "prompt": "Welche zwei Anliegen geraten in Spannung?",
+        "options": [
+          "Eintrittspreise und Öffnungszeiten.",
+          "Technische Tonqualität und Länge der Interviews.",
+          "Einwilligung zur Veröffentlichung und Vielfalt der überlieferten Stimmen."
+        ],
+        "correct": 2,
+        "feedback": "Die Erreichbarkeit beeinflusst möglicherweise, wessen Stimme online vertreten ist. Zugleich ist der ursprüngliche Nutzungsrahmen begrenzt."
+      },
+      {
+        "text": "Als ich zum ersten Mal im Lesesaal saß, wusste ich gar nicht, wonach ich suchen sollte. Der Name des Betriebs tauchte im Verzeichnis nur am Rande auf. Von den Gesprächen mit den Leuten aus der Nachtschicht erfuhr ich rein zufällig, als eine Mitarbeiterin an meinem Tisch vorbeikam. Genau deshalb bin ich skeptisch, wenn die Zahl der bisherigen Anfragen zum Maßstab für die Auswahl werden soll. Was niemand findet, wird auch niemand bestellen. Mir fehlt in der Debatte eine Zwischenlösung. Wir könnten zunächst einen sorgfältig geprüften Katalog ins Netz stellen, ohne die Aufnahmen selbst freizugeben. Wer dann nur die online verfügbaren Stimmen auswertet, müsste allerdings erfahren, nach welchen Kriterien diese Auswahl zustande kam. Nun höre ich oft, mit einer Liste sei den weit entfernt lebenden Familien wenig geholfen. Das stimmt. Man könnte ihnen aber zunächst eine Beratung anbieten und im Einzelfall prüfen, welche Form der Nutzung die damalige Vereinbarung zulässt. Auch ein Katalog verlangt Sorgfalt. In einer kleinen Gemeinde kann unter Umständen schon die Kombination aus Beruf und Jahreszahl genügen, um eine Person zu erkennen. Ich würde deshalb mit wenigen, gemeinsam geprüften Einträgen beginnen und die Erfahrungen veröffentlichen, bevor wir das Verfahren auf den gesamten Bestand übertragen.",
+        "phrase": "nach welchen Kriterien",
+        "meaning": "by what criteria",
+        "prompt": "Welche Bedingung stellt die Sprecherin an eine spätere Teilauswahl?",
+        "options": [
+          "Alle Aufnahmen müssen sofort ins Netz.",
+          "Die Auswahlgrundlage muss nachvollziehbar sein.",
+          "Der Lesesaal muss geschlossen werden."
+        ],
+        "correct": 1,
+        "feedback": "Katalogeintrag und Veröffentlichung des Tons sind getrennte Schritte. Transparenz soll Fehlinterpretationen vorbeugen."
+      }
+    ],
+    "write": "Schreiben Sie eine Empfehlung an den Kulturausschuss. Wägen Sie Zugang, Einwilligung und Auswahlverzerrung ab. Begründen Sie ein gestuftes Vorgehen und eine Grenze Ihres Vorschlags. Gehen Sie auch darauf ein, weshalb die bisherige Nachfrage ein problematischer Maßstab sein könnte.",
+    "speak": "Verteidigen Sie den Plan in zwei Minuten. Reagieren Sie anschließend auf den Einwand, ein Katalog allein schaffe noch keinen gleichberechtigten Zugang.",
+    "model": "Dem Kulturausschuss empfehle ich, die Sammlung schrittweise zu erschließen. Maßgeblich für die Reihenfolge sollte dabei die Vielfalt der überlieferten Erfahrungen sein. Die bisherige Nachfrage allein wäre ein problematischer Maßstab. Wie der Bericht aus dem Lesesaal zeigt, kann eine geringe Zahl von Anfragen gerade darauf zurückgehen, dass der betreffende Bestand kaum zu finden ist.\n\nIn einem ersten Schritt sollte das Archiv deshalb gemeinsam mit Vertreterinnen und Vertretern unterschiedlicher Beschäftigtengruppen einen kleinen, öffentlich zugänglichen Katalog erproben. Vor der Freigabe wäre jeder Eintrag daraufhin zu prüfen, ob sich aus scheinbar harmlosen Einzelangaben Rückschlüsse auf Personen ziehen lassen. Parallel dazu müsste das Archiv klären, für welche Aufnahmen die vereinbarte Nutzung auch eine Veröffentlichung im Internet umfasst.\n\nDass sich die ehemaligen Beschäftigten des Betriebs womöglich schwerer erreichen lassen als frühere Führungskräfte, spricht gegen eine Auswahl nach dem bloßen Eingang neuer Einwilligungen. Ein begleitender Bericht sollte offenlegen, welche Gruppen in der digitalen Auswahl unterrepräsentiert sind und welche Schritte unternommen wurden, um sie zu erreichen.\n\nEin Katalog allein überwindet die räumliche Entfernung für Angehörige allerdings nicht. Ihnen sollte das Archiv eine Beratung zu den im Einzelfall zulässigen Zugangswegen anbieten. Nach einem halben Jahr könnte der Ausschuss anhand der Rückmeldungen und der noch bestehenden Lücken entscheiden, ob zusätzliche Mittel vorrangig für die Kontaktaufnahme oder für die digitale Bereitstellung eingesetzt werden sollten. So bliebe die Auswahl überprüfbar, ohne den vereinbarten Schutz der Befragten preiszugeben.",
+    "clip": "seminar-40.mp3",
+    "extension": "Entkräften Sie den Einwand, ein öffentlicher Katalog sei grundsätzlich unbedenklich. Entwickeln Sie eine Schutzmaßnahme für kleine Gemeinden."
+  },
+  "B1-W1": {
+    "questions": [
+      {
+        "text": "Ihr Paket liegt bis Freitag in der Filiale am Markt. Bitte bringen Sie Ihren Ausweis mit. Wenn eine andere Person die Sendung für Sie abholt, braucht sie zusätzlich eine schriftliche Vollmacht.",
+        "phrase": "schriftliche Vollmacht",
+        "meaning": "written authorisation",
+        "prompt": "Was muss eine Freundin zusätzlich mitbringen?",
+        "options": [
+          "Eine Kopie der Rechnung.",
+          "Eine schriftliche Erlaubnis.",
+          "Die alte Verpackung."
+        ],
+        "correct": 1,
+        "feedback": "„Zusätzlich“ bedeutet, dass der Ausweis allein für die Freundin nicht reicht."
+      },
+      {
+        "text": "Am Freitag arbeite ich bis sechs. Ich kann aber morgen in der Mittagspause zur Post gehen. Leg mir bitte heute Abend den unterschriebenen Zettel in den Briefkasten.",
+        "phrase": "in den Briefkasten",
+        "meaning": "in the letterbox",
+        "prompt": "Wann möchte die Freundin zur Post?",
+        "options": [
+          "Morgen Mittag.",
+          "Freitag nach sechs.",
+          "Heute Abend."
+        ],
+        "correct": 0,
+        "feedback": "Heute Abend braucht sie den Zettel. Zur Post geht sie erst am nächsten Tag."
+      }
+    ],
+    "write": "Schreiben Sie Ihrer Freundin, was Sie vorbereiten und wann Sie es ihr bringen.",
+    "speak": "Erklären Sie am Schalter, warum Sie ein Paket für jemand anderen abholen.",
+    "model": "Danke für deine Hilfe! Ich unterschreibe die Vollmacht und lege sie dir heute Abend in den Briefkasten. Denk morgen bitte auch an deinen Ausweis.",
+    "clip": "seminar-41.mp3"
+  },
+  "B1-W2": {
+    "questions": [
+      {
+        "text": "Der Deutschkurs trifft sich diese Woche ausnahmsweise im Rathaus. Der Raum in der Schule bekommt neue Fenster. Ab nächster Woche findet der Kurs wieder in der Schule statt, beginnt dann aber eine halbe Stunde früher.",
+        "phrase": "ausnahmsweise",
+        "meaning": "as an exception",
+        "prompt": "Was ändert sich ab nächster Woche?",
+        "options": [
+          "Die Anfangszeit.",
+          "Die Lehrkraft.",
+          "Die Dauer des Kurses."
+        ],
+        "correct": 0,
+        "feedback": "„Ausnahmsweise“ begrenzt den Ortswechsel auf diese Woche. Die frühere Zeit gilt erst danach."
+      },
+      {
+        "text": "Ich habe gerade mit der Lehrerin gesprochen. Heute geht es wie immer um sieben los. Wir treffen uns um Viertel vor sieben direkt vor dem Rathaus. Dann können wir gemeinsam den Raum suchen.",
+        "phrase": "gemeinsam den Raum suchen",
+        "meaning": "look for the room together",
+        "prompt": "Wann ist der Treffpunkt?",
+        "options": [
+          "Um achtzehn Uhr dreißig.",
+          "Um achtzehn Uhr fünfundvierzig.",
+          "Um neunzehn Uhr fünfzehn."
+        ],
+        "correct": 1,
+        "feedback": "„Viertel vor sieben“ liegt fünfzehn Minuten vor dem Beginn."
+      }
+    ],
+    "write": "Schreiben Sie der Gruppe eine Nachricht mit dem heutigen Treffpunkt und der Änderung ab nächster Woche.",
+    "speak": "Ein neuer Teilnehmer steht vor der Schule. Erklären Sie ihm die Situation.",
+    "model": "Wir treffen uns heute um Viertel vor sieben vor dem Rathaus. Nächste Woche sind wir wieder in der Schule. Der Kurs beginnt dann schon um halb sieben.",
+    "clip": "seminar-42.mp3"
+  },
+  "B1-W3": {
+    "questions": [
+      {
+        "text": "Ihre Lampe ist innerhalb von zwei Jahren kostenlos reparierbar. Bitte schicken Sie uns zuerst ein Foto des Schadens und die Bestellnummer. Senden Sie die Lampe erst zurück, wenn Sie von uns ein Versandetikett erhalten haben.",
+        "phrase": "ein Versandetikett",
+        "meaning": "a shipping label",
+        "prompt": "Was tun Sie zuerst?",
+        "options": [
+          "Ein Foto und die Bestellnummer schicken.",
+          "Die Lampe sofort zurückschicken.",
+          "Eine neue Lampe bestellen."
+        ],
+        "correct": 0,
+        "feedback": "„Erst wenn“ bedeutet, dass die Rücksendung warten muss."
+      },
+      {
+        "text": "Wir haben Ihr Foto bekommen. Das Glas können Sie leicht selbst wechseln. Wir schicken Ihnen gern ein neues Glas. Wenn Sie die Lampe lieber einschicken möchten, bekommen Sie morgen das Etikett per E-Mail.",
+        "phrase": "per E-Mail",
+        "meaning": "by email",
+        "prompt": "Welche Alternative zur Rücksendung gibt es?",
+        "options": [
+          "Ein Ersatzglas selbst einsetzen.",
+          "Ein neues Foto bezahlen.",
+          "Die Lampe im Laden abholen."
+        ],
+        "correct": 0,
+        "feedback": "„Selbst wechseln“ heißt hier, das kaputte Glas durch ein neues zu ersetzen."
+      }
+    ],
+    "write": "Wählen Sie eine der beiden Möglichkeiten und begründen Sie Ihre Entscheidung in einer kurzen E-Mail.",
+    "speak": "Rufen Sie beim Kundenservice an und fragen Sie nach der Lieferzeit.",
+    "model": "Vielen Dank für Ihre Antwort. Bitte schicken Sie mir ein neues Glas, da ich die Lampe täglich brauche. Wann kann ich mit der Lieferung rechnen?",
+    "clip": "seminar-43.mp3"
+  },
+  "B1-W4": {
+    "questions": [
+      {
+        "text": "Am Sonntag essen wir ab zwölf gemeinsam im Hof. Jede Familie bringt etwas zu essen mit. Tische sind vorhanden, aber bitte denken Sie an eigene Teller und Besteck. Bei Regen können wir den Saal im Erdgeschoss nutzen.",
+        "phrase": "denken Sie an eigene Teller und Besteck",
+        "meaning": "remember to bring your own plates and cutlery",
+        "prompt": "Was stellt der Veranstalter bereit?",
+        "options": [
+          "Ein warmes Essen.",
+          "Geschirr für alle.",
+          "Tische."
+        ],
+        "correct": 2,
+        "feedback": "„Vorhanden“ bedeutet, dass die Tische schon da sind. Für Geschirr und Essen sorgen die Gäste."
+      },
+      {
+        "text": "Leider ist der Saal jetzt doch nicht frei. Falls es regnet, verschieben wir das Essen um eine Woche. Am Samstagabend geben wir euch Bescheid. Schaut dann bitte in die Gruppe.",
+        "phrase": "geben wir euch Bescheid",
+        "meaning": "we will let you know",
+        "prompt": "Was ist bei Regen jetzt geplant?",
+        "options": [
+          "Ein Essen im Erdgeschoss.",
+          "Eine endgültige Absage.",
+          "Ein neuer Termin eine Woche später."
+        ],
+        "correct": 2,
+        "feedback": "„Jetzt doch nicht“ korrigiert die frühere Nachricht. Die Entscheidung fällt Samstagabend."
+      }
+    ],
+    "write": "Schreiben Sie einer Familie, was sie mitbringen soll und wo sie die letzte Information findet.",
+    "speak": "Erklären Sie einem Nachbarn die Änderung und bieten Sie ihm Hilfe an.",
+    "model": "Bringt bitte etwas zu essen, Teller und Besteck mit. Der Saal ist leider belegt. Schaut am Samstagabend in die Gruppe, denn bei Regen treffen wir uns erst eine Woche später.",
+    "clip": "seminar-44.mp3"
+  },
+  "B2-W1": {
+    "questions": [
+      {
+        "text": "An zwei Tagen pro Woche dürfen Beschäftigte außerhalb des Büros arbeiten. Für Tätigkeiten außerhalb Deutschlands ist im Voraus eine gesonderte Genehmigung einzuholen. Die Teilnahme an der monatlichen Teamsitzung vor Ort bleibt verpflichtend.",
+        "phrase": "im Voraus",
+        "meaning": "in advance",
+        "prompt": "Was gilt für einen Arbeitstag im Ausland?",
+        "options": [
+          "Er ist grundsätzlich verboten.",
+          "Er muss vorher eigens genehmigt werden.",
+          "Er ersetzt den Termin vor Ort."
+        ],
+        "correct": 1,
+        "feedback": "Die allgemeine Erlaubnis für zwei Tage umfasst die zusätzliche Genehmigung nicht."
+      },
+      {
+        "text": "Von meiner Seite spricht nichts gegen deinen Aufenthalt in Wien. Nur fällt die Teamsitzung diesmal auf den Donnerstag statt auf Mittwoch. Plane deine Rückreise bitte so, dass du rechtzeitig vor Ort bist.",
+        "phrase": "rechtzeitig vor Ort bist",
+        "meaning": "are there in time",
+        "prompt": "Was hat sich geändert?",
+        "options": [
+          "Der Ort der Reise.",
+          "Die Zahl der erlaubten Arbeitstage.",
+          "Der Tag der Teamsitzung."
+        ],
+        "correct": 2,
+        "feedback": "„Statt“ kennzeichnet den Ersatz des alten Termins durch Donnerstag."
+      }
+    ],
+    "write": "Beantragen Sie die Genehmigung für zwei Tage in Wien und bestätigen Sie Ihre Anwesenheit zur Sitzung.",
+    "speak": "Ein Kollege versteht die Zustimmung der Teamleitung als endgültige Genehmigung. Klären Sie den Unterschied.",
+    "model": "Für Montag und Dienstag beantrage ich die Genehmigung, von Wien aus zu arbeiten. Ich reise am Mittwoch zurück, damit ich am Donnerstag vor Ort teilnehmen kann.",
+    "clip": "seminar-45.mp3"
+  },
+  "B2-W2": {
+    "questions": [
+      {
+        "text": "Anbieter A berechnet für einen Kurs pauschal sechshundert Euro. Bei Anbieter B fallen pro Person vierzig Euro an, mindestens jedoch vierhundert Euro pro Gruppe. Bei beiden Angeboten sind die Materialien im Preis enthalten.",
+        "phrase": "im Preis enthalten",
+        "meaning": "included in the price",
+        "prompt": "Wann kosten beide Kurse gleich viel?",
+        "options": [
+          "Bei zwanzig Personen.",
+          "Bei zehn Personen.",
+          "Bei fünfzehn Personen."
+        ],
+        "correct": 2,
+        "feedback": "Fünfzehn mal vierzig ergibt sechshundert. Bei zehn Personen gilt der Mindestpreis von vierhundert Euro."
+      },
+      {
+        "text": "Bisher liegen zwölf feste Zusagen vor. Vier weitere Personen entscheiden sich erst nächste Woche. Da wir uns heute festlegen müssen, würde ich das Angebot wählen, bei dem wir selbst bei voller Gruppe im Rahmen des Budgets bleiben. Mehr als sechshundert Euro haben wir nicht.",
+        "phrase": "im Rahmen des Budgets bleiben",
+        "meaning": "stay within budget",
+        "prompt": "Welches Angebot begrenzt das finanzielle Risiko?",
+        "options": [
+          "Beide sind bei jeder Teilnehmerzahl gleich günstig.",
+          "Angebot B mit seinem Mindestpreis.",
+          "Angebot A mit seinem Festpreis."
+        ],
+        "correct": 2,
+        "feedback": "Mit sechzehn Personen würde B 640 Euro kosten. Die Untergrenze ist keine Obergrenze."
+      }
+    ],
+    "write": "Erläutern Sie in einer Nachricht den Preisvorteil bei zwölf Personen und das Risiko bei sechzehn.",
+    "speak": "Verteidigen Sie die teurere Wahl bei der aktuellen Zahl der Zusagen.",
+    "model": "Bei zwölf Teilnehmenden wäre B mit 480 Euro günstiger. Sollten alle Interessierten kommen, läge B jedoch über unserem Budget. Daher empfehle ich den Festpreis von A.",
+    "clip": "seminar-46.mp3"
+  },
+  "B2-W3": {
+    "questions": [
+      {
+        "text": "Wegen der Bauarbeiten beginnt die Warenanlieferung derzeit schon um sechs Uhr. Die Hausverwaltung hat zugesichert, nach Abschluss der Arbeiten zur bisherigen Lieferzeit zurückzukehren. Einen genauen Termin konnte sie noch nicht nennen.",
+        "phrase": "nach Abschluss der Arbeiten",
+        "meaning": "once work is complete",
+        "prompt": "Was ist offen?",
+        "options": [
+          "Das Datum der Rückkehr zur alten Lieferzeit.",
+          "Ob die frühere Regelung wieder gelten soll.",
+          "Ob es überhaupt Bauarbeiten gibt."
+        ],
+        "correct": 0,
+        "feedback": "Die Rückkehr ist zugesagt. Der Zeitpunkt hängt vom Ende der Arbeiten ab."
+      },
+      {
+        "text": "Den Lieferwagen selbst hören wir kaum. Was uns weckt, sind die leeren Kisten, die im Hof aufeinandergestellt werden. Wenn das wenigstens erst nach sieben geschähe, wäre uns schon geholfen.",
+        "phrase": "wäre uns schon geholfen",
+        "meaning": "that alone would help us",
+        "prompt": "Welche Maßnahme würde die Anwohner vorerst entlasten?",
+        "options": [
+          "Einen leiseren Lieferwagen anschaffen.",
+          "Leere Kisten später stapeln.",
+          "Die Straße vollständig sperren."
+        ],
+        "correct": 1,
+        "feedback": "Der Wunsch richtet sich gezielt auf das Stapeln der Kisten, nicht auf die Fahrt."
+      }
+    ],
+    "write": "Schlagen Sie der Verwaltung eine Zwischenlösung vor und bitten Sie um eine Rückmeldung.",
+    "speak": "Verhandeln Sie mit dem Lieferdienst über eine Änderung, die den Betrieb möglichst wenig stört.",
+    "model": "Bis die regulären Lieferzeiten wieder gelten, könnten die leeren Kisten erst nach sieben Uhr gestapelt werden. Bitte teilen Sie uns mit, ob sich das einrichten lässt.",
+    "clip": "seminar-47.mp3"
+  },
+  "B2-W4": {
+    "questions": [
+      {
+        "text": "Nach einem Kommunikationstraining fühlten sich achtzig Prozent der Befragten sicherer im Kundenkontakt. Die Zahl der Beschwerden blieb im ersten Monat unverändert. Die Geschäftsführung will anhand der Ergebnisse entscheiden, ob sie das Training fortsetzt.",
+        "phrase": "anhand der Ergebnisse",
+        "meaning": "on the basis of the results",
+        "prompt": "Welche Wirkung lässt sich direkt aus der Befragung ablesen?",
+        "options": [
+          "Eine kürzere Gesprächsdauer.",
+          "Eine höhere wahrgenommene Sicherheit.",
+          "Ein Rückgang der Beschwerden."
+        ],
+        "correct": 1,
+        "feedback": "„Fühlten sich“ kennzeichnet eine Selbsteinschätzung. Daraus folgt keine messbare Veränderung bei Kunden."
+      },
+      {
+        "text": "Wir haben diesen Monat fast doppelt so viele Gespräche geführt wie sonst. Wenn die Zahl der Beschwerden gleich bleibt, ist das eigentlich erfreulich. Ich würde vor einer Entscheidung die Beschwerden ins Verhältnis zur Zahl der Gespräche setzen.",
+        "phrase": "ins Verhältnis zur Zahl der Gespräche setzen",
+        "meaning": "relate to the number of conversations",
+        "prompt": "Was möchte die Sprecherin vergleichen?",
+        "options": [
+          "Den Anteil der Gespräche mit Beschwerden.",
+          "Die Anzahl der Kurstage.",
+          "Die Länge einzelner Beschwerden."
+        ],
+        "correct": 0,
+        "feedback": "Bei mehr Gesprächen kann die Beschwerdequote trotz gleichbleibender absoluter Zahl sinken."
+      }
+    ],
+    "write": "Formulieren Sie eine Empfehlung zur Fortsetzung. Nennen Sie die Stärke der Daten und eine offene Frage.",
+    "speak": "Erklären Sie, warum eine niedrigere Quote noch keinen Beweis für die Wirkung des Trainings liefert.",
+    "model": "Das gestiegene Sicherheitsgefühl spricht für eine Fortsetzung auf Probe. Auch die Beschwerdequote könnte gesunken sein. Ob dies am Training liegt, sollten wir über mehrere Monate prüfen.",
+    "clip": "seminar-48.mp3"
+  }
+}

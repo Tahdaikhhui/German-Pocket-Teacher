@@ -1,10 +1,12 @@
+import { seminars } from "./seminar-index.js";
 import { get, set, h, finished, lessonURL } from "./core.js";
 
 const base = "/German-Pocket-Teacher/",
   day = 86400000;
-const idPattern = /^(?:start-\d\d|[AB][12]-\d\d|[a-z]+(?:-[a-z]+)?-[12])$/;
+const idPattern = /^(?:C1-\d{2}|B[12]-W[1-4]|start-\d\d|[AB][12]-\d\d|[a-z]+(?:-[a-z]+)?-[12])$/;
 const valid = (n) => Number.isSafeInteger(n) && n >= 0;
 export function unitLink(id) {
+  if (id.startsWith("C1-") || id.includes("-W")) return seminars.find(x=>x.id===id)?.url || base+"courses/";
   return id.startsWith("start-") ? base + "pre-a1/?unit=" + id : lessonURL(id);
 }
 export function recall(id) {
@@ -70,7 +72,7 @@ export function activity() {
       if (
         id.startsWith("start-")
           ? get("foundation:done:" + id, false)
-          : /^[AB]/.test(id)
+          : /^[ABC]/.test(id)
             ? finished(id)
             : get("scene:" + id, {}).done === true
       )

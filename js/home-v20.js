@@ -24,6 +24,7 @@ export async function academyHome() {
   if (existing) mountWelcome(landscape);
   const study = await journey(),
     { current, complete, all } = study,first=suggested(study);
+  const c1 = first.level === "C1";
   const action =
     complete === all.length
       ? "Review lessons"
@@ -34,7 +35,7 @@ export async function academyHome() {
   frame.innerHTML = `<section class="landscape">
  <img class="scenery" srcset="${base}assets/alpine-express-sm.webp 800w, ${base}assets/alpine-express.webp 1774w" sizes="(max-width: 760px) 106vw, (min-width: 1350px) 880px, 66vw" src="${base}assets/alpine-express.webp" width="1774" height="887" fetchpriority="high" alt="">
  <div class="welcome">
- <div class="kicker"><i class="flag-de"></i> German from Pre-A1 to B2</div>
+ <div class="kicker"><i class="flag-de"></i> German from Pre-A1 to C1</div>
  <h1>Learn German,<br><em>at your own pace.</em></h1>
  <p>${current||first!==study.first ? `<b>${first.level} · ${h(first.title)}</b><br>${h(first.goal||first.plan?.outcome)}` : "Build confidence with guided lessons, everyday conversations and exam practice."}</p>
  <div class="ctas"><a class="button primary" id="gpt-start" href="${first.url}">${action} ${arrow}</a><a class="button" href="${base}planner/">${icon("calendar")} My study plan</a></div>
@@ -45,8 +46,8 @@ export async function academyHome() {
  ${stageList(study)}
  ${current ? `<a class="today" href="${base}insights/"><b>${complete} of ${all.length} lessons complete</b>${meter(complete, all.length, "Lessons")} My progress ${arrow}</a>` : ""}
  </section>
- ${practiceLink()}
- <section class="landing" id="skills"><div class="heading"><h2>Practise a skill</h2><a href="${base}daily/">Daily practice ${arrow}</a></div><div class="toolgrid">${tools.map(([name, path, g, sub]) => `<a href="${path==="certification"?exams(activeLevel()):base+path+"/?level="+activeLevel()}"><i>${icon(g, 24)}</i><div><b>${name}</b><small>${path==="certification"&&activeLevel().startsWith("B")?"Practise "+activeLevel()+" exam modules":sub}</small></div></a>`).join("")}</div></section>`;
+ ${c1?`<div class="practice-invite"><a href="${base}courses/C1/">Browse C1 lessons</a><a href="${base}courses/C1/?practice=phrases">Review C1 phrases</a><a href="${base}academy/?review=1">Mistake notebook</a></div>`:practiceLink()}
+ <section class="landing" id="skills"><div class="heading"><h2>Practise a skill${c1 ? " · A1–B2" : ""}</h2><a href="${base}daily/">Daily practice ${arrow}</a></div><div class="toolgrid">${tools.map(([name, path, g, sub]) => `<a href="${path==="certification"?exams(activeLevel()):base+path+"/?level="+activeLevel()}"><i>${icon(g, 24)}</i><div><b>${name}</b><small>${path==="certification"&&activeLevel().startsWith("B")?"Practise "+activeLevel()+" exam modules":sub}</small></div></a>`).join("")}</div></section>`;
   // Keep one copy of the tram and its working link, even during a slow start.
   const topics = root.querySelector(".city");
   if (topics) {

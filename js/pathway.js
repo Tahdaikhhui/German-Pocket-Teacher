@@ -24,13 +24,16 @@ import {
 } from "./journey.js";
 import { object } from "./objects.js";
 export async function courses() {
+  if (path[1] === "C1" || (["B1","B2"].includes(path[1]) && new URLSearchParams(location.search).has("workshop"))) {
+    return (await import("./seminars.js")).openSeminars(path[1]);
+  }
   const study = await journey(),
     l = level(path[1]),
     el = $("#app");
   if (!path[1]) {
     el.innerHTML =
       sectionHead(
-        "Pre-A1 – B2",
+        "Pre-A1 – C1",
         "Choose your level",
         "Start with letters and sounds or pick up at a familiar level. Every lesson is open to you.",
       ) +
@@ -69,6 +72,7 @@ export async function courses() {
   el.innerHTML = `<section class="route-head"><div>${object(l)}<div><span class="eyebrow">${l} · ${focus[l]}</span><h1>${names[l]}</h1><p>${levelGoals[l]}</p></div></div>
  <div class="jump"><b>${count} of ${total} lessons complete</b>${meter(count, total, l)}<a class="button primary" href="${next.url}">${count === total ? "Review" : count ? "Continue" : "Start"} lesson ${next.id.split("-")[1]} ${arrow}</a></div></section>
  ${levelTabs(l, courseURL)}
+ ${l.startsWith("B")?`<div class="practice-invite"><a href="${base}courses/${l}/?workshop=all">Four new ${l} workshops · read, listen and respond ${arrow}</a>${l==="B2"?`<a href="${base}courses/C1/">Continue to C1 ${arrow}</a>`:""}</div>`:""}
  <div class="practice-invite"><a href="${base}academy/?level=${l}">${l} modules and challenges ${arrow}</a></div>${practiceLink(l)}
  <div class="course-layout"><div><div class="sectionline"><h2>Guided lessons</h2><label class="field"><input id="findLesson" type="search" placeholder="Find a lesson" aria-label="Find a lesson"></label></div><div id="sequence"></div></div>
  <aside><section class="paper"><h2>Skill practice</h2>${skills

@@ -143,7 +143,8 @@ header.innerHTML = `<div class="top">${brand}<nav aria-label="Main" class="mainn
    .map(([name, g]) => `<div><b>${name}</b>${anchors(g)}</div>`)
    .join("")}<div>${anchors(extra)}</div></div>
  <div class="dropdown" hidden id="settings"><b>Study settings</b>
- <label>Practice level<select id="preferred">${Object.keys(names)
+ <a href="${base}courses/C1/">Advanced German · C1</a>
+ <label>Practice tools · A1–B2<select id="preferred">${Object.keys(names)
    .slice(1)
    .map((l) => `<option>${l}</option>`)
    .join("")}</select></label>

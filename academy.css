@@ -79,6 +79,11 @@
   --tint: #f1ebfc;
   --bright: #ccafff;
 }
+[data-stage="C1"] {
+  --tone: #095b65;
+  --tint: #dcf5f4;
+  --bright: #89e7df;
+}
 [data-stage="B2"] {
   --tone: #a33d2f;
   --tint: #fee9e4;
@@ -682,8 +687,8 @@ body:not(:has(.mast)) > main {
 }
 .stages {
   display: grid;
-  gap: 16px;
-  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
 }
 .station {
   padding: 17px 20px 20px;
@@ -777,6 +782,7 @@ body:not(:has(.mast)) > main {
     width: 40px;
   }
   .stages {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 10px;
   }
   .station {

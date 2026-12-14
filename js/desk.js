@@ -40,7 +40,7 @@ export function desk(study) {
       keys.some((k) => /^(event|review|answer-v10|academy):/.test(k)) ||
       Object.hasOwn(names, p.level);
   if (!known)
-    return `<section class="desk31 start31" aria-label="Find your starting point"><div>${icon("map", 22)}<div><b>Where should I begin?</b><small>Start with sounds, choose a level or try a short self-check.</small></div></div><div class="actions"><a href="${campus}?start=1">Find my level ${arrow}</a><a href="${campus}">Browse 23 modules ${arrow}</a></div></section>`;
+    return `<section class="desk31 start31" aria-label="Find your starting point"><div>${icon("map", 22)}<div><b>Where should I begin?</b><small>Start with sounds, choose a level or try a short self-check.</small></div></div><div class="actions"><a href="${campus}?start=1">Find my level ${arrow}</a><a href="${campus}">Browse 31 modules ${arrow}</a></div></section>`;
   const days = Array.from({ length: 7 }, (_, i) => {
     const d = new Date();
     d.setDate(d.getDate() - 6 + i);
@@ -64,7 +64,7 @@ export function desk(study) {
           ? "Next unfinished lesson in your plan."
           : "Next unfinished lesson on your path.";
   const l = u.level;
-  return `<section class="desk31 day31" aria-label="Your study day"><div><span class="cap31">Today${mins ? " · " + mins + " min plan" : ""}</span><b>${h(u.title)}</b><small>${reason}</small><a href="${campus}?level=${l}">${l} modules ${arrow}</a></div>
+  return `<section class="desk31 day31" aria-label="Your study day"><div><span class="cap31">Today${mins ? " · " + mins + " min plan" : ""}</span><b>${h(u.title)}</b><small>${reason}</small><a href="${l==="C1"?base+"courses/C1/":campus+"?level="+l}">${l} modules ${arrow}</a></div>
  <div><span class="cap31">Last 7 days</span><b>${days.filter(Boolean).length} active days · ${study.complete} lessons complete</b><div class="week31" aria-hidden="true">${days.map((x) => `<i class="${x ? "active" : ""}"></i>`).join("")} </div><a href="${base}insights/">My progress ${arrow}</a></div>
  <div><span class="cap31">From memory</span><b>${due ? due + " due for review" : "Review and practise"}</b><small>${a.later} correct on a later review</small><a href="${campus}?review=1">Mistake notebook ${arrow}</a></div></section>`;
 }

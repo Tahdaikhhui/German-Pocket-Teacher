@@ -12,6 +12,7 @@ import {
 } from "./core.js";
 import { speakOnSite, stopGerman } from "./voice-v182.js";
 import { earTraining, linesOf } from "./ear-training.js";
+import { seminarAudio, bindSeminarAudio } from "./seminar-audio.js";
 import { activity, visit, check, unitLink } from "./recall.js?v=academy31";
 import { base, names } from "./journey.js";
 const app = $("#app"),
@@ -274,10 +275,14 @@ async function review(units) {
     const { id, k, miss } = entry;
     const scene = units.find((x) => [x.id + "-1", x.id + "-2"].includes(id)),
       r = scene?.rounds[Number(id.slice(-1)) - 1];
-    let q, source;
+    let q, source, seminar;
     if (r) {
       q = { prompt: r.question, options: r.options, correct: r.answer };
       source = link(scene, Number(id.slice(-1)));
+    } else if (id.startsWith("C1-") || id.includes("-W")) {
+      seminar = (await data("seminars"))[id];
+      q = seminar?.questions[k];
+      source = unitLink(id);
     } else {
       const pack = await data(
           id.startsWith("start-") ? "foundation-v16" : "lessons.v2",
@@ -300,10 +305,12 @@ async function review(units) {
       } else q = u.questions[k];
     }
     if (!q) return draw();
-    app.innerHTML = `<div class="scene">${back}<section class="paper"><span class="eyebrow">Review ${index} of ${queue.length}</span><h1>${h(q.prompt)}</h1><p>${miss ? "This question needed another try earlier." : "You studied this before. See what you remember today."}</p>${r ? "<p>" + h(r.context) + "</p>" + audio(r) : ""}<div id="scene-options"></div><p id="scene-feedback" role="status"></p><button hidden id="next" class="primary">Continue review</button> <a href="${source}">Revisit lesson</a></section></div>`;
+    app.innerHTML = `<div class="scene">${back}<section class="paper"><span class="eyebrow">Review ${index} of ${queue.length}</span><h1>${h(q.prompt)}</h1><p>${miss ? "This question needed another try earlier." : "You studied this before. See what you remember today."}</p>${seminar ? k==="1" ? seminarAudio(q) : '<p lang="de">'+h(q.text)+'</p>' : r ? "<p>" + h(r.context) + "</p>" + audio(r) : ""}<div id="scene-options"></div><p id="scene-feedback" role="status"></p><button hidden id="next" class="primary">Continue review</button> <a href="${source}">Revisit lesson</a></section></div>`;
+    app.onclick = null;
+    if (seminar && k==="1") bindSeminarAudio(seminar.clip);
     if (r) bindAudio(r);
     let helped = false;
-    if (r) $("#transcript").ontoggle = () => (helped = true);
+    if ($("#transcript")) $("#transcript").ontoggle = () => (helped = true);
     choices(q.options, (i) => {
       const ok = i === q.correct;
       check(id, k, ok, helped || !!$("#transcript")?.open);

@@ -82,7 +82,7 @@ const run = async () => {
   await test("home", async () => {
     await goto("");
     await is("#gpt-start");
-    assert.equal(await p.locator(".station").count(), 5);
+    assert.equal(await p.locator(".station").count(), 6);
     assert.equal(await read("welcome-seen"), true);
     // Returning learners should be able to start the greeting themselves.
     await p.reload();
@@ -135,6 +135,7 @@ const run = async () => {
     await is("#domainCards a");
   });
   await test("welcome", () => require("./welcome-check.cjs")(b, root, engine));
+  await test("advanced courses", () => require("./seminars-check.cjs")(b, root, engine));
   await test("foundation", async () => {
     await goto("pre-a1/?unit=start-01");
     await listen('[data-fz-voice="@letter/I"][data-fz-pace="slow"]');

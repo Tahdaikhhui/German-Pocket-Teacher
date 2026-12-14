@@ -222,7 +222,7 @@ function resources() {
             v.some(
               (id) =>
                 typeof id !== "string" ||
-                !/^(?:start|[AB][12])-\d{2}$/.test(id),
+                !/^(?:start|[AB][12]|C1)-\d{2}$/.test(id),
             ))
         )
           continue;

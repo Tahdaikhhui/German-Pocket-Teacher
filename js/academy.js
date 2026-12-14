@@ -15,12 +15,13 @@ import {
   bindQuestions,
   shuffle,
 } from "./core.js";
-import { base, names, journey, arrow, meter } from "./journey.js";
+import { base, courseNames as names, journey, arrow, meter } from "./journey.js";
+import { seminars } from "./seminar-index.js";
 import { recall, activity } from "./recall.js?v=academy31";
 import { campus, exams, records } from "./desk.js?v=academy31";
 const root = $("#app"),
   levels = Object.keys(names);
-const href = (l) => campus + "?level=" + l;
+const href = (l) => l === "C1" ? base+"courses/C1/" : campus + "?level=" + l;
 const lab = (m) => campus + "?lab=" + m.id;
 const key = (m) => "academy:lab:" + m.id;
 const saved = (m) => get(key(m), {});
@@ -46,6 +47,7 @@ export async function academy() {
     get("level"),
     "Pre-A1",
   ].find((l) => levels.includes(l));
+  if(level==="C1") return (await import("./seminars.js")).openSeminars(level);
   const stage = study.stages.find((x) => x.l === level),
     group = modules.filter((m) => m.level === level);
   const next = stage.items.findIndex((u) => !u.done);
@@ -68,7 +70,7 @@ export async function academy() {
       .join(
         "",
       )}</div><aside><section class="paper"><h2>How to study</h2><p>Start with the next lesson or try a challenge first. If you need help, revisit the linked examples. Come back tomorrow and try again without hints.</p>${meter(stage.count, stage.total, level)}<div class="actions">${link(campus + "?start=1", "Find my level")}${link(base + "planner/", "Plan my week")}</div></section>
- <section class="paper"><h2>Use your German</h2><p>Try a conversation with support, then respond to a new speaker on your own.</p>${link(base + "scenarios/?level=" + level, "Everyday scenarios")}${level !== "Pre-A1" ? `<p>${level.startsWith("A") ? "Try a timed paper after practising all four skills." : "Work on one exam skill at a time."}</p>${link(exams(level), level + " exam practice")}` : ""}</section></aside></div>`;
+ <section class="paper"><h2>Use your German</h2>${level.startsWith("B")?link(base+"courses/"+level+"/?workshop=all",level+" four-skill workshops"):""}<p>Try a conversation with support, then respond to a new speaker on your own.</p>${link(base + "scenarios/?level=" + level, "Everyday scenarios")}${level !== "Pre-A1" ? `<p>${level.startsWith("A") ? "Try a timed paper after practising all four skills." : "Work on one exam skill at a time."}</p>${link(exams(level), level + " exam practice")}` : ""}</section></aside></div>`;
 }
 function orientation(modules) {
   const tasks = [
@@ -102,7 +104,7 @@ function orientation(modules) {
     const gap = $$("[data-can]").findIndex((c) => !c.checked),
       l = levels[gap < 0 ? 4 : gap];
     $("#suggestion31").innerHTML =
-      `<p>${gap < 0 ? "Try the B2 final challenge, then review any gaps." : "Your first unchecked task appears in " + l + ". Start there and adjust if it feels too easy or too hard."}</p>${link(gap < 0 ? lab(modules.at(-1)) : href(l), l + " · " + names[l])}`;
+      `<p>${gap < 0 ? "Try the B2 final challenge. If you can already defend a nuanced position, compare two sources in C1." : "Your first unchecked task appears in " + l + ". Start there and adjust if it feels too easy or too hard."}</p>${link(gap < 0 ? lab(modules.at(-1)) : href(l), l + " · " + names[l])}${gap<0?link(href("C1"),"Try C1"):""}`;
   };
 }
 const projects = {
@@ -169,7 +171,7 @@ function workshop(m, modules, study) {
  ${m.final ? `<section class="paper">${over("03  /  Rehearsal")}<h2>Change the situation</h2><p>${h(m.prompt)}</p><details><summary>Compare your spoken reply</summary><p lang="de">${h(m.model)}</p>${listen(m.model)}</details></section>` : ""}
  <section class="paper">${over(m.final ? "04  /  Final project" : "03  /  Independent reply")}<h2>${h(plan[0])}</h2><label for="draft31">${h(plan[1])}</label>${listenEnglish(plan[1], "Hear the task")}<textarea id="draft31" lang="de" rows="4" maxlength="2000">${h(previous)}</textarea><p class="fine" id="save31" role="status">Drafts stay in this browser. Use imaginary names and details.</p>
  <button class="primary" id="compare31">Compare my reply</button><div id="model31" hidden><h3>One possible answer</h3><p lang="de">${h(plan[3])}</p>${listen(plan[3], "Hear the reply")}<p>${h(plan[2])}</p><label><input id="review31" type="checkbox" ${reviewed(m) ? "checked" : ""}> I compared my answer and said it aloud.</label><p class="fine">This is a self-review. Your writing and pronunciation are not automatically graded.</p></div>
- <div class="actions">${link(next ? lab(next) : base + "scenarios/?level=B2", next ? "Next · " + next.title : "B2 scenarios")}${link(campus + "?review=1", "Mistake notebook")}</div></section></div>`;
+ <div class="actions">${link(next ? lab(next) : href("C1"), next ? "Next · " + next.title : "Continue to C1")}${link(campus + "?review=1", "Mistake notebook")}</div></section></div>`;
   let last = JSON.stringify(state);
   function save() {
     if (JSON.stringify(saved(m)) !== last) {
@@ -302,6 +304,7 @@ async function notebook(study, modules) {
   ]);
   for (const u of [
     ...study.all,
+    ...seminars.filter(u=>u.level!=="C1"),
     ...scenes.flatMap((s) =>
       s.rounds.map((r, i) => ({
         id: s.id + "-" + (i + 1),
@@ -373,7 +376,7 @@ async function notebook(study, modules) {
     if (r.box && Number.isFinite(r.due) && r.due <= Date.now())
       vocab.push({ x, url });
   }
-  for (const l of levels.slice(1)) {
+  for (const l of levels.slice(1,-1)) {
     const misses = get("gym-misses:" + l, []);
     if (misses.length)
       add(
