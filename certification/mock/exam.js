@@ -91,6 +91,29 @@ function listeningHTML(){
   return `<section class="cp-panel cp-paper cp-listening-group" id="listen-${i}" data-track-panel><h2>${esc(title)}</h2><p class="cp-muted">${practice?'Use the German passage below to answer the questions.':'Hear the German passage, then answer the questions. Transcript appears after submission.'}</p>${controls}${practice?`<details><summary>Study transcript</summary><p lang="de">${esc(transcript)}</p></details>`:''}${questionGroup(qs,'h-'+i)}</section>`;
  }).join('');
 }
+function restoreListeningAudio(){
+ if(!siteTracksOnly()||preparedAudio||state.status!=='running'||secondsRemaining(state)===0||app.querySelector('#cpResumeAudioStatus'))return;
+ const attempt=state;
+ const controls=document.createElement('div');
+ controls.className='cp-callout';
+ controls.innerHTML='<p id="cpResumeAudioStatus" role="status"></p><button type="button" class="cp-button secondary" hidden>Retry listening audio</button>';
+ app.querySelector('#cpListening').after(controls);
+ const status=controls.querySelector('p'),retry=controls.querySelector('button');
+ const buttons=[...app.querySelectorAll('[data-device-track]')];
+ async function load(){
+  retry.hidden=true;buttons.forEach(b=>b.disabled=true);
+  status.textContent='Restoring listening audio. Your original countdown is still running.';
+  const clips=await prepareStudyClips(mock.hoer_tracks.map(t=>t.s));
+  if(state!==attempt||state.status!=='running'||!controls.isConnected)return;
+  if(secondsRemaining(state)===0){updateTimer();return}
+  preparedAudio=clips||null;
+  buttons.forEach(b=>b.disabled=false);
+  status.textContent=preparedAudio?'Listening audio is ready.':'Listening audio could not load. Reconnect and retry. Your original countdown is still running.';
+  retry.hidden=Boolean(preparedAudio);
+ }
+ retry.onclick=load;
+ void load();
+}
 function bindBundledPlayers(){
  const statuses=[...app.querySelectorAll('[data-track-status]')];
  const reset=(message='')=>statuses.forEach(x=>{x.textContent=message});
@@ -236,7 +259,7 @@ async function boot(){
     state=loadState();
     if(!state)startScreen();
     else if(clockOn()&&state.status==='running'&&secondsRemaining(state)===0)submitExam(true);
-    else if(state.status==='running')renderExam();
+    else if(state.status==='running'){renderExam();restoreListeningAudio()}
     else renderResults();
   }catch(error){
     console.error('Mock exam could not open',id,error.name,error.message);
@@ -247,4 +270,5 @@ async function boot(){
 boot();
 
 window.addEventListener('storage',e=>{if(e.key===key&&state?.status==='running'){clearInterval(timerId);stopListening();preparedAudio=null;cleanRecord();state=null;app.innerHTML='<section class="cp-panel"><h1>Attempt updated in another tab</h1><p>Reload to continue from the saved state and deadline.</p><button class="cp-button" id="reloadExam">Reload exam</button></section>';app.querySelector('button').onclick=()=>location.reload()}});
+window.addEventListener('pageshow',e=>{if(e.persisted){app.querySelector('#cpResumeAudioStatus')?.parentElement.remove();restoreListeningAudio()}});
 window.addEventListener('pagehide',()=>{stopListening();preparedAudio=null;disposeVoiceChoice();cleanRecord();if(micUrl)URL.revokeObjectURL(micUrl)});
