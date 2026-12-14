@@ -319,6 +319,7 @@ const clock = (n) =>
   Math.floor(n / 60) + ":" + String(Math.floor(n % 60)).padStart(2, "0");
 let ticker,
   owner,
+  inlinePlaying = false,
   scrubbing = false;
 function updatePosition() {
   const p = position();
@@ -360,9 +361,11 @@ restart.onclick = () => {
   updatePosition();
 };
 document.addEventListener("studyplay", (e) => {
-  const { text, status } = e.detail;
-  const show = ["loading", "playing", "paused"].includes(status);
-  if (status === "loading") owner = control;
+  const { text, status, inline } = e.detail;
+  const active = ["loading", "playing", "paused"].includes(status);
+  inlinePlaying = active && inline;
+  const show = active && !inline;
+  if (show && status === "loading") owner = control;
   clearInterval(ticker);
   $$("[data-playing]").forEach((el) => delete el.dataset.playing);
   if (show && owner) owner.dataset.playing = status;
@@ -410,7 +413,7 @@ document.addEventListener("focusin", (e) => {
 document.addEventListener("keydown", (e) => {
   if (
     e.key === "Escape" &&
-    !player.hidden &&
+    (!player.hidden || inlinePlaying) &&
     !document.querySelector("dialog[open]")
   )
     stop();

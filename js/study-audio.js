@@ -11,9 +11,9 @@ let scenes = {},
 const section = location.pathname
   .replace("/German-Pocket-Teacher/", "")
   .split("/")[0];
-export function announce(text, status) {
+export function announce(text, status, inline = false) {
   document.dispatchEvent(
-    new CustomEvent("studyplay", { detail: { text, status } }),
+    new CustomEvent("studyplay", { detail: { text, status, inline } }),
   );
 }
 let context,
@@ -353,7 +353,7 @@ function play(cues, lang, options, human = false) {
   const s = (active = {
     send: (message, state) => {
       options.onStatus?.(message, state);
-      announce(message, state);
+      announce(message, state, options.inline);
     },
     done: options.onDone || (() => {}),
     abort: new AbortController(),
@@ -428,7 +428,11 @@ export function playStudyClip(text, lang = "de", options = {}) {
 }
 export function playWelcomeClip(period, options) {
   if (!/^(morning|day|afternoon|evening|night)$/.test(period)) return false;
-  return play([[`welcome-${period}.mp3`, 0, undefined, options.slow]], "de", options);
+  // The greeting already has its own play/stop button.
+  return play([[`welcome-${period}.mp3`, 0, undefined, options.slow]], "de", {
+    ...options,
+    inline: true,
+  });
 }
 export function playNativeClip(file, options = {}) {
   if (!/^[a-z0-9-]+\.mp3$/i.test(file)) return false;

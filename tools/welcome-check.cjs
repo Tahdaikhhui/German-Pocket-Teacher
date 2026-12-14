@@ -14,6 +14,16 @@ const examples = [
   ["Asia/Tokyo", "evening", "Guten Abend!", "Good evening!"],
 ];
 
+// Catch even a brief player flash while the greeting loads or finishes.
+function watchPlayer() {
+  window.playerShown = false;
+  document.addEventListener("studyplay", () => {
+    queueMicrotask(() => {
+      if (document.querySelector(".player:not([hidden])"))
+        window.playerShown = true;
+    });
+  });
+}
 async function checkWelcome(browser, root, engine) {
   const errors = [];
   for (const [timezoneId, slot, de, en] of examples) {
@@ -25,6 +35,7 @@ async function checkWelcome(browser, root, engine) {
       p.setDefaultTimeout(15000);
       p.on("pageerror", (e) => errors.push(e.message));
       await p.clock.setFixedTime(instant);
+      await p.addInitScript(watchPlayer);
       // Simulate a browser where autoplay is denied until the learner presses play.
       await p.addInitScript(() => {
         const Real = window.AudioContext || window.webkitAudioContext;
@@ -91,16 +102,25 @@ async function checkWelcome(browser, root, engine) {
       await p.evaluate(() => {
         window.allowSound = true;
       });
+      const padding = () =>
+        p.evaluate(() => getComputedStyle(document.body).paddingBottom);
+      const before = await padding();
       await card.focus();
       await p.keyboard.press("Enter");
-      await p.waitForSelector('.player[data-phase="playing"]');
+      await p.waitForSelector('.player[data-phase="playing"]', {
+        state: "attached",
+      });
+      assert.ok(await p.locator(".player").isHidden());
+      assert.equal(await padding(), before);
       assert.equal(await card.getAttribute("title"), "Stop greeting");
       assert.ok(
         requests.length &&
           requests.every((url) => url.endsWith("/welcome-" + slot + ".mp3")),
       );
-      await card.click();
-      await p.waitForSelector(".player", { state: "hidden" });
+      if (slot === "morning") await p.keyboard.press("Escape");
+      else await card.click();
+      await p.waitForSelector(".say-hi:not([data-active])");
+      assert.equal(await p.evaluate(() => window.playerShown), false);
       assert.equal(await card.getAttribute("title"), "Listen in German");
       requests.length = 0;
       await p.reload();
@@ -141,7 +161,7 @@ async function checkWelcome(browser, root, engine) {
   console.log(
     "PASS",
     engine,
-    "five local greetings, clock changes, blocked autoplay, keyboard playback, stop and silent return",
+    "five local greetings, clock changes, blocked autoplay, inline playback without a timeline, stop and silent return",
   );
 }
 
@@ -164,8 +184,12 @@ if (require.main === module)
       if (engine === "chromium") {
         const page = await b.newPage({ timezoneId: "Asia/Tokyo" });
         await page.clock.setFixedTime(instant);
+        await page.addInitScript(watchPlayer);
         await page.goto(root);
-        await page.waitForSelector('.player[data-phase="playing"]');
+        await page.waitForSelector('.player[data-phase="playing"]', {
+          state: "attached",
+        });
+        assert.ok(await page.locator(".player").isHidden());
         await page.waitForFunction(
           () => document.querySelector(".player").dataset.phase === "done",
         );
@@ -173,6 +197,7 @@ if (require.main === module)
           await page.locator(".say-hi").getAttribute("title"),
           "Listen in German",
         );
+        assert.equal(await page.evaluate(() => window.playerShown), false);
         await page.reload();
         await page.waitForSelector("#gpt-start");
         assert.ok(await page.locator(".player").isHidden());
