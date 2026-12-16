@@ -50,7 +50,7 @@ async function checkRollover(browser, root) {
     await p.addInitScript(() => localStorage.setItem("pocket2:welcome-seen", "true"));
     await p.goto(root);
     const card = p.locator(".say-hi");
-    await card.waitFor();
+    await p.locator(".greeting-toggle").press("Enter");
     await checkSky(card, "afternoon");
     await p.context().setOffline(true);
     await p.clock.fastForward(1000);
@@ -130,7 +130,15 @@ async function checkWelcome(browser, root, engine) {
         }
       } else await p.goto(root);
       const card = p.locator(".say-hi");
-      await card.waitFor();
+      const toggle = p.locator(".greeting-toggle");
+      await toggle.waitFor();
+      assert.equal(await toggle.getAttribute("aria-expanded"), "false");
+      assert.ok(await card.isHidden());
+      assert.equal(await toggle.innerText(), de);
+      const target = await toggle.boundingBox();
+      assert.ok(target.height >= 44 && target.height < 80);
+      await toggle.locator(".greeting-orb").click();
+      assert.equal(await toggle.getAttribute("aria-expanded"), "true");
       await checkSky(card, slot);
       assert.equal(await card.locator("b").innerText(), de);
       assert.ok((await card.locator("small").innerText()).startsWith(en));
@@ -171,15 +179,21 @@ async function checkWelcome(browser, root, engine) {
       );
       if (slot === "morning") await p.keyboard.press("Escape");
       else await card.click();
-      await p.waitForSelector(".say-hi:not([data-active])");
+      await p.waitForSelector(".say-hi:not([data-active])", {state: "attached"});
+      if (slot !== "morning") await toggle.click();
+      assert.equal(await toggle.getAttribute("aria-expanded"), "false");
+      assert.ok(await card.isHidden());
       assert.equal(await p.evaluate(() => window.playerShown), false);
       assert.equal(await card.getAttribute("title"), "Listen in German");
       requests.length = 0;
       await p.reload();
       await p.waitForSelector("#gpt-start");
+      await toggle.waitFor();
       assert.equal(await p.locator(".say-hi").count(), 1);
+      assert.ok(await card.isHidden());
       assert.deepEqual(requests, []);
       if (slot === "morning") {
+        await toggle.press("Space");
         // Change the device clock while the page stays open. The greeting must
         // update with no fresh audio attempt or navigation.
         for (const [hour, greeting] of [

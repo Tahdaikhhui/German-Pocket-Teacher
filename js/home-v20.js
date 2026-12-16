@@ -48,6 +48,13 @@ export async function academyHome() {
  </section>
  ${c1?`<div class="practice-invite"><a href="${base}courses/C1/">Browse C1 lessons</a><a href="${base}courses/C1/?practice=phrases">Review C1 phrases</a><a href="${base}academy/?review=1">Mistake notebook</a></div>`:practiceLink()}
  <section class="landing" id="skills"><div class="heading"><h2>Practise a skill${c1 ? " · A1–B2" : ""}</h2><a href="${base}daily/">Daily practice ${arrow}</a></div><div class="toolgrid">${tools.map(([name, path, g, sub]) => `<a href="${path==="certification"?exams(activeLevel()):base+path+"/?level="+activeLevel()}"><i>${icon(g, 24)}</i><div><b>${name}</b><small>${path==="certification"&&activeLevel().startsWith("B")?"Practise "+activeLevel()+" exam modules":sub}</small></div></a>`).join("")}</div></section>`;
+  const invite=frame.content.querySelector(".practice-invite");
+  if (invite && !c1) {
+    const play=document.createElement("a");
+    play.href=base+"scenarios/?mode=talk";
+    play.textContent="Role-play in German";
+    invite.append(play);
+  }
   // Keep one copy of the tram and its working link, even during a slow start.
   const topics = root.querySelector(".city");
   if (topics) {

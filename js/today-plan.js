@@ -1,6 +1,6 @@
 import { $, h, data, get, set, localDay, finished } from "./core.js";
 import { recall } from "./recall.js?v=academy31";
-import { recommend } from "./adaptive-plan.js?v=1";
+import { recommend } from "./adaptive-plan.js?v=2";
 
 const slots = ["lesson","recall","focus"];
 const prefix = level => "atlas:route:v1:"+level+":";
@@ -33,10 +33,11 @@ function recentPractice(level, now) {
 }
 
 export async function loadPractice(guided, foundation, lex) {
-  const [ref, reading, listening, writing, speaking] = await Promise.all(
-    ["reference.v2","reading-v10","listening-v10","writing-v10","speaking-v10"].map(data)
-  );
-  return {guided,foundation,lex:[...lex,...ref.sentences],grammar:ref.grammar,
+  const [ref, reading, listening, writing, speaking, scenarios] = await Promise.all([
+    ...["reference.v2","reading-v10","listening-v10","writing-v10","speaking-v10"].map(data),
+    data("scenarios")
+  ]);
+  return {guided,foundation,scenarios,lex:[...lex,...ref.sentences],grammar:ref.grammar,
     reading:reading.items,listening:listening.items,writing:writing.items,speaking:speaking.items};
 }
 

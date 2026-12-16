@@ -1,6 +1,7 @@
 // Scheduling policy for the study planner. All targets are built from the
 // current curriculum. Never use a URL, explanation or draft from a backup.
 import { candidates } from "./coach-schedule.js?v=1";
+import { roleProgress } from "./roleplay-state.js?v=1";
 const base = "/German-Pocket-Teacher/";
 const count = (n, noun) => n + " " + noun + (n === 1 ? "" : "s");
 const nonempty = value => typeof value === "string" && value.trim().length > 0;
@@ -180,6 +181,19 @@ export function recommend({plan, standard, materials, read, finished, recall, no
     if (goal==="Work and study") offer(put("work","Work and study","Practise workplace situations",link("domains",level),""),
       "Your study goal","Choose a situation and adapt one example to your work or studies.",62);
   }
+  const conversations = byLevel(materials.scenarios || []).map(u => {
+    const {count, started} = roleProgress(u.id, read);
+    const card = put("talk:"+u.id, "Conversation", u.title,
+      base+"scenarios/?talk="+u.id+"&level="+level,
+      started ? "Continue your saved conversation and compare your reply." :
+      count === 1 ? "Choose a different reply to explore the other path." :
+      "Make a choice, build a sentence and respond in your own words.");
+    return {card, count, started};
+  });
+  const talk = conversations.find(c=>c.started) || conversations.find(c=>c.count===1) ||
+    conversations.find(c=>!c.count) || conversations[0];
+  if (talk) offer(talk.card, talk.started ? "In progress" : talk.count+" of 2 paths",
+    talk.card.reason, talk.started ? 80 : talk.count===1 ? 52 : 35);
   // Rotate equally useful activities over local calendar days. Scores order
   // suggested tasks only. They have no meaning as proficiency estimates.
   const offset = day % Math.max(1,options.length);

@@ -50,7 +50,16 @@ function firstVisit() {
 }
 
 export function mountWelcome(hero) {
+  const note = document.createElement("div");
+  note.className = "welcome-note";
+  const toggle = document.createElement("button");
+  toggle.className = "greeting-toggle";
+  toggle.type = "button";
+  toggle.innerHTML = '<b lang="de"></b><span class="greeting-orb" aria-hidden="true"></span>';
   const card = document.createElement("button");
+  card.id = "greeting-card";
+  card.hidden = true;
+  toggle.setAttribute("aria-controls", card.id);
   card.type = "button";
   card.className = "say-hi";
   card.innerHTML = `<span class="sky" aria-hidden="true"></span>
@@ -61,6 +70,30 @@ export function mountWelcome(hero) {
     active = false,
     pending = false,
     timer;
+
+  function describeToggle() {
+    const open = !card.hidden;
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.title = open ? "Close greeting" : "Show full greeting";
+    toggle.setAttribute("aria-label", greetings[period][0] + " " + toggle.title);
+    toggle.querySelector("b").textContent = greetings[period][0];
+    toggle.querySelector("b").hidden = open;
+  }
+  function setOpen(open) {
+    if (!open && (active || pending)) stopStudyAudio();
+    card.hidden = !open;
+    describeToggle();
+  }
+  toggle.onclick = () => {
+    refresh();
+    setOpen(card.hidden);
+  };
+  note.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !card.hidden) {
+      setOpen(false);
+      toggle.focus({ preventScroll: true });
+    }
+  });
 
   function showControl(playing) {
     active = playing;
@@ -77,7 +110,8 @@ export function mountWelcome(hero) {
     if (period === next) return;
     if (active || pending) stopStudyAudio();
     period = next;
-    card.dataset.period = period;
+    note.dataset.period = card.dataset.period = period;
+    describeToggle();
     art.innerHTML = welcomeSky(period);
     const [hello, line, translation] = greetings[period];
     card.querySelector("b").textContent = hello;
@@ -105,7 +139,8 @@ export function mountWelcome(hero) {
     if (active) stopStudyAudio();
     else play(false);
   };
-  hero.append(card);
+  note.append(toggle, card);
+  hero.append(note);
 
   let visited = false;
   function update() {

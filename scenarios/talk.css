@@ -1,0 +1,196 @@
+.scene-modes {
+  display: flex;
+  align-items: end;
+  gap: clamp(12px,4vw,28px);
+  border-bottom: 1px solid var(--line);
+  margin: 10px 0 20px;
+}
+.scene-modes a {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 0;
+  min-height: 46px;
+  border-bottom: 3px solid transparent;
+  font-weight: 660;
+  color: var(--sub);
+  text-decoration: none;
+}
+.scene-modes a[aria-current], .scene-modes a:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+}
+.roleplay {
+  margin: 20px auto 50px;
+  max-width: 730px;
+  overflow-wrap: anywhere;
+}
+.roleplay nav, .rp-step, .rp-actions, .rp-audio, .rp-pieces {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.roleplay nav {
+  justify-content: space-between;
+  font-size: .9rem;
+  font-weight: 630;
+}
+.roleplay nav a { padding-block: 9px; }
+.roleplay header {
+  display: flex;
+  align-items: center;
+  margin: 18px 0 12px;
+  gap: 16px;
+}
+.roleplay header img {
+  width: clamp(72px,20%,135px);
+  flex: none;
+  object-fit: cover;
+  height: auto;
+  aspect-ratio: 1.38;
+  border-radius: 13px;
+  background: var(--tint);
+}
+.roleplay h1 {
+  font-size: clamp(1.6rem,4vw,2.45rem);
+  margin: 4px 0 0;
+  letter-spacing: -.035em;
+}
+.roleplay .eyebrow, .rp-step { color: var(--tone); }
+.roleplay p { margin: 8px 0 14px; }
+.roleplay .rp-role { color: var(--sub); margin-bottom: 18px; }
+#rp-turn {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: clamp(15px,3vw,28px);
+  scroll-margin-top: 90px;
+}
+.rp-step {
+  font-size: .83rem;
+  font-weight: 700;
+  justify-content: space-between;
+}
+.rp-step span[aria-hidden] {
+  display: flex;
+  flex: 1;
+  gap: 4px;
+}
+.rp-step i {
+  height: 5px;
+  background: var(--line);
+  border-radius: 3px;
+  flex: 1;
+}
+.rp-step i.filled { background: var(--tone); }
+#rp-turn h2 {
+  font-size: clamp(1.42rem,3vw,1.84rem);
+  margin: 14px 0 16px;
+}
+#rp-turn h3 { margin: 0; font-size: 1rem; }
+.rp-line, .rp-cues, .rp-output, #rp-feedback:not(:empty), #rp-warning:not(:empty) {
+  padding: 14px 17px;
+  border-radius: 15px;
+}
+.rp-line {
+  width: fit-content;
+  max-width: 96%;
+  border-top-left-radius: 4px;
+  margin: 10px 0;
+  background: var(--tint);
+}
+.rp-line strong {
+  display: block;
+  font-size: .82rem;
+  color: var(--tone);
+}
+.rp-line p {
+  margin: 4px 0 0;
+  font: 500 1.14rem/1.48 var(--serif);
+  white-space: pre-wrap;
+}
+.rp-mine {
+  margin-left: auto;
+  background: var(--soft);
+  border-radius: 15px 4px 15px 15px;
+}
+.rp-mine strong { color: var(--brand); }
+.rp-mine p { font: 550 1rem/1.45 DM, sans-serif; }
+.rp-audio button, .rp-pieces button { padding: 9px 13px; }
+.rp-audio button { color: var(--brand); }
+.rp-audio small { flex: 1 1 120px; }
+.roleplay small, .roleplay summary, #rp-english { color: var(--sub); }
+.roleplay small { display: block; font-size: .86rem; }
+.roleplay summary {
+  width: fit-content;
+  cursor: pointer;
+  min-height: 44px;
+  padding-block: 10px;
+}
+.roleplay summary:hover { color: var(--brand); }
+.roleplay details { margin-bottom: 8px; }
+#rp-back:not(.primary), #rp-hints {
+  color: var(--brand);
+  font-size: .93rem;
+  border: none;
+  padding: 10px 2px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+#rp-hints { margin-top: 5px; }
+.rp-choices { display: grid; gap: 10px; margin: 4px 0 14px; }
+.rp-choices button {
+  display: block;
+  text-align: left;
+  padding: 14px 38px 14px 16px;
+  position: relative;
+}
+.rp-choices button::after {
+  content: "›";
+  position: absolute;
+  top: calc(50% - 14px);
+  right: 16px;
+  color: var(--brand);
+  font-size: 1.45rem;
+  line-height: 28px;
+}
+.rp-choices button small { margin-top: 4px; font-weight: 485; }
+.rp-choices button em { font-size: .82rem; color: var(--tone); }
+.rp-output {
+  background: var(--soft);
+  min-height: 58px;
+  border-bottom: 2px solid var(--tone);
+  font-weight: 600;
+}
+.rp-pieces, .rp-actions { margin: 15px 0; }
+.rp-pieces button[aria-disabled="true"] {
+  color: var(--sub);
+  background: var(--soft);
+  border-style: dashed;
+  font-weight: 450;
+  cursor: default;
+}
+#rp-draft { min-height: 102px; margin: 10px 0; }
+.rp-cues { background: var(--soft); margin: 16px 0; }
+.rp-cues ul { padding-left: 1.2em; }
+.rp-note { padding-left: 14px; border-left: 3px solid var(--tone); }
+#rp-warning:empty, #rp-feedback:empty { display: none; }
+#rp-warning, #rp-feedback { background: var(--warm); }
+#rp-warning:not(:empty) { position: sticky; top: 78px; z-index: 1; }
+@media (max-width: 540px) {
+  .scene-levels { gap: 5px; }
+  .scene-levels .button { flex: 1 0 auto; padding-inline: 8px; font-size: .93rem; }
+  .roleplay { margin-top: 10px; }
+  .roleplay header { margin-top: 10px; gap: 12px; }
+  .roleplay header img { aspect-ratio: 1; }
+  .roleplay .eyebrow { font-size: .7rem; }
+  .roleplay .rp-role { font-size: .94rem; }
+  .rp-line { padding: 12px 14px; }
+  .rp-line p { font-size: 1rem; }
+  .rp-pieces { gap: 6px; }
+  .rp-actions button { flex-grow: 1; }
+  #rp-turn { scroll-margin-top: 74px; }
+  .rp-choices button { padding: 12px 28px 12px 13px; }
+  .rp-choices button::after { right: 12px; }
+}

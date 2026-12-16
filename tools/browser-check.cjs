@@ -87,6 +87,7 @@ const run = async () => {
     // Returning learners should be able to start the greeting themselves.
     await p.reload();
     await is("#gpt-start");
+    await click(".greeting-toggle");
     await listen(".say-hi");
     await click("#theme");
     assert.equal(await read("dark"), true);

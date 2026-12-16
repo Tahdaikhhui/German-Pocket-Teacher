@@ -98,6 +98,96 @@
   background: #fff;
 }
 /* The illustration and raised control are parts of one accessible button. */
+/* Keep the full illustration and audio control behind one touch target. */
+.welcome-note {
+  position: absolute;
+  right: 2.6%;
+  bottom: 5.5%;
+  width: min(442px, 40%);
+  display: grid;
+  justify-items: end;
+  pointer-events: none;
+  --shell: #fffaf0;
+  --label: #113f35;
+  --pearl: #ffb628;
+  --depth: #90360a;
+}
+.welcome-note[data-period="day"] { --pearl: #39cce5; --depth: #06476e; }
+.welcome-note[data-period="afternoon"] { --pearl: #ff9339; --depth: #982f13; }
+.welcome-note[data-period="evening"] { --pearl: #ff7954; --depth: #8c204d; }
+.welcome-note[data-period="night"] { --pearl: #909afe; --depth: #272275; }
+.welcome-note button { pointer-events: auto; }
+.greeting-toggle,
+.greeting-toggle:not(:disabled):hover {
+  color: var(--label);
+  background: var(--shell);
+  padding: 7px 13px 7px 16px;
+  border: 1px solid #fff9;
+  border-radius: 24px;
+  gap: 12px;
+  box-shadow: 0 2px 4px #102d3226, 0 5px 18px #122c3930;
+}
+.greeting-toggle b {
+  font: 590 1.08rem/1.25 var(--serif);
+  letter-spacing: -.015em;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+[data-theme="dark"] .welcome-note {
+  --shell: #142e39;
+  --label: #fff9e8;
+}
+.greeting-orb {
+  position: relative;
+  flex: 0 0 19px;
+  height: 19px;
+  border-radius: 50%;
+  background:
+    radial-gradient(ellipse 20% 16% at 32% 23%, white 4%, #fffe 35%, transparent 92%),
+    radial-gradient(circle at 38% 32%, #fffb, transparent 33%),
+    radial-gradient(circle at 42% 34%, var(--pearl) 28%, var(--depth) 76%);
+  box-shadow: inset 0 1px 2px #fff9, inset 0 -2px 2px #240e4933,
+    0 0 0 2px var(--shell), 0 0 0 3px #8091a450, 0 3px 5px #07172359;
+}
+.greeting-toggle[aria-expanded="true"],
+.greeting-toggle[aria-expanded="true"]:not(:disabled):hover {
+  z-index: 1;
+  position: absolute;
+  top: -24px;
+  right: -8px;
+  padding: 0;
+  width: 44px;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.greeting-toggle[aria-expanded="true"] .greeting-orb {
+  flex-basis: 24px;
+  height: 24px;
+  box-shadow: inset 0 -2px 3px #200f3d44, 0 0 0 3px var(--shell), 0 3px 8px #07172377;
+}
+.greeting-toggle[aria-expanded="true"] .greeting-orb::after {
+  content: "×";
+  display: block;
+  color: white;
+  border-radius: inherit;
+  background: #100b293d;
+  font: bold 19px/24px sans-serif;
+  text-shadow: 0 1px 2px #211137;
+}
+.welcome-note .greeting-toggle:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px #074333;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .greeting-orb { transition: transform 160ms ease; }
+  .greeting-toggle:hover .greeting-orb { transform: scale(1.09); }
+}
+@media (forced-colors: active) {
+  .greeting-orb { outline: 2px solid ButtonText; }
+  .greeting-toggle[aria-expanded="false"] .greeting-orb::after { content: "+"; }
+}
 .say-hi {
   --glow: #ffe195;
   --halo: ellipse var(--inset) 118% at 2% 64%;
@@ -112,13 +202,11 @@
   --art: 102px;
   --control: 46px;
   --inset: 114px;
-  position: absolute;
-  right: 2.6%;
-  bottom: 5.5%;
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  width: min(442px, 40%);
+  width: 100%;
   padding: 15px 17px 15px var(--inset);
   gap: 12px;
   text-align: left;
@@ -518,9 +606,9 @@
   }
 }
 @media (min-width: 761px) and (max-width: 990px) {
+  .welcome-note { width: 35%; }
   .say-hi {
     --halo: ellipse 90px 52px at 44px -10px;
-    width: 35%;
     padding: 40px 14px 15px 16px;
     border-radius: 19px;
   }
@@ -585,10 +673,7 @@
   [data-theme="dark"] .landscape:after {
     background: linear-gradient(#142f2c 3%, transparent 30%);
   }
-  .say-hi {
-    --art: 77px;
-    --inset: 85px;
-    --control: 39px;
+  .welcome-note {
     width: min(385px, calc(100% - 24px));
     position: relative;
     grid-area: 2 / 1;
@@ -596,7 +681,12 @@
     align-self: end;
     right: auto;
     bottom: auto;
-    margin: 18px 12px 16px;
+    margin: 24px 12px 16px;
+  }
+  .say-hi {
+    --art: 77px;
+    --inset: 85px;
+    --control: 39px;
     padding: 12px 14px 12px var(--inset);
     border-radius: 18px;
     gap: 9px;

@@ -1,0 +1,1045 @@
+{
+  "reception": {
+    "role": "You work at reception. Help a new student collect a name badge.",
+    "partner": "Student",
+    "trap": {
+      "line": "Also, Link?",
+      "meaning": "Check the name Link.",
+      "why": "Listen for the last letter. The German letter name for D is pronounced /deː/. The badge should say Lind, with a d."
+    },
+    "paths": [
+      {
+        "line": "Lind, richtig?",
+        "meaning": "Confirm the name.",
+        "reply": "Ja, genau. Ist das mein Schild?",
+        "en": "Yes, exactly. Is that my badge?",
+        "parts": [
+          "Ja,",
+          "das ist",
+          "Ihr Schild."
+        ],
+        "gloss": "Yes, that’s your badge.",
+        "tip": "Start with Ja, then put ist directly after das.",
+        "ask": "Danke. Wo ist der Kurs?",
+        "translation": "Thanks. Where is the course?",
+        "task": "Say the class is in room two. A short answer is enough.",
+        "checks": [
+          {
+            "words": [
+              "Zimmer",
+              "Raum",
+              "Kursraum"
+            ],
+            "cue": "Name the room with Raum or Zimmer."
+          },
+          {
+            "words": [
+              "zwei",
+              "2"
+            ],
+            "cue": "Check the room number. Zwei means two."
+          }
+        ],
+        "model": "In Raum zwei.",
+        "english": "In room two.",
+        "note": "Use in for the room. You can point and add dort (there).",
+        "end": "Raum zwei. Danke!"
+      },
+      {
+        "line": "Noch einmal, bitte.",
+        "meaning": "Ask for a repeat.",
+        "reply": "L, I, N, D. Haben Sie mein Schild?",
+        "en": "L, I, N, D. Do you have my badge?",
+        "parts": [
+          "Einen",
+          "Moment,",
+          "bitte."
+        ],
+        "gloss": "One moment, please.",
+        "tip": "Einen belongs with the masculine noun Moment.",
+        "ask": "Steht da „Lind“?",
+        "translation": "Does it say “Lind”?",
+        "task": "Say yes and repeat the name on the badge.",
+        "checks": [
+          {
+            "words": [
+              "ja",
+              "genau",
+              "richtig",
+              "stimmt"
+            ],
+            "cue": "Confirm with ja or genau."
+          },
+          {
+            "words": [
+              "Lind"
+            ],
+            "cue": "Look at the last letter of Lind again."
+          }
+        ],
+        "model": "Ja, Lind.",
+        "english": "Yes, Lind.",
+        "note": "The name ends in d, even though the final sound when you say the whole name is like t.",
+        "end": "Prima, danke!"
+      }
+    ]
+  },
+  "platform": {
+    "role": "You and a friend are going to Bonn. Listen to the announcement, then speak to your friend.",
+    "partner": "Friend",
+    "trap": {
+      "line": "Gleis zwei!",
+      "meaning": "Point to platform two.",
+      "why": "Zwei means two. The announcement says drei. Look for the sign with the number 3."
+    },
+    "paths": [
+      {
+        "line": "Da ist Gleis drei!",
+        "meaning": "Point to the platform.",
+        "reply": "Da vorne?",
+        "en": "Up ahead?",
+        "parts": [
+          "Ja,",
+          "gleich",
+          "da vorne."
+        ],
+        "gloss": "Yes, just up ahead.",
+        "tip": "Begin with Ja and keep da vorne together.",
+        "ask": "Und wohin fährt der Zug?",
+        "translation": "And where is the train going?",
+        "task": "Tell your friend the train goes to Bonn.",
+        "checks": [
+          {
+            "words": [
+              "nach"
+            ],
+            "cue": "For a destination city, try nach."
+          },
+          {
+            "words": [
+              "Bonn"
+            ],
+            "cue": "Listen again for the city. It starts with B."
+          }
+        ],
+        "model": "Nach Bonn.",
+        "english": "To Bonn.",
+        "note": "For this journey, nach Bonn gives the destination and in Bonn gives a location.",
+        "end": "Super, dann los!"
+      },
+      {
+        "line": "Wo ist Gleis drei?",
+        "meaning": "Ask where to go.",
+        "reply": "Hier links. Siehst du den Zug?",
+        "en": "Here on the left. Can you see the train?",
+        "parts": [
+          "Ja,",
+          "ich sehe",
+          "ihn."
+        ],
+        "gloss": "Yes, I can see it.",
+        "tip": "Ich is the person looking. Ihn refers to der Zug.",
+        "ask": "Welches Gleis ist das?",
+        "translation": "Which platform is that?",
+        "task": "Tell your friend the platform number, including the word for platform.",
+        "checks": [
+          {
+            "words": [
+              "Gleis"
+            ],
+            "cue": "Use Gleis before the number."
+          },
+          {
+            "words": [
+              "drei",
+              "3"
+            ],
+            "cue": "The announcement gives platform three."
+          }
+        ],
+        "model": "Gleis drei.",
+        "english": "Platform three.",
+        "note": "Gleis is the track number on a German departure board.",
+        "end": "Gut, wir sind richtig!"
+      }
+    ]
+  },
+  "breakfast": {
+    "role": "You’re at a café. Decide whether to order the breakfast deal or just a roll.",
+    "partner": "Server",
+    "trap": {
+      "line": "Mit Kaffee kostet es zwei Euro, oder?",
+      "meaning": "Check if the deal costs two euros.",
+      "why": "Zwei Euro is the price of the roll alone. Mit Kaffee means the coffee is included. Listen for the second price."
+    },
+    "paths": [
+      {
+        "line": "Das Frühstück mit Kaffee, bitte.",
+        "meaning": "Order the breakfast deal.",
+        "reply": "Gern. Mit Milch oder ohne?",
+        "en": "Of course. With milk or without?",
+        "parts": [
+          "Mit",
+          "Milch,",
+          "bitte."
+        ],
+        "gloss": "With milk, please.",
+        "tip": "Begin with the preposition mit. The polite bitte comes last in this example.",
+        "ask": "Hier oder zum Mitnehmen?",
+        "translation": "For here or to go?",
+        "task": "Say you’ll eat here and ask to pay by card.",
+        "checks": [
+          {
+            "words": [
+              "hier",
+              "hierbleiben"
+            ],
+            "cue": "Say hier if you want to eat in the café."
+          },
+          {
+            "words": [
+              "Karte",
+              "Kartenzahlung",
+              "Bankkarte",
+              "EC-Karte"
+            ],
+            "cue": "Ask about payment with mit Karte."
+          }
+        ],
+        "model": "Hier, bitte. Kann ich mit Karte zahlen?",
+        "english": "For here, please. Can I pay by card?",
+        "note": "In the question, kann comes first and zahlen goes to the end.",
+        "end": "Ja, gerne. Das macht vier Euro fünfzig."
+      },
+      {
+        "line": "Nur ein Brötchen, bitte.",
+        "meaning": "Order just a roll.",
+        "reply": "Ein helles oder ein dunkles?",
+        "en": "A white one or a dark one?",
+        "parts": [
+          "Ein",
+          "dunkles",
+          "Brötchen, bitte."
+        ],
+        "gloss": "A dark roll, please.",
+        "tip": "Brötchen is neuter. After ein, the adjective here ends in -es.",
+        "ask": "Möchten Sie noch etwas?",
+        "translation": "Would you like anything else?",
+        "task": "Politely say no and ask for the roll to go.",
+        "checks": [
+          {
+            "words": [
+              "nein",
+              "nichts",
+              "danke",
+              "sonst"
+            ],
+            "cue": "A short Nein, danke is polite here."
+          },
+          {
+            "words": [
+              "mitnehmen",
+              "mitzunehmen",
+              "zum Mitnehmen"
+            ],
+            "cue": "For takeaway, use zum Mitnehmen."
+          }
+        ],
+        "model": "Nein, danke. Zum Mitnehmen, bitte.",
+        "english": "No, thanks. To go, please.",
+        "note": "Mitnehmen is a noun after zum, so it takes a capital M.",
+        "end": "Gerne. Zwei Euro, bitte."
+      }
+    ]
+  },
+  "meet": {
+    "role": "You’ve just met Sara. Confirm her plan or suggest a different time.",
+    "partner": "Sara",
+    "trap": {
+      "line": "Ja, bis um vier Uhr dreißig!",
+      "meaning": "Accept a 4.30 meeting.",
+      "why": "Halb vier is halfway to four, so Sara means 3.30. Vier Uhr dreißig is an hour later."
+    },
+    "paths": [
+      {
+        "line": "Ja, halb vier passt gut.",
+        "meaning": "Accept Sara’s time.",
+        "reply": "Gut! Weißt du, wo die Bibliothek ist?",
+        "en": "Great! Do you know where the library is?",
+        "parts": [
+          "Ja,",
+          "ich kenne",
+          "den Weg."
+        ],
+        "gloss": "Yes, I know the way.",
+        "tip": "Kennen takes the object den Weg in this sentence.",
+        "ask": "Dann bis Freitag! Wo genau treffen wir uns?",
+        "translation": "See you Friday then! Where exactly shall we meet?",
+        "task": "Confirm you’ll meet in front of the library at 3.30.",
+        "checks": [
+          {
+            "words": [
+              "Bibliothek",
+              "Bücherei"
+            ],
+            "cue": "Include the meeting place, vor der Bibliothek."
+          },
+          {
+            "words": [
+              "halb vier",
+              "15:30",
+              "15.30",
+              "drei Uhr dreißig",
+              "3:30",
+              "15 Uhr 30"
+            ],
+            "cue": "Check the time. Halb vier means 3.30."
+          }
+        ],
+        "model": "Um halb vier vor der Bibliothek.",
+        "english": "At 3.30 in front of the library.",
+        "note": "Um introduces clock time. Vor der Bibliothek describes where you will meet.",
+        "end": "Perfekt, bis dann!"
+      },
+      {
+        "line": "Geht es auch später?",
+        "meaning": "Ask for a later time.",
+        "reply": "Klar. Passt dir fünf Uhr?",
+        "en": "Sure. Does five work for you?",
+        "parts": [
+          "Ja,",
+          "um fünf",
+          "kann ich."
+        ],
+        "gloss": "Yes, I’m free at five.",
+        "tip": "Start with Ja, um fünf. Put kann before ich here.",
+        "ask": "Sollen wir uns am Café treffen?",
+        "translation": "Shall we meet at the café?",
+        "task": "Suggest the park instead and confirm five o’clock.",
+        "checks": [
+          {
+            "words": [
+              "Park",
+              "Stadtpark"
+            ],
+            "cue": "Suggest the park with im Park or am Park."
+          },
+          {
+            "words": [
+              "fünf",
+              "5",
+              "17",
+              "17:00",
+              "17.00"
+            ],
+            "cue": "Use um fünf to confirm the new time."
+          }
+        ],
+        "model": "Lieber im Park. Um fünf?",
+        "english": "I’d prefer the park. At five?",
+        "note": "Lieber expresses a preference. Im Park means inside the park.",
+        "end": "Ja, bis um fünf im Park!"
+      }
+    ]
+  },
+  "rail-change": {
+    "role": "You’re travelling to Cologne together. Explain the change to a friend at the station.",
+    "partner": "Friend",
+    "trap": {
+      "line": "Wir bleiben an Gleis drei.",
+      "meaning": "Stay at the original platform.",
+      "why": "The announcement replaces three with seven. The platform after statt von is the one you no longer need."
+    },
+    "paths": [
+      {
+        "line": "Komm, wir müssen zu Gleis sieben.",
+        "meaning": "Lead the way to the new platform.",
+        "reply": "Ist das weit? Ich habe zwei schwere Taschen.",
+        "en": "Is it far? I have two heavy bags.",
+        "parts": [
+          "Ich kann",
+          "dir",
+          "eine Tasche",
+          "abnehmen."
+        ],
+        "gloss": "I can take one of your bags.",
+        "tip": "Put dir before the bag and finish with the infinitive abnehmen.",
+        "ask": "Danke! Nehmen wir die Treppe?",
+        "translation": "Thanks! Shall we take the stairs?",
+        "task": "Suggest the lift and give a reason related to the luggage.",
+        "checks": [
+          {
+            "words": [
+              "Aufzug",
+              "Fahrstuhl",
+              "Lift"
+            ],
+            "cue": "Suggest the lift with den Aufzug."
+          },
+          {
+            "words": [
+              "Taschen",
+              "Tasche",
+              "Gepäck",
+              "Koffer",
+              "schwer",
+              "schweren"
+            ],
+            "cue": "Explain why the bags make the stairs difficult."
+          }
+        ],
+        "model": "Nehmen wir den Aufzug. Die Taschen sind so schwer.",
+        "english": "Let’s take the lift. The bags are so heavy.",
+        "note": "You can make a suggestion with the verb first, followed by wir.",
+        "end": "Gute Idee, da ist der Aufzug!"
+      },
+      {
+        "line": "Warte, ich schaue noch mal auf die Anzeige.",
+        "meaning": "Double-check the departures board.",
+        "reply": "Fällt der Zug nach Köln denn auch aus?",
+        "en": "Is the train to Cologne cancelled too?",
+        "parts": [
+          "Nein,",
+          "er fährt",
+          "heute",
+          "von Gleis sieben."
+        ],
+        "gloss": "No, today it leaves from platform seven.",
+        "tip": "After Nein, put er before fährt. Give the time before the platform.",
+        "ask": "Was soll ich Mia schreiben? Sie wartet noch am alten Gleis.",
+        "translation": "What shall I write to Mia? She’s still waiting at the old platform.",
+        "task": "Give Mia a short instruction with the destination and the new platform.",
+        "checks": [
+          {
+            "words": [
+              "Köln",
+              "Koeln"
+            ],
+            "cue": "Name the destination so Mia can check her train."
+          },
+          {
+            "words": [
+              "sieben",
+              "7"
+            ],
+            "cue": "Include the new platform, Gleis sieben."
+          }
+        ],
+        "model": "Mia, komm bitte zu Gleis sieben. Dort fährt der Zug nach Köln ab.",
+        "english": "Mia, please come to platform seven. The train to Cologne leaves from there.",
+        "note": "Komm is the informal singular command. The prefix ab comes at the end of the statement.",
+        "end": "Alles klar, ich schreibe ihr gleich."
+      }
+    ]
+  },
+  "repair": {
+    "role": "You reported a leak under the sink. Speak to the property manager about access to your flat.",
+    "partner": "Property manager",
+    "trap": {
+      "line": "Gut, dann warte ich am Donnerstag.",
+      "meaning": "Confirm Thursday.",
+      "why": "Dienstag is Tuesday. Donnerstag is Thursday. Only Tuesday was offered, so ask for a change if necessary."
+    },
+    "paths": [
+      {
+        "line": "Ja, am Dienstag bin ich da.",
+        "meaning": "Accept the visit.",
+        "reply": "Prima. Wie finde ich Ihre Wohnung?",
+        "en": "Great. How do I find your flat?",
+        "parts": [
+          "Ich wohne",
+          "im zweiten Stock,",
+          "gleich",
+          "rechts."
+        ],
+        "gloss": "I live on the second floor, immediately on the right.",
+        "tip": "Put the floor first, then the direction gleich rechts.",
+        "ask": "Und was genau ist kaputt?",
+        "translation": "And exactly what is broken?",
+        "task": "Explain that water is dripping under the sink. Ask them to ring the bell.",
+        "checks": [
+          {
+            "words": [
+              "Spüle",
+              "Spülbecken",
+              "Spültisch"
+            ],
+            "cue": "Say where the leak is with unter der Spüle."
+          },
+          {
+            "words": [
+              "tropft",
+              "Wasser",
+              "undicht",
+              "leckt"
+            ],
+            "cue": "Describe the leak with es tropft."
+          },
+          {
+            "words": [
+              "klingeln",
+              "klingelt",
+              "Klingel",
+              "anklingeln"
+            ],
+            "cue": "Make a polite request with Klingeln Sie bitte."
+          }
+        ],
+        "model": "Unter der Spüle tropft es. Klingeln Sie bitte bei mir.",
+        "english": "It’s dripping under the sink. Please ring my bell.",
+        "note": "Sie follows the verb in this polite request. Bei mir tells the visitor which bell to ring.",
+        "end": "Danke, ich gebe das so weiter."
+      },
+      {
+        "line": "Leider nicht. Geht es auch später?",
+        "meaning": "Request another time.",
+        "reply": "Wir könnten am Mittwoch um vier kommen.",
+        "en": "We could come on Wednesday at four.",
+        "parts": [
+          "Das passt",
+          "mir",
+          "sehr",
+          "gut."
+        ],
+        "gloss": "That suits me very well.",
+        "tip": "Use mir for the person the time suits. Sehr modifies gut.",
+        "ask": "Soll ich Sie vorher anrufen?",
+        "translation": "Should I call you beforehand?",
+        "task": "Confirm Wednesday at four and ask for a call ten minutes before the visit.",
+        "checks": [
+          {
+            "words": [
+              "Mittwoch",
+              "mittwochs"
+            ],
+            "cue": "Repeat Mittwoch to confirm the new day."
+          },
+          {
+            "words": [
+              "vier",
+              "4",
+              "16",
+              "16:00",
+              "16.00"
+            ],
+            "cue": "Repeat the time with um vier."
+          },
+          {
+            "words": [
+              "zehn",
+              "10"
+            ],
+            "cue": "Give the notice period, zehn Minuten vorher."
+          },
+          {
+            "words": [
+              "anrufen",
+              "rufen",
+              "Anruf",
+              "telefonieren"
+            ],
+            "cue": "Make it clear that you want a call."
+          }
+        ],
+        "model": "Ja, bitte rufen Sie mich zehn Minuten vorher an. Mittwoch um vier passt gut.",
+        "english": "Yes, please call me ten minutes before. Wednesday at four works well.",
+        "note": "Anrufen splits in a main clause. Put an at the end after vorher.",
+        "end": "Gut, dann rufe ich Sie kurz vorher an."
+      }
+    ]
+  },
+  "handover": {
+    "role": "Your colleague expected a complete report today. Clear up the misunderstanding and agree on a realistic next step.",
+    "partner": "Colleague",
+    "trap": {
+      "line": "Ich schicke dir die Zahlen gleich noch mal.",
+      "meaning": "Send the figures again.",
+      "why": "Your colleague has already received the figures. The missing item is the finished report for the client."
+    },
+    "paths": [
+      {
+        "line": "Tut mir leid, ich dachte, du brauchst heute nur die Zahlen.",
+        "meaning": "Explain the misunderstanding.",
+        "reply": "Ich brauche den Bericht bis vier. Schaffst du das?",
+        "en": "I need the report by four. Can you manage that?",
+        "parts": [
+          "Wenn du",
+          "die Tabellen prüfst,",
+          "schaffe ich",
+          "das."
+        ],
+        "gloss": "If you check the tables, I can manage it.",
+        "tip": "With wenn, prüfst ends the first clause. Start the main clause with schaffe.",
+        "ask": "Einverstanden. Was soll ich besonders genau prüfen?",
+        "translation": "Agreed. What should I check particularly carefully?",
+        "task": "Ask for a check of the totals and promise the report by four.",
+        "checks": [
+          {
+            "words": [
+              "Summen",
+              "Summe",
+              "Gesamtsumme",
+              "Gesamtsummen",
+              "Endsumme"
+            ],
+            "cue": "Ask about the totals, die Summen."
+          },
+          {
+            "words": [
+              "bis vier",
+              "bis um vier",
+              "bis spätestens vier",
+              "bis 16",
+              "bis 16:00",
+              "bis 16.00",
+              "bis 4"
+            ],
+            "cue": "Mark the deadline with bis rather than just um."
+          },
+          {
+            "words": [
+              "Bericht",
+              "Report"
+            ],
+            "cue": "Say what you will deliver."
+          }
+        ],
+        "model": "Prüf bitte die Summen. Ich schicke dir den Bericht bis vier.",
+        "english": "Please check the totals. I’ll send you the report by four.",
+        "note": "Bis vier sets the latest delivery time. Um vier would mean at four.",
+        "end": "Gut, ich fange gleich mit den Summen an."
+      },
+      {
+        "line": "Heute schaffe ich nur einen Entwurf. Wäre das eine Lösung?",
+        "meaning": "Offer an interim draft.",
+        "reply": "Vielleicht. Was fehlt dann noch?",
+        "en": "Maybe. What would still be missing?",
+        "parts": [
+          "Die Zahlen",
+          "sind fertig,",
+          "aber die Auswertung",
+          "fehlt noch."
+        ],
+        "gloss": "The figures are ready, but the analysis is still missing.",
+        "tip": "Give the good news first. After aber, put the subject before fehlt.",
+        "ask": "Wann kann ich der Kundin die endgültige Fassung versprechen?",
+        "translation": "When can I promise the client the final version?",
+        "task": "Promise the final version tomorrow morning and offer to notify the client yourself.",
+        "checks": [
+          {
+            "words": [
+              "morgen",
+              "morgigen"
+            ],
+            "cue": "Include tomorrow in your commitment."
+          },
+          {
+            "words": [
+              "Vormittag",
+              "früh",
+              "frühzeitig",
+              "vormittags"
+            ],
+            "cue": "Specify the morning, for example morgen früh."
+          },
+          {
+            "words": [
+              "Kundin",
+              "Kunden",
+              "ihr",
+              "sie"
+            ],
+            "cue": "Say who you will contact."
+          },
+          {
+            "words": [
+              "informiere",
+              "informieren",
+              "Bescheid",
+              "melde",
+              "rufe",
+              "schreibe",
+              "anrufen"
+            ],
+            "cue": "Take responsibility for getting in touch."
+          }
+        ],
+        "model": "Morgen früh ist die Endfassung fertig. Ich informiere die Kundin selbst.",
+        "english": "The final version will be ready tomorrow morning. I’ll tell the client myself.",
+        "note": "Selbst makes it clear who will handle the follow-up.",
+        "end": "Danke, dann warte ich auf deine Nachricht."
+      }
+    ]
+  },
+  "flats": {
+    "role": "You and a friend are comparing two flats. Decide how much the shorter commute is worth to you.",
+    "partner": "Friend",
+    "trap": {
+      "line": "Am Markt sparen wir hundert Euro Miete.",
+      "meaning": "Treat the central flat as cheaper.",
+      "why": "The central flat costs €800. The flat on the outskirts is €100 cheaper. The central flat saves travel time."
+    },
+    "paths": [
+      {
+        "line": "Ich würde lieber am Markt wohnen.",
+        "meaning": "Choose the shorter commute.",
+        "reply": "Aber wie bezahlen wir die höhere Miete?",
+        "en": "But how will we pay the higher rent?",
+        "parts": [
+          "Wir könnten",
+          "das Auto verkaufen",
+          "und mit dem Rad",
+          "zur Arbeit fahren."
+        ],
+        "gloss": "We could sell the car and cycle to work.",
+        "tip": "Begin with Wir könnten. Finish the first idea with verkaufen and the second with fahren.",
+        "ask": "Und wenn es im Winter schneit?",
+        "translation": "And what if it snows in winter?",
+        "task": "Suggest taking the bus when it snows and explain how that still saves money.",
+        "checks": [
+          {
+            "words": [
+              "Bus",
+              "Linienbus",
+              "Busse",
+              "ÖPNV"
+            ],
+            "cue": "Propose a specific alternative to cycling."
+          },
+          {
+            "words": [
+              "günstiger",
+              "billiger",
+              "weniger",
+              "sparen",
+              "spare",
+              "kostet",
+              "teuer",
+              "Kosten"
+            ],
+            "cue": "Make the cost comparison explicit."
+          }
+        ],
+        "model": "Wenn es schneit, nehme ich den Bus. Das kostet immer noch weniger als ein Auto.",
+        "english": "When it snows I’ll take the bus. That still costs less than a car.",
+        "note": "When the wenn clause comes first, start the main clause with nehme.",
+        "end": "Stimmt, dann brauchen wir keinen Parkplatz."
+      },
+      {
+        "line": "Die Wohnung am Stadtrand ist mir lieber.",
+        "meaning": "Choose the lower rent.",
+        "reply": "Der Weg zur Arbeit dauert dann aber länger.",
+        "en": "But then the journey to work takes longer.",
+        "parts": [
+          "Das stimmt,",
+          "dafür sparen wir",
+          "jeden Monat",
+          "hundert Euro."
+        ],
+        "gloss": "That’s true, but in return we save a hundred euros every month.",
+        "tip": "Acknowledge the drawback first. After dafür, put sparen before wir.",
+        "ask": "Was würdest du mit der zusätzlichen Zeit im Zug machen?",
+        "translation": "What would you do with the extra time on the train?",
+        "task": "Suggest a way to use the journey and explain why it would help you.",
+        "checks": [
+          {
+            "words": [
+              "lesen",
+              "lernen",
+              "arbeiten",
+              "schlafen",
+              "hören",
+              "üben",
+              "planen",
+              "ausruhen",
+              "vorbereiten",
+              "entspannen",
+              "wiederholen"
+            ],
+            "cue": "Give a concrete activity, such as lesen or lernen."
+          },
+          {
+            "words": [
+              "weil",
+              "damit",
+              "so",
+              "dadurch",
+              "deshalb",
+              "dann",
+              "um",
+              "denn"
+            ],
+            "cue": "Connect the idea to a reason or benefit."
+          }
+        ],
+        "model": "Ich würde im Zug Deutsch lernen. So hätte ich abends mehr Zeit für meine Familie.",
+        "english": "I’d study German on the train. That way I’d have more time for my family in the evenings.",
+        "note": "Ich würde plus an infinitive describes a possible routine. So introduces the benefit.",
+        "end": "Das klingt nach einem guten Plan."
+      }
+    ]
+  },
+  "deadline": {
+    "role": "You’re preparing a client report. Negotiate a delivery plan that protects the Monday board meeting.",
+    "partner": "Client",
+    "trap": {
+      "line": "Dann erhalten Sie sämtliche Unterlagen am Mittwoch.",
+      "meaning": "Move everything to Wednesday.",
+      "why": "Sofern introduces a condition. Only the detailed report may wait until Wednesday. The figures must arrive by Friday."
+    },
+    "paths": [
+      {
+        "line": "Wir könnten die Kennzahlen bis Freitagmittag vorab liefern.",
+        "meaning": "Propose a split delivery.",
+        "reply": "Sind die Zahlen zu diesem Zeitpunkt bereits geprüft?",
+        "en": "Will the figures already have been checked by then?",
+        "parts": [
+          "Sobald die Prüfung",
+          "abgeschlossen ist,",
+          "geben wir",
+          "die Zahlen frei."
+        ],
+        "gloss": "As soon as the checks are complete, we will release the figures.",
+        "tip": "Place ist at the end of the sobald clause. The main clause frames its object with geben … frei.",
+        "ask": "Was geschieht, falls die Prüfung länger dauert?",
+        "translation": "What happens if the checks take longer?",
+        "task": "Offer an immediate warning if delays arise and propose a phone call on Friday to discuss alternatives.",
+        "checks": [
+          {
+            "words": [
+              "sofort",
+              "umgehend",
+              "unverzüglich",
+              "direkt",
+              "so schnell wie möglich"
+            ],
+            "cue": "Make the timing of the warning explicit."
+          },
+          {
+            "words": [
+              "informieren",
+              "benachrichtigen",
+              "melden",
+              "Bescheid",
+              "unterrichten",
+              "Nachricht"
+            ],
+            "cue": "Describe how you will alert the client."
+          },
+          {
+            "words": [
+              "Freitag",
+              "Freitagmittag",
+              "Freitagvormittag"
+            ],
+            "cue": "Fix a day for the fallback discussion."
+          },
+          {
+            "words": [
+              "telefonisch",
+              "Telefonat",
+              "telefonieren",
+              "anrufen",
+              "Anruf",
+              "Telefon",
+              "rufen"
+            ],
+            "cue": "Name the communication channel."
+          }
+        ],
+        "model": "Sollte sich die Prüfung verzögern, informieren wir Sie umgehend. Wir könnten am Freitag telefonisch klären, welche Alternativen es gibt.",
+        "english": "If the checks are delayed, we’ll notify you immediately. We could discuss alternatives by phone on Friday.",
+        "note": "Sollte plus a subject introduces a formal condition. It avoids a promise to deliver unverified figures.",
+        "end": "Einverstanden. Dann halten wir dafür einen Termin frei."
+      },
+      {
+        "line": "Welche Kennzahlen sind für die Sitzung unverzichtbar?",
+        "meaning": "Clarify which figures are essential.",
+        "reply": "Umsatz und Kosten genügen vorerst. Wichtig ist der Vergleich zum Vorjahr.",
+        "en": "Sales and costs will do for now. The comparison with last year is important.",
+        "parts": [
+          "Wenn ich Sie",
+          "richtig verstehe,",
+          "reicht zunächst",
+          "eine Vergleichstabelle."
+        ],
+        "gloss": "If I understand you correctly, a comparison table will be enough for now.",
+        "tip": "After the introductory wenn clause, the main verb reicht precedes the subject.",
+        "ask": "Genau. Können Sie uns beide Liefertermine schriftlich bestätigen?",
+        "translation": "Exactly. Can you confirm both delivery dates in writing?",
+        "task": "Confirm the comparison table by Friday and the full report on Wednesday in a formal reply.",
+        "checks": [
+          {
+            "words": [
+              "Freitag",
+              "Freitagmittag",
+              "Freitagvormittag"
+            ],
+            "cue": "State the earlier deadline for the figures."
+          },
+          {
+            "words": [
+              "Vergleich",
+              "Tabelle",
+              "Vergleichstabelle",
+              "Vorjahresvergleich",
+              "Gegenüberstellung"
+            ],
+            "cue": "Specify what will be in the first delivery."
+          },
+          {
+            "words": [
+              "Mittwoch"
+            ],
+            "cue": "Include the day for delivery of the full report."
+          },
+          {
+            "words": [
+              "Bericht",
+              "Gesamtbericht",
+              "Abschlussbericht",
+              "Langfassung"
+            ],
+            "cue": "Name the second deliverable."
+          }
+        ],
+        "model": "Gern bestätige ich Ihnen, dass Sie die Vergleichstabelle bis Freitag erhalten. Den vollständigen Bericht reichen wir am Mittwoch nach.",
+        "english": "I’m happy to confirm you’ll receive the comparison table by Friday. We’ll follow up with the full report on Wednesday.",
+        "note": "Putting den vollständigen Bericht first makes the change of deliverable clear. Nachreichen splits into reichen … nach.",
+        "end": "Vielen Dank. Damit können wir die Sitzung vorbereiten."
+      }
+    ]
+  },
+  "recommendation": {
+    "role": "You advise a council considering a car-free trial. Distinguish survey findings from actual sales.",
+    "partner": "Council member",
+    "trap": {
+      "line": "Die Befragung beweist, dass die Umsätze steigen werden.",
+      "meaning": "Treat the survey as proof of a rise in sales.",
+      "why": "The survey records intentions. Actual sales figures are still missing. Würden signals what respondents say they would do."
+    },
+    "paths": [
+      {
+        "line": "Ich schlage einen zeitlich begrenzten Versuch vor.",
+        "meaning": "Recommend a time-limited trial.",
+        "reply": "Wie ließe sich feststellen, ob sich der Versuch auf den Handel auswirkt?",
+        "en": "How could we tell whether the trial affects retailers?",
+        "parts": [
+          "Wir sollten",
+          "die Umsätze",
+          "mit denen eines ähnlichen Viertels",
+          "vergleichen."
+        ],
+        "gloss": "We should compare sales with those in a similar district.",
+        "tip": "Place die Umsätze before the comparison with mit. The infinitive vergleichen closes the sentence.",
+        "ask": "Was wäre, wenn in beiden Vierteln die Umsätze sinken würden?",
+        "translation": "What if sales fell in both districts?",
+        "task": "Offer a possible cause affecting both districts and caution against blaming the trial alone.",
+        "checks": [
+          {
+            "words": [
+              "Saison",
+              "saisonale",
+              "saisonaler",
+              "saisonal",
+              "Konjunktur",
+              "Inflation",
+              "Wetter",
+              "Kaufkraft",
+              "Preise",
+              "Baustellen",
+              "Rezession",
+              "Faktor"
+            ],
+            "cue": "Name a shared influence, such as the weather or a seasonal effect."
+          },
+          {
+            "words": [
+              "allein",
+              "ausschließlich",
+              "nicht unbedingt",
+              "nicht eindeutig",
+              "nicht zwangsläufig",
+              "nicht sicher",
+              "kein Beweis"
+            ],
+            "cue": "Qualify the causal claim. Could the trial alone explain the fall?"
+          }
+        ],
+        "model": "Auch die Konjunktur könnte eine Rolle spielen. Der Rückgang ließe sich daher nicht allein auf den Versuch zurückführen.",
+        "english": "The economic climate could also play a part. The decline could therefore not be attributed to the trial alone.",
+        "note": "Könnte and ließe sich mark uncertainty. Zurückführen auf takes the accusative.",
+        "end": "Dann sollten wir auch die allgemeine Entwicklung berücksichtigen."
+      },
+      {
+        "line": "Vor einer Entscheidung würde ich weitere Daten einholen.",
+        "meaning": "Request evidence before deciding.",
+        "reply": "Die Befragung ist doch eindeutig. Was fehlt Ihnen noch?",
+        "en": "But the survey is clear. What else do you need?",
+        "parts": [
+          "Ob die Befragten",
+          "tatsächlich mehr ausgeben,",
+          "ist bislang",
+          "offen."
+        ],
+        "gloss": "Whether respondents actually spend more is still an open question.",
+        "tip": "The indirect question beginning with ob ends with ausgeben. Put ist at the start of the main clause.",
+        "ask": "Wie könnten wir die Bedenken des Handels in die Prüfung einbeziehen?",
+        "translation": "How could we incorporate retailers’ concerns into the assessment?",
+        "task": "Propose collecting anonymised sales data with local shops and explain what this would add to the survey.",
+        "checks": [
+          {
+            "words": [
+              "anonym",
+              "anonyme",
+              "anonymen",
+              "anonymisiert",
+              "anonymisierte",
+              "anonymisierten",
+              "anonymisieren"
+            ],
+            "cue": "Specify that the data would be anonymised."
+          },
+          {
+            "words": [
+              "Umsätze",
+              "Umsatzdaten",
+              "Umsatzzahlen",
+              "Verkaufszahlen",
+              "Verkaufsdaten"
+            ],
+            "cue": "Name a measure of actual sales."
+          },
+          {
+            "words": [
+              "Geschäfte",
+              "Geschäften",
+              "Handel",
+              "Händler",
+              "Händlern",
+              "Einzelhandel",
+              "Läden",
+              "Betriebe",
+              "Betrieben"
+            ],
+            "cue": "Say which local partners could provide data."
+          },
+          {
+            "words": [
+              "Befragung",
+              "Umfrage",
+              "Absichten",
+              "Kaufabsichten",
+              "Aussagen"
+            ],
+            "cue": "Explain what the survey can and cannot show."
+          }
+        ],
+        "model": "Wir könnten mit den Geschäften vor Ort anonymisierte Umsatzzahlen erheben. Damit ließen sich die in der Umfrage geäußerten Kaufabsichten mit dem tatsächlichen Verhalten vergleichen.",
+        "english": "We could collect anonymised sales figures with local shops. That would let us compare stated purchase intentions with actual behaviour.",
+        "note": "Damit links the proposal to its value. Ließen sich suggests a possibility without guaranteeing a result.",
+        "end": "Gut, dann laden wir den Einzelhandel zu einem Gespräch ein."
+      }
+    ]
+  }
+}

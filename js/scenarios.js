@@ -52,22 +52,34 @@ function bindAudio(r) {
       tip.textContent = fail;
   };
 }
-function directory(units) {
-  const l = Object.hasOwn(names, params.get("level"))
-    ? params.get("level")
-    : "";
+function directory(units, progressForRole, book) {
+  const l = Object.hasOwn(names, params.get("level")) ? params.get("level") : "";
+  const talk = Boolean(progressForRole);
   const { due } = activity();
-  app.innerHTML = `<div class="pagehead"><span class="eyebrow">Real life · Pre-A1 to B2</span><h1>Everyday scenarios</h1><p>Listen, make a choice and reply in German. Then try again with new details.</p></div>
- <nav class="actions scene-levels" aria-label="Choose a level">${["", ...Object.keys(names)].map((k) => `<a class="button ${k === l ? "primary" : ""}" ${k === l ? 'aria-current="page"' : ""} href="${root}${k ? "?level=" + k : ""}">${k || "All"}</a>`).join("")}</nav>
- ${due.length ? `<p><a href="${root}?review=1">Review ${due.length} earlier questions due now</a></p>` : ""}
- <div class="scene-grid">${units
-   .filter((u) => !l || u.level === l)
-   .map((u) => {
-     const a = progress(u, 1),
-       b = progress(u, 2);
-     return `<a class="scene-card" href="${link(u, a && !b ? 2 : 1)}" data-stage="${u.level}">${art(u)}<div><span class="eyebrow">${u.level} · ${+a + +b} of 2</span><h2>${h(u.title)}</h2><p>${h(u.task)}</p><b>${a ? (b ? "Revisit" : "Continue") : b ? "Finish" : "Start"} →</b></div></a>`;
-   })
-   .join("")}</div>`;
+  if (talk) document.title = "Role-play in German | German Pocket Teacher";
+  function list(level, mode) {
+    const options = [mode && "mode=talk", level && "level="+level].filter(Boolean);
+    return root + (options.length ? "?" + options.join("&amp;") : "");
+  }
+  app.innerHTML = `<div class="pagehead"><span class="eyebrow">Real life · Pre-A1 to B2</span>
+    <h1>${talk ? "Role-play in German" : "Everyday scenarios"}</h1>
+    <p>${talk ? "Choose what to say, build a sentence and answer in your own words. Try both paths in each conversation." : "Listen, make a choice and reply in German. Then try again with new details."}</p></div>
+    <nav aria-label="Practice mode" class="scene-modes">
+      <a ${!talk ? 'aria-current="page"' : ""} href="${list(l,false)}">Listening practice</a>
+      <a ${talk ? 'aria-current="page"' : ""} href="${list(l,true)}">Role-play</a>
+    </nav>
+    <nav class="actions scene-levels" aria-label="Choose a level">${["", ...Object.keys(names)].map((k) =>
+      `<a class="button ${k === l ? "primary" : ""}" ${k === l ? 'aria-current="page"' : ""} href="${list(k,talk)}">${k || "All"}</a>`).join("")}</nav>
+    ${!talk && due.length ? `<p><a href="${root}?review=1">Review ${due.length} earlier questions due now</a></p>` : ""}
+    <div class="scene-grid">${units.filter(u => !l || u.level === l).map(u => {
+      const a = progress(u, 1), b = progress(u, 2);
+      const role = talk && progressForRole(u.id, get);
+      const href = talk ? root+"?talk="+u.id+"&amp;level="+u.level : link(u, a && !b ? 2 : 1);
+      const status = talk ? role.count+" of 2 paths" : (+a + +b)+" of 2";
+      const label = talk ? (role.started ? "Continue" : role.count === 2 ? "Revisit" : role.count ? "Try another path" : "Start role-play") :
+        a ? (b ? "Revisit" : "Continue") : b ? "Finish" : "Start";
+      return `<a class="scene-card" href="${href}" data-stage="${u.level}">${art(u)}<div><span class="eyebrow">${u.level} · ${status}</span><h2>${h(u.title)}</h2><p>${h(talk ? book[u.id].role : u.task)}</p><b>${label} →</b></div></a>`;
+    }).join("")}</div>`;
 }
 function show(el) {
   el.hidden = false;
@@ -333,6 +345,25 @@ export async function scenarios() {
   const units = await data("scenarios"),
     u = units.find((x) => x.id === params.get("id"));
   if (params.has("review")) return review(units);
+  const conversation = units.find(x => x.id === params.get("talk"));
+  if (conversation || params.get("mode") === "talk") {
+    try {
+      if (!conversation) {
+        const [{ roleProgress }, book] = await Promise.all([
+          import("./roleplay-state.js?v=1"), data("roleplay-v1"),
+        ]);
+        return directory(units, roleProgress, book);
+      }
+      const [{ startRole }, book] = await Promise.all([
+        import("./roleplay.js?v=1"), data("roleplay-v1"),
+      ]);
+      return startRole(conversation, book[conversation.id], root, art(conversation));
+    } catch {
+      app.innerHTML = '<section class="paper"><h1>Role-play could not load</h1><p>Check your connection and try again. Your saved replies are unchanged.</p><div class="actions"><button class="primary">Retry</button><a class="button" href="'+root+'">Listening practice</a></div></section>';
+      $("button",app).onclick = () => location.reload();
+      return;
+    }
+  }
   if (u) run(units, u, params.get("round") === "2" ? 2 : 1);
   else directory(units);
 }
