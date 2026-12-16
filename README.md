@@ -16,6 +16,18 @@ An independent German language academy with structured learning from Pre-A1 to B
 
 </div>
 
+## Live release · 16 December 2026
+
+[Try A1 Mock 50](https://tahdaikhhui.github.io/German-Pocket-Teacher/certification/mock/?level=A1&test=50) · [Try A2 Mock 50](https://tahdaikhhui.github.io/German-Pocket-Teacher/certification/mock/?level=A2&test=50) · [Open B2 Listening Set 04](https://tahdaikhhui.github.io/German-Pocket-Teacher/certification/advanced/session/?level=B2&set=4&module=listening)
+
+Timed listening checks the recording before the clock starts. A refresh keeps the original deadline and saved answers. If saving fails, the page warns you and offers a retry. Progress stays in the current browser. Export a backup before changing devices.
+
+After submission you can replay recordings at normal or slow speed. For 1,750 listening questions across 100 unofficial A1/A2 practice papers, the review highlights the key words in their German sentence and explains in English what to listen for. The eight B1/B2 listening drills include 24 explanations. Timed attempts keep transcripts hidden until review.
+
+[Release source](https://github.com/Tahdaikhhui/German-Pocket-Teacher/tree/8b974dd1fffe78b409775561a5bccd441cb43773) · [GitHub Pages deployment](https://github.com/Tahdaikhhui/German-Pocket-Teacher/actions/runs/49746401534) · [Reproduce the checks](https://github.com/Tahdaikhhui/German-Pocket-Teacher/blob/8b974dd1fffe78b409775561a5bccd441cb43773/tools/AUDIO-CONTINUITY.md)
+
+The published academy includes 119 guided units from Pre-A1 through B2 and 40 Listening Studio passages. The browser audit decoded 1,287 audio files and checked 20,984 indexed cues. Pronunciation, naturalness and physical-device playback still require separate review.
+
 ![Archived desktop interface](portfolio/desktop.png)
 
 ## Learning experience
