@@ -1,3 +1,4 @@
+import {listeningFeedback} from './listening-feedback.js';
 import {reviewPlayer} from '../listening-review.js';
 import {attemptStore} from '../attempt-store.js';
 import {audioReady} from '/German-Pocket-Teacher/js/study-audio.js';
@@ -107,7 +108,10 @@ function startScreen(){disposeVoiceChoice();stopListening();let minutes=duration
  if(startWithClock)startWithClock.onclick=()=>beginAttempt(true);
 }
 function questionGroup(questions,prefix){return `<div class="cp-questions">${questions.map((q,i)=>{const qid=prefix+'-'+i;return `<fieldset class="cp-question" data-question="${qid}"><legend>${i+1}. ${esc(q[0])}</legend>${q[1].map((opt,j)=>`<label class="cp-option"><input type="radio" name="${qid}" value="${j}" data-answer="${qid}" ${state.answers[qid]===j?'checked':''}><span>${esc(opt)}</span></label>`).join('')}</fieldset>`}).join('')}</div>`}
-function readingHTML(){return readingParts(mock).map(([title,passage,qs],i)=>`<section class="cp-panel cp-paper cp-reading-group" id="read-${i}"><h2>${esc(title)}</h2><p class="cp-source" lang="de">${esc(passage)}</p>${questionGroup(qs,'r-'+i)}</section>`).join('')}
+function readingHTML(){
+ const guidance=mock.origin==='structured_practice_variant'
+  ? '<p class="cp-muted" data-independent-texts>Each reading text describes a separate situation. Use only the text above each group of questions.</p>' : '';
+ return guidance+readingParts(mock).map(([title,passage,qs],i)=>`<section class="cp-panel cp-paper cp-reading-group" id="read-${i}"><h2>${esc(title)}</h2><p class="cp-source" lang="de">${esc(passage)}</p>${questionGroup(qs,'r-'+i)}</section>`).join('')}
 function listeningHTML(){
  const bundled=siteTracksOnly();
  return (bundled||practice?'':voicePanelHTML())+listeningParts(mock).map(([title,f,transcript,qs],i)=>{
@@ -219,6 +223,13 @@ function readingRationale(part,index){
     !part.source?.includes(entry[0]))return '';
  return `<div class="cp-callout cp-reading-clue" lang="en"><p><strong>Reading clue:</strong> <q lang="de">${esc(entry[0])}</q></p><p>${esc(entry[1])}</p></div>`;
 }
+function listeningRationale(part, index){
+ const evidence=part.evidence?.[index];
+ if(!evidence)return '';
+ const clue=listeningFeedback(part.questions[index][0],part.transcript,evidence);
+ if(!clue)return `<p class="cp-muted">Heard in script: <span lang="de">${esc(evidence)}</span></p>`;
+ return `<div class="cp-callout" data-listening-clue><p lang="de">${esc(clue.before)}<strong>${esc(evidence)}</strong>${esc(clue.after)}</p><p lang="en">${esc(clue.tip)}</p></div>`;
+}
 function answerReview(){
  const parts=[
   ...readingParts(mock).map((p,i)=>({title:p[0],source:p[1],questions:p[2],prefix:'r-'+i,rationales:mock.readingRationales?.[i]})),
@@ -228,7 +239,7 @@ function answerReview(){
   const source=p.transcript||p.source;
   return `<details><summary>${esc(p.title)}</summary>${p.transcript?'<div data-review-track></div>':''}${source?`<p class="cp-source" lang="de">${esc(source)}</p>`:''}<ol>${p.questions.map((q,i)=>{
    const k=p.prefix+'-'+i,selected=state.answers[k],correct=q[2];
-   return `<li><p lang="de"><strong>${esc(q[0])}</strong></p><p>Your answer: ${Number.isInteger(selected)?esc(q[1][selected]):'Unanswered'} · <span class="cp-key">Practice key: ${esc(q[1][correct])}</span> ${selected===correct?'✓':''}</p>${readingRationale(p,i)}${p.evidence?.[i]?`<p class="cp-muted">Heard in script: ${esc(p.evidence[i])}</p>`:''}</li>`;
+   return `<li><p lang="de"><strong>${esc(q[0])}</strong></p><p>Your answer: ${Number.isInteger(selected)?esc(q[1][selected]):'Unanswered'} · <span class="cp-key">Practice key: ${esc(q[1][correct])}</span> ${selected===correct?'✓':''}</p>${readingRationale(p,i)}${listeningRationale(p,i)}</li>`;
   }).join('')}</ol></details>`;
  }).join('');
 }

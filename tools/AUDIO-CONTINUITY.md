@@ -33,6 +33,7 @@ do
   export ENGINE
   node "$T/advanced-check.cjs"
   node "$T/continuity-check.cjs"
+  node "$T/listening-feedback-check.cjs"
   node "$T/mock-recovery-check.cjs"
   BASELINE_SITE=/absolute/path/to/old/site node "$T/upgrade-check.cjs"
 done
@@ -44,11 +45,26 @@ The upgrade check requires a separate clean checkout of 05041c7 as BASELINE_SITE
 
 The existing media suite samples at intervals after browser resampling. The source manifest uses every decoded sample at the native rate. On the baseline these detected 167 and 273 peak warnings respectively. These are different tests. A peak flag is not proof of audible distortion. Investigate the master and the rendered cut before replacing it.
 
+## Listening feedback
+
+After an A1 or A2 submission, the answer review highlights the source words in their full German sentence. It pairs the question with an English listening strategy when both the prompt and a phrase in that sentence match. Unknown combinations fall back to the original excerpt. The reading instructions in structured variants now explain that each passage stands alone. In all 84 variants the weekday for a closure in the notices also occurs as a meeting day in the message. Keep those contexts independent when editing. No question identifiers or keys changed.
+
+The feedback test goes through the timer and offline submission in both Mock 50 papers. It uses isolated, completed test records to check the other 98 review pages. It compares 1,750 highlighted phrases with the 350 scripts and checks stale examples and narrow layouts. The automated comparison verifies the text linkage. A teacher should still assess each explanation.
+
 ## Review and replacement
 
 - The manifest ties each text key, language and timing to a SHA-256 asset fingerprint. It covers every indexed cut, welcome, seminar and credited local human example. The route table records normal and slow resolutions and potential human overrides. Blank example mappings are text-only placements. Deduplicate scripts before commissioning new audio.
 - Open Listen-and-review.html locally. It loads a public MP3 on request and checks its hash. Use the source script, listen in context on the site, and check articulation, actual vowel length, stress, prosody, matching numbers and proper names, room noise, boundaries and timing. Review notes are private to the tab until JSON export. Retain the export separately. A reviewer decision never changes the site automatically.
 - For optional ASR comparison use a locally cached Systran faster-whisper-small model and install faster-whisper, scipy, numpy and soundfile. Run python3 German-Pocket-Teacher/tools/transcription-queue.py . with --all-papers for all A1/A2 tracks. The default prioritizes both Mock 50 papers, all eight advanced listening drills, dictation, guided passages and Listening Studio. Reuse a directory only within an unchanged audio snapshot. Character similarity is a triage aid. Digit formatting, accents and ASR errors can all produce false alarms.
+- For an exam-specific comparison run the following commands with a fresh output directory populated by the manifest and routing steps above. Use Python 3.10 or newer. Keep the CSV and review page out of the published site.
+
+```sh
+python3 "$T/transcription-queue.py" . --all-papers
+python3 "$T/check-listening-evidence.py" .
+python3 "$T/review-sheet.py" .
+```
+
+- The comparison lowercases text, ignores punctuation and expands digits from 0 through 99 to German words. It checks whether each answer phrase occurs in the machine transcript of the normal take. In this snapshot, 140 phrases in 115 tracks need a closer listen. Choose “Exam phrases to recheck” for a first pass with the script hidden, write what you hear, reveal the words and compare. The filter is optional and appears only after an unmatched phrase has been linked to the exact asset and cue. Review the paired slow take on the site too. A match can conceal a pronunciation issue and a mismatch can originate in speech recognition.
 - The original notices name Piper and Supertonic, including F1, F2 and M1 presets, alongside credited human examples. No per-cut proof of exclusively female narration exists. Plan licensed female German and English recordings. Keep model versions, voice rights, attribution and written release evidence privately. Never place consent documents in the published branch.
 - For each new pair use the identical meaning and wording at two natural tempos. Obtain an independent language review. Record lossless mono WAV at 24 kHz or above. The input to stage-narration.py is a private JSON array. Each record includes lookup, language (de or en), source_text, voice, narration (female), provenance, license, rights_verified (boolean), reviewer, review_date, linguistic_review (approved), normal, slow (relative WAV paths), normal_sha256 and slow_sha256. Use SHA-256 of the approved masters. Run python3 German-Pocket-Teacher/tools/stage-narration.py requests.json new-staging-folder with ffmpeg installed. The script validates declarations, hashes, signal, edge timing, duration and level balance. It cannot grant rights or certify a language review.
 - Staging emits a pair of uniquely named MP3s and takes.json outside the site. Audition both encodes, compare with the originals in an isolated branch, then update the relevant index, deployed MP3s, cache identifiers and notices together. Confirm the selected bank in audio-routes.json. Rebuild speech-map for journey or core edits and the mock coverage index for exam changes. Repeat all checks and review the rendered result before promotion. Keep credited originals and their notices intact.

@@ -5,6 +5,15 @@ out=Path(sys.argv[1])
 with (out/'audio-manifest.csv').open(encoding='utf-8-sig') as f:
     rows=list(csv.DictReader(f))
 routes=json.loads((out/'audio-routes.json').read_text())['rows']
+# A partial or stale comparison must never label a different cue.
+pending={}
+comparison=out/'heard-evidence.csv'
+if comparison.exists():
+    with comparison.open(encoding='utf-8-sig',newline='') as f:
+        for item in csv.DictReader(f):
+            if item['recognized_evidence']!='False':continue
+            cue=(item['asset'],float(item['start_s']),float(item['duration_s']),item['sha256'])
+            pending.setdefault(cue,[]).append(item['evidence'])
 active={}
 for r in routes:
     for mode in ('normal','slow'):
@@ -17,8 +26,10 @@ for r in rows:
     used=active.get((path.split('/')[-1],float(r['start_s']),float(r['duration_s'])),set())
     if 'native-examples/' in path:used={'human example'}
     if r['bank'] in ['seminars','welcome']:used={r['source'] or 'welcome'}
+    phrases=pending.pop((path,float(r['start_s']),float(r['duration_s']),r['sha256']),[])
     data.append([r['id'],r['language'],r['source_text'],path,float(r['start_s']),float(r['duration_s']),
-                 r['sha256'],r['focus'],r['flags'],r['take'],', '.join(sorted(used)),r['bank']])
+                 r['sha256'],r['focus'],r['flags'],r['take'],', '.join(sorted(used)),r['bank'],' · '.join(phrases)])
+if pending:raise ValueError('Rebuild the evidence comparison for this manifest.')
 data.sort(key=lambda x:(not bool(x[7] and x[10]),x[7]!='Alphabet Lab','-50-' not in x[7],not x[8],x[3],x[4]))
 html="""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>German Pocket Teacher · Listening review</title>
@@ -34,10 +45,11 @@ label{display:block}#msg{color:#923b17;min-height:26px}#tag{font-weight:650;colo
 <body><small>GERMAN POCKET TEACHER &nbsp; / &nbsp; AUDIO REVIEW</small><h1>Listen against the script</h1>
 <p>Only Play contacts the public academy. The file must match the audit fingerprint. Notes stay in this tab. Export them before closing.</p>
 <details><summary>How to review</summary><p>Compare the complete text with the take. Check vowel length, umlauts, word stress, articulation, intonation, pacing, voice consistency, silence and edit points. For letters, assess the name separately from the sound in a word. Mark uncertain cases for another listener.</p><p>These are raw source cuts. The player on the site also applies balancing and can stretch a normal take. A raw peak flag alone cannot establish audible clipping. Use the site for a final comparison. An index entry may be an older alternative.</p></details>
-<label>Filter <select id="filter"><option value="priority">Priority recordings in use</option><option value="flag">Signal or timing flags</option><option value="de">All German</option><option value="en">All English</option><option value="all">Entire register</option></select></label>
+<label>Filter <select id="filter"><option value="priority">Priority recordings in use</option><option value="exam" id="examOption">Exam phrases to recheck</option><option value="flag">Signal or timing flags</option><option value="de">All German</option><option value="en">All English</option><option value="all">Entire register</option></select></label>
 <label>Find a word, activity or file <input type="search" id="term" placeholder="e.g. a2-50 or König"></label>
 <nav><button id="prev">Previous</button> <span id="count"></span> <button id="next">Next</button></nav>
-<section id="card"><div id="tag"></div><h2 id="text"></h2><p id="use"></p><small id="file"></small>
+<section id="card"><div id="tag"></div><div id="blind" hidden><p>Listen first and write down what you heard. Automatic transcription can mishear words, names or numbers.</p><button id="reveal" aria-expanded="false" aria-controls="script">Reveal script and flagged words</button></div>
+<div id="script"><h2 id="text"></h2><p id="inspect" lang="de"></p></div><p id="use"></p><small id="file"></small>
 <p><button id="play" class="primary">Play source take</button> <button id="stop">Stop</button></p>
 <p role="status" id="msg"></p>
 <label>Reviewer <input id="who" maxlength="100"></label>
@@ -49,18 +61,29 @@ label{display:block}#msg{color:#923b17;min-height:26px}#tag{font-weight:650;colo
 const data=DATASET, el=id=>document.getElementById(id);
 let pos=0,subset=[],ctx,node,token=0,cache=null;
 const notes=new Map();
+if(!data.some(r=>r[12]))el('examOption').remove();
+function cover(hidden){
+ el('script').hidden=hidden;
+ el('reveal').setAttribute('aria-expanded',String(!hidden));
+ el('reveal').textContent=hidden?'Reveal script and flagged words':'Hide script';
+}
+el('reveal').onclick=()=>cover(!el('script').hidden);
 function stop(){token++;if(node){node.onended=null;node.stop();node.disconnect();node=null}el('msg').textContent=''}
 function refresh(){
  stop();const r=subset[pos];el('count').textContent=r?(pos+1)+' / '+subset.length:'No matches';
  el('prev').disabled=pos===0;el('next').disabled=pos+1>=subset.length;el('card').hidden=!r;if(!r)return;
  el('tag').textContent=r[1].toUpperCase()+' · '+r[9]+' · '+r[5].toFixed(2)+' s · '+r[11];
+ const blind=el('filter').value==='exam';
+ el('blind').hidden=!blind;cover(blind);
+ el('inspect').textContent=blind?'Noch einmal hören · '+r[12]:'';
+ el('inspect').hidden=!blind;
  el('text').textContent=r[2];el('text').lang=r[1];el('use').textContent=(r[10]||'Unconfirmed or alternate route')+(r[8]?' · '+r[8]:'');
  el('file').textContent=r[3]+' at '+r[4]+' s';
  const n=notes.get(r[0]);el('choice').value=n?.decision||'';el('note').value=n?.note||'';
 }
 function filter(){
  const key=el('filter').value,q=el('term').value.trim().toLocaleLowerCase('de');
- subset=data.filter(r=>(key==='all'||key===r[1]||(key==='priority'&&r[7]&&r[10])||(key==='flag'&&r[8]))&&(!q||[r[2],r[3],r[7],r[10]].join(' ').toLocaleLowerCase('de').includes(q)));
+ subset=data.filter(r=>(key==='all'||key===r[1]||(key==='priority'&&r[7]&&r[10])||(key==='flag'&&r[8])||(key==='exam'&&r[12]))&&(!q||[r[2],r[3],r[7],r[10]].join(' ').toLocaleLowerCase('de').includes(q)));
  pos=0;refresh();
 }
 el('play').onclick=async()=>{
@@ -87,7 +110,7 @@ el('term').oninput=filter;el('filter').onchange=filter;
 el('save').onclick=()=>{
  const r=subset[pos],reviewer=el('who').value.trim(),decision=el('choice').value;
  if(!reviewer||!decision){el('msg').textContent='Enter a reviewer and a decision.';return}
- notes.set(r[0],{id:r[0],sha256:r[6],asset:r[3],start:r[4],script:r[2],reviewer,decision,note:el('note').value,date:new Date().toISOString()});
+ notes.set(r[0],{id:r[0],sha256:r[6],asset:r[3],start:r[4],duration:r[5],script:r[2],reviewer,decision,note:el('note').value,date:new Date().toISOString()});
  el('total').textContent=notes.size+' decisions';el('msg').textContent='Recorded in this tab. Export before closing.';
 };
 el('export').onclick=()=>{
