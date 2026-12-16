@@ -49,6 +49,8 @@ After changing `js/journey-clips.js` or `js/sound-core.js`, rebuild the packed l
 
 Use the learner’s device clock. Morning starts at 05:00, daytime at 11:00, afternoon at 14:00, evening at 18:00 and night at 22:00. An open homepage checks each minute and when the tab returns. No location or timezone service is needed.
 
+The greeting uses the same period for its text, inline illustration, colors and audio. The five scenes in `js/welcome-sky.js` show a sunrise, midday sun, afternoon kite, sunset and starry night. Switching periods on an open page needs no further image download. The header sun and moon control the light and dark themes independently.
+
 The homepage attempts the spoken German welcome once per browser profile. It records the attempt with `pocket2:welcome-seen`, separate from learning progress and backups. If storage or autoplay is denied, learners can still play the current greeting. A hidden tab waits until visible. The five `assets/study-audio/welcome-*.mp3` files use the German Kerstin voice. Each contains both German lines in `js/welcome.js`. Update the paired audio and text together and change the homepage cache versions when replacing either.
 
 See [Audio and exam continuity](AUDIO-CONTINUITY.md) for the December 16 review workflow, test commands and rollback reference.

@@ -99,7 +99,11 @@
 }
 /* The illustration and raised control are parts of one accessible button. */
 .say-hi {
-  --glow: #ffcf6a82;
+  --glow: #ffe195;
+  --halo: ellipse var(--inset) 118% at 2% 64%;
+  --play: #047455;
+  --light: #26a882;
+  --shade: #004432;
   --surface: #fffdf5;
   --edge: #d8c49f;
   --rim: #fff;
@@ -127,12 +131,28 @@
           0 4px 0 var(--edge), 0 7px 8px #17292030, 0 15px 25px #112a2540;
   box-shadow: var(--lift);
 }
-.say-hi[data-period="day"] { --glow: #8ad8ff82; }
-.say-hi[data-period="afternoon"] { --glow: #ffc16882; }
-.say-hi[data-period="evening"] { --glow: #ffac9182; }
-.say-hi[data-period="night"] { --glow: #a6a4ff82; }
-.say-hi[data-period="night"],
-[data-theme="dark"] .say-hi {
+.say-hi[data-period="day"] {
+  --glow: #97e1ff;
+  --surface: #f0faff;
+  --title: #114763;
+  --edge: #96c7db;
+  --play: #126eac;
+  --light: #2eaadd;
+  --shade: #0a426e;
+}
+.say-hi[data-period="afternoon"] {
+  --glow: #ffcb86;
+  --surface: #fff3dd;
+  --title: #723721;
+  --edge: #ddb07a;
+  --play: #ae4e22;
+  --light: #e9843e;
+  --shade: #7c3218;
+}
+[data-theme="dark"] .say-hi,
+.say-hi[data-period="evening"],
+.say-hi[data-period="night"] {
+  --glow: #6c7144;
   --surface: #173b38;
   --rim: #ffffff55;
   --title: #fff5d8;
@@ -142,15 +162,53 @@
   --lift: inset 0 2px 2px #ffffff1c, inset 0 -3px 6px #0002,
           0 4px 0 var(--edge), 0 7px 7px #08131260, 0 16px 28px #031b1959;
 }
+[data-theme="dark"] .say-hi[data-period="day"] {
+  --glow: #26749a;
+  --surface: #15384c;
+  --edge: #0b1e32;
+}
+[data-theme="dark"] .say-hi[data-period="afternoon"] {
+  --glow: #956337;
+  --surface: #4b332c;
+  --edge: #2a1710;
+  --caption: #f9dfc9;
+}
+.say-hi[data-period="evening"] {
+  --glow: #ec8351;
+  --surface: #492945;
+  --edge: #2e1e39;
+  --title: #ffe1a6;
+  --caption: #f7d9e0;
+  --play: #c14e35;
+  --light: #ff9d5e;
+  --shade: #7a2e34;
+}
 .say-hi[data-period="night"] {
-  --surface: #222f52;
+  --glow: #5654a6;
+  --surface: #1a264b;
   --edge: #101c39;
   --caption: #d1dbf7;
+  --play: #535abd;
+  --light: #889efc;
+  --shade: #2f347c;
+}
+.say-hi[data-period="night"]::before {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background:
+    radial-gradient(circle at 71% 7%, #fffad9 1px, transparent 1.6px),
+    radial-gradient(circle at 83% 15%, #b9c7ff 1px, transparent 1.8px),
+    radial-gradient(circle at 94% 8%, #ffe796 1.4px, transparent 2px),
+    radial-gradient(circle at 80% 90%, #fffa 1px, transparent 1.6px),
+    radial-gradient(circle at 91% 81%, #b2c5ff 1px, transparent 1.8px);
 }
 .say-hi,
 .say-hi:not(:disabled):hover {
   background:
-    radial-gradient(ellipse 36% 140% at 6% 8%, var(--glow), transparent 96%),
+    radial-gradient(var(--halo), var(--glow), transparent 96%),
     linear-gradient(165deg, #fff2, transparent 60%),
     var(--surface);
   border-color: var(--rim);
@@ -161,13 +219,15 @@
   top: 50%;
   width: var(--art);
   height: var(--art);
-  transform: translateY(-53%);
+  transform: translateY(-50%);
   filter: drop-shadow(0 5px 3px #34425336);
   pointer-events: none;
   transition: transform 240ms ease;
 }
-.say-hi:has(.sky[hidden]) {
-  padding: 14px 16px;
+.say-hi .sky svg {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 .say-hi .greeting {
   display: block;
@@ -199,10 +259,10 @@
   width: var(--control);
   height: var(--control);
   color: white;
-  background: linear-gradient(155deg, #26a882, #047455 55%, #005442);
+  background: linear-gradient(155deg, var(--light), var(--play) 55%, var(--shade));
   border-radius: 50%;
   box-shadow: inset 0 2px 2px #ffffff77, inset 0 -2px 2px #0034265c,
-    0 3px 0 #003f30, 0 5px 7px #10382b45, 0 0 0 5px #5ab19321;
+    0 3px 0 var(--shade), 0 5px 7px #10382b45, 0 0 0 5px #809ea127;
   transition: transform 160ms ease, box-shadow 160ms ease;
 }
 .say-hi i svg {
@@ -212,13 +272,13 @@
 }
 .say-hi:not([data-active]) i svg { margin-left: 4%; }
 .say-hi[data-active] i {
-  background: linear-gradient(145deg, #075246, #098465);
+  background: linear-gradient(145deg, var(--shade), var(--play));
   box-shadow: inset 0 3px 5px #0f403b99, 0 0 0 5px #46b59133;
   transform: translateY(2px);
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .say-hi:not(:disabled):hover { transform: translateY(-2px); }
-  .say-hi:hover .sky { transform: translateY(-58%) rotate(-4deg); }
+  .say-hi:hover .sky { transform: translateY(-54%); }
 }
 .say-hi:not(:disabled):active {
   transform: translateY(2px);
@@ -459,8 +519,9 @@
 }
 @media (min-width: 761px) and (max-width: 990px) {
   .say-hi {
+    --halo: ellipse 90px 52px at 44px -10px;
     width: 35%;
-    padding: 34px 14px 15px 16px;
+    padding: 40px 14px 15px 16px;
     border-radius: 19px;
   }
   .say-hi .sky {

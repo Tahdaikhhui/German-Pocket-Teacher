@@ -14,6 +14,57 @@ const examples = [
   ["Asia/Tokyo", "evening", "Guten Abend!", "Good evening!"],
 ];
 
+const scenes = {
+  morning: "sunrise",
+  day: "midday",
+  afternoon: "kite",
+  evening: "sunset",
+  night: "stars",
+};
+
+async function checkSky(card, period) {
+  const sky = card.locator(".sky svg");
+  assert.equal(await card.getAttribute("data-period"), period);
+  assert.equal(await sky.getAttribute("data-scene"), scenes[period]);
+  assert.equal(await sky.getAttribute("aria-hidden"), "true");
+  assert(await sky.isVisible());
+  assert(await sky.evaluate((svg) => {
+    // Reduced motion must preserve the fixed positions of rays, trees and stars.
+    const geometry = [...svg.querySelectorAll("[style*=transform]")];
+    return geometry.length > 0 && geometry.every((node) =>
+      getComputedStyle(node).transform !== "none"
+    );
+  }), period + " missing scene geometry");
+}
+
+async function checkRollover(browser, root) {
+  const p = await browser.newPage({
+    timezoneId: "Asia/Dhaka",
+    reducedMotion: "reduce",
+    viewport: { width: 390, height: 844 },
+  });
+  try {
+    const local = time => new Date("2026-12-16T" + time + "+06:00");
+    await p.clock.install({ time: local("17:59:00") });
+    await p.clock.pauseAt(local("17:59:59"));
+    await p.addInitScript(() => localStorage.setItem("pocket2:welcome-seen", "true"));
+    await p.goto(root);
+    const card = p.locator(".say-hi");
+    await card.waitFor();
+    await checkSky(card, "afternoon");
+    await p.context().setOffline(true);
+    await p.clock.fastForward(1000);
+    await checkSky(card, "evening");
+    assert.equal(await card.locator("b").innerText(), "Guten Abend!");
+    await p.clock.fastForward(4 * 60 * 60 * 1000);
+    await checkSky(card, "night");
+    assert.equal(await card.locator("b").innerText(), "Hallo, Nachteule!");
+    assert.equal(await card.getAttribute("title"), "Listen in German");
+  } finally {
+    await p.close();
+  }
+}
+
 // Catch even a brief player flash while the greeting loads or finishes.
 function watchPlayer() {
   window.playerShown = false;
@@ -80,12 +131,7 @@ async function checkWelcome(browser, root, engine) {
       } else await p.goto(root);
       const card = p.locator(".say-hi");
       await card.waitFor();
-      const art = card.locator("img.sky");
-      await art.evaluate((img) => img.decode());
-      assert.ok(await art.isVisible());
-      assert.ok(
-        (await art.getAttribute("src")).endsWith(`/welcome-${slot}.webp`),
-      );
+      await checkSky(card, slot);
       assert.equal(await card.locator("b").innerText(), de);
       assert.ok((await card.locator("small").innerText()).startsWith(en));
       assert.ok((await card.locator("span[lang=de]").innerText()).length > 8);
@@ -156,11 +202,7 @@ async function checkWelcome(browser, root, engine) {
             await card.locator("b").innerText(),
             examples[greeting][2],
           );
-          assert.ok(
-            (await art.getAttribute("src")).endsWith(
-              `/welcome-${examples[greeting][1]}.webp`,
-            ),
-          );
+          await checkSky(card, examples[greeting][1]);
         }
         assert.deepEqual(requests, []);
       }
@@ -168,11 +210,12 @@ async function checkWelcome(browser, root, engine) {
       await p.close();
     }
   }
+  await checkRollover(browser, root);
   assert.deepEqual(errors, []);
   console.log(
     "PASS",
     engine,
-    "five local greetings and illustrations, clock changes, blocked autoplay, inline playback without a timeline, stop and silent return",
+    "five local greetings and scenes, clock changes, offline sunset and night, reduced motion, blocked autoplay, inline playback without a timeline, stop and silent return",
   );
 }
 
