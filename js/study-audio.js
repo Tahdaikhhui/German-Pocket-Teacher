@@ -79,6 +79,23 @@ export function hasStudyClip(text, lang = "de") {
   return Boolean(Context() && resolveAudio(text, lang));
 }
 
+// Check the selected portion, not just a valid MP3 container or another
+// speaking segment in the same file. Match the player's signal threshold.
+function usableCue(buffer, offset, length) {
+  if (!Number.isFinite(offset) || offset < 0 || !Number.isFinite(length) ||
+      length <= 0 || offset + length > buffer.duration + 0.12) return false;
+  const data = buffer.getChannelData(0), hz = buffer.sampleRate;
+  const end = Math.min(data.length, Math.round((offset + length) * hz));
+  const frame = Math.max(1, Math.round(hz * 0.02));
+  for (let i = Math.round(offset * hz); i < end; i += frame) {
+    let energy = 0;
+    const stop = Math.min(i + frame, end);
+    for (let j = i; j < stop; j++) energy += data[j] * data[j];
+    if (energy / (stop - i) > 1e-5) return true;
+  }
+  return false;
+}
+
 // Verify actual bundled media without playing or exposing the listening content.
 export async function prepareStudyClips(
   texts,
@@ -113,11 +130,7 @@ export async function prepareStudyClips(
         const buffers = new Map(rows);
         return cues.every(
           ([file, offset, length]) =>
-            Number.isFinite(offset) &&
-            offset >= 0 &&
-            Number.isFinite(length) &&
-            length > 0 &&
-            offset + length <= buffers.get(file).duration + 0.12,
+            usableCue(buffers.get(file), offset, length),
         )
           ? buffers
           : null;
@@ -428,7 +441,15 @@ function play(cues, lang, options, human = false) {
   return true;
 }
 export function playStudyClip(text, lang = "de", options = {}) {
-  return play(resolveAudio(text, lang, !!options.slow), lang, {
+  let cues = resolveAudio(text, lang, !!options.slow);
+  // A separate slow take can fail while the normal recording is buffered.
+  // Stretch the original with the existing pitch-preserving path, even offline.
+  if (options.slow && options.prepared && cues?.some(([f]) => !options.prepared.has(f))) {
+    const normal = resolveAudio(text, lang);
+    if (normal?.every(([f]) => options.prepared.has(f)))
+      cues = normal.map(([file, start, len]) => [file, start, len, true]);
+  }
+  return play(cues, lang, {
     ...options,
     separate: /[.!?] /.test(text),
   });
