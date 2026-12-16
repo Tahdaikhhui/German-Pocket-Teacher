@@ -137,7 +137,28 @@ function listeningDetails(x){return '<div class="listen-board">'+icon('headphone
 function listeningList(items){const result=filterItems(items);const start=state.page*8;const chunk=result.slice(start,start+8);if(start>=result.length&&state.page>0){state.page=0;return listeningList(items)}$('#v10Results').innerHTML=(chunk.length?chunk.map(x=>'<details class="paper v10-study" data-id="'+h(x.id)+'"><summary>'+labelBadge(x)+'<span class="v10-title">'+h(x.title)+'</span><span class="fine">Listen first · questions · transcript</span></summary><div class="v10-body">'+listeningDetails(x)+'</div></details>').join(''):'<div class="empty">No matching listening tasks.</div>')+pages(result.length,chunk.length,start);pageBtns(items,listeningList);attachNextItem(items,listeningList);for(const x of chunk){const el=$('[data-id="'+x.id+'"]');bindAnswers(el.querySelector('.v10-questions'),x.questions,x.id,x.de);const output=el.querySelector('[data-study-playback-status]');el.querySelector('[data-play]').onclick=()=>speech(x.de,{output,slow:false});el.querySelector('[data-slow]').onclick=()=>speech(x.de,{slow:true,output});earTraining(el.querySelector('.v10-body'),x.id,linesOf(x.de).map(de=>({de})));
  const ear=el.querySelector('.ear');if(ear)el.querySelector('.v10-questions').after(ear);
  saveStatus(el,x,'Listening');}}
-export async function listening(){const source=await data('listening-v10');const all=source.items.filter(x=>x.level===state.level);root.innerHTML=head('LISTENING STUDIO','Build listening confidence','Listen to meaningful German messages. Try listening and answering before opening the written transcript and English meaning.')+filterBar([...new Set(all.map(x=>x.topic))].sort())+'<div id="v10Results"></div>'+grammarNote;setupFilters(all,listeningList);openSkill(all,listeningList)}
+export async function listening(){
+ const source = await data('listening-v10');
+ const all = source.items.filter(x=>x.level===state.level);
+ const requested = params.get('coach') === '1';
+ let invite = '';
+ try {
+   const view = await import('./listening-coach.js?v=1');
+   if(requested) {
+     await view.coach(root, all, state.level);
+     return;
+   }
+   invite = view.invitation(all, state.level);
+ } catch {
+   // The original Studio and saved answers are still useful if the
+   // optional practice bundle fails to load on a weak connection.
+   if(requested) invite = '<p role="alert">Listening Coach could not load. You can still practise in the Studio. <a href="' + next('listening') + '&amp;coach=1">Retry Coach</a></p>';
+ }
+ root.innerHTML = head('LISTENING STUDIO','Build listening confidence','Listen to meaningful German messages. Try listening and answering before opening the written transcript and English meaning.')
+   + invite + filterBar([...new Set(all.map(x=>x.topic))].sort()) + '<div id="v10Results"></div>' + grammarNote;
+ setupFilters(all,listeningList);
+ openSkill(all,listeningList);
+}
 function writingDetails(x){return '<p>'+h(x.prompt)+'</p><label class="field">Your German draft<textarea class="v10-draft" maxlength="14000" spellcheck="true" placeholder="Write your answer in German…"></textarea></label><p class="fine">Autosaved locally as you write. No automatic grading is claimed.</p><details><summary>View a sample structure, German model and English meaning</summary><p lang="de">'+linkGermanWords(x.modelDe)+'</p><p class="muted">'+h(x.modelEn)+'</p>'+audioCard(x.modelDe,'Hear German writing model')+'<p class="fine">This is a short model of useful language, not a complete answer to every prompt.</p></details><h3>Self-review checklist</h3><ul>'+x.checklist.map(q=>'<li><label><input type="checkbox"> '+h(q)+'</label></li>').join('')+'</ul><button class="v10-done" data-complete="'+h(x.id)+'">Save as practised</button><p class="v10-save-status fine" tabindex="-1" role="status"></p><button type="button" class="primary" data-next-item="'+h(x.id)+'">Continue → Next activity</button>'}
 function writingList(items){const result=filterItems(items);const start=state.page*8;const chunk=result.slice(start,start+8);if(start>=result.length&&state.page>0){state.page=0;return writingList(items)}$('#v10Results').innerHTML=(chunk.length?chunk.map(x=>'<details class="paper v10-study" data-id="'+h(x.id)+'"><summary>'+labelBadge(x)+'<span class="v10-title">'+h(x.title)+'</span><span class="fine">Guided writing · model · self-review</span></summary><div class="v10-body">'+writingDetails(x)+'</div></details>').join(''):'<div class="empty">No matching writing tasks.</div>')+pages(result.length,chunk.length,start);pageBtns(items,writingList);attachNextItem(items,writingList);for(const x of chunk){const el=$('[data-id="'+x.id+'"]'),t=el.querySelector('textarea');t.value=get('draft:'+x.id,'');t.addEventListener('input',()=>{const ok=set('draft:'+x.id,t.value);el.querySelector('.v10-save-status').textContent=ok?'Draft autosaved in this browser.':'Draft could not be saved: check browser storage.'});saveStatus(el,x,'Writing');}}
 export async function writing(){const source=await data('writing-v10');const all=source.items.filter(x=>x.level===state.level);root.innerHTML=head('WRITING ACADEMY','Write more natural German','Practical prompts, helpful German models, English translations and private browser-saved drafts at every level.')+filterBar([...new Set(all.map(x=>x.topic))].sort())+'<div id="v10Results"></div>'+grammarNote;setupFilters(all,writingList);writingList(all)}

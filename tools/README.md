@@ -1,5 +1,7 @@
 # Academy maintenance
 
+[Listening Coach research, release checks and open audio reviews](LISTENING-COACH.md)
+
 [Academy Edition release evidence and open work](ACADEMY-QUALITY.md)
 
 The root of the gh-pages branch is the published build. There is no runtime package installation. Run a static server from the parent of a checkout named German-Pocket-Teacher, using port 8321. Use the same case for the directory and URL.

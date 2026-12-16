@@ -30,9 +30,11 @@ export function suggested(study) {
 export function desk(study) {
   const a = activity(),
     keys = records(),
+    hasCoach = keys.some(k => k.startsWith("skills-v15:coach:")),
     p = get("atlas:v20:plan", {}),
     u = suggested(study),
     known =
+      hasCoach ||
       study.current ||
       Object.hasOwn(names, get("level")) ||
       study.complete ||
@@ -41,6 +43,18 @@ export function desk(study) {
       Object.hasOwn(names, p.level);
   if (!known)
     return `<section class="desk31 start31" aria-label="Find your starting point"><div>${icon("map", 22)}<div><b>Where should I begin?</b><small>Start with sounds, choose a level or try a short self-check.</small></div></div><div class="actions"><a href="${campus}?start=1">Find my level ${arrow}</a><a href="${campus}">Browse 31 modules ${arrow}</a></div></section>`;
+  // Keep the optional reminder out of the homepage loading path. The desk
+  // is mounted synchronously before this dynamic import can resolve.
+  if (hasCoach) {
+    import("./coach-schedule.js?v=1").then(({ nextLevel }) => {
+      const link = document.querySelector("[data-coach-due]");
+      const level = nextLevel(keys, get, Date.now());
+      if (!level || !link) return;
+      link.href = base + "listening/?level=" + level + "&coach=1";
+      link.prepend(level + " listening due ");
+      link.hidden = false;
+    }).catch(() => { /* Progress and Studio remain available independently. */ });
+  }
   const days = Array.from({ length: 7 }, (_, i) => {
     const d = new Date();
     d.setDate(d.getDate() - 6 + i);
@@ -66,5 +80,5 @@ export function desk(study) {
   const l = u.level;
   return `<section class="desk31 day31" aria-label="Your study day"><div><span class="cap31">Today${mins ? " · " + mins + " min plan" : ""}</span><b>${h(u.title)}</b><small>${reason}</small><a href="${l==="C1"?base+"courses/C1/":campus+"?level="+l}">${l} modules ${arrow}</a></div>
  <div><span class="cap31">Last 7 days</span><b>${days.filter(Boolean).length} active days · ${study.complete} lessons complete</b><div class="week31" aria-hidden="true">${days.map((x) => `<i class="${x ? "active" : ""}"></i>`).join("")} </div><a href="${base}insights/">My progress ${arrow}</a></div>
- <div><span class="cap31">From memory</span><b>${due ? due + " due for review" : "Review and practise"}</b><small>${a.later} correct on a later review</small><a href="${campus}?review=1">Mistake notebook ${arrow}</a></div></section>`;
+ <div><span class="cap31">From memory</span><b>${due ? due + " due for review" : "Review and practise"}</b><small>${a.later} correct on a later review</small><a href="${campus}?review=1">Mistake notebook ${arrow}</a><a data-coach-due hidden>${arrow}</a></div></section>`;
 }

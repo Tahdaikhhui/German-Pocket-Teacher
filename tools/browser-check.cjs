@@ -108,6 +108,9 @@ const run = async () => {
     const card = p.locator(".city");
     assert.equal(await card.count(), 1);
     await card.scrollIntoViewIfNeeded();
+    // Firefox can reject decode() before a lazy image has an active request.
+    // Wait for the real image, and still require decoding and a visible layout.
+    await p.waitForFunction(() => document.querySelector(".city img")?.naturalWidth > 0);
     await card.locator("img").evaluate(img => img.decode());
     const initial = p.viewportSize();
     try {

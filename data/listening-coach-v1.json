@@ -1,0 +1,733 @@
+{
+  "l10-a1-01": {
+    "focus": "What to bring",
+    "question": "What should you pack for German class?",
+    "answer": "A notebook and a pen",
+    "other": [
+      "A textbook and a pen",
+      "A notebook and a key"
+    ],
+    "clue": "ein Heft und einen Stift",
+    "why": "Heft means an exercise book. Stift can mean a pen or pencil. Und tells you to take both the book and something to write with.",
+    "respond": "Tell a classmate you have both things with you.",
+    "model": [
+      "Ich habe",
+      "ein Heft",
+      "und einen Stift",
+      "dabei."
+    ],
+    "meaning": "I have a notebook and a pen with me."
+  },
+  "l10-a1-02": {
+    "focus": "Food and drink",
+    "question": "What is Ben offering to do?",
+    "answer": "Go to the supermarket",
+    "other": [
+      "Bake some bread",
+      "Meet you at the café"
+    ],
+    "clue": "Ich kann zum Supermarkt gehen",
+    "why": "Ben asks about milk and bread. Ich kann … gehen is his offer to go and get what you need.",
+    "respond": "Ask Ben to bring some milk.",
+    "model": [
+      "Kannst du",
+      "bitte",
+      "Milch mitbringen?"
+    ],
+    "meaning": "Can you bring some milk, please?"
+  },
+  "l10-a1-03": {
+    "focus": "Finding a place",
+    "question": "You want fresh bread. Where should you look?",
+    "answer": "At the counter",
+    "other": [
+      "At the entrance",
+      "By the window"
+    ],
+    "clue": "an der Theke",
+    "why": "Theke is the counter. The earlier number tells you when the shop closes.",
+    "respond": "Tell someone where to find the bread.",
+    "model": [
+      "Das Brot",
+      "ist",
+      "an der Theke."
+    ],
+    "meaning": "The bread is at the counter."
+  },
+  "l10-a1-04": {
+    "focus": "Time clues",
+    "question": "Which departure time belongs on your ticket?",
+    "answer": "09:30",
+    "other": [
+      "05:30",
+      "09:05"
+    ],
+    "clue": "um neun Uhr dreißig",
+    "why": "Neun Uhr dreißig means 9:30. Fünf goes with Gleis, the platform number.",
+    "respond": "Tell a friend when the train leaves.",
+    "model": [
+      "Der Zug",
+      "fährt",
+      "um halb zehn",
+      "ab."
+    ],
+    "meaning": "The train leaves at half past nine. Halfway to ten is halb zehn."
+  },
+  "l10-a1-05": {
+    "focus": "Calendar details",
+    "question": "Which reminder should you save for the appointment?",
+    "answer": "Tomorrow at 11",
+    "other": [
+      "Today at 11",
+      "Tomorrow at 10"
+    ],
+    "clue": "morgen um elf Uhr",
+    "why": "Morgen tells you the day. Elf is eleven, while zehn would mean ten.",
+    "respond": "Tell a colleague you have an appointment tomorrow.",
+    "model": [
+      "Ich habe",
+      "morgen",
+      "einen Termin."
+    ],
+    "meaning": "I have an appointment tomorrow."
+  },
+  "l10-a1-06": {
+    "focus": "Calendar details",
+    "question": "When should you be ready for the team meeting?",
+    "answer": "Tomorrow at 10",
+    "other": [
+      "Today at 10",
+      "Tomorrow at 12"
+    ],
+    "clue": "morgen um zehn Uhr",
+    "why": "Here morgen comes before the time and means tomorrow. Zehn is ten.",
+    "respond": "Confirm when the group will meet.",
+    "model": [
+      "Wir treffen uns",
+      "morgen",
+      "um zehn."
+    ],
+    "meaning": "We’re meeting tomorrow at ten."
+  },
+  "l10-a1-07": {
+    "focus": "Finding a place",
+    "question": "Where should you go to practise with your friend?",
+    "answer": "To a café",
+    "other": [
+      "To the library",
+      "To a classroom"
+    ],
+    "clue": "um vier Uhr im Café",
+    "why": "Im Café gives the place. Vier Uhr is the time, and zwanzig Minuten is the length of the first practice.",
+    "respond": "Say you will be at the café at four.",
+    "model": [
+      "Ich bin",
+      "um vier",
+      "im Café."
+    ],
+    "meaning": "I’ll be at the café at four."
+  },
+  "l10-a1-08": {
+    "focus": "Time clues",
+    "question": "When does the forecast mention a few clouds?",
+    "answer": "In the afternoon",
+    "other": [
+      "In the evening",
+      "In the morning"
+    ],
+    "clue": "Am Nachmittag gibt es ein paar Wolken",
+    "why": "Nachmittag is the afternoon. The later phrase am Abend introduces the cooler evening.",
+    "respond": "Tell a friend about the clouds.",
+    "model": [
+      "Am Nachmittag",
+      "gibt es",
+      "ein paar Wolken."
+    ],
+    "meaning": "There will be a few clouds in the afternoon."
+  },
+  "v20-a1-parcel-l": {
+    "focus": "What to bring",
+    "question": "What do you need to take to collect the parcel?",
+    "answer": "Your ID",
+    "other": [
+      "Your bank card",
+      "Your train ticket"
+    ],
+    "clue": "Ihren Ausweis",
+    "why": "Ausweis means an identity document. The station only tells you where the post office is.",
+    "respond": "Tell the clerk that you have your ID with you.",
+    "model": [
+      "Ich habe",
+      "meinen Ausweis",
+      "dabei."
+    ],
+    "meaning": "I have my ID with me."
+  },
+  "v20-a1-breakfast-l": {
+    "focus": "Food and drink",
+    "question": "What should the server leave out?",
+    "answer": "Milk",
+    "other": [
+      "Tea",
+      "The small breakfast"
+    ],
+    "clue": "Milch dazu? Nein, danke.",
+    "why": "The last answer goes with Milch dazu, the offer of milk. The guest has already ordered tea.",
+    "respond": "Order tea without milk.",
+    "model": [
+      "Einen Tee",
+      "ohne Milch,",
+      "bitte."
+    ],
+    "meaning": "A tea without milk, please."
+  },
+  "l10-a2-01": {
+    "focus": "Time windows",
+    "question": "Which time window should Frau Becker keep free?",
+    "answer": "Tomorrow from 9 to 11",
+    "other": [
+      "Today from 9 to 11",
+      "Tomorrow from 11 to 1"
+    ],
+    "clue": "Morgen kommt der Hausmeister zwischen neun und elf Uhr",
+    "why": "Zwischen … und … gives two limits. The caretaker may arrive at any point inside that window.",
+    "respond": "Tell a neighbour when the caretaker is coming.",
+    "model": [
+      "Der Hausmeister",
+      "kommt morgen",
+      "zwischen neun und elf."
+    ],
+    "meaning": "The caretaker is coming tomorrow between nine and eleven."
+  },
+  "l10-a2-02": {
+    "focus": "Changed plans",
+    "question": "Which travel update should you send?",
+    "answer": "Today’s train is cancelled. Take the bus.",
+    "other": [
+      "The train will leave later. Wait at the station.",
+      "The bus is cancelled. Take the train."
+    ],
+    "clue": "der Zug nach Dresden fällt heute aus",
+    "why": "Fällt … aus is the separated verb ausfallen, to be cancelled. The Ersatzbus is the replacement service.",
+    "respond": "Suggest taking the bus instead.",
+    "model": [
+      "Nehmen wir",
+      "doch",
+      "den Ersatzbus!"
+    ],
+    "meaning": "Let’s take the replacement bus."
+  },
+  "l10-a2-03": {
+    "focus": "What you need",
+    "question": "What does the centre ask you to bring for the first class?",
+    "answer": "Comfortable clothes only",
+    "other": [
+      "A mat and a towel",
+      "A change of shoes and a mat"
+    ],
+    "clue": "nur bequeme Kleidung",
+    "why": "Nur limits the requirement to comfortable clothing. The speaker gives no equipment list.",
+    "respond": "Check with the receptionist that comfortable clothes are enough.",
+    "model": [
+      "Reicht",
+      "bequeme Kleidung",
+      "für den ersten Termin?"
+    ],
+    "meaning": "Are comfortable clothes enough for the first session?"
+  },
+  "l10-a2-04": {
+    "focus": "If plans change",
+    "question": "Your group will arrive late. What did the restaurant ask you to do?",
+    "answer": "Let the restaurant know",
+    "other": [
+      "Book a second table",
+      "Come back the next day"
+    ],
+    "clue": "Bitte melden Sie sich, falls Sie später kommen",
+    "why": "Falls introduces a condition. Sich melden means to get in touch if that condition applies.",
+    "respond": "Call to say you will be ten minutes late.",
+    "model": [
+      "Wir kommen",
+      "leider",
+      "zehn Minuten später."
+    ],
+    "meaning": "I’m afraid we’ll be ten minutes late."
+  },
+  "l10-a2-05": {
+    "focus": "Opening and availability",
+    "question": "It is 17:15 today. Can you still go inside the library?",
+    "answer": "No, it closed at 17:00.",
+    "other": [
+      "Yes, it closes at 19:00.",
+      "Yes, the change starts tomorrow."
+    ],
+    "clue": "schließt heute ausnahmsweise um siebzehn Uhr",
+    "why": "Ausnahmsweise marks an exception today. Siebzehn Uhr means 5 pm. The time tomorrow is for reopening.",
+    "respond": "Warn a friend about today’s closing time.",
+    "model": [
+      "Die Bibliothek",
+      "schließt heute",
+      "schon um fünf."
+    ],
+    "meaning": "The library is closing as early as five today."
+  },
+  "l10-a2-06": {
+    "focus": "Opening and availability",
+    "question": "What does the message say about the room before the team meets?",
+    "answer": "The room is occupied until 10.",
+    "other": [
+      "The team is meeting at 10.",
+      "The room is occupied until 11."
+    ],
+    "clue": "Der Konferenzraum ist bis zehn Uhr belegt",
+    "why": "Bis sets the end of the existing booking. The meeting itself starts at eleven.",
+    "respond": "Tell the team when the room becomes available.",
+    "model": [
+      "Ab zehn Uhr",
+      "ist",
+      "der Raum frei."
+    ],
+    "meaning": "The room is free from ten."
+  },
+  "l10-a2-07": {
+    "focus": "What you need",
+    "question": "What should you contribute to the party?",
+    "answer": "Something to eat",
+    "other": [
+      "Something to drink",
+      "Tables for the courtyard"
+    ],
+    "clue": "Bitte bringt etwas zu essen mit",
+    "why": "Getränke sind vorhanden means drinks are provided. Bringt … mit tells you what to bring.",
+    "respond": "Offer to bring a salad.",
+    "model": [
+      "Ich bringe",
+      "einen Salat",
+      "mit."
+    ],
+    "meaning": "I’ll bring a salad."
+  },
+  "l10-a2-08": {
+    "focus": "If plans change",
+    "question": "You will be out when the parcel arrives. What can you do?",
+    "answer": "Reschedule online",
+    "other": [
+      "Collect it at the station",
+      "Call the driver before noon"
+    ],
+    "clue": "kannst du den Termin online ändern",
+    "why": "Falls du nicht zu Hause bist introduces the problem. Ändern means to change the delivery appointment.",
+    "respond": "Tell someone how you will change the delivery.",
+    "model": [
+      "Ich ändere",
+      "den Termin",
+      "online."
+    ],
+    "meaning": "I’ll change the appointment online."
+  },
+  "v20-a2-rent-l": {
+    "focus": "Time windows",
+    "question": "The new repair time does not work for you. By when must you call?",
+    "answer": "By 16:00 today",
+    "other": [
+      "By 11:00 on Thursday",
+      "By 16:00 on Thursday"
+    ],
+    "clue": "rufen Sie uns bitte heute bis sechzehn Uhr an",
+    "why": "Heute bis gives today’s deadline. Thursday at eleven is the repair visit itself.",
+    "respond": "Tell the management company that Thursday does not work.",
+    "model": [
+      "Am Donnerstag",
+      "habe ich",
+      "leider keine Zeit."
+    ],
+    "meaning": "I’m afraid I’m busy on Thursday."
+  },
+  "v20-a2-course-l": {
+    "focus": "Changed plans",
+    "question": "Which classes are affected by the new location?",
+    "answer": "Only the first class",
+    "other": [
+      "All classes from now on",
+      "Only the later classes"
+    ],
+    "clue": "Die weiteren Termine bleiben unverändert",
+    "why": "Der erste Unterricht is the first class. Bleiben unverändert means the rest stay as planned.",
+    "respond": "Reassure another learner about the later sessions.",
+    "model": [
+      "Die anderen Termine",
+      "bleiben",
+      "wie geplant."
+    ],
+    "meaning": "The other sessions will go ahead as planned."
+  },
+  "l10-b1-01": {
+    "focus": "Sequence",
+    "question": "Sie möchten nach den Kursgebühren fragen. Wann ist dafür Zeit?",
+    "answer": "Nach der Präsentation",
+    "other": [
+      "Vor Beginn der Präsentation",
+      "Nur während der Präsentation"
+    ],
+    "clue": "Nach der Präsentation können Sie Fragen zu Kursgebühren",
+    "why": "Nach puts the questions after the presentation. The clock time later refers to the consultation.",
+    "respond": "Ask politely how much the course costs.",
+    "model": [
+      "Könnten Sie mir",
+      "bitte sagen,",
+      "was der Kurs kostet?"
+    ],
+    "meaning": "Could you please tell me how much the course costs?"
+  },
+  "l10-b1-02": {
+    "focus": "Changes to a schedule",
+    "question": "Die Besprechung wird verschoben. Was soll das Team jetzt eintragen?",
+    "answer": "Die noch nicht erledigten Aufgaben",
+    "other": [
+      "Alle bereits abgeschlossenen Arbeiten",
+      "Die privaten Termine der nächsten Woche"
+    ],
+    "clue": "Bitte ergänzt eure offenen Aufgaben",
+    "why": "Offene Aufgaben are tasks that still need doing. Ergänzt means to add the missing information. The change to the meeting is a separate update.",
+    "respond": "Remind a colleague to update the list before the meeting.",
+    "model": [
+      "Denk bitte daran,",
+      "die Liste",
+      "vor der Besprechung",
+      "zu ergänzen."
+    ],
+    "meaning": "Please remember to add to the list before the meeting."
+  },
+  "l10-b1-03": {
+    "focus": "Registration steps",
+    "question": "Sie bringen ein großes Gerät mit. Wie sollen Sie es anmelden?",
+    "answer": "Vorher per E-Mail",
+    "other": [
+      "Telefonisch am Sonntag",
+      "Erst vor Ort am Empfang"
+    ],
+    "clue": "vorher per E-Mail",
+    "why": "Vorher sets the timing and per E-Mail specifies the channel. The opening hours apply to the event itself.",
+    "respond": "Write the first sentence of an email registering your printer.",
+    "model": [
+      "Ich möchte",
+      "meinen Drucker",
+      "für den Reparaturtreff",
+      "anmelden."
+    ],
+    "meaning": "I’d like to register my printer for the repair event."
+  },
+  "l10-b1-04": {
+    "focus": "Purpose of a message",
+    "question": "An wen richtet sich die Einladung der Stadt?",
+    "answer": "An alle, die in der Stadt wohnen",
+    "other": [
+      "Nur an Mitglieder des Stadtrats",
+      "Nur an Menschen mit Führerschein"
+    ],
+    "clue": "alle Einwohner",
+    "why": "Einwohner are residents. Alle includes everyone living in the city, even though the topic concerns traffic rules.",
+    "respond": "Ask if you can put forward a suggestion.",
+    "model": [
+      "Darf ich",
+      "einen eigenen Vorschlag",
+      "einbringen?"
+    ],
+    "meaning": "May I contribute a suggestion of my own?"
+  },
+  "l10-b1-05": {
+    "focus": "Changes to a schedule",
+    "question": "Ab wann gilt der angekündigte Termin im Sprachcafé?",
+    "answer": "Ab nächster Woche",
+    "other": [
+      "Erst ab nächstem Monat",
+      "Nur diese Woche"
+    ],
+    "clue": "ab nächster Woche mittwochs",
+    "why": "Ab marks the starting point. The final s in mittwochs indicates a recurring Wednesday meeting.",
+    "respond": "Invite a friend to join you next Wednesday.",
+    "model": [
+      "Kommst du",
+      "nächsten Mittwoch",
+      "mit ins Sprachcafé?"
+    ],
+    "meaning": "Will you come along to the language café next Wednesday?"
+  },
+  "l10-b1-06": {
+    "focus": "Purpose of a message",
+    "question": "Warum wendet sich die Universität an die Öffentlichkeit?",
+    "answer": "Eine Falschmeldung kursiert im Internet.",
+    "other": [
+      "Die Hochschulwebseite wird abgeschaltet.",
+      "Die Universität eröffnet ein neues Onlineportal."
+    ],
+    "clue": "eine falsche Nachricht, die derzeit online verbreitet wird",
+    "why": "Falsche Nachricht signals a warning. The official website is offered as a way to check information.",
+    "respond": "Advise a classmate to check the message before sharing it.",
+    "model": [
+      "Prüf die Nachricht,",
+      "bevor du sie",
+      "weiterleitest."
+    ],
+    "meaning": "Check the message before you forward it."
+  },
+  "l10-b1-07": {
+    "focus": "Practical arrangements",
+    "question": "Was sollen Sie trotz der kostenlosen Teilnahme selbst mitbringen?",
+    "answer": "Ein Notizbuch",
+    "other": [
+      "Eine Teilnahmebestätigung",
+      "Bargeld für die Unterlagen"
+    ],
+    "clue": "Bitte bringen Sie ein Notizbuch mit",
+    "why": "Bringen … mit identifies the item. Kostenlos applies to attending the event.",
+    "respond": "Remind another participant to bring a notebook.",
+    "model": [
+      "Vergiss bitte nicht,",
+      "ein Notizbuch",
+      "mitzubringen."
+    ],
+    "meaning": "Please remember to bring a notebook."
+  },
+  "l10-b1-08": {
+    "focus": "Practical arrangements",
+    "question": "Sie können erst am Sonntag kommen. Was geht aus der Ansage hervor?",
+    "answer": "Die Ausstellung ist dann noch geöffnet.",
+    "other": [
+      "Am Sonntag gibt es um zwei eine kostenlose Führung.",
+      "Die Ausstellung endet bereits am Samstag."
+    ],
+    "clue": "bis Sonntag geöffnet",
+    "why": "Bis Sonntag includes the final day of this exhibition. Only the Saturday tour is announced.",
+    "respond": "Tell a friend that you can still see the exhibition on Sunday.",
+    "model": [
+      "Wir können",
+      "die Ausstellung",
+      "auch am Sonntag noch",
+      "besuchen."
+    ],
+    "meaning": "We can still visit the exhibition on Sunday."
+  },
+  "v20-b1-repair-l": {
+    "focus": "Registration steps",
+    "question": "Bis wann soll man sich für einen festen Termin anmelden?",
+    "answer": "Bis Freitag",
+    "other": [
+      "Erst am Tag des Treffens",
+      "Bis zum folgenden Montag"
+    ],
+    "clue": "meldet sich bis Freitag an",
+    "why": "Bis Freitag gives the deadline for registering. The later reference to spare capacity concerns people who turn up without a booking.",
+    "respond": "Say you will register by Friday.",
+    "model": [
+      "Ich melde mich",
+      "bis Freitag",
+      "für das Reparaturcafé",
+      "an."
+    ],
+    "meaning": "I’ll register for the repair café by Friday."
+  },
+  "v20-b1-team-l": {
+    "focus": "Sequence",
+    "question": "Was soll in einem Monat passieren?",
+    "answer": "Das Team wertet die bisherigen Erfahrungen aus.",
+    "other": [
+      "Die Kernzeit tritt erst dann in Kraft.",
+      "Der gemeinsame Kalender wird abgeschafft."
+    ],
+    "clue": "Wir besprechen die Erfahrungen in einem Monat erneut",
+    "why": "In einem Monat points to the follow-up discussion. The new meeting arrangement is meant to start next week.",
+    "respond": "Suggest collecting feedback until the follow-up.",
+    "model": [
+      "Sammeln wir",
+      "bis dahin",
+      "Rückmeldungen aus dem Team."
+    ],
+    "meaning": "Let’s collect feedback from the team until then."
+  },
+  "l10-b2-01": {
+    "focus": "Sequence and certainty",
+    "question": "Was können Teilnehmende über die Unterlagen sicher weitergeben?",
+    "answer": "Der Versand ist für die Zeit nach dem Seminar angekündigt.",
+    "other": [
+      "Die Unterlagen müssen vor Beginn heruntergeladen werden.",
+      "Der Versand erfolgt genau um neun Uhr."
+    ],
+    "clue": "im Anschluss per E-Mail zugeschickt",
+    "why": "Im Anschluss ties delivery to the end of the seminar. The announcement gives a start time but no exact time of dispatch.",
+    "respond": "Ask whether the material could be sent in advance.",
+    "model": [
+      "Wäre es möglich,",
+      "die Unterlagen",
+      "vorab",
+      "zu erhalten?"
+    ],
+    "meaning": "Would it be possible to receive the materials in advance?"
+  },
+  "l10-b2-02": {
+    "focus": "Conditions of participation",
+    "question": "Welche Auskunft wäre durch die Einladung gedeckt?",
+    "answer": "Man kann auch ohne Anmeldung teilnehmen.",
+    "other": [
+      "Der Eintritt ist in jedem Fall kostenlos.",
+      "Nur Mieterinnen und Mieter dürfen teilnehmen."
+    ],
+    "clue": "Eine Anmeldung ist nicht erforderlich",
+    "why": "Nicht erforderlich removes the registration requirement. It tells you nothing about a possible fee. Bezahlbares Wohnen is the topic.",
+    "respond": "Ask whether there is a charge to attend.",
+    "model": [
+      "Könnten Sie mir mitteilen,",
+      "ob für die Teilnahme",
+      "Kosten anfallen?"
+    ],
+    "meaning": "Could you tell me whether there is a fee to attend?"
+  },
+  "l10-b2-03": {
+    "focus": "Sequence and certainty",
+    "question": "Welche Zeitangabe lässt sich verlässlich ins Programm übernehmen?",
+    "answer": "Der Vortrag beginnt um 19 Uhr.",
+    "other": [
+      "Die Diskussion beginnt genau um 19 Uhr.",
+      "Die Veranstaltung endet spätestens um 20 Uhr."
+    ],
+    "clue": "Der Vortrag beginnt um neunzehn Uhr",
+    "why": "The exact time belongs to the talk. Im Anschluss gives an order for the discussion without specifying its start time.",
+    "respond": "Ask how much time is planned for discussion.",
+    "model": [
+      "Wie viel Zeit",
+      "ist für die Diskussion",
+      "vorgesehen?"
+    ],
+    "meaning": "How much time has been set aside for the discussion?"
+  },
+  "l10-b2-04": {
+    "focus": "Limits of an offer",
+    "question": "Welche Erwartung weckt die Ankündigung zu Recht?",
+    "answer": "Interessierte erhalten kostenlos Informationen zur Förderung.",
+    "other": [
+      "Eine Förderung wird allen Anwesenden zugesichert.",
+      "Die Stadt übernimmt sämtliche Heizkosten."
+    ],
+    "clue": "Dort werden Fördermöglichkeiten für sparsame Heizsysteme erklärt",
+    "why": "Erklärt promises information about possible funding. Kostenlos refers to the information event. No grant is guaranteed.",
+    "respond": "Ask which conditions have to be met to get funding.",
+    "model": [
+      "Welche Voraussetzungen",
+      "muss ich",
+      "für eine Förderung",
+      "erfüllen?"
+    ],
+    "meaning": "What requirements must I meet to receive funding?"
+  },
+  "l10-b2-05": {
+    "focus": "Degree of obligation",
+    "question": "Wie steht der Veranstalter zur Beteiligung des Publikums?",
+    "answer": "Er ermuntert die Zuhörenden ausdrücklich zu Fragen.",
+    "other": [
+      "Er setzt einen eigenen Redebeitrag voraus.",
+      "Er will Fragen möglichst vermeiden."
+    ],
+    "clue": "Fragen aus dem Publikum sind ausdrücklich erwünscht",
+    "why": "Ausdrücklich erwünscht is an explicit invitation. A requirement would need stronger wording such as verpflichtend.",
+    "respond": "Ask how to submit a question during the discussion.",
+    "model": [
+      "Wie kann ich",
+      "während der Diskussion",
+      "eine Frage einreichen?"
+    ],
+    "meaning": "How can I submit a question during the discussion?"
+  },
+  "l10-b2-06": {
+    "focus": "Degree of obligation",
+    "question": "Welche Weitergabe der Information ist am präzisesten?",
+    "answer": "Die Beratung findet wöchentlich statt. Man sollte sich vorher anmelden.",
+    "other": [
+      "Die Beratung findet einmal im Monat statt. Eine Anmeldung ist Pflicht.",
+      "Die Beratung findet täglich statt. Eine Anmeldung ist ausgeschlossen."
+    ],
+    "clue": "Anmeldung wird empfohlen",
+    "why": "Jeden Mittwoch establishes a weekly service. Empfohlen expresses advice. It leaves open whether a walk-in can be seen.",
+    "respond": "Ask whether a spontaneous visit is possible.",
+    "model": [
+      "Kann ich",
+      "auch ohne vorherige Anmeldung",
+      "zur Beratung kommen?"
+    ],
+    "meaning": "Can I come for advice without registering in advance?"
+  },
+  "l10-b2-07": {
+    "focus": "Limits of an offer",
+    "question": "Welche Auswirkung haben die Bauarbeiten ab Montag?",
+    "answer": "Wer mit der Linie drei zum Hauptbahnhof will, muss umsteigen.",
+    "other": [
+      "Die Linie drei fährt ohne Halt zum Hauptbahnhof.",
+      "Ab dem Stadtpark gibt es keine Verbindung mehr."
+    ],
+    "clue": "ab Montag nur bis zum Stadtpark",
+    "why": "Nur bis marks the temporary end of the tram route. The next sentence describes a bus connection to the main station.",
+    "respond": "Advise another passenger where to change for the bus.",
+    "model": [
+      "Am Stadtpark",
+      "müssen Sie",
+      "in den Ersatzbus",
+      "umsteigen."
+    ],
+    "meaning": "You’ll need to change to the replacement bus at Stadtpark."
+  },
+  "l10-b2-08": {
+    "focus": "Conditions of participation",
+    "question": "Was bleibt trotz der konkreten Angaben offen?",
+    "answer": "Ob die Führung ebenfalls kostenlos ist",
+    "other": [
+      "An welchen Sonntagen der Eintritt frei ist",
+      "Wann die Führung in einfacher Sprache beginnt"
+    ],
+    "clue": "freien Eintritt",
+    "why": "Eintritt covers admission. The museum gives the time and language of the tour but says nothing about a separate tour fee.",
+    "respond": "Check whether the free entry also includes the tour.",
+    "model": [
+      "Ist die Führung",
+      "im freien Eintritt",
+      "inbegriffen?"
+    ],
+    "meaning": "Is the guided tour included in the free admission?"
+  },
+  "v20-b2-access-l": {
+    "focus": "Weighing evidence",
+    "question": "Welche Formulierung gibt den Befund ohne Übertreibung wieder?",
+    "answer": "Die Bearbeitung war im Mittel schneller. Der Nutzen kann je nach Person variieren.",
+    "other": [
+      "Die Bearbeitung wurde für alle schneller und der Beratungsbedarf sank.",
+      "Mehr Rückfragen beweisen, dass das Verfahren insgesamt gescheitert ist."
+    ],
+    "clue": "Daraus lässt sich nicht schließen, dass alle Antragsteller vom neuen Verfahren profitieren",
+    "why": "Im Durchschnitt describes an average. The speaker explicitly cautions against generalising it to every applicant. More calls alone also cannot prove failure.",
+    "respond": "Summarise why one indicator alone is insufficient.",
+    "model": [
+      "Die kürzere Bearbeitungszeit",
+      "sagt allein wenig",
+      "über den Nutzen",
+      "für Einzelne aus."
+    ],
+    "meaning": "The shorter processing time alone tells us little about the benefit to individuals."
+  },
+  "v20-b2-survey-l": {
+    "focus": "Weighing evidence",
+    "question": "Welchen Stellenwert hat die Zufriedenheit der Beschäftigten in der Entscheidung?",
+    "answer": "Ein Anstieg allein rechtfertigt keine Abstriche bei der Servicequalität.",
+    "other": [
+      "Ein Anstieg schließt jede Änderung am Modell aus.",
+      "Die Zufriedenheit liefert bereits einen Beleg für höhere Produktivität."
+    ],
+    "clue": "auch wenn die Zufriedenheit der Beschäftigten steigt",
+    "why": "Auch wenn introduces a concession. Even rising satisfaction cannot override the need to adjust the model if service quality falls.",
+    "respond": "Suggest a second criterion alongside staff satisfaction.",
+    "model": [
+      "Neben der Zufriedenheit",
+      "sollten wir auch",
+      "die Qualität der Dienstleistungen",
+      "berücksichtigen."
+    ],
+    "meaning": "Alongside satisfaction, we should also consider the quality of the services."
+  }
+}

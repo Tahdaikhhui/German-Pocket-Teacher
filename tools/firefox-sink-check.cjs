@@ -35,5 +35,17 @@ const {firefox}=require('playwright');
         assert(signal>200&&peak>1500,'No output on virtual speaker');
       }
     }
+    await p.goto('http://127.0.0.1:8321/German-Pocket-Teacher/listening/?level=A1&coach=1');
+    await p.waitForSelector('[data-normal]');
+    await p.waitForTimeout(650);
+    for(const speed of ['normal','slow']){
+      peak=signal=samples=0;
+      await p.click('[data-'+speed+']');
+      await p.waitForFunction(()=>document.querySelector('.lc-time progress')?.value>1.5);
+      console.log('Coach A1',speed,'peak',peak,'nonquiet samples',signal);
+      assert(signal>1000&&peak>1500,'No Coach output on virtual speaker');
+      await p.click('[data-stop]');
+      await p.waitForTimeout(450);
+    }
   } finally { rec.kill(); await b.close() }
 })().catch(e=>{console.error(e);process.exitCode=1});
