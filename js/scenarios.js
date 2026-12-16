@@ -254,7 +254,9 @@ function run(units, u, n) {
   }
 }
 async function review(units) {
-  const pool = activity().due,
+  const unit = params.get("unit");
+  const returnLink = unit ? `<a class="textlink" href="${base}planner/">← My German plan</a>` : back;
+  const pool = activity().due.filter(item=>!unit || item.id===unit),
     queue = [];
   // Mix corrections, familiar vocabulary and sentence questions.
   const groups = [
@@ -269,7 +271,7 @@ async function review(units) {
     stopGerman();
     const entry = queue[index++];
     if (!entry) {
-      app.innerHTML = `<div class="pagehead"><h1>Review caught up</h1><p>Missed questions return after ten minutes. Successful answers return on later days.</p>${back}</div>`;
+      app.innerHTML = `<div class="pagehead"><h1>Review caught up</h1><p>Missed questions return after ten minutes. Successful answers return on later days.</p>${returnLink}</div>`;
       return;
     }
     const { id, k, miss } = entry;
@@ -305,7 +307,7 @@ async function review(units) {
       } else q = u.questions[k];
     }
     if (!q) return draw();
-    app.innerHTML = `<div class="scene">${back}<section class="paper"><span class="eyebrow">Review ${index} of ${queue.length}</span><h1>${h(q.prompt)}</h1><p>${miss ? "This question needed another try earlier." : "You studied this before. See what you remember today."}</p>${seminar ? k==="1" ? seminarAudio(q) : '<p lang="de">'+h(q.text)+'</p>' : r ? "<p>" + h(r.context) + "</p>" + audio(r) : ""}<div id="scene-options"></div><p id="scene-feedback" role="status"></p><button hidden id="next" class="primary">Continue review</button> <a href="${source}">Revisit lesson</a></section></div>`;
+    app.innerHTML = `<div class="scene">${returnLink}<section class="paper"><span class="eyebrow">Review ${index} of ${queue.length}</span><h1>${h(q.prompt)}</h1><p>${miss ? "This question needed another try earlier." : "You studied this before. See what you remember today."}</p>${seminar ? k==="1" ? seminarAudio(q) : '<p lang="de">'+h(q.text)+'</p>' : r ? "<p>" + h(r.context) + "</p>" + audio(r) : ""}<div id="scene-options"></div><p id="scene-feedback" role="status"></p><button hidden id="next" class="primary">Continue review</button> <a href="${source}">Revisit lesson</a></section></div>`;
     app.onclick = null;
     if (seminar && k==="1") bindSeminarAudio(seminar.clip);
     if (r) bindAudio(r);

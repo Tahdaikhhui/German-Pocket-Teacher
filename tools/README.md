@@ -1,5 +1,7 @@
 # Academy maintenance
 
+[Personal study plan and offline audio review](ADAPTIVE-PLAN.md)
+
 [Listening Coach research, release checks and open audio reviews](LISTENING-COACH.md)
 
 [Academy Edition release evidence and open work](ACADEMY-QUALITY.md)
