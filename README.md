@@ -19,6 +19,7 @@ Free to use · No account required · Progress saved in your browser
 - [Find and save a word](https://tahdaikhhui.github.io/German-Pocket-Teacher/library/) or [review your bookmarks](https://tahdaikhhui.github.io/German-Pocket-Teacher/practice/?deck=saved&level=all). All 103 A1–B2 lessons also have a link to practise their own vocabulary.
 - [Topic cards](https://tahdaikhhui.github.io/German-Pocket-Teacher/review/) draw from 36 everyday situations. Word and topic decks keep separate schedules and contribute to the same daily card goal.
 - On a keyboard, use **Space** to reveal, **1–4** to rate and **U** to undo the last rating. Use **Focus** to hide site navigation while studying. Return to Home to pick up a round later that day in the same browser.
+- If loading stops, reconnect and select **Try again**. Your saved ratings and place in the current round stay in this browser.
 
 ## C2 lessons
 
@@ -60,7 +61,11 @@ The seven levels contain **175 lessons** as of 17 December 2026. Eight additiona
 
 The [flashcard release](https://github.com/Tahdaikhhui/German-Pocket-Teacher/commit/288c27bbe7efd16d15f6fb319f46a75a8892aea7) passed [study workflow tests](https://github.com/Tahdaikhhui/German-Pocket-Teacher/blob/288c27bbe7efd16d15f6fb319f46a75a8892aea7/tools/cards-check.cjs) in Chromium, Firefox and WebKit. These checks covered nine viewport sizes from 320 × 700 to 1920 × 1080, touch and keyboard controls, all 430 lesson vocabulary pairs, playback, draft preservation and conflicting ratings from two tabs. The tests used emulated screens. Physical Mac, Windows, Android and iOS checks remain open.
 
-[Latest flashcard deployment](https://github.com/Tahdaikhhui/German-Pocket-Teacher/actions/runs/49952963771) · [Accessibility checks](https://github.com/Tahdaikhhui/German-Pocket-Teacher/blob/288c27bbe7efd16d15f6fb319f46a75a8892aea7/tools/accessibility-check.cjs)
+The [loading update](https://github.com/Tahdaikhhui/German-Pocket-Teacher/commit/8dee677512fe86eef09d7c24d793f55ca58b78d8) reduced the average wait for the first **Reveal** button from **10.3 to 3.1 seconds** for topic cards and **6.6 to 5.0 seconds** for word cards. Each figure comes from two local Chromium runs with an empty cache, a 390 × 844 viewport, 1.6 Mbit/s download speed and 150 ms latency. The first uncached topic recording took about 4.1 seconds after pressing Play. Actual times depend on the network and device.
+
+[Loading and recovery tests](https://github.com/Tahdaikhhui/German-Pocket-Teacher/blob/8dee677512fe86eef09d7c24d793f55ca58b78d8/tools/card-loading-check.cjs) compare card text and audio cues with the original decks and simulate interrupted downloads. The [deck builder](https://github.com/Tahdaikhhui/German-Pocket-Teacher/blob/8dee677512fe86eef09d7c24d793f55ca58b78d8/tools/build-card-packs.cjs) checks that the compact files match their sources. Run it with `--write` after changing source decks or recording indexes.
+
+[Latest flashcard deployment](https://github.com/Tahdaikhhui/German-Pocket-Teacher/actions/runs/50006958140) · [Slow connection test](https://github.com/Tahdaikhhui/German-Pocket-Teacher/blob/8dee677512fe86eef09d7c24d793f55ca58b78d8/tools/slow-link-check.cjs) · [Accessibility checks](https://github.com/Tahdaikhhui/German-Pocket-Teacher/blob/288c27bbe7efd16d15f6fb319f46a75a8892aea7/tools/accessibility-check.cjs)
 
 The [C2 release of 17 December 2026](https://github.com/Tahdaikhhui/German-Pocket-Teacher/commit/aea221e8f0a5df942f9b35e8fc2808ef1462fe51) passed the full C2 lesson workflow in Chromium, Firefox and WebKit. The checks covered feedback, both playback speeds, draft recovery, backup import, storage failures and spaced review. The site scan covered 297 routes. Selected automated accessibility checks covered 114 page and theme combinations.
 
