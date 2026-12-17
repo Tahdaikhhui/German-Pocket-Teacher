@@ -1,22 +1,85 @@
 <div align="center">
 
-<img src="portfolio/logo.png" width="124" alt="German Pocket Teacher logo">
+<a href="https://tahdaikhhui.github.io/German-Pocket-Teacher/"><img src="portfolio/pocket.svg" width="76" height="72" alt="Open German Pocket Teacher"></a>
 
 # German Pocket Teacher
 
-### Learn German. Build confidence. Make every word count.
+**Independent German practice from Pre-A1 to C2**
 
-An independent German language academy with structured learning from Pre-A1 to B2.
+[Open the academy](https://tahdaikhhui.github.io/German-Pocket-Teacher/) · [Choose a level](https://tahdaikhhui.github.io/German-Pocket-Teacher/courses/) · [Make a study plan](https://tahdaikhhui.github.io/German-Pocket-Teacher/planner/)
 
-[Open the live academy](https://tahdaikhhui.github.io/German-Pocket-Teacher/) · [Browse the maintained site source](https://github.com/Tahdaikhhui/German-Pocket-Teacher/tree/gh-pages)
-
-![CEFR](https://img.shields.io/badge/Learning-Pre--A1%20to%20B2-146353?style=for-the-badge) ![Static web](https://img.shields.io/badge/Architecture-Static%20Web-25445a?style=for-the-badge)
-
-[Learning experience](#learning-experience) · [Architecture](#architecture) · [Quality assurance](#quality-assurance) · [Deployment](#deployment)
+Free to use · No account required · Progress saved in your browser
 
 </div>
 
-## Live release · 16 December 2026
+## New in C2
+
+In [*In aller Bescheidenheit*](https://tahdaikhhui.github.io/German-Pocket-Teacher/courses/C2/?lesson=1), a speaker insists he has prepared nothing “für diesen Fall”. What do those three words leave unsaid? Read the scene, listen to an editor’s interpretation and defend your own reading.
+
+The [C2 course](https://tahdaikhhui.github.io/German-Pocket-Teacher/courses/C2/) has **16 lessons in four modules**. Each lesson combines a German text and a recording with three questions, two expressions to recall, a writing task and an oral challenge. Compare your draft with a worked example. Then answer an unexpected objection aloud before revealing a sample reply.
+
+| Module | Try the project |
+| --- | --- |
+| Literatur und Zwischentöne | [Introduce a museum recording without inventing a historical voice](https://tahdaikhhui.github.io/German-Pocket-Teacher/courses/C2/?lesson=4) |
+| Sprache und Verbindlichkeit | [Correct a promise that a course provider cannot keep](https://tahdaikhhui.github.io/German-Pocket-Teacher/courses/C2/?lesson=8) |
+| Evidenz und Einwände | [Check a headline against survey evidence](https://tahdaikhhui.github.io/German-Pocket-Teacher/courses/C2/?lesson=12) |
+| Vermittlung und Verhandlung | [Defend a public archive’s selection policy](https://tahdaikhhui.github.io/German-Pocket-Teacher/courses/C2/?lesson=16) |
+
+[Practise 32 C2 expressions](https://tahdaikhhui.github.io/German-Pocket-Teacher/courses/C2/?practice=phrases) · [Try the final oral challenge](https://tahdaikhhui.github.io/German-Pocket-Teacher/courses/C2/?lesson=16&step=speak)
+
+## Learning experience
+
+| Start here | Lessons | What you’ll practise |
+| --- | ---: | --- |
+| [Pre-A1](https://tahdaikhhui.github.io/German-Pocket-Teacher/pre-a1/) | 16 | Recognise letters, distinguish sounds and spell words. |
+| [A1](https://tahdaikhhui.github.io/German-Pocket-Teacher/courses/A1/) | 28 | Introduce yourself, exchange contact details and form simple sentences. |
+| [A2](https://tahdaikhhui.github.io/German-Pocket-Teacher/courses/A2/) | 25 | Describe routines and talk about what happened. |
+| [B1](https://tahdaikhhui.github.io/German-Pocket-Teacher/courses/B1/) | 25 | Narrate experiences, explain reasons and give opinions. |
+| [B2](https://tahdaikhhui.github.io/German-Pocket-Teacher/courses/B2/) | 25 | Qualify a claim and report another person’s words. |
+| [C1](https://tahdaikhhui.github.io/German-Pocket-Teacher/courses/C1/) | 40 | Compare sources, challenge assumptions and negotiate agreements. |
+| [C2](https://tahdaikhhui.github.io/German-Pocket-Teacher/courses/C2/) | 16 | Interpret irony, weigh evidence and mediate between viewpoints. |
+
+The seven levels contain **175 lessons** as of 17 December 2026. Eight additional workshops are available in [B1](https://tahdaikhhui.github.io/German-Pocket-Teacher/courses/B1/?workshop=all) and [B2](https://tahdaikhhui.github.io/German-Pocket-Teacher/courses/B2/?workshop=all).
+
+- **Listening** · [Listening Coach](https://tahdaikhhui.github.io/German-Pocket-Teacher/listening/?level=A1&coach=1) pairs 40 A1–B2 passages with decisions, explanations and replies.
+- **Conversation** · [German role-play](https://tahdaikhhui.github.io/German-Pocket-Teacher/scenarios/?mode=talk) offers two paths through each of ten situations. Try [ordering breakfast](https://tahdaikhhui.github.io/German-Pocket-Teacher/scenarios/?talk=breakfast).
+- **Review** · Revisit missed questions in the [mistake notebook](https://tahdaikhhui.github.io/German-Pocket-Teacher/academy/?review=1) and check [your progress](https://tahdaikhhui.github.io/German-Pocket-Teacher/insights/).
+- **Exam practice** · [Try a mock exam](https://tahdaikhhui.github.io/German-Pocket-Teacher/certification/). All papers are unofficial. Course completion records study activity and carries no certification.
+
+**Keeping your work** · Drafts, progress and preferences stay in the current browser. Use [backup and restore](https://tahdaikhhui.github.io/German-Pocket-Teacher/resources/) to move your work to another browser or device. Optional voice recordings stay on the device. Download a recording before leaving the lesson to keep it.
+
+## Quality assurance
+
+The [17 December 2026 release](https://github.com/Tahdaikhhui/German-Pocket-Teacher/commit/aea221e8f0a5df942f9b35e8fc2808ef1462fe51) passed the full C2 lesson workflow in Chromium, Firefox and WebKit. The checks covered feedback, both playback speeds, draft recovery, backup import, storage failures and spaced review. The site scan covered 297 routes. Selected automated accessibility checks covered 114 page and theme combinations.
+
+The C2 listening tasks reuse 16 generated recordings from the C1 seminars. The browser tests checked playback at normal and slow speeds. Native-speaker review of pronunciation and transcript accuracy, physical device tests and full screen-reader testing remain open. Learners assess their own writing and speech.
+
+[Pages deployment](https://github.com/Tahdaikhhui/German-Pocket-Teacher/actions/runs/49945560406) · [C2 browser checks](https://github.com/Tahdaikhhui/German-Pocket-Teacher/blob/aea221e8f0a5df942f9b35e8fc2808ef1462fe51/tools/c2-check.cjs) · [Audio inventory tool](https://github.com/Tahdaikhhui/German-Pocket-Teacher/blob/aea221e8f0a5df942f9b35e8fc2808ef1462fe51/tools/audio-manifest.py) · [All test instructions](https://github.com/Tahdaikhhui/German-Pocket-Teacher/tree/gh-pages/tools)
+
+## Architecture
+
+The academy runs as a static HTML, CSS and JavaScript site. Course material lives in JSON files. The browser handles exercises, audio playback, progress and review scheduling. The site has no account or payment system.
+
+```mermaid
+flowchart TD
+  A[Responsive learning interface] --> B[Learning modules]
+  B --> C[Structured curriculum and dictionary]
+  B --> D[Local progress and recall scheduling]
+  B --> E[Bilingual audio engine]
+  B --> H[Assessment engine]
+  E --> G[On-site audio recordings]
+```
+
+## Deployment
+
+GitHub Pages serves the [live academy](https://tahdaikhhui.github.io/German-Pocket-Teacher/) from the root of [`gh-pages`](https://github.com/Tahdaikhhui/German-Pocket-Teacher/tree/gh-pages). Start there for site changes. The `main` branch contains this overview, the [deployment guide](DEPLOYMENT.md) and historical project material.
+
+[Course data](https://github.com/Tahdaikhhui/German-Pocket-Teacher/tree/gh-pages/data) · [Application code](https://github.com/Tahdaikhhui/German-Pocket-Teacher/tree/gh-pages/js) · [Test tools](https://github.com/Tahdaikhhui/German-Pocket-Teacher/tree/gh-pages/tools) · [Study planner notes](https://github.com/Tahdaikhhui/German-Pocket-Teacher/tree/gh-pages/tools/ADAPTIVE-PLAN.md)
+
+## Previous releases
+
+<details>
+<summary>16 December 2026 · Listening and exam recovery</summary>
 
 [Try A1 Mock 50](https://tahdaikhhui.github.io/German-Pocket-Teacher/certification/mock/?level=A1&test=50) · [Try A2 Mock 50](https://tahdaikhhui.github.io/German-Pocket-Teacher/certification/mock/?level=A2&test=50) · [Open B2 Listening Set 04](https://tahdaikhhui.github.io/German-Pocket-Teacher/certification/advanced/session/?level=B2&set=4&module=listening)
 
@@ -26,15 +89,15 @@ After submission you can replay recordings at normal or slow speed. For 1,750 li
 
 [Release source](https://github.com/Tahdaikhhui/German-Pocket-Teacher/tree/8b974dd1fffe78b409775561a5bccd441cb43773) · [GitHub Pages deployment](https://github.com/Tahdaikhhui/German-Pocket-Teacher/actions/runs/49746401534) · [Reproduce the checks](https://github.com/Tahdaikhhui/German-Pocket-Teacher/blob/8b974dd1fffe78b409775561a5bccd441cb43773/tools/AUDIO-CONTINUITY.md)
 
-The published academy includes 119 guided units from Pre-A1 through B2 and 40 Listening Studio passages. The browser audit decoded 1,287 audio files and checked 20,984 indexed cues. Pronunciation, naturalness and physical-device playback still require separate review.
+This release included 119 guided units from Pre-A1 through B2 and 40 Listening Studio passages. The browser audit decoded 1,287 audio files and checked 20,984 indexed cues. Pronunciation, naturalness and physical-device playback still require separate review.
 
-![Archived desktop interface](portfolio/desktop.png)
 
-## Learning experience
+</details>
 
-This page also documents an archived inventory. The table and screenshots below are historical, not a count of currently published or independently validated resources.
+<details>
+<summary>V20.9 · Archived inventory, interface and tests</summary>
 
-German Pocket Teacher brings vocabulary, grammar, pronunciation, practical communication and assessment together in one independent learning environment. The academy is designed for purposeful study, from the first German sounds to advanced communication.
+The table and screenshots describe an earlier build. The entry count includes normalised study records and does not establish a count of verified dictionary headwords.
 
 | Learning resource | Archived academy inventory |
 | :--- | ---: |
@@ -47,37 +110,17 @@ German Pocket Teacher brings vocabulary, grammar, pronunciation, practical commu
 | Indexed German audio texts | 47,331 |
 | Indexed English audio texts | 18,989 |
 
-- **Structured pathways** — foundation skills, guided A1–B2 lessons and practical scenarios.
-- **Vocabulary mastery** — bilingual search, active recall, saved cards and spaced repetition.
-- **Four integrated skills** — reading, writing, speaking and listening.
-- **Pronunciation** — on-site audio with Normal and Slow controls where recordings are available. Missing recordings are not replaced by browser voices.
-- **Personal study desk** — persistent local progress, backup and restore, dark/light modes and responsive learning controls.
+The V20.9 baseline recorded 45 of 45 regression checks and 14 of 14 in-memory Chromium checks. German and English bundled audio reached playback completion in those tests. Imported translations and level assignments still require editorial review.
 
-<div align="center"><img src="portfolio/mobile.png" width="280" alt="Mobile Mastery Studio"></div>
+![Archived desktop interface](portfolio/desktop.png)
 
-## Architecture
+<div align="center"><img src="portfolio/mobile.png" width="280" alt="Archived mobile Mastery Studio"></div>
 
-```mermaid
-flowchart TD
-  A[Responsive learning interface] --> B[Learning modules]
-  B --> C[Structured curriculum and dictionary]
-  B --> D[Local progress and recall scheduling]
-  B --> E[Bilingual audio engine]
-  B --> H[Assessment engine]
-  E --> G[On-site audio recordings]
-```
-
-**Technology:** HTML, CSS, JavaScript, structured JSON, Web Audio API, browser storage. The complete static build requires no application server. Secure accounts, paid memberships and payment processing are not implemented.
-
-## Quality assurance
-
-The V20.9 release baseline recorded 45/45 regression checks and 14/14 in-memory Chromium checks. German and English bundled audio reached playback completion in browser tests. These results describe the archived build, not a live GitHub Pages deployment.
-
-The archived inventory contains 20,000 distinct normalized study entries; this count does not establish independent linguistic validation or a dictionary lemma count. Imported translations and CEFR classifications require editorial review before inclusion in the final learning library. Learner-facing vocabulary should use neutral labels and only include entries supported by source and meaning checks. Exams are unofficial practice resources. Synthetic audio requires real-device verification.
+</details>
 
 ## External learning resources
 
-Original provider pages, checked on 28 November 2026. Some activities may require free registration. Resources are linked, not republished; each provider retains its rights.
+The following links lead to the original providers. Some activities may require registration.
 
 - [Goethe-Institut — free practice](https://www.goethe.de/en/spr/ueb.html)
 - [deutsch.info — courses](https://deutsch.info/courses?hl=en)
@@ -87,16 +130,13 @@ Original provider pages, checked on 28 November 2026. Some activities may requir
 - [Goethe-Zertifikat B1 practice](https://www.goethe.de/en/spr/prf/ueb/pb1.html)
 - [Goethe-Zertifikat B2 practice](https://www.goethe.de/en/spr/prf/ueb/pb2.html)
 
-## Deployment
-
-The [live academy](https://tahdaikhhui.github.io/German-Pocket-Teacher/) is maintained on the `gh-pages` branch. GitHub Pages serves that branch from its root. The `main` branch holds this project overview and historical material; it is not the deployment source. See the [deployment guide](DEPLOYMENT.md).
-
 ## Roadmap
 
-- Expand verified listening coverage and continue real-device testing.
-- Independent vocabulary, grammar and assessment validation.
-- Accessibility, performance and security reviews.
-- Separate production hosting and audio delivery; secure backend before commercial membership.
+- Develop dedicated C2 recordings with documented pronunciation and transcript review.
+- Check playback on physical devices and test with assistive technology.
+- Review vocabulary, grammar, level assignments and answer keys with subject specialists.
+- Continue accessibility, performance and security reviews.
+- Evaluate separate site and audio hosting before adding account or membership services.
 
 ## Attribution and rights
 
