@@ -34,9 +34,9 @@ async function choose(p,level,minutes=30,purpose="Everyday German"){
 async function levels(b) {
   const p=await page(b);
   await plan(p);
-  for (const [i,l] of ["Pre-A1","A1","A2","B1","B2","C1"].entries()) {
-    await p.setViewportSize({width:[320,360,393,768,1010,1366][i],height:795});
-    const urls=await choose(p,l,[10,15,20,30,45,60][i]);
+  for (const [i,l] of ["Pre-A1","A1","A2","B1","B2","C1","C2"].entries()) {
+    await p.setViewportSize({width:[320,360,393,768,1010,1366,375][i],height:795});
+    const urls=await choose(p,l,[10,15,20,30,45,60,30][i]);
     if(l==="Pre-A1")assert.ok(urls.every(u=>u.includes("/pre-a1/")));
     else assert.ok(urls.every(u=>u.includes(l)),urls.join(" "));
   }
@@ -46,7 +46,7 @@ async function levels(b) {
     assert.ok((await choose(p,l,20,"Work and study")).some(u=>u.includes("/domains/")));
   }
   await p.close();
-  console.log("PASS six levels, six budgets, all three goals and responsive layout");
+  console.log("PASS seven levels, six budgets, all three goals and responsive layout");
 }
 async function evidence(b){
   const p=await page(b);

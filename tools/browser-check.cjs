@@ -82,7 +82,7 @@ const run = async () => {
   await test("home", async () => {
     await goto("");
     await is("#gpt-start");
-    assert.equal(await p.locator(".station").count(), 6);
+    assert.equal(await p.locator(".station").count(), 7);
     assert.equal(await read("welcome-seen"), true);
     // Returning learners should be able to start the greeting themselves.
     await p.reload();

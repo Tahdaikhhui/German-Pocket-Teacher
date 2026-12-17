@@ -1,3 +1,4 @@
+import { c2Lessons, c2Resume } from "./c2-index.js?v=1";
 import {
   data,
   h,
@@ -19,9 +20,10 @@ export const names = {
   B1: "Independent German",
   B2: "Confident expression",
 };
-export const courseNames = {...names, C1: "Advanced German"};
+export const courseNames = {...names, C1: "Advanced German", C2: "Proficient German"};
 export const routes = {
   C1: "courses/C1/",
+  C2: "courses/C2/",
   "Pre-A1": "pre-a1/",
   ...Object.fromEntries(levels.map((l) => [l, "courses/" + l + "/"])),
 };
@@ -51,6 +53,10 @@ export async function journey() {
       done: finished(u.id),
     })),
     ...c1Lessons.map(u => ({...u, done:finished(u.id)})),
+    ...c2Lessons.map(u => {
+      const done = finished(u.id);
+      return {...u, url:u.url+c2Resume(u.id,get,done), done};
+    }),
   ];
   const stages = Object.keys(courseNames).map((l) => {
     const items = all.filter((u) => u.level === l);
@@ -66,7 +72,7 @@ export async function journey() {
   const pins = [
     get("last:" + activeLevel()),
     get("foundation:last-unit"),
-    ...levels.map((l) => get("last:" + l)), get("last:C1"),
+    ...levels.map((l) => get("last:" + l)), get("last:C1"), get("last:C2"),
   ];
   const recent = [...new Set(history.length ? history : pins)]
     .map((id) => all.find((u) => u.id === id))

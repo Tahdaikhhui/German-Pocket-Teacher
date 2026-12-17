@@ -1,11 +1,13 @@
+import { c2Lessons } from "./c2-index.js?v=1";
 import { seminars } from "./seminar-index.js";
 import { get, set, h, finished, lessonURL } from "./core.js";
 
 const base = "/German-Pocket-Teacher/",
   day = 86400000;
-const idPattern = /^(?:C1-\d{2}|B[12]-W[1-4]|start-\d\d|[AB][12]-\d\d|[a-z]+(?:-[a-z]+)?-[12])$/;
+const idPattern = /^(?:C[12]-\d{2}|B[12]-W[1-4]|start-\d\d|[AB][12]-\d\d|[a-z]+(?:-[a-z]+)?-[12])$/;
 const valid = (n) => Number.isSafeInteger(n) && n >= 0;
 export function unitLink(id) {
+  if (id.startsWith("C2-")) return c2Lessons.find(x=>x.id===id)?.url || base+"courses/C2/";
   if (id.startsWith("C1-") || id.includes("-W")) return seminars.find(x=>x.id===id)?.url || base+"courses/";
   return id.startsWith("start-") ? base + "pre-a1/?unit=" + id : lessonURL(id);
 }

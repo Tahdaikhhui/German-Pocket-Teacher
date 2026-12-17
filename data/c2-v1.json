@@ -1,0 +1,1122 @@
+{
+  "C2-01": {
+    "genre": "Kurzprosa",
+    "audio": "C1-26",
+    "source": "Lektorin über den Schluss",
+    "text": "Als der Vorsitzende mich bat, der Preisträgerin ein paar Worte mit auf den Weg zu geben, hatte ich, wie ich ohne jede Übertreibung sagen kann, für diesen Fall nichts vorbereitet. Ich stand auf. Im Saal wurde es so still, wie es eben wird, wenn die Bedienung die letzten Teller abgetragen hat und alle auf den Nachtisch warten.\n\nIch sprach vom Glück der Stadt, eine derart junge Stimme ihr Eigen nennen zu dürfen. Das Wort „jung“ hatte ich eigentlich vermeiden wollen. Die Preisträgerin, mit der ich im Übrigen das Geburtsjahr teile, hob ihr Glas. Ich hob meines. Dass mir in diesem Augenblick auch die Namen zweier früherer Juroren einfielen, verdankte ich wohl der festlichen Stimmung. Ich dankte ihnen für ihr Urteil von damals. Es hatte, wie man sieht, Bestand.\n\nDann setzte ich mich wieder. Mit der Linken, die frei geblieben war, faltete ich unter dem Tisch die Dankesrede noch einmal in der Mitte.",
+    "phrases": [
+      [
+        "mit auf den Weg zu geben",
+        "to send someone off with a few words of advice"
+      ],
+      [
+        "im Übrigen",
+        "incidentally, as an aside"
+      ]
+    ],
+    "items": [
+      {
+        "prompt": "Warum hält der erste Satz der Schlusspointe stand?",
+        "options": [
+          "„Für diesen Fall“ lässt offen, für welchen Auftritt die Rede bestimmt war.",
+          "Der Erzähler bestreitet ausdrücklich, je eine Dankesrede verfasst zu haben.",
+          "Der Vorsitzende hat dem Erzähler eine fertige Rede zugesteckt."
+        ],
+        "correct": 0,
+        "reasons": [
+          "Der Erzähler kann für die Laudatio unvorbereitet sein und dennoch mit dem eigenen Sieg gerechnet haben.",
+          "Er bestreitet nur, für diesen Anlass etwas vorbereitet zu haben. Das Wort „je“ geht zu weit.",
+          "Ein solcher Vorgang wird an keiner Stelle erzählt."
+        ]
+      },
+      {
+        "prompt": "Worauf beruht der Einwand der Lektorin gegen eine ausdrücklich benannte Enttäuschung?",
+        "options": [
+          "Die Erzählperspektive ließe den Bericht über ein eigenes Gefühl nicht zu.",
+          "Eine Gefühlsangabe nähme dem Leser den Schluss von der Bewegung auf das Motiv ab.",
+          "Sie bezweifelt, dass Enttäuschung als Lesart überhaupt infrage kommt."
+        ],
+        "correct": 1,
+        "reasons": [
+          "In der Ich-Form wäre das problemlos möglich. Ihr Einwand betrifft die Wirkung.",
+          "Sie hebt die Anschaulichkeit der Bewegung und den Witz der indirekten Enthüllung hervor.",
+          "Die Lektorin verwirft die Benennung, ohne das Gefühl auszuschließen."
+        ]
+      },
+      {
+        "prompt": "Welche Ankündigung wahrt diesen Abstand?",
+        "options": [
+          "An diesem Abend ist der Redner auf fast alles gefasst.",
+          "Der übergangene Kandidat verbirgt seine vorbereitete Dankesrede.",
+          "Ein Mann hält spontan die erste Rede seines Lebens."
+        ],
+        "correct": 0,
+        "reasons": [
+          "„Fast“ markiert eine Lücke, ohne deren Inhalt zu verraten.",
+          "Die Bewegung und das mutmaßliche Motiv sind bereits aufgelöst.",
+          "„Die erste“ ist eine unbelegte biografische Ergänzung."
+        ]
+      }
+    ],
+    "stem": "Die Lektorin lässt das Ende stehen. Für die Vorschau soll ein Satz die Pointe vorbereiten, ohne sie vorwegzunehmen.",
+    "craft": "Eine Einschränkung kann sachlich zutreffen und dennoch in die Irre führen. Streichen Sie probeweise „für diesen Fall“. Was müsste der Erzähler nun bestreiten?",
+    "writing": "Schreiben Sie eine Lektoratsnotiz. Begründen Sie, ob die letzte Zeile bleiben sollte. Prüfen Sie eine wohlwollende Lesart an einem sprachlichen Detail und gehen Sie auf den Höreindruck ein.",
+    "model": "Die letzte Zeile sollte bleiben. Wer beim ersten Lesen über „für diesen Fall“ hinweggelesen hat, wird jetzt womöglich zurückblättern. Der Redner hat sich ein Hintertürchen offengelassen. Um der Gewinnerin zu gratulieren, brauchte er keinen Entwurf. Wofür er ihn brauchte, begreifen wir erst, als er das Blatt zum zweiten Mal faltet.\n\nImmerhin könnte der Mann seine Kollegin aufrichtig schätzen. Dass beide im selben Jahr geboren wurden, schließt eine späte literarische Entdeckung keineswegs aus. Verdächtig ist eher, wie beiläufig er uns das Geburtsjahr unterjubelt. Wer seine Großzügigkeit so sorgfältig in Szene setzt, hat vermutlich etwas zu verbergen.\n\nDer Lektorin gebe ich insofern recht, als eine ausgesprochene Enttäuschung die Geste um ihre Wirkung brächte. Den letzten Rest an Großzügigkeit würde ich dem Redner allerdings gönnen. Die Hand verschwindet unter dem Tisch. Er hätte das Blatt ja auch auf den Tisch legen können.",
+    "insight": "„Immerhin könnte“ lässt eine Gegenlesart zu. „Insofern … als“ begrenzt die Zustimmung der Verfasserin genau.",
+    "speak": "Verteidigen Sie in einer Redaktionssitzung eine Kürzung um einen einzigen Satz. Lesen Sie die veränderte Stelle vor.",
+    "objection": "Könnten wir das Geburtsjahr nicht streichen, wenn die letzte Zeile ohnehin alles verrät?",
+    "criterion": "Ich trenne die beobachtbare Bewegung von der unterstellten Absicht.",
+    "reply": "Für die Pointe kämen wir ohne das Geburtsjahr aus, da gebe ich Ihnen recht. Nur hören wir das Wort „jung“ anders, sobald wir wissen, dass die beiden gleich alt sind. Ohne diesen kleinen Seitenhieb wäre der Redner bis zur letzten Zeile ein Muster an Großmut.",
+    "reflection": "Welches Wort wird beim zweiten Lesen zweideutig?"
+  },
+  "C2-02": {
+    "genre": "Prosaminiatur",
+    "audio": "C1-27",
+    "source": "Leserin über den Wandel ihrer Deutung",
+    "text": "Der Nagel steckt noch an derselben Stelle. Das lässt sich nachprüfen. Rings um seinen Kopf hat mein Vater beim letzten Streichen eine Insel des vorletzten Anstrichs stehen lassen, und auf dem Foto, das er mir zum Einzug schickte, war die Insel schon da.\n\n„Wenn du groß bist“, sagte er, „kommst du dran.“ Im Winter mussten wir uns also einigen. Er hob den Mantel herunter, ich hielt die Ärmel auf, erst seinen, dann meinen. Später hängte ich meinen Mantel absichtlich über die Stuhllehne. Er hängte ihn, ohne ein Wort darüber zu verlieren, an den Nagel zurück.\n\nHeute ist die Garderobe bis auf diesen einen Haken abmontiert. Der Makler hat mir eine halbe Stunde gelassen. Ich ziehe den Mantel aus, hänge ihn auf und nehme ihn wieder herunter. Es kostet mich keinerlei Mühe. Ich muss mich nicht einmal mehr auf die Zehenspitzen stellen.",
+    "phrases": [
+      [
+        "ohne ein Wort darüber zu verlieren",
+        "without saying a word about it"
+      ],
+      [
+        "bis auf diesen einen Haken",
+        "with the exception of this one hook"
+      ]
+    ],
+    "items": [
+      {
+        "prompt": "Welchen Kontrast baut die demonstrative Genauigkeit des ersten Absatzes auf?",
+        "options": [
+          "Sie widerlegt den späteren Bericht über das Abmontieren der Garderobe.",
+          "Sie klärt, an welchem Tag die Erzählerin erstmals an den Nagel kam.",
+          "Sie sichert den Ort des Nagels ab, während der Sinn des Rituals strittig bleibt."
+        ],
+        "correct": 2,
+        "reasons": [
+          "Die Ausnahme im letzten Absatz erklärt das Fortbestehen des Hakens.",
+          "Die Fotografie datiert weder das Wachstum noch den Moment der Selbstständigkeit.",
+          "Der alte Anstrich belegt eine Position. Er belegt keine Absicht des Vaters."
+        ]
+      },
+      {
+        "prompt": "Was passiert mit der ersten Deutung der Leserin?",
+        "options": [
+          "Sie bleibt neben einer zweiten, gegenläufigen Empfindung bestehen.",
+          "Die Leserin schreibt ihre ursprüngliche Deutung inzwischen dem Vater zu.",
+          "Sie wird zugunsten einer rein körperlichen Erklärung aufgegeben."
+        ],
+        "correct": 0,
+        "reasons": [
+          "Das additive „auch“ und der Schlusssatz halten den Verlust als Möglichkeit fest.",
+          "Sie beschreibt zwei eigene Lektüren.",
+          "Die Zehenspitzen liefern einen Anhaltspunkt für ein Gefühl, keine rein körperliche Erklärung."
+        ]
+      },
+      {
+        "prompt": "Welche Form wahrt die Grenze zwischen Befund und Zuschreibung?",
+        "options": [
+          "Wie er später einräumte, hing er an der alten Ordnung.",
+          "Sein Schweigen ließe sich als Beharren auf der alten Ordnung lesen.",
+          "Er schwieg, um sie an die alte Ordnung zu binden."
+        ],
+        "correct": 1,
+        "reasons": [
+          "Ein späteres Eingeständnis gibt der Text nicht her.",
+          "Der Konjunktiv kennzeichnet die Auslegung als Vorschlag.",
+          "Der Finalsatz schreibt ihm eine feste Absicht zu."
+        ]
+      }
+    ],
+    "stem": "Eine Besprechung will das Schweigen des Vaters deuten, ohne Zugang zu seinem Innenleben zu behaupten.",
+    "craft": "„Nicht einmal mehr“ bündelt eine Erwartung und einen Zeitvergleich. Ersetzen Sie es durch „nicht“. Welche Spur der früheren Mühe geht verloren?",
+    "writing": "Verfassen Sie für einen Literaturblog eine kurze Deutung des letzten Absatzes. Führen Sie die beiden Lesarten aus der Aufnahme an derselben Handlung vor und benennen Sie eine Leerstelle.",
+    "model": "Eine halbe Stunde hat die Erzählerin, und sie nutzt sie, um einen Mantel aufzuhängen, den sie gleich wieder abnimmt. Mit dieser überflüssigen Bewegung holt sie für einen Augenblick die alte Garderobe zurück. Nur fehlt beim zweiten Durchgang eine Hand. So verstanden hat die Leserin recht, wenn sie zuerst den Verlust der Kindheit heraushört.\n\nMerkwürdig ist allerdings, wie viel Vergnügen der Satz „Es kostet mich keinerlei Mühe“ an seiner eigenen Ausführlichkeit zu haben scheint. Früher musste man sich einigen. Heute entscheidet die Erzählerin selbst, wie oft der Mantel den Platz wechselt. Darin mag die Erleichterung liegen, von der in der Aufnahme ebenfalls die Rede ist.\n\nOb der Vater das Kleidungsstück aus Zärtlichkeit oder aus Ordnungsliebe zurückhängte, lässt sich am Farbrest um den Nagel kaum ablesen. Gerade das einzige Beweisstück der Geschichte schweigt über die Frage, die uns am meisten interessiert.",
+    "insight": "Die Deutung beginnt mit einer konkreten Bewegung. Erst danach benennt sie die Gefühle und begrenzt den Schluss aus dem Foto.",
+    "speak": "Stellen Sie die Miniatur im Radio vor, ohne die Wörter „Verlust“ und „Erleichterung“ zu verwenden.",
+    "objection": "Woher wollen Sie wissen, dass die Erzählerin ihren Vater vermisst?",
+    "criterion": "Ich belege zwei gegenläufige Deutungen und lasse ein Motiv ausdrücklich offen.",
+    "reply": "Das weiß ich eben nicht. Was mir auffällt, ist, dass sie den Mantel aufhängt und gleich wieder abnimmt. Sie spielt beide Rollen von früher allein. Ob ihr die zweite Hand fehlt oder ob sie froh ist, endlich ohne sie auszukommen, würde ich den Hörerinnen und Hörern überlassen.",
+    "reflection": "An welcher Stelle wechselt die Antwort von einer Beobachtung zu einer Deutung?"
+  },
+  "C2-03": {
+    "genre": "Hörspielmanuskript",
+    "audio": "C1-29",
+    "source": "Regisseurin über den Schnitt",
+    "text": "[Küchenuhr. Besteck wird in eine Schublade geräumt.]\n\nLENE. Du kannst dir Zeit lassen. Der letzte Zug ist ohnehin weg.\n\nPAUL. Um sieben fährt wieder einer.\n\nLENE. Ich habe im kleinen Zimmer das Bett bezogen. Das Fenster klemmt noch. Wenn du es aufmachen willst, musst du unten gegen den Rahmen drücken. Wie früher.\n\n[Die Schublade gleitet zu. Ein Schlüssel dreht sich zweimal im Schloss.]\n\nPAUL. Hast du ihm eigentlich erzählt, dass ich hier bin?\n\n[Sieben Sekunden. Das Ticken der Uhr setzt aus.]\n\nLENE. Der Wecker steht auf halb sechs. Wenn er zu früh klingelt, drückst du oben drauf. Dann gibt er für zehn Minuten Ruhe.\n\nPAUL. Ich weiß.\n\n[Wasser läuft in ein Glas.]\n\nLENE. Dann ist ja gut.\n\nRandnotiz der Dramaturgie. Das Schloss ist im Stereobild links zu hören. Ob es zur Haustür oder zum Schrank gehört, ist auch in der endgültigen Mischung nicht auszumachen.",
+    "phrases": [
+      [
+        "ohnehin weg",
+        "gone anyway, irrespective of what happens now"
+      ],
+      [
+        "nicht auszumachen",
+        "impossible to make out"
+      ]
+    ],
+    "items": [
+      {
+        "prompt": "Welche Beobachtung macht die Pause über eine bloße Gesprächslücke hinaus bedeutsam?",
+        "options": [
+          "Paul unterbricht Lene, bevor sie den Satz über das Fenster beenden kann.",
+          "Mit der Antwort bleibt ausgerechnet das Geräusch aus, das die vergehende Zeit markieren könnte.",
+          "Das hörbare Aufschließen der Haustür erklärt, wer mit „ihm“ gemeint ist."
+        ],
+        "correct": 1,
+        "reasons": [
+          "Zwischen der abgeschlossenen Anweisung und seiner Frage liegt sogar ein Geräusch.",
+          "Das ausgesetzte Ticken lenkt die Aufmerksamkeit auf die Inszenierung der Dauer.",
+          "Weder die Tür noch die Drehrichtung des Schlüssels sind eindeutig zu bestimmen."
+        ]
+      },
+      {
+        "prompt": "Was setzt die Formulierung „ohnehin schon“ im Rückblick der Regisseurin voraus?",
+        "options": [
+          "Der Schnitt hat einen vorhandenen Konflikt wahrnehmbar gemacht.",
+          "Das Publikum kannte bereits eine frühere Aufnahme der Szene.",
+          "Die erste Antwort war der späteren Fassung akustisch überlegen."
+        ],
+        "correct": 0,
+        "reasons": [
+          "Sie unterscheidet das Bestehen der Spannung von ihrer Wirkung in der Aufnahme.",
+          "„Schon“ bezieht sich auf die Beziehung der Figuren.",
+          "Die Regisseurin beurteilt den Eindruck der Rechtfertigung, nicht die Tonqualität."
+        ]
+      },
+      {
+        "prompt": "Welche Fassung ist am genauesten?",
+        "options": [
+          "[Lene schließt Paul ein.]",
+          "[Jemand öffnet geräuschvoll den Schrank.]",
+          "[Ein Schlüssel wird zweimal gedreht.]"
+        ],
+        "correct": 2,
+        "reasons": [
+          "Das wäre eine Interpretation mit weitreichenden Folgen für die Figuren.",
+          "Der Schrank ist nur eine Möglichkeit. Auch das Öffnen ist ungesichert.",
+          "Die Handlung ist wiedergegeben. Richtung, Gegenstand und handelnde Person bleiben offen."
+        ]
+      }
+    ],
+    "stem": "Eine Übertitelung soll das hörbare Ereignis erfassen und dieselbe Unbestimmtheit wahren wie das Manuskript.",
+    "craft": "Modalpartikeln lenken die Antworterwartung. Vergleichen Sie „Hast du ihm erzählt …?“ mit „Hast du ihm eigentlich erzählt …?“. Welcher Themenwechsel wird hörbar?",
+    "writing": "Schreiben Sie für das Programmheft einen Kommentar zum Verhältnis von Geräusch und Dialog. Greifen Sie die Schnittentscheidung auf und markieren Sie die Grenzen der Regieauskunft.",
+    "model": "Sieben Sekunden lang versagt die Küchenuhr den Dienst. Gerade jetzt, wo wir mitzählen möchten, ist das vertraute Ticken verschwunden. Auf Pauls Frage antwortet schließlich ein anderer Zeitmesser. Lene erklärt, wie sich der Wecker zum Schweigen bringen lässt.\n\nIn den verworfenen Fassungen, berichtet die Regisseurin, habe jede Antwort nach einer Rechtfertigung geklungen. Dass die Szene durch die Streichung an Spannung gewinnt, leuchtet ein. Ob Lene etwas zu rechtfertigen hätte, ist damit freilich noch lange nicht entschieden. Ihre umständlichen Anweisungen können ebenso gut der Versuch sein, Paul eine vertraute Umgebung wieder bewohnbar zu machen.\n\nWer den Schlüssel hört, wird vielleicht an eine verschlossene Haustür denken. Man versuche beim zweiten Hören einmal, sich an ihrer Stelle einen ganz gewöhnlichen Küchenschrank vorzustellen. Wie wenig sich am Wortlaut ändern muss, damit aus einem bedrohlichen Abend ein fürsorglicher wird!",
+    "insight": "Der Konjunktiv „habe … geklungen“ ordnet die Aussage der Regisseurin zu. Der Wechsel zur Anrede macht aus einer Deutung ein Hörexperiment.",
+    "speak": "Erläutern Sie als Tonmeisterin oder Tonmeister, wie eine andere Geräuschkulisse die Szene verändern würde. Führen Sie zwei Lesarten hörbar vor.",
+    "objection": "Warum sprechen Sie von Schweigen, wenn Lene doch gleich wieder redet?",
+    "criterion": "Ich unterscheide die belegte Schnittentscheidung von einer Deutung des Figurenmotivs.",
+    "reply": "Sie haben recht, sie redet sogar ausgesprochen viel. Was ausbleibt, ist die Antwort auf Pauls Frage. Lassen wir unter ihren Worten die Uhr wieder ticken, hören Sie womöglich eine peinliche Pause. Lassen wir sie verstummen, klingt die ganze Küche, als hielte sie den Atem an.",
+    "reflection": "Wie unterscheidet die Antwort eine Gesprächspause von einer unbeantworteten Frage?"
+  },
+  "C2-04": {
+    "genre": "Kuratorisches Dossier",
+    "audio": "C1-30",
+    "source": "Werkstattbericht zur Ausstellung",
+    "text": "Im Schaukasten liegt der Brief mit der Schrift nach unten. Wer ihn lesen will, muss sich zu einem der beiden Pulte begeben. Links findet sich eine buchstabengetreue Übertragung, rechts eine behutsam geglättete Fassung. Der Unterschied mag geringfügig erscheinen. Ausgerechnet in der Zeile, die den Titel der Ausstellung abgibt, fällt er ins Gewicht.\n\n„I bin halt gangen“, schreibt die Schneiderin ihrer Schwester. Auf dem rechten Pult steht „Ich bin eben gegangen“. Das kleine „halt“, so die Erläuterung des Ausstellungsteams, drücke Resignation aus. Eine Mitarbeiterin hat mit Bleistift daneben vermerkt, ihre Großmutter habe „halt“ vor allem dann gebraucht, wenn sie eine lästige Nachfrage abwehren wollte.\n\nFür den Audioguide hat eine Schauspielerin beide Sätze gelesen. Die erste Aufnahme bricht nach „halt“ für einen Atemzug ab. In der zweiten läuft der Satz ohne Stocken durch. Im Entwurf des Begleithefts ist von einer Pause die Rede, „in der die Verfasserin allen Mut zusammennimmt“. Auf dem Briefpapier ist an dieser Stelle weder ein Satzzeichen noch ein auffälliger Abstand zu erkennen.\n\nAm Ausgang können Besucherinnen und Besucher auf einer Karte ankreuzen, welche der beiden Fassungen ihnen ursprünglicher vorkam. Das meistgewählte Tonbeispiel soll künftig als Erstes zu hören sein.",
+    "phrases": [
+      [
+        "fällt er ins Gewicht",
+        "it makes a material difference"
+      ],
+      [
+        "eine lästige Nachfrage abwehren",
+        "to fend off a tiresome follow-up question"
+      ]
+    ],
+    "items": [
+      {
+        "prompt": "Worin liegt die heikelste Verschiebung im Entwurf des Begleithefts?",
+        "options": [
+          "Die geglättete Fassung wird ausdrücklich als buchstabengetreue Abschrift bezeichnet.",
+          "Die handschriftliche Randnotiz wird als gleichwertige historische Quelle ausgewiesen.",
+          "Ein Detail der heutigen Aufführung wird zum Zeugnis eines vergangenen Seelenzustands."
+        ],
+        "correct": 2,
+        "reasons": [
+          "Die Pulte werden im Gegenteil deutlich unterschieden.",
+          "Die Notiz ist als heutiger Einwand erkennbar. Eine historische Gleichsetzung erfolgt dort nicht.",
+          "Die Schauspielerin setzt die Pause. Das Heft legt deren Ursache der Verfasserin bei."
+        ]
+      },
+      {
+        "prompt": "Welche Grenze zieht die Sprecherin gegenüber dem Wunsch nach Authentizität?",
+        "options": [
+          "Für eine Schulklasse genügt die optische Vergrößerung, sofern die Herkunft erläutert wird.",
+          "Überlieferte Wendungen lassen sich bewahren, ohne die Sprechweise der Verfasserin zu verbürgen.",
+          "Wegen des unbekannten Stimmklangs sollten nur standardsprachliche Übertragungen vorgelesen werden."
+        ],
+        "correct": 1,
+        "reasons": [
+          "Der Versuch zeigt, dass das Entziffern auch unabhängig von der Größe schwerfällt.",
+          "Die Wortwahl ist schriftlich belegt. Der historische Stimmklang ist es nicht.",
+          "Sie hält gerade an den regionalen Wendungen fest."
+        ]
+      },
+      {
+        "prompt": "Welche Ansage macht die Herkunft der Pause transparent?",
+        "options": [
+          "Die historische Sprechpause wurde in der Aufnahme nachempfunden.",
+          "Beim heutigen Einlesen hat die Sprecherin nach „halt“ kurz innegehalten.",
+          "Die Schneiderin stockt hier hörbar, ehe sie ihren Entschluss mitteilt."
+        ],
+        "correct": 1,
+        "reasons": [
+          "Das bestimmte Attribut „historische“ setzt das zu Beweisende voraus.",
+          "Die Formulierung nennt die Handelnde und die zeitliche Ebene.",
+          "Hörbar ist nur die heutige Darbietung."
+        ]
+      }
+    ],
+    "stem": "Im Audioguide soll deutlich werden, wer die Zäsur gesetzt hat. Das Wort „halt“ bleibt im Zitat erhalten.",
+    "craft": "Eine Präsupposition bleibt oft unter Verneinung erhalten. Auch „Die historische Pause wurde nicht nachgestellt“ setzt die Pause voraus. Formulieren Sie die Herkunft stattdessen explizit.",
+    "writing": "Verfassen Sie zwei zusammenhängende Texte. Schreiben Sie zuerst eine verständliche Einführung für die Hörstation, dann eine interne Begründung Ihrer Wortwahl. Erörtern Sie dort auch die Abstimmung am Ausgang und die Erfahrung mit der Schulklasse.",
+    "model": "An der Hörstation\n\nGleich hören Sie einen Satz aus dem Brief der Schneiderin zweimal. Beim ersten Mal liest eine Schauspielerin die Worte so, wie sie im Brief stehen. Beim zweiten Mal spricht sie eine Fassung, die wir dem heutigen Standarddeutsch angenähert haben. Achten Sie besonders auf das kurze Wort „halt“. Was verändert sich, wenn die Leserin danach eine Pause macht? Halten Sie einmal dagegen und sprechen Sie die Zeile in Ihrem eigenen Ton. Die beiden Lesungen sind für diese Ausstellung entstanden. Wie die Schneiderin selbst den Satz gesprochen hätte, wissen wir nicht.\n\nAn das Ausstellungsteam\n\nDie Frage nach der Pause soll eine Deutung eröffnen. Von dem Mut, den die Schneiderin angeblich habe aufbringen müssen, würde ich daher schweigen. Im Brief fehlt schon für die Pause ein eindeutiger Anhaltspunkt. Auch die Erinnerung der Mitarbeiterin widerlegt die resignative Lesart keineswegs. Sie macht lediglich eine zweite Verwendung des Wortes anschaulich.\n\nWie der Versuch mit der Schulklasse nahelegt, kommt man mit einer Lupe allein nicht weit. Ich würde die gut lesbare Abschrift direkt am Abspielgerät anbringen und beide Fassungen einzeln anwählbar machen. Dann kann auch jemand, der mit der Handschrift Mühe hat, der regionalen Wendung im Wortlaut nachgehen.\n\nDie Karten am Ausgang würde ich behalten, die Reihenfolge der Aufnahmen aber regelmäßig wechseln. Was vielen ursprünglich erscheint, sagt zunächst etwas über heutige Hörgewohnheiten aus. Würden wir die beliebtere Fassung stets zuerst spielen, könnten wir mit unserer Anordnung selbst zu dem Eindruck beitragen, den wir anschließend zu messen glauben.",
+    "insight": "Die direkte Einladung am Pult und die abwägende interne Empfehlung leisten Verschiedenes. Beide ordnen die Pause konsequent der heutigen Lesung zu.",
+    "speak": "Moderieren Sie einen Streit zwischen einer Schauspielerin und einem Archivar. Geben Sie beiden einen berechtigten Punkt und schlagen Sie eine konkrete Beschriftung vor.",
+    "objection": "Wenn jede Lesung deutet, wäre eine vollkommen neutrale Computerstimme nicht die ehrlichste Lösung?",
+    "criterion": "Ich unterscheide im Hörtext zwischen Brief und Lesung und ordne in der internen Notiz die Publikumsreaktion ein.",
+    "reply": "Selbst wenn uns der Ton vollkommen neutral vorkäme, müsste doch jemand festlegen, wie lange die Stimme nach „halt“ aussetzt. Ich würde genau diesen Eingriff hörbar machen und beide Fassungen anbieten. Über dem Knopf genügt mir der Hinweis „Zwei heutige Lesungen desselben Briefs“.",
+    "reflection": "Welche Entscheidung bleibt auch bei einer technischen Lösung bestehen?"
+  },
+  "C2-05": {
+    "genre": "Feuilleton",
+    "audio": "C1-28",
+    "source": "Gestalterin über die Wahl des Tons",
+    "text": "„Schluss mit schön.“ Drei Wörter, ein Punkt, darunter ein Stuhl, dem ein Bein fehlt. Wer am Rathaus auf die Linie acht wartet, darf sich seit Montag von diesem Plakat schlechte Laune machen lassen. Drinnen, im Museum für Gestaltung, wäre dazu durchaus Gelegenheit. Der Stuhl nämlich stammt aus einer Serie, deren Bezeichnung der Hersteller mit Bedacht so gewählt hat, dass sie sich als weiblicher Vorname lesen lässt. Der Name ist geblieben. Die Frau, die den Stuhl entwarf, kam im Firmenprospekt nie vor.\n\nIm Katalog heißt es nun, die Gestalterin sei „in Vergessenheit geraten“. Eine bemerkenswert geschmeidige Wendung. Man gerät in einen Regenschauer, mitunter auch in Verlegenheit. In Vergessenheit gerät hier ausgerechnet diejenige, der man schon bei der ersten Vorstellung ihres Entwurfs keinen Platz auf dem Papier eingeräumt hatte.\n\nWas dem Stuhl fehlt, sieht man im Vorbeifahren. Was dem Prospekt fehlt, erst beim zweiten Blick. Insofern dürfte die Ausstellung mit ihrem Plakat noch keineswegs fertig sein.",
+    "phrases": [
+      [
+        "mit Bedacht",
+        "deliberately, after careful thought"
+      ],
+      [
+        "in Vergessenheit geraten",
+        "to slip into oblivion"
+      ]
+    ],
+    "items": [
+      {
+        "prompt": "Wem gilt das scheinbare Lob der „geschmeidigen Wendung“?",
+        "options": [
+          "Es bescheinigt der Kampagne, den Ausschluss der Frau auf den ersten Blick sichtbar zu machen.",
+          "Es würdigt den Hersteller dafür, den Namen der Entwerferin verschlüsselt zu überliefern.",
+          "Es trifft die Katalogredaktion, die eine Auslassung als unpersönliches Geschehen erzählt."
+        ],
+        "correct": 2,
+        "reasons": [
+          "Der zweite Blick ist gerade der noch ausstehende Schritt.",
+          "Ein weiblicher Vorname ist kein Beleg für eine solche Widmung.",
+          "Der Vergleich mit einem Regenschauer macht das Verschwinden handelnder Personen augenfällig."
+        ]
+      },
+      {
+        "prompt": "Was verrät „eine Spur zu salopp“ über den Maßstab der Gestalterin?",
+        "options": [
+          "Sie setzt längere Texte grundsätzlich mit fachsprachlichen Texten gleich.",
+          "Sie nimmt eine feine Abstufung je nach Rezeptionssituation vor.",
+          "Sie will das Plakat nachträglich sprachlich entschärfen."
+        ],
+        "correct": 1,
+        "reasons": [
+          "Sie spricht über Verweildauer und Ton, nicht über Fachbegriffe.",
+          "Die knappe Aufmerksamkeit an der Haltestelle rechtfertigt eine andere Tonlage als die längere Lektüre.",
+          "Der Vorbehalt gilt der Übertragung in den Katalog."
+        ]
+      },
+      {
+        "prompt": "Welche Überarbeitung trifft die Beleglage?",
+        "options": [
+          "Der Name ging bei der Drucklegung verloren.",
+          "Die Firma verschwieg den Namen, um den Entwurf für sich zu beanspruchen.",
+          "Die Firma stellte den Stuhl im Prospekt vor, ohne die Entwerferin zu nennen."
+        ],
+        "correct": 2,
+        "reasons": [
+          "Die Behauptung verlegt den Fehler in eine nicht dokumentierte Produktionsphase.",
+          "Die Absicht im um-Satz ist nicht belegt.",
+          "Der Akteur ist genannt, ein Motiv wird nicht ergänzt."
+        ]
+      }
+    ],
+    "stem": "Der Katalog soll die Rolle der Firma benennen. Ob der Name mit Absicht fehlte, ist ungeklärt.",
+    "craft": "Wendungen mit „geraten“ können einen Zustandswechsel in den Vordergrund rücken. Prüfen Sie, wessen Anteil unsichtbar wird und ob ein Aktivsatz ohne Motivzuschreibung auskommt.",
+    "writing": "Verfassen Sie einen Katalogabsatz und eine kurze Begründung an die Redaktion. Behalten Sie den Witz des Plakats in einer veränderten Tonlage bei und beziehen Sie den Hörausschnitt ein.",
+    "model": "Dem Stuhl fehlt ein Bein. Dem Prospekt, in dem die Firma ihn zuerst vorstellte, fehlt ein Name. Wer die Modellbezeichnung für die Unterschrift der Entwerferin hält, wird bei der Suche nach ihr allerdings in die Irre geführt. Der weibliche Vorname bezeichnet die Serie. Wer den Stuhl entworfen hat, verrät die Firma an keiner Stelle. Gerade dort, wo wir einen Hinweis auf die Urheberin erwarten, lesen wir also den Namen eines Produkts.\n\nFür die Redaktion würde ich die beiden kurzen Eingangssätze beibehalten. Sie übernehmen vom Plakat die überraschende Lücke und geben dem Auge einen Anlass, vom Gegenstand zum Papier zu wandern. An der Haltestelle bleibt dafür, wie die Gestalterin im Gespräch betont, kaum Zeit. Im Katalog können wir den zweiten Blick anleiten. Mit der Wendung „in Vergessenheit geraten“ würden wir zudem voraussetzen, dass der Name einem größeren Publikum überhaupt einmal bekannt gewesen sei. Gerade dafür fehlt uns ein Beleg.",
+    "insight": "Die parallelen Dative „dem Stuhl“ und „dem Prospekt“ tragen den Witz in ein ruhigeres Register.",
+    "speak": "Präsentieren Sie zwei alternative Überschriften. Begründen Sie, welche Sie dem Museum und welche Sie einer Zeitung anbieten würden.",
+    "objection": "Unterstellen Sie der Firma mit Ihrer Gegenüberstellung nicht doch böse Absicht?",
+    "criterion": "Ich benenne die Auslassung und vermeide ein unbelegtes Motiv.",
+    "reply": "Den Eindruck kann die Gegenüberstellung durchaus wecken. Darum würde ich im Katalog den Prospekt zeigen. Dass der Hersteller die Serie nennt und die Entwerferin unerwähnt lässt, können die Besucher selbst nachlesen. Was ihn dazu bewogen hat, müsste eine andere Quelle klären.",
+    "reflection": "Wo wird die Wirkung der Überschrift eingeräumt, ohne dem Hersteller eine Absicht zuzuschreiben?"
+  },
+  "C2-06": {
+    "genre": "Medienkritik",
+    "audio": "C1-07",
+    "source": "Vorstandsmitglied zum Stand der Finanzierung",
+    "text": "Bei der Eröffnung des Ateliers war der Scheck schon da. Zwei Meter breit, aus Wellpappe und, was den Betrag anging, von einer Zurückhaltung, die dem Anlass gut zu Gesicht stand. Man hatte das Feld leer gelassen.\n\nDie Lokalzeitung hatte am Vorabend gemeldet, der Verein wolle die Sanierung unterstützen. Auf dem Weg von der Druckausgabe in den Nachrichtenticker verlor der Satz sein Modalverb. „Verein unterstützt Sanierung“, stand dort nun. Im Rundbrief des Ateliers geriet die Meldung, versehen mit einem Ausrufezeichen, unter die Rubrik „Was wir erreicht haben“.\n\nAuf Nachfrage teilt die Redaktion mit, der Ticker sei aus Platzgründen gekürzt worden. Im Übrigen habe der Verein auf eine Bitte um Richtigstellung bis Redaktionsschluss nicht reagiert. Diese Auskunft ist insoweit aufschlussreich, als die Bitte nachweislich an den alten Verteiler ging. Die neue Anschrift steht seit drei Monaten im Impressum des Blattes. Dort ist der Vereinsvorsitzende als Ansprechpartner für den Anzeigenteil aufgeführt.",
+    "phrases": [
+      [
+        "gut zu Gesicht stand",
+        "was fitting, here with an ironic undertone"
+      ],
+      [
+        "bis Redaktionsschluss",
+        "by the editorial deadline"
+      ]
+    ],
+    "items": [
+      {
+        "prompt": "Wie verändert die letzte Information die Funktion der ausgebliebenen Antwort?",
+        "options": [
+          "Sie macht das Schweigen zu einem ausdrücklichen Widerruf.",
+          "Sie beweist, dass der Vorsitzende die Meldung vorab genehmigt hat.",
+          "Sie schwächt die Entlastung der Redaktion, ohne eine tatsächliche Kenntnis der zuständigen Person zu belegen."
+        ],
+        "correct": 2,
+        "reasons": [
+          "Ein ausgebliebener Rücklauf enthält schon deshalb keinen Widerruf, weil die Zustellung fraglich ist.",
+          "Die Zuständigkeit für Anzeigen sagt nichts über die Freigabe redaktioneller Texte aus.",
+          "Das Blatt hatte Zugang zur Anschrift. Wer intern davon wusste, erfahren wir nicht."
+        ]
+      },
+      {
+        "prompt": "Worauf bezieht sich das Bedauern des Vorstandsmitglieds?",
+        "options": [
+          "Auf eine Deutung der Rücklage, die den noch ausstehenden Beschluss vorwegnimmt.",
+          "Auf eine bereits beschlossene Kürzung des Sanierungszuschusses.",
+          "Auf eine versäumte Frist zur Einreichung der Kostenaufstellung."
+        ],
+        "correct": 0,
+        "reasons": [
+          "Die Auswahl hängt von der Bewertung der Kostenaufstellung ab.",
+          "Eine Zuweisung wurde noch gar nicht beschlossen.",
+          "Die Aufnahme nennt weder einen Fristablauf noch eine Verspätung."
+        ]
+      },
+      {
+        "prompt": "Welche Fassung schützt beide Unterscheidungen?",
+        "options": [
+          "Wie die Zeitung erfuhr, hat sich der Verein zur Zahlung verpflichtet.",
+          "Die Zeitung berichtete, der Verein wolle sich an den Kosten beteiligen.",
+          "Der Verein wollte sich einst an den Kosten beteiligen."
+        ],
+        "correct": 1,
+        "reasons": [
+          "Die Quellenangabe ändert nichts an der unterstellten Verpflichtung.",
+          "„Wolle“ markiert zugleich wiedergegebene Rede und die darin berichtete Absicht.",
+          "„Einst“ legt einen Abstand zur Gegenwart nahe. Die Quelle fehlt."
+        ]
+      }
+    ],
+    "stem": "Ein Bericht soll die Absicht ausdrücklich der Lokalzeitung als Quelle zuordnen und eine bereits bestehende Zahlungsverpflichtung offenlassen.",
+    "craft": "Im Konjunktiv I „wolle“ stecken zwei Informationen. Ersetzen Sie ihn einmal durch „werde“ und einmal durch „will“. Welche Information verschiebt sich jeweils?",
+    "writing": "Schreiben Sie als verantwortliche Redaktion eine öffentliche Berichtigung mit kurzer Erklärung des Fehlers. Wägen Sie ab, ob das Schweigen des Vereins darin erwähnt werden sollte.",
+    "model": "In unserem Nachrichtenticker haben wir die Unterstützung des Ateliers durch den Verein als feststehend dargestellt. Dafür hatten wir keine hinreichende Grundlage. In der Druckausgabe war von der Absicht des Vereins die Rede, sich an der Sanierung zu beteiligen. Als wir den Text für den Ticker kürzten, strichen wir mit dem Wort „wolle“ ausgerechnet den Teil, auf den es ankam.\n\nDer Vorstand hat inzwischen erläutert, dass er Mittel für eine kurzfristige Entscheidung bereithält. Ob das Atelier zum Zuge kommt, hängt noch von der Prüfung seiner Kostenaufstellung ab. Über die Höhe eines möglichen Zuschusses können wir deshalb keine Auskunft geben.\n\nWir hatten zunächst darauf verwiesen, dass eine Antwort des Vereins ausgeblieben sei. Diesen Hinweis nehmen wir zurück. Unsere Anfrage ging an einen veralteten Verteiler, obwohl die aktuelle Anschrift in unserem eigenen Blatt zu finden war. Wir bitten das Atelier und unsere Leserinnen und Leser um Entschuldigung.",
+    "insight": "„Wir strichen“ nennt die Verantwortung. Der Widerruf des früheren Hinweises gibt dem Schweigen keinen Entscheidungswert.",
+    "speak": "Erläutern Sie der Atelierleitung am Telefon, welche Passage Sie berichtigen und welche Sie bestehen lassen.",
+    "objection": "Warum soll ein Verein Geld zurücklegen, wenn er es uns gar nicht geben will?",
+    "criterion": "Ich ordne Absicht, Rücklage und verbindliche Bewilligung drei unterschiedlichen Aussagen zu.",
+    "reply": "Ich würde dem Verein den guten Willen gar nicht absprechen. Hätte er nichts vor, wäre die Rücklage tatsächlich schwer zu erklären. Ob das Geld Ihrem Atelier zugutekommt, hängt aber noch von der Prüfung der Kosten ab. Mit unserer Schlagzeile haben wir dieser Entscheidung vorgegriffen.",
+    "reflection": "Wie räumt der Irrealis dem Einwand Gewicht ein?"
+  },
+  "C2-07": {
+    "genre": "Protokoll und Nachtrag",
+    "audio": "C1-13",
+    "source": "Redaktionsmitglied zum Verfahren",
+    "text": "Aus der Niederschrift der Sitzung vom 6. Mai\n\nDie Redaktion legt dem Beirat vor Drucklegung diejenigen Bilder vor, über deren Verwendung in der Redaktion kein Einvernehmen erzielt wurde. Dem Beirat wird Gelegenheit zur Stellungnahme gegeben. Im Interesse eines zügigen Fortgangs soll eine Rückäußerung möglichst binnen zweier Werktage erfolgen. Die Verantwortung für die Veröffentlichung verbleibt bei der Redaktion.\n\nHandschriftlicher Zusatz am Rand des Belegexemplars\n\n„So hatten wir uns das gedacht. Jetzt lese ich im Ablaufplan, die Freigabe gelte mit Verstreichen der Frist als erteilt. Wer, bitte, soll hier wem etwas freigeben?“\n\nAus der Antwort des Sitzungsleiters\n\nDer Ablaufplan sei, soweit er sich auf die Herstellung des Hefts beziehe, bereits an die Druckerei gegangen. Einer erneuten Befassung des Beirats bedürfe es seines Erachtens nicht. Gegen eine Klarstellung im Zuge der nächsten turnusmäßigen Überarbeitung bestünden gleichwohl keine Bedenken. Das Wort „Freigabe“ sei, wie er sich zu erinnern glaube, in der Aussprache verschiedentlich gefallen.",
+    "phrases": [
+      [
+        "kein Einvernehmen erzielt wurde",
+        "no consensus was reached"
+      ],
+      [
+        "im Zuge der nächsten turnusmäßigen Überarbeitung",
+        "as part of the next scheduled revision"
+      ]
+    ],
+    "items": [
+      {
+        "prompt": "Welche Verschiebung beanstandet die Randnotiz im Kern?",
+        "options": [
+          "Sie verlangt für jede Aufnahme ein unbefristetes Vetorecht des Beirats.",
+          "Der Ablaufplan macht aus einer Gelegenheit zur Beratung ein unterstelltes Genehmigungsverfahren.",
+          "Sie verwirft allein die Dauer der Rückmeldefrist."
+        ],
+        "correct": 1,
+        "reasons": [
+          "Die Rückfrage bezweifelt gerade die Zuordnung einer solchen Kompetenz.",
+          "Erst eine Zuständigkeit zur Freigabe gäbe der behaupteten stillschweigenden Genehmigung ihren Sinn.",
+          "Die Frage „wer … wem“ gilt der Verteilung der Befugnisse."
+        ]
+      },
+      {
+        "prompt": "Warum leitet das Redaktionsmitglied den Vorschlag mit dem Bild vom „Komma“ ein?",
+        "options": [
+          "Es macht die Kosten eines lückenlosen Abstimmungsverfahrens anschaulich und wirbt für eine Auswahl der Streitfälle.",
+          "Es nennt einen bereits beschlossenen Grund für die Auflösung des Beirats.",
+          "Es will die Begründung auf sprachliche Zweifelsfälle beschränken."
+        ],
+        "correct": 0,
+        "reasons": [
+          "Die Übertreibung bereitet die Beschränkung auf strittige Bilder vor.",
+          "Die vorgeschlagene Beteiligung setzt den Fortbestand des Beirats voraus.",
+          "Das Komma dient der Zuspitzung. Gegenstand sind Bilder."
+        ]
+      },
+      {
+        "prompt": "Welche Umschreibung trifft den Grad der Verbindlichkeit?",
+        "options": [
+          "Für die Rückmeldung sind nach Möglichkeit zwei Werktage vorgesehen.",
+          "Später eingehende Hinweise bleiben außer Betracht.",
+          "Es bleibt völlig freigestellt, wann der Beirat Stellung nimmt."
+        ],
+        "correct": 0,
+        "reasons": [
+          "Die Formulierung setzt eine zeitliche Orientierung, ohne eine Ausschlussfolge einzuführen.",
+          "Aus der Zielvorgabe wird eine Ausschlussfrist.",
+          "Eine ausdrückliche zeitliche Erwartung ist vorhanden."
+        ]
+      }
+    ],
+    "stem": "Im Protokoll lautet die Vorgabe „soll … möglichst binnen zweier Werktage erfolgen“. Eine redaktionelle Glosse soll die Abschwächung erkennbar lassen.",
+    "craft": "„Wie er sich zu erinnern glaube“ staffelt Distanz. Markieren Sie getrennt, wer berichtet, wer glaubt und wer sich erinnern soll.",
+    "writing": "Entwerfen Sie als Sitzungsleitung eine sofort verwendbare Arbeitsanweisung und begründen Sie anschließend eine Änderung gegenüber dem Ablaufplan. Nutzen Sie das mündliche Argument zur Zeitersparnis.",
+    "model": "Die Redaktion hält fest, bei welchen Bildern die Meinungen im eigenen Team auseinandergehen. Nur diese Bilder schickt sie dem Beirat vor Drucklegung mit einer knappen Begründung zu. Bitte melden Sie sich nach Möglichkeit innerhalb von zwei Werktagen. Zeichnet sich eine Verzögerung ab, verständigen Sie sich bitte unmittelbar mit der Redaktion über den verbleibenden Spielraum. Über die Veröffentlichung entscheidet die Redaktion. Sie trägt dafür auch dann die Verantwortung, wenn keine Stellungnahme eingeht.\n\nDen Satz zur stillschweigenden Freigabe sollten wir aus dem Ablaufplan streichen und die Druckerei noch heute über die Änderung unterrichten. Was im Gespräch als „Freigabe“ bezeichnet worden sein mag, findet in der Niederschrift keine entsprechende Grundlage. Dem berechtigten Wunsch nach einem zügigen Verfahren kommen wir bereits dadurch entgegen, dass wir die Vorlage auf Zweifelsfälle begrenzen. Die im Gespräch vorgeschlagene Kurzbegründung erspart den Mitgliedern zudem die Mühe, den Streitpunkt aus einem Stapel unkommentierter Bilder selbst zu erschließen.",
+    "insight": "„Mag“ räumt die mögliche Wortwahl ein, ohne ihr Beschlusskraft zu verleihen. Der Anweisung folgt eine ausdrücklich als Empfehlung markierte Änderung.",
+    "speak": "Moderieren Sie die letzten neunzig Sekunden der Sitzung. Fassen Sie den Konsens zusammen und formulieren Sie präzise, was noch zu entscheiden ist.",
+    "objection": "Wer schweigt, stimmt doch in der Praxis zu. Warum machen wir es uns so schwer?",
+    "criterion": "Ich wahre den Unterschied zwischen Zieltermin, Anhörung und Entscheidungsrecht.",
+    "reply": "Nehmen wir an, der Beirat schweigt und das Bild erscheint. Wer steht dann dafür ein? Nach unserem Beschluss die Redaktion. Wir sparen Zeit, wenn wir die strittige Stelle gleich erläutern. Soll der Beirat Bilder freigeben, müssten wir ihm dieses Recht erst einräumen.",
+    "reflection": "Welche Frage bringt die Zuständigkeit wieder ins Gespräch?"
+  },
+  "C2-08": {
+    "genre": "Korrespondenz",
+    "audio": "C1-10",
+    "source": "Studienberatung im Gespräch",
+    "text": "Betreff der Rundmail an bisherige Kursteilnehmende\n\nDienstagskurs gesichert – jetzt vormerken lassen!\n\nAus dem dritten Absatz\n\nUnabhängig vom Ausgang der Beratungen wird für alle, die sich bis Freitag vormerken lassen, ein Platz im Angebot des kommenden Semesters vorgehalten. Die Zuweisung erfolgt vorbehaltlich der Einigung über die gemeinsame Raumnutzung. In welchem Umfang sich das bisherige Angebot am Dienstag fortführen lässt, wird Gegenstand der nächsten Senatssitzung sein.\n\nAntwort einer Teilnehmerin\n\n„Sie werden verstehen, dass ich mich über die Betreffzeile zunächst gefreut habe. Ich habe im Betrieb den Dienstag freibekommen, was bei uns im Schichtwechsel keineswegs selbstverständlich ist. Nun bin ich im dritten Absatz auf die gemeinsame Raumnutzung gestoßen. Darf ich aus Ihrer Nachricht wenigstens schließen, dass man mich vor einer Zuweisung zu einem anderen Wochentag noch einmal fragen wird? Nächste Woche bräuchte ich übrigens keine Antwort mehr. Dann ist der Dienstplan geschrieben.“\n\nVermerk der Geschäftsstelle\n\nDie Formulierung „vor einer Zuweisung“ stamme von der Teilnehmerin. Beschlossen sei bisher lediglich die persönliche Benachrichtigung nach der Sitzung. Ob die Schule anschließend individuelle Terminwünsche abfragen könne, hänge auch von den verfügbaren Räumen ab. Das Wort „gesichert“ sei dem ursprünglichen Entwurf zufolge auf den Platz bezogen gewesen.",
+    "phrases": [
+      [
+        "vorbehaltlich der Einigung",
+        "subject to agreement"
+      ],
+      [
+        "keineswegs selbstverständlich",
+        "by no means a given"
+      ]
+    ],
+    "items": [
+      {
+        "prompt": "Welcher kommunikative Zug steckt in „Für die nächste Woche bräuchte ich übrigens keine Antwort mehr“?",
+        "options": [
+          "Sie verzichtet ausdrücklich auf jede weitere Nachricht nach der Senatssitzung.",
+          "Sie erteilt vorsorglich ihre Zustimmung zu einem anderen Wochentag.",
+          "Die Teilnehmerin setzt unter dem Anschein eines Verzichts eine dringende zeitliche Grenze."
+        ],
+        "correct": 2,
+        "reasons": [
+          "Die Aussage zielt auf die betriebliche Planbarkeit. Sie widerruft die Vormerkung nicht.",
+          "Die Rückfrage verlangt gerade Klarheit über das Verfahren.",
+          "Der Hinweis auf den Dienstplan erklärt, weshalb die Antwort noch diese Woche nützen würde."
+        ]
+      },
+      {
+        "prompt": "Welche belastbare Auskunft enthält die mündliche Erklärung gerade für Personen im Schichtdienst?",
+        "options": [
+          "Nach der Entscheidung folgt eine persönliche Nachricht. Ein anschließender Verzicht auf den Kurs bleibt kostenfrei.",
+          "Vor der Raumvergabe wird jede Person einzeln nach Ausweichterminen gefragt.",
+          "Bei Verlegung werden bereits gezahlte Gebühren automatisch erstattet."
+        ],
+        "correct": 0,
+        "reasons": [
+          "Benachrichtigung und Gebührenregelung werden zugesichert. Ein Wunschwochentag wird nicht garantiert.",
+          "Aus einer persönlichen Mitteilung folgt kein vorheriges Beteiligungsrecht.",
+          "Gebühren werden laut Aufnahme erst später fällig. Von einer Rückzahlung ist keine Rede."
+        ]
+      },
+      {
+        "prompt": "Welche Fassung verhindert die ursprüngliche Fehllektüre am ehesten?",
+        "options": [
+          "Kurs abgesagt · Ersatzplatz bis Freitag wählen",
+          "Dienstag gesichert · Raumfrage noch offen",
+          "Kurstag noch offen · Platz bis Freitag vormerken lassen"
+        ],
+        "correct": 2,
+        "reasons": [
+          "Weder die Absage noch ein Auswahlverfahren sind beschlossen.",
+          "Raum und Wochentag sind gerade nicht unabhängig voneinander gesichert.",
+          "Der Vorbehalt steht am Anfang. Die Frist bezieht sich erkennbar auf die Vormerkung."
+        ]
+      }
+    ],
+    "stem": "Die neue Betreffzeile soll die Nachricht auch auf einem schmalen Bildschirm zutreffend zusammenfassen.",
+    "craft": "Der Bezug eines Partizips hängt am Bezugswort. Tauschen Sie „Dienstagskurs gesichert“ gegen „Kursplatz gesichert“ aus. Welche Bedingung fehlt auch dann noch?",
+    "writing": "Antworten Sie der Teilnehmerin so, dass sie noch vor der Dienstplanung handeln kann. Schreiben Sie anschließend eine interne Notiz zur Ursache des Missverständnisses. Belegen Sie den Unterschied zwischen Benachrichtigung und Rückfrage aus beiden Quellen.",
+    "model": "Betreff: Kurstag noch offen – Ihre Planung für Dienstag\n\nGuten Tag,\n\nbitte verlassen Sie sich für Ihren Dienstplan noch nicht auf den Dienstag. Mit der Betreffzeile unserer Rundmail haben wir genau diesen Eindruck erweckt. Das tut uns leid, zumal Sie bereits einen Schichtwechsel vereinbart haben.\n\nWenn Sie sich bis Freitag vormerken lassen, halten wir Ihnen für das kommende Semester einen Kursplatz frei. Ob wir Ihnen diesen Platz am Dienstag anbieten können, entscheidet sich erst nach den Beratungen über die Räume. Wir schreiben Ihnen persönlich, sobald die Entscheidung gefallen ist. Dass wir Sie vor der Zuweisung noch einmal nach einem passenden Tag fragen können, kann ich Ihnen heute leider nicht versprechen.\n\nSollten Sie den angebotenen Termin nicht wahrnehmen können, dürfen Sie sich dann noch gegen den Kurs entscheiden. Für die Vormerkung entstehen Ihnen auch in diesem Fall keine Kosten.\n\nMit freundlichen Grüßen\nIhre Studienberatung\n\nAn die Geschäftsstelle\n\nDie erste Zeile muss der Teilnehmerin eine Entscheidung ermöglichen, solange der Dienstplan noch offen ist. Eine Erläuterung der Zuständigkeiten allein würde ihr diese Entscheidung aufbürden. Der alte Betreff bezog die Zusicherung grammatisch auf den ganzen Dienstagskurs. Daran ändert die ursprüngliche Absicht der Verfasser wenig.\n\nDie Beratung verspricht im Gespräch eine Nachricht nach dem Beschluss. Der Vermerk lässt dagegen offen, ob vor der Zuweisung individuelle Wünsche erhoben werden. Diese zeitliche Verschiebung würde ich auch in der nächsten Rundmail ausdrücklich benennen und den noch offenen Wochentag in den Betreff nehmen.",
+    "insight": "Der erste Satz beantwortet die praktische Frage vor der Verfahrensfrage. Die interne Notiz rechtfertigt diese Reihenfolge mit dem Dienstplan.",
+    "speak": "Erklären Sie einer verärgerten Anruferin in höchstens einer Minute, worauf sie sich verlassen kann. Wechseln Sie danach zur internen Perspektive der Geschäftsstelle.",
+    "objection": "Wieso haben Sie „gesichert“ geschrieben, wenn Sie mir nicht einmal den Tag sagen können?",
+    "criterion": "Ich nenne die offene Terminfrage vor der Handlungsfrist und sichere keine vorherige Mitsprache zu.",
+    "reply": "Da haben wir Sie mit unserer Betreffzeile auf eine falsche Fährte geführt. Wir wollten Ihnen einen Platz freihalten und haben Ihnen dem Wortlaut nach gleich den Dienstag versprochen. Für Ihren Dienstplan würde ich mit diesem Tag noch nicht rechnen. Wenn Sie sich bis Freitag vormerken lassen, bleibt Ihnen der Platz erhalten.",
+    "reflection": "Wie stellt die Antwort den Bezug zwischen der missverständlichen Zusage und der Schichtplanung her?"
+  },
+  "C2-09": {
+    "genre": "Datenkolumne",
+    "audio": "C1-24",
+    "source": "Verkehrsplanerin zur Auslastung",
+    "text": "„Seit September fahren mehr Menschen mit der Bahn.“ Das Foto zur Meldung zeigt einen Mann, der seinen Rucksack auf den Schoß genommen hat, damit neben ihm noch jemand sitzen kann. Die Tabelle unter dem Foto weist für die Strecke zwischen Altenried und dem Hafen je Zug eine Zunahme von vierzig auf fünfzig Fahrgastfahrten aus. Im August fuhren an einem gewöhnlichen Werktag zehn Züge, im September acht. Verglichen wurden jeweils sämtliche Fahrten eines solchen Tages. Niemand wurde nach seinem Namen gefragt. Wer hin und zurück fuhr, ging zweimal in die Zählung ein.\n\nAuf diesen Einwand angesprochen, erklärte der Sprecher, die Überschrift werde man überprüfen. An der Grundaussage, dass es in den Zügen enger geworden sei, werde man indessen festhalten.\n\nUnter dem Foto stand früher noch ein zweiter Satz. Er fiel, wie es aus der Redaktion heißt, dem Umbruch zum Opfer. Im September seien auf vier der acht Verbindungen längere Züge eingesetzt worden. Wie viele zusätzliche Plätze damit zur Verfügung standen, ließ sich bis zum Abend nicht mehr ermitteln.",
+    "phrases": [
+      [
+        "ging zweimal in die Zählung ein",
+        "was counted twice"
+      ],
+      [
+        "dem Umbruch zum Opfer",
+        "a casualty of the page layout"
+      ]
+    ],
+    "items": [
+      {
+        "prompt": "Was lässt sich für die beiden erfassten Werktage rechnerisch sichern?",
+        "options": [
+          "Die Zahl der verschiedenen Reisenden bleibt bei jeweils vierhundert.",
+          "Bei gleich vielen gezählten Fahrgastfahrten steigt deren mittlere Zahl je Zug um ein Viertel.",
+          "Der Anteil der besetzten Sitzplätze nimmt um zehn Prozentpunkte zu."
+        ],
+        "correct": 1,
+        "reasons": [
+          "Die Zählung unterscheidet zwischen Hin- und Rückfahrt, aber nicht zwischen Personen.",
+          "Zehn mal vierzig und acht mal fünfzig ergeben je 400. Zehn zusätzliche Fahrten bezogen auf vierzig entsprechen 25 Prozent.",
+          "Es fehlen die Sitzplatzkapazitäten. Der Unterschied von zehn ist keine Anteilsdifferenz."
+        ]
+      },
+      {
+        "prompt": "Wie ist „selbst bei“ im Argument der Sprecherin zu verstehen?",
+        "options": [
+          "Sie fordert, die Zahl der Züge bei künftigen Vergleichen unverändert zu lassen.",
+          "Sie bestätigt aus eigener Zählung, dass niemand auf ein anderes Verkehrsmittel umgestiegen ist.",
+          "Ein gedanklich konstant gehaltener Wert macht eine alternative Erklärung sichtbar."
+        ],
+        "correct": 2,
+        "reasons": [
+          "Ihre Empfehlung betrifft die getrennte Darstellung zweier Größen.",
+          "Individuelle Entscheidungen lassen sich der Aufnahme nicht entnehmen.",
+          "Die Sprecherin isoliert die Wirkung des ausgedünnten Angebots. Sie berichtet damit kein zusätzliches Messergebnis."
+        ]
+      },
+      {
+        "prompt": "Welche Zeile ist auch ohne das Foto haltbar?",
+        "options": [
+          "Trotz längerer Züge findet jeder Vierte keinen Sitzplatz",
+          "Immer mehr Pendler wechseln im September zur Bahn",
+          "Weniger Züge, im Schnitt mehr Fahrgäste je Zug"
+        ],
+        "correct": 2,
+        "reasons": [
+          "Der prozentuale Zuwachs an Fahrgastfahrten je Zug ist kein Stehplatzanteil.",
+          "Weder ein Wechsel noch die Eigenschaft als Pendler wurde erhoben.",
+          "Die Bezugsgröße und die Mittelung sind genannt."
+        ]
+      }
+    ],
+    "stem": "Die Überschrift darf höchstens neun Wörter umfassen und muss sich auf die Zählung beschränken.",
+    "craft": "„Im Schnitt“ begrenzt die Reichweite der Aussage. Zeigen Sie mit einem Gedankenbeispiel, warum ein höherer Mittelwert nicht für jede Verbindung gelten muss.",
+    "writing": "Verfassen Sie eine kurze Richtigstellung für die Zeitung. Übernehmen Sie den sinnvollen Teil des mündlichen Vorschlags und benennen Sie einen Punkt, an dem auch er zu kurz greift.",
+    "model": "Auf der Strecke zum Hafen wurden an beiden Vergleichstagen je 400 Fahrgastfahrten gezählt. Im August verteilten sie sich auf zehn Züge, im September auf acht. Damit stieg der Durchschnitt je Zug von vierzig auf fünfzig. Unsere Überschrift erweckte den Eindruck, wir hätten einen Zuwachs an einzelnen Reisenden festgestellt. Das lässt die Erhebung nicht erkennen. Eine Person kann auf dem Hinweg und auf dem Rückweg erfasst worden sein.\n\nWir werden künftig, wie von der Verkehrsplanerin angeregt, die Zahl der Fahrgastfahrten neben der Zahl der Verbindungen ausweisen. Für die Frage, wie eng es im Zug geworden ist, brauchen wir allerdings noch eine dritte Angabe. Vier der acht Septemberzüge waren länger als zuvor. Erst wenn wir für die einzelnen Fahrten auch die verfügbaren Plätze kennen, lässt sich beurteilen, ob die zusätzliche Nachfrage je Zug die größere Kapazität tatsächlich aufgewogen hat.",
+    "insight": "Die Rechnung stützt den ersten Absatz. Der zweite fragt, welche weitere Größe für eine Aussage über den Platz überhaupt nötig wäre.",
+    "speak": "Erklären Sie einem Fahrgast die Zahlen ohne Fachwörter. Gehen Sie darauf ein, weshalb sein Eindruck von Enge dennoch zutreffen kann.",
+    "objection": "Wollen Sie mir mit Ihrem Durchschnitt sagen, dass ich mir das Gedränge nur einbilde?",
+    "criterion": "Ich unterscheide gezählte Fahrten, verschiedene Personen und verfügbare Plätze.",
+    "reply": "Im Gegenteil, Ihr Zug kann durchaus voller gewesen sein. Denken Sie an vierhundert Fahrten, die sich früher auf zehn Züge verteilten und jetzt auf acht. Wie eng es gerade bei Ihnen war, wüsste ich erst, wenn ich auch die Zahl der Plätze und die Besetzung Ihres Zuges kennen würde.",
+    "reflection": "Wie wird der persönliche Eindruck anerkannt, ohne vom Mittelwert auf einen einzelnen Zug zu schließen?"
+  },
+  "C2-10": {
+    "genre": "Interner Prüfvermerk",
+    "audio": "C1-15",
+    "source": "Personalvertretung zur Raumplanung",
+    "text": "Dass im Haus kein Mangel an Besprechungsräumen herrsche, hatte die Verwaltung mit einem Ausdruck des Buchungskalenders begründet. Über den Tag verteilt sei stets mindestens ein Raum frei gewesen. Erst auf die Nachfrage, ob mit „frei“ auch „für ein vertrauliches Gespräch geeignet“ gemeint sei, kam der kleine Raum neben dem Empfang zur Sprache. Dort, so versicherte man, störe es die Kolleginnen am Schalter keineswegs, wenn hinter der Trennwand gesprochen werde.\n\nEin zweiter Einwand betraf die Erfassung. Der Kalender nimmt eine Buchung erst entgegen, wenn für die gesamte gewünschte Dauer ein zusammenhängender Zeitraum frei ist. Erfolglose Versuche hinterlassen darin keine Spur. Wer die Suche am Bildschirm abbricht und sein Glück auf dem Flur versucht, taucht in keiner der beiden Übersichten auf, die dem Ausschuss vorliegen. Die zweite Übersicht, eine farbige Darstellung der ersten, war bei der Beratung unter der Überschrift „Unabhängige Auswertung“ verteilt worden.",
+    "phrases": [
+      [
+        "kam der kleine Raum neben dem Empfang zur Sprache",
+        "the small room by reception came up in conversation"
+      ],
+      [
+        "hinterlassen darin keine Spur",
+        "leave no trace in it"
+      ]
+    ],
+    "items": [
+      {
+        "prompt": "Worin liegt die leise Ironie der Auskunft über die Trennwand?",
+        "options": [
+          "Die beruhigend gemeinte Auskunft legt selbst nahe, dass Dritte Gespräche wahrnehmen können.",
+          "Die Kolleginnen am Empfang bestreiten, dass der Raum im Kalender auftaucht.",
+          "Die Verwaltung räumt ausdrücklich ein, dass Gesprächsinhalte regelmäßig weitergetragen werden."
+        ],
+        "correct": 0,
+        "reasons": [
+          "Ob Mithörende sich gestört fühlen, beantwortet die Frage nach der Vertraulichkeit nicht.",
+          "Sie äußern sich im Text nicht zur Raumbelegung.",
+          "Der Text spielt auf Hörbarkeit an. Eine Weitergabe von Inhalten belegt er nicht."
+        ]
+      },
+      {
+        "prompt": "Warum will die Sprecherin abgestufte Antworten, aber keine Abteilungsangaben?",
+        "options": [
+          "Sie will denselben erfolglosen Versuch in möglichst vielen Abteilungen erfassen.",
+          "Sie möchte wiederholte Engpässe erkennbar machen, ohne kleine Gruppen identifizierbar zu machen.",
+          "Sie hält die Verlegung des Archivs bereits für beschlossen."
+        ],
+        "correct": 1,
+        "reasons": [
+          "Mehrfaches Zählen eines Vorfalls ist nicht das Ziel.",
+          "Häufigkeit und persönliche Zuordnung beantworten verschiedene Fragen. Nur die erste hält sie hier für erforderlich.",
+          "Erst die Bedingungen für den zweiten Raum sollen festgelegt werden."
+        ]
+      },
+      {
+        "prompt": "Welche Fassung vermeidet sowohl den Vorwurf der Täuschung als auch den Eindruck einer zweiten Messung?",
+        "options": [
+          "Die Grafik bereitet dieselben Einträge für einen anderen Lesezweck auf.",
+          "Der Ausschuss hat den Mangel durch eine Grafik verschleiert.",
+          "Die zweite Erhebung erhärtet den Befund des Kalenders."
+        ],
+        "correct": 0,
+        "reasons": [
+          "Das Verhältnis der Quellen ist benannt, ohne die Darstellungsform abzuwerten.",
+          "Weder Täuschungsabsicht noch Umfang des Mangels sind nachgewiesen.",
+          "Eine grafische Übertragung liefert keine weiteren Beobachtungen."
+        ]
+      }
+    ],
+    "stem": "Eine Vorlage soll die Färbung der Kalenderdaten präzise einordnen, ohne Absicht zu unterstellen.",
+    "craft": "„Stets mindestens ein Raum“ sagt nichts darüber aus, ob über eine ganze Stunde derselbe Raum frei bleibt. Versetzen Sie „derselbe“ an die entscheidende Stelle.",
+    "writing": "Schreiben Sie einen Antrag für eine sechswöchige Erprobung. Nennen Sie einen prüfbaren Auslöser für eine zweite Raumentscheidung und eine Schwäche Ihres eigenen Vorschlags.",
+    "model": "Für sechs Wochen halten wir einen Raum frei, in dem Gespräche von außen nicht zu verstehen sind. Am Ende des Versuchs fragen wir alle Beschäftigten einmal, wie oft sie trotz dieses Angebots für ein vertrauliches Gespräch keinen geeigneten Raum gefunden haben. Zur Auswahl stehen „nie“, „einmal“, „zwei- bis dreimal“ und „häufiger“. Die Abteilung wird aus dem von der Personalvertretung genannten Grund nicht erhoben.\n\nMelden mindestens fünf Personen mehr als drei vergebliche Versuche, befasst sich der Ausschuss in seiner nächsten Sitzung mit den Kosten einer Verlegung des Archivs. Die Zahl fünf ist eine vorgeschlagene Schwelle für die Beratung und kein Befund aus dem Kalender. Der verzeichnet nur zustande gekommene Buchungen.\n\nÜbersehen könnten wir gerade mit dieser Regel den Fall, dass eine einzelne Person nahezu täglich scheitert. Deshalb sollte schon eine einzige Meldung in der höchsten Kategorie Anlass sein, die Vergabezeiten des ersten Raums zu prüfen.",
+    "insight": "Der Antrag trennt die Schwelle für eine Befassung von der Entscheidung selbst. Die Gegenprobe deckt einen möglichen Härtefall auf.",
+    "speak": "Vertreten Sie den Antrag gegenüber der Hausverwaltung und reagieren Sie auf die Forderung nach einer Rangliste der Abteilungen.",
+    "objection": "Warum sollen fünf Antworten für einen Beschluss genügen, wenn sich hundert Personen gar nicht beteiligen?",
+    "criterion": "Ich kennzeichne meine Entscheidungsschwelle als Vorschlag und prüfe sie an einem Gegenbeispiel.",
+    "reply": "Für einen Umzug des Archivs würden mir fünf Meldungen auch nicht reichen. Wenn aber fünf Menschen jeweils mehr als dreimal vergeblich gesucht haben, möchte ich wissen, was uns ein zweiter Raum kosten würde. Dann stünden die Kosten auf der Tagesordnung. Über den Umzug selbst hätten wir noch gar nicht entschieden.",
+    "reflection": "Welche zwei Entscheidungen trennt die Antwort?"
+  },
+  "C2-11": {
+    "genre": "Wissenschaftsressort",
+    "audio": "C1-03",
+    "source": "Forscherin zum Vergleichsmaßstab",
+    "text": "Die Linden haben den Sommer um zwei Grad erträglicher gemacht. So hätte der erste Satz dieses Beitrags lauten sollen. Zwei Grad betrug in der Tat der Unterschied, den das Messgerät am Nachmittag des diesjährigen Stadtfests gegenüber dem Fest im Vorjahr anzeigte. In der Zwischenzeit hatte die Stadt die Lindenallee angelegt und den Platz für den Lieferverkehr gesperrt.\n\nAuf dem Foto vom vergangenen Jahr lehnt der Fühler an der hellen Hauswand der Apotheke. Auf dem jüngeren steht er, gut zu erkennen an dem roten Band, neben dem Brunnen. Der Apotheker hatte um die Verlegung gebeten, weil die Kundschaft immer wieder an der Schnur hängen blieb.\n\nDie Projektleiterin wendet gegen unseren Einwand ein, für die Gäste sei es letztlich einerlei, ob die angenehmere Temperatur den Bäumen, dem fehlenden Verkehr oder einem gnädigeren Sommer zu verdanken sei. Für den Ausschuss, der im Herbst zwischen einer zweiten Allee und einer Verkehrsberuhigung entscheiden soll, dürfte es einen Unterschied machen.",
+    "phrases": [
+      [
+        "in der Tat",
+        "indeed, conceding a point"
+      ],
+      [
+        "sei es letztlich einerlei",
+        "it ultimately made no difference, reported speech"
+      ]
+    ],
+    "items": [
+      {
+        "prompt": "Welche Unterscheidung trägt den letzten Absatz?",
+        "options": [
+          "Die Projektleiterin erkennt die Bäume als alleinige Ursache an.",
+          "Ob die Ursache erheblich ist, hängt auch davon ab, welche Entscheidung ansteht.",
+          "Die Interessen der Gäste widerlegen die Messung am Brunnen."
+        ],
+        "correct": 1,
+        "reasons": [
+          "Sie lässt mehrere Erklärungen nebeneinander stehen.",
+          "Ein Erlebnisbericht und die Auswahl einer künftigen Maßnahme verlangen Verschiedenes von der Erklärung.",
+          "Eine Interessenlage kann die Bedeutung einer Messung verändern, aber keine Temperatur widerlegen."
+        ]
+      },
+      {
+        "prompt": "Welchen Störfaktor soll die zweite Straße vor allem sichtbar machen?",
+        "options": [
+          "Den Abstand des Fühlers von der Hauswand der Apotheke.",
+          "Einen Temperaturunterschied zwischen den Sommern, der auch ohne Pflanzung eingetreten wäre.",
+          "Die unterschiedliche Wirkung verschiedener Baumarten."
+        ],
+        "correct": 1,
+        "reasons": [
+          "Die Aufnahme geht auf den versetzten Fühler nicht ein. Das ist eine zusätzliche Schwierigkeit des Textes.",
+          "Die parallel beobachtete Straße soll den gemeinsamen zeitlichen Einfluss abschätzen helfen.",
+          "Die Vergleichsstraße soll gerade keine neuen Bäume erhalten."
+        ]
+      },
+      {
+        "prompt": "Welche Änderung kennzeichnet die Gegenannahme als offene Möglichkeit?",
+        "options": [
+          "Auch ohne die Pflanzung hätte es kühler werden können.",
+          "Auch ohne die Pflanzung muss es kühler geworden sein.",
+          "Wie sich zeigte, wäre es auch ohne die Pflanzung kühler geworden."
+        ],
+        "correct": 0,
+        "reasons": [
+          "Der irreale Vergangenheitsbezug wird um eine Möglichkeit ergänzt.",
+          "„Muss“ legt hier einen nahezu zwingenden Schluss nahe.",
+          "Der einleitende Nebensatz stellt das Ergebnis als nachgewiesen dar."
+        ]
+      }
+    ],
+    "stem": "„Auch ohne die Pflanzung wäre es kühler geworden.“ Für den konkreten Fall fehlen Vergleichsdaten.",
+    "craft": "Der Ersatzinfinitiv in „hätte … werden können“ hält eine Alternative offen. Setzen Sie die Form in einen dass-Satz und achten Sie auf die Stellung von „hätte“.",
+    "writing": "Schreiben Sie für den Ausschuss eine Stellungnahme. Würdigen Sie den Vorschlag aus dem Gespräch, zeigen Sie seine Grenze auf und nennen Sie eine vertretbare nächste Untersuchung.",
+    "model": "Der Unterschied von zwei Grad verdient eine Erklärung, trägt aber noch keine Entscheidung zugunsten der zweiten Allee. Gemessen wurde einmal an der Hauswand und einmal am Brunnen. Selbst wenn der Sommer in beiden Jahren gleich warm gewesen wäre, hätten die Geräte an diesen Orten Verschiedenes anzeigen können.\n\nDem Vorschlag der Forscherin, eine ähnlich bebaute Straße ohne Neupflanzung einzubeziehen, würde ich folgen. Damit ließe sich wenigstens abschätzen, inwieweit ein kühlerer Sommer auch anderswo zu niedrigeren Werten geführt hat. Ungeklärt bliebe, welchen Anteil die gleichzeitige Verkehrssperre hatte.\n\nFür die nächste Erprobung schlage ich deshalb vor, an mehreren vergleichbaren Standorten feste Messpunkte einzurichten. An einem Teil der Standorte könnte zunächst nur der Verkehr eingeschränkt werden. Werden die Bäume zeitlich versetzt gepflanzt, gewinnen wir einen weiteren Vergleich. Von der stillschweigenden Annahme, der Messwert gebe die empfundene Erleichterung der Gäste wieder, sollten wir uns ohnehin verabschieden.",
+    "insight": "„Wenigstens“ würdigt den begrenzten Erkenntnisgewinn. Der Konjunktiv macht aus dem geplanten Vergleich keinen bereits geführten Nachweis.",
+    "speak": "Verteidigen Sie vor dem Stadtfestkomitee eine neue Überschrift, die neugierig macht, ohne eine Ursache zu behaupten.",
+    "objection": "Muss eine Stadt wirklich mehrere Sommer warten, ehe sie Schatten spendet?",
+    "criterion": "Ich benenne zwei verschiedene Störfaktoren und erkläre, welchen davon der Vergleich erfassen kann.",
+    "reply": "Für Schatten auf dem Festplatz brauchen wir keinen weiteren Messsommer. Für die Behauptung, die Linden hätten ihn um zwei Grad abgekühlt, bräuchten wir allerdings bessere Daten. Ich würde heute schon Sitzplätze im Schatten einrichten und den Fühler für den nächsten Vergleich am selben Ort lassen.",
+    "reflection": "Welche Wiederholung trennt den Handlungsbedarf von der Beweisfrage?"
+  },
+  "C2-12": {
+    "genre": "Forschungsnotiz",
+    "audio": "C1-25",
+    "source": "Kursentwicklerin zur Ausstiegsfrage",
+    "text": "Von tausend Personen, die die Anmeldeseite öffneten, schickten sechshundert das Formular ab. Mehrfachaufrufe derselben Person wurden in dieser Auswertung zusammengeführt. Von den übrigen vierhundert erreichten hundertsechzig die Seite, auf der sie freiwillig einen Grund für den Abbruch nennen konnten. Vierzig machten von der Möglichkeit Gebrauch. Vierundzwanzig von ihnen kreuzten „fehlende Zeit“ an.\n\nDer Entwurf für die Pressemitteilung beginnt mit dem Satz „Sechs von zehn scheitern an der Zeit“. Die Verfasserin verweist auf zwölf ausführliche Gespräche, in denen die Vereinbarkeit von Schichtarbeit und Unterricht zur Sprache gekommen sei. Zu diesen Gesprächen hatte man über den Verteiler des laufenden Kurses eingeladen. Wer dort über die Mühen der Anmeldung berichtet, hat diese demnach zumindest einmal hinter sich gebracht.\n\nAm Rand der Auswertung findet sich die Notiz eines Programmierers. Für die Anzeige der freiwilligen Frage musste man auf „Anmeldung beenden“ klicken. Wer einfach das Fenster schloss, bekam sie nie zu Gesicht. Die Projektgruppe möchte im nächsten Durchgang dennoch auf diese Schaltfläche verzichten. Dass so viele Menschen die Frage unbeantwortet ließen, habe schließlich gezeigt, wie wenig sie von zusätzlichen Fragen hielten.",
+    "phrases": [
+      [
+        "machten von der Möglichkeit Gebrauch",
+        "took up the option"
+      ],
+      [
+        "bekam sie nie zu Gesicht",
+        "never even saw it"
+      ]
+    ],
+    "items": [
+      {
+        "prompt": "Welche Quote beschreibt die Antwortbereitschaft unter denen am ehesten, denen die Frage tatsächlich angezeigt wurde?",
+        "options": [
+          "Vierundzwanzig von vierzig, also drei Fünftel.",
+          "Vierzig von hundertsechzig, also ein Viertel.",
+          "Vierzig von vierhundert, also ein Zehntel."
+        ],
+        "correct": 1,
+        "reasons": [
+          "Dieser Bruch beschreibt die Wahl einer bestimmten Antwort unter den Antwortenden.",
+          "Nur diese Gruppe hatte Gelegenheit, die angezeigte Frage zu beantworten. Über die Motive der übrigen Personen sagt die Quote wenig.",
+          "Das ist der Anteil erreichter Antworten an allen Abbrüchen, einschließlich der Fälle ohne Anzeige."
+        ]
+      },
+      {
+        "prompt": "Warum hält die Sprecherin gleichzeitig an Interviews und an einer sehr kurzen Frage fest?",
+        "options": [
+          "Sie unterscheidet die Rekonstruktion eines Alltags von einem möglichst leicht zugänglichen ersten Hinweis.",
+          "Sie will die Kurzfrage zur verpflichtenden Vorauswahl für ein Interview machen.",
+          "Sie erwartet, dass eine einzelne Frage die Auswahlverzerrung vollständig beseitigt."
+        ],
+        "correct": 0,
+        "reasons": [
+          "Für das Verstehen eines Lerntags braucht sie Rückfragen. Beim Abbruch will sie die Hürde niedrig halten.",
+          "Sie betont ausdrücklich die Möglichkeit, die Frage zu überspringen.",
+          "Deshalb verlangt sie gerade einen Bericht darüber, wen die Frage erreicht hat."
+        ]
+      },
+      {
+        "prompt": "Welche Zeile übersteht diese Prüfung?",
+        "options": [
+          "60 Prozent der 40 Antwortenden nannten Zeitmangel.",
+          "Zeitmangel verhindert 60 Prozent der Anmeldungen.",
+          "60 Prozent der erreichten Personen mussten aus Zeitgründen abbrechen."
+        ],
+        "correct": 0,
+        "reasons": [
+          "Zähler, Bezugsgruppe und der Status als Selbstauskunft bleiben erkennbar.",
+          "Aus einer Angabe der Antwortenden wird eine Ursache für sämtliche ausgebliebenen Anmeldungen.",
+          "Erreicht wurden 160 Personen. „Mussten“ fügt außerdem einen Zwang hinzu."
+        ]
+      }
+    ],
+    "stem": "Die Mitteilung soll die Zahl 60 Prozent enthalten und auch bei isolierter Wiedergabe zutreffen.",
+    "craft": "„Zur Sprache kommen“ verrät nicht, wer ein Thema aufgebracht hat. Schreiben Sie zwei Versionen des Interviewsatzes, in denen einmal die Befragten, einmal die Forschenden das Thema setzen.",
+    "writing": "Verfassen Sie ein Gutachten für die Projektgruppe. Prüfen Sie die Schlagzeile und den geplanten Verzicht auf die Schaltfläche. Entwickeln Sie ein Verfahren, das die jeweiligen Stärken der beiden Erhebungsarten nutzt.",
+    "model": "Die Schlagzeile ist zu streichen. Sie macht aus einer zutreffenden Anteilsangabe eine Erklärung für das Scheitern von Anmeldungen. Vierundzwanzig der vierzig Personen, die einen Grund nannten, gaben Zeitmangel an. Bezogen auf alle vierhundert Abbrüche wissen wir damit von sechs Prozent, dass sie diese Antwort gewählt haben. Wie viele der übrigen Personen ähnlich geantwortet hätten, bleibt offen.\n\nNoch weniger lässt sich aus den fehlenden Antworten über die Beliebtheit der Frage ableiten. Zweihundertvierzig Personen konnten sie gar nicht sehen. Von den hundertsechzig, denen sie angezeigt wurde, antwortete immerhin ein Viertel. Würde man die Schaltfläche ersatzlos streichen, verlöre man gerade die Gelegenheit, den Unterschied zwischen fehlender Anzeige und ausbleibender Antwort zu beobachten.\n\nIch schlage vor, die freiwillige Frage nach dem Muster der Kursentwicklerin beizubehalten und einen zweiten, ebenso leicht überspringbaren Zugang zu erproben. Denkbar wäre ein kurzer Hinweis neben der letzten Eingabemaske. Für beide Wege sollten wir getrennt ausweisen, wie vielen Personen die Frage angezeigt wurde und wie viele geantwortet haben. Mehrfachkontakte wären dabei kenntlich zu machen.\n\nDie Interviews verdienen einen eigenen Abschnitt. An ihnen ließe sich etwa zeigen, weshalb eine einzelne kurzfristige Schichtänderung die Planung eines ganzen Semesters erschweren kann. Wie verbreitet dieses Problem unter den Ausgestiegenen ist, verrät ein Gespräch mit bereits Eingeschriebenen freilich nicht. Eine gesonderte Einladung an Freiwillige, die den Vorgang abgebrochen haben, würde zumindest das Spektrum der Erfahrungen erweitern.",
+    "insight": "Sechs Prozent sind hier ein gesicherter Anteil dokumentierter Nennungen an allen Abbrüchen. Das Gutachten schätzt damit keine unbekannte Häufigkeit.",
+    "speak": "Stellen Sie die Ergebnisse in einer öffentlichen Sitzung vor. Erklären Sie die drei verschiedenen Bezugsgruppen, ohne mehr als zwei Prozentzahlen zu nennen.",
+    "objection": "Wenn sogar die Interviews den Zeitmangel bestätigen, warum dürfen wir dann nicht von der Mehrheit sprechen?",
+    "criterion": "Ich unterscheide alle Abbrüche, sichtbare Fragen und tatsächliche Antworten sowie den Wert der Interviews.",
+    "reply": "Die Gespräche machen sehr anschaulich, wie ein Schichtwechsel die Kursplanung durchkreuzt. Befragt haben wir dafür aber Menschen aus dem laufenden Kurs. Von den vierhundert Personen, die ihre Anmeldung abbrachen, haben uns vierundzwanzig ausdrücklich Zeitmangel genannt. Warum die übrigen ihre Anmeldung abgebrochen haben, erfahren wir aus diesen Interviews nicht.",
+    "reflection": "Wie wechselt die Antwort zwischen Erklärung und Häufigkeit?"
+  },
+  "C2-13": {
+    "genre": "Protokoll einer Anhörung",
+    "audio": "C1-05",
+    "source": "Verkehrsbetrieb über den Nachtverkehr",
+    "text": "„Eine Verbindung ist dann verlässlich, wenn ich meiner Nachbarin sagen kann, wann sie nach Hause gehen darf.“ Der Satz fiel erst, als die Vorsitzende das Mikrofon schon weitergereicht hatte. Die Nachbarin, erläuterte die Pflegerin anschließend auf dem Flur, passe an zwei Freitagen im Monat auf ihren Sohn auf. In der Niederschrift wurde aus dem Satz der Wunsch nach kürzeren Fahrzeiten.\n\nDie Kämmerei ließ eine zweite Fassung verteilen. Darin ist von einer „subjektiv empfundenen Verschlechterung“ die Rede. Gegenüber dem Vorjahr, heißt es zur Begründung, habe sich die planmäßige Fahrtdauer um keine Minute verlängert. Die Zusatzfahrt nach Schichtende werde man vorerst aus einer Rücklage bestreiten.\n\nAuf die Frage, wie lange die Rücklage reiche, blätterte die Vorsitzende zurück. Über die Finanzierung im kommenden Haushaltsjahr werde heute ohnehin nicht abgestimmt. Der Satz der Pflegerin steht in beiden Fassungen unter dem Tagesordnungspunkt „Sonstiges“.",
+    "phrases": [
+      [
+        "das Mikrofon schon weitergereicht hatte",
+        "had already passed the microphone on"
+      ],
+      [
+        "aus einer Rücklage bestreiten",
+        "to cover using a reserve"
+      ]
+    ],
+    "items": [
+      {
+        "prompt": "In welchem Punkt verfehlen beide Fassungen den Maßstab der Pflegerin?",
+        "options": [
+          "Beide behandeln die Dauer der Fahrt, wo es um die Planbarkeit der Heimkehr geht.",
+          "Beide unterstellen, die Nachbarin werde für ihre Hilfe bezahlt.",
+          "Beide sehen den Fahrplan als Ursache einer belegten Verspätung."
+        ],
+        "correct": 0,
+        "reasons": [
+          "Der Feierabend der Nachbarin hängt auch davon ab, ob die Pflegerin überhaupt in den Bus kommt.",
+          "Über Geld für die Betreuung wird nichts gesagt.",
+          "Die zweite Fassung verweist auf die unveränderte planmäßige Dauer. Eine Verspätung wird nicht belegt."
+        ]
+      },
+      {
+        "prompt": "Welche Spannung hält der Bericht des Verkehrsbetriebs ausdrücklich aufrecht?",
+        "options": [
+          "Der fast leere Dienstagsbus widerlegt die Schilderung der Pflegerin.",
+          "Die verlässlichere Freitagsfahrt kann ein Erfolg sein, obwohl die Verwendung desselben Geldes weiter begründet werden muss.",
+          "Die Rücklage schließt künftige Abstriche am Tagesverkehr aus."
+        ],
+        "correct": 1,
+        "reasons": [
+          "Die Tage werden gerade wegen der verschiedenen Auslastung getrennt.",
+          "Das Schichtende und die möglichen Ausfälle am Tag verlangen unterschiedliche Maßstäbe.",
+          "Die Sprecherin benennt den Zielkonflikt für den Fall gemeinsamer Finanzierung."
+        ]
+      },
+      {
+        "prompt": "Welche Formulierung wahrt beide Ebenen?",
+        "options": [
+          "Die Pflegerin erklärte, Durchschnittswerte seien ihr gleichgültig.",
+          "Nach Einschätzung des Betriebs dürften Durchschnittswerte für die Pflegerin zweitrangig sein.",
+          "Die Pflegerin interessiert sich nachweislich nur für den Freitag."
+        ],
+        "correct": 1,
+        "reasons": [
+          "Die indirekte Rede schreibt ihr eine nicht belegte Äußerung zu.",
+          "Die Quelle der Vermutung und ihre begrenzte Gewissheit sind getrennt markiert.",
+          "Weder die Ausschließlichkeit noch der behauptete Nachweis ist gedeckt."
+        ]
+      }
+    ],
+    "stem": "Die Verfasserin des Hörbeitrags vermutet, wie die Pflegerin über Durchschnittswerte denkt. Im Protokoll muss die Urheberschaft erkennbar bleiben.",
+    "craft": "„Dürfte“ drückt hier eine Vermutung aus. Ersetzen Sie es durch „darf“ und prüfen Sie, ob aus einer Einschätzung eine Erlaubnis wird.",
+    "writing": "Schreiben Sie eine Ersatzpassage für die Niederschrift und einen getrennten Prüfauftrag für die Haushaltsberatung. Geben Sie die Stimme der Pflegerin wieder, ohne eine Vermutung zum Zitat zu machen.",
+    "model": "Zur Anhörung\n\nDie Pflegerin berichtete, sie müsse an zwei Freitagen im Monat mit ihrer Nachbarin eine verlässliche Uhrzeit für das Ende der Kinderbetreuung vereinbaren. Die planmäßige Dauer der Fahrt blieb in ihrem Beitrag unerwähnt. Nach Angaben des Verkehrsbetriebs können seit Einführung des zweiten Busses nach Schichtende freitags fast alle Wartenden mitfahren. Ob die Pflegerin die Heimkehr inzwischen hinreichend genau planen kann, wurde in der Sitzung nicht geklärt.\n\nZur Vorbereitung der Haushaltsberatung\n\nDer Betrieb wird gebeten, für jeden Wochentag gesondert auszuweisen, wie viele Personen an der letzten nutzbaren Verbindung zurückbleiben. Für den Dienstag interessiert daneben, welche Alternative den wenigen Fahrgästen zur Verfügung stünde. Die Auskunft über die derzeitige Rücklage ist um eine Angabe zu ihrer Reichweite zu ergänzen. Für den Fall einer Finanzierung aus dem laufenden Etat bitten wir um eine Gegenüberstellung mit den Tagesfahrten, die dann entfallen müssten.",
+    "insight": "Die beiden Überschriften trennen rückblickenden Bericht und künftigen Auftrag. „Wurde … nicht geklärt“ lässt der Betroffenen das letzte Wort.",
+    "speak": "Berichten Sie der Nachbarin in Alltagssprache über den Stand der Anhörung und erläutern Sie anschließend dem Ausschuss, warum ihre Zeit eine Rolle spielt.",
+    "objection": "Warum sollen wir wegen eines einzigen Haushalts eine fast leere Verbindung bezahlen?",
+    "criterion": "Ich ordne jede Aussage der richtigen Person und dem richtigen Zeitpunkt zu.",
+    "reply": "Wegen eines Haushalts allein würde ich die Fahrt auch nicht beschließen. Nur reden wir gerade über zwei verschiedene Abende. Fast leer ist der Bus am Dienstag. Die Pflegerin hat vom Freitag erzählt. Könnten wir uns zunächst für beide Tage getrennt ansehen, wie viele nach Schichtende zurückbleiben?",
+    "reflection": "Wie wird eine falsche Voraussetzung berichtigt, ohne das Kostenargument abzutun?"
+  },
+  "C2-14": {
+    "genre": "Fiktive Besuchsbedingungen",
+    "audio": "C1-20",
+    "source": "Besuchsdienst über häufige Rückfragen",
+    "text": "Für den Fall, dass die Abendführung vom 3. Mai entfällt, bietet das Haus den Angemeldeten ohne erneute Buchung die Teilnahme am 24. Mai an. Mit dem Versand der Ersatzkarte ist der bisherige Platz auf den neuen Termin übertragen. Wer von der Möglichkeit einer Erstattung Gebrauch machen möchte, wird gebeten, dem Besuchsdienst die Buchungsnummer bis einschließlich 12. Mai per E-Mail mitzuteilen und ausdrücklich die Auszahlung zu verlangen. Maßgeblich ist der Eingang beim Haus.\n\nMit einer fristgerecht eingegangenen Erstattungsbitte wird die Ersatzkarte ungültig. Für bereits in Anspruch genommene Ersatzleistungen ist eine Erstattung ausgeschlossen. Unberührt bleibt die Möglichkeit, nach vorheriger Absprache anstelle des angebotenen Termins an der vorgezogenen Führung am 8. Mai teilzunehmen, sofern Plätze frei sind.\n\nAus dem Posteingang des Hauses\n\n„Danke für die Karte. Unsere Tochter hat am 24. einen Auftritt. Am 13. erfahren wir, um welche Uhrzeit. Kann ich Ihnen dann Bescheid geben? Und wenn wir am 8. kommen, hätten wir doch immer noch vier Tage Zeit, uns zu entscheiden?“",
+    "phrases": [
+      [
+        "bis einschließlich 12. Mai",
+        "up to and including 12 May"
+      ],
+      [
+        "nach vorheriger Absprache",
+        "by prior arrangement"
+      ]
+    ],
+    "items": [
+      {
+        "prompt": "Welche beiden Annahmen der Familie müssen getrennt berichtigt werden?",
+        "options": [
+          "Die Ersatzkarte müsste aktiv angenommen werden. Erst dann beginnt die Rückmeldefrist.",
+          "Eine Auszahlung ist schon nach Erhalt der Karte ausgeschlossen. Für den 8. ist keine Absprache nötig.",
+          "Der 13. liegt nach der Frist. Auch vor Fristende kann eine bereits besuchte Ersatzführung die Auszahlung ausschließen."
+        ],
+        "correct": 2,
+        "reasons": [
+          "Die Karte wird ohne neue Buchung verschickt. Die Frist hat ein festes Ende.",
+          "Versand und Nutzung sind verschieden. Die frühere Teilnahme bedarf einer Absprache.",
+          "Die zeitliche und die nutzungsbezogene Bedingung gelten nebeneinander."
+        ]
+      },
+      {
+        "prompt": "Warum empfiehlt der Besuchsdienst eine Änderung bereits im Betreff?",
+        "options": [
+          "Die automatische Zusendung legt manchen Gästen fälschlich nahe, ihre Wahl sei damit erledigt.",
+          "Er will das genaue Datum aus dem Nachrichtentext entfernen.",
+          "Er möchte die Erstattung grundsätzlich bis nach der nächsten Führung aufschieben."
+        ],
+        "correct": 0,
+        "reasons": [
+          "Die Frist und die noch bestehende Möglichkeit sollen vor dem Lesen des Kleingedruckten auffallen.",
+          "Das Fristende soll ausdrücklich in der Nachricht stehen.",
+          "Das Beispiel der Familie zeigt gerade das Risiko eines solchen Aufschubs."
+        ]
+      },
+      {
+        "prompt": "Welche Zeile erfüllt diesen Zweck?",
+        "options": [
+          "Auszahlung bis 12. Mai garantiert",
+          "Erstattung beantragen – Ihre E-Mail muss bis 12. Mai eingehen",
+          "Ersatzkarte bis 12. Mai gültig"
+        ],
+        "correct": 1,
+        "reasons": [
+          "Die Zeile erfindet einen Zeitpunkt der Zahlung.",
+          "„Antrag“ und „eingehend“ beziehen das Datum auf das Eintreffen der Bitte.",
+          "Die Gültigkeit der Karte wird mit der Antragsfrist verwechselt."
+        ]
+      }
+    ],
+    "stem": "Die Betreffzeile soll den Zahlungsvorgang vom letzten Zeitpunkt der Antragstellung unterscheiden.",
+    "craft": "„Unberührt bleibt“ stellt eine Ausnahme neben die erste Regel. Formulieren Sie sie als direkte Frage mit anschließender Antwort und erhalten Sie beide Voraussetzungen.",
+    "writing": "Antworten Sie als Besuchsdienst auf die beiden Fragen der Familie. Verwenden Sie einen kurzen Betreff und konkrete Daten. Erklären Sie die Folgen jeder Wahl in verständlichem Deutsch.",
+    "model": "Betreff: Erstattung noch möglich – bitte bis 12. Mai melden\n\nGuten Tag,\n\nSie haben die Karte für den 24. Mai bereits erhalten. Sie können sich trotzdem noch für eine Erstattung entscheiden. Bis zum 13. Mai können wir mit dieser Entscheidung leider nicht warten. Ihre E-Mail muss spätestens am 12. Mai bei uns eingehen. Bitte nennen Sie darin Ihre Buchungsnummer und schreiben Sie ausdrücklich, dass Sie Ihr Geld zurückhaben möchten. Ihre Karte für den 24. Mai ist dann nicht mehr gültig.\n\nSie möchten lieber am 8. Mai kommen? Sprechen Sie uns bitte vorher an. Wir prüfen dann, ob noch Plätze frei sind. Wenn Sie diese Führung besuchen, können wir Ihnen den Eintritt anschließend auch dann nicht mehr erstatten, wenn Sie uns noch vor dem 12. Mai schreiben.\n\nMöchten Sie beim 24. Mai bleiben, brauchen Sie nichts weiter zu tun.\n\nHerzliche Grüße\nIhr Besuchsdienst",
+    "insight": "Der Betreff nennt den Handlungstermin. Die Fragen im Haupttext erlauben es, die zur eigenen Wahl gehörenden Folgen unmittelbar zu finden.",
+    "speak": "Erklären Sie die drei Wege am Telefon. Bitten Sie die andere Person anschließend, die für sie entscheidende Frist in eigenen Worten zusammenzufassen.",
+    "objection": "Die Karte liegt doch schon in meinem Postfach. Habe ich damit nicht automatisch zugesagt?",
+    "criterion": "Ich trenne Eingang, Kartenversand und tatsächliche Teilnahme und ordne die Termine im Mai richtig zu.",
+    "reply": "Ihr Platz ist tatsächlich schon auf den 24. Mai übertragen. Sie können sich trotzdem noch für die Erstattung entscheiden. Wenn Sie vorher keine Ersatzführung besuchen, brauchen wir dazu spätestens am 12. Mai Ihre E-Mail mit der Buchungsnummer und dem ausdrücklichen Wunsch nach Auszahlung. Welches Datum würden Sie sich dafür im Kalender anstreichen?",
+    "reflection": "Mit welcher Rückfrage lässt sich ein Missverständnis über die Frist erkennen?"
+  },
+  "C2-15": {
+    "genre": "Vorlage für den Stadtrat",
+    "audio": "C1-35",
+    "source": "Marktbeschickerin zu einem Abendversuch",
+    "text": "Für die Verlegung des Wochenmarkts auf den späten Freitagnachmittag spräche nach Auffassung der Innenstadtvertretung allein schon die damit verbundene Belebung des Platzes. Die Fußgängerzählung am Brunnen habe zwischen siebzehn und neunzehn Uhr um fast ein Drittel mehr Passanten ergeben als am Vormittag. Auf die Frage, wie viele davon lediglich auf dem Weg vom Bahnhof zur Bushaltestelle gewesen seien, verwies die Vorsitzende auf die Schwierigkeit, den Menschen ihre Absichten anzusehen.\n\nDie Verkehrsbetriebe könnten für vier Freitage einen zusätzlichen Bus einsetzen. Dessen Kosten würden, da man die entsprechende Haushaltsstelle bereits eingerichtet habe, im Abschlussbericht des Marktamts nicht eigens aufgeführt. Die Betriebe am Platz ihrerseits haben für die Dauer des Versuchs zugesagt, den Lieferhof bis zwanzig Uhr zugänglich zu halten. Die Frage, ob die Stände zu dieser Zeit bereits abgebaut sein müssen oder ob erst dann mit dem Abbau begonnen werden darf, ist der Niederschrift zufolge „im Benehmen mit den Betroffenen zu klären“.",
+    "phrases": [
+      [
+        "allein schon",
+        "if only for this reason"
+      ],
+      [
+        "im Benehmen mit den Betroffenen",
+        "in consultation with those affected"
+      ]
+    ],
+    "items": [
+      {
+        "prompt": "Was lässt der Verweis auf die Absichten der Passanten unbeantwortet?",
+        "options": [
+          "Ob die Zählung am Brunnen vormittags oder abends stattgefunden hat.",
+          "Ob das größere Fußgängeraufkommen für einen Abendmarkt tatsächlich zusätzliche Kundschaft erwarten lässt.",
+          "Ob die Vorsitzende die Öffnung des Lieferhofs selbst angeordnet hat."
+        ],
+        "correct": 1,
+        "reasons": [
+          "Der Vergleich setzt zwei Zeitfenster voraus. Beide werden genannt.",
+          "Die Zählung erfasst auch Wege, die mit einem Einkauf nichts zu tun haben müssen.",
+          "Der Einwand betrifft die Deutung des Passantenstroms."
+        ]
+      },
+      {
+        "prompt": "Wie weit reicht das Entgegenkommen der Marktbeschickerin?",
+        "options": [
+          "Sie macht eine Garantie für gutes Wetter zur Bedingung.",
+          "Sie stimmt der Verlegung dauerhaft zu, sobald der zusätzliche Bus fährt.",
+          "Sie erwägt einen Versuch unter einer noch zu klärenden Voraussetzung."
+        ],
+        "correct": 2,
+        "reasons": [
+          "Regen ist ein Einwand gegen einen unbereinigten Vergleich der Besucherzahlen.",
+          "Die Busfahrt betrifft die Kostendarstellung. Eine dauerhafte Zusage gibt sie nicht.",
+          "Die Kühlwagen müssten länger verfügbar sein. Die Zustimmung zu einer Dauerlösung behält sie sich vor."
+        ]
+      },
+      {
+        "prompt": "Welche Fassung entspricht der Äußerung?",
+        "options": [
+          "Ein Versuch käme für sie infrage, sofern die Kühlwagen bis zum Abend verfügbar wären.",
+          "Nachdem der Verleih zugesagt hat, tritt sie für eine dauerhafte Verlegung ein.",
+          "Sie würde die Kühlwagen nötigenfalls selbst beschaffen."
+        ],
+        "correct": 0,
+        "reasons": [
+          "„Käme“ und „sofern“ erhalten die Vorläufigkeit und die Bedingung.",
+          "Die Rücksprache steht aus. Von einer Dauerlösung distanziert sie sich.",
+          "Eine eigene Beschaffungszusage ist nicht überliefert."
+        ]
+      }
+    ],
+    "stem": "Die Vorlage soll die Bereitschaft für einen Versuch festhalten, ohne die noch ausstehende Rücksprache mit dem Verleih zu überspielen.",
+    "craft": "Eine verfügbare Haushaltsstelle macht eine Fahrt nicht kostenlos. Zeigen Sie an einem Satz mit „zwar … gleichwohl“, wie sich Finanzierung und tatsächlicher Aufwand trennen lassen.",
+    "writing": "Entwerfen Sie einen Beschlussvorschlag für vier Freitage. Regeln Sie die offenen Voraussetzungen, schlagen Sie eine faire Auswertung vor und benennen Sie einen Grund für einen Abbruch.",
+    "model": "Der Stadtrat befürwortet einen Versuch an vier Freitagen. Bevor das Marktamt den ersten Termin ankündigt, klärt es mit dem Verleih, bis wann die Kühlwagen verfügbar sind. Mit den Betrieben am Platz vereinbart es eine Uhrzeit, bis zu der der Lieferhof geräumt sein muss. Lässt sich der Abbau innerhalb dieser Zeit nicht zuverlässig organisieren, wird der Versuch ausgesetzt.\n\nAls Vergleich dienen vier bisherige Vormittagsmärkte. Wir zählen die geöffneten Stände und bitten die Betriebe, für jeden Termin die Zahl der Einkäufe zu melden. Ergänzend halten wir fest, ob starker Regen den Markt beeinträchtigt hat. So lässt sich zumindest erkennen, ob hinter einem belebteren Platz auch mehr Geschäft je Stand steckt. Die Wege zwischen Bahnhof und Bushaltestelle allein geben darüber keine Auskunft.\n\nDas Marktamt weist die Zusatzfahrt des Busses im Bericht mit ihren Kosten aus, auch wenn sie aus einem anderen Etat bezahlt wird. Über eine Fortsetzung entscheiden wir nach Anhörung der Beteiligten.",
+    "insight": "Der erste Absatz trennt Zustimmung und Vollzug. Der letzte Satz verhindert, dass stillschweigend aus vier Terminen ein Dauerbeschluss wird.",
+    "speak": "Leiten Sie eine kurze Verhandlung zwischen einer Händlerin und der Innenstadtvertretung. Fassen Sie den engsten tragfähigen Kompromiss in einem Satz zusammen.",
+    "objection": "Warum sollen die Händler Zahlen liefern, wenn die Stadt ihre eigenen Buskosten aus dem Bericht heraushält?",
+    "criterion": "Ich mache die Zustimmung widerruflich und benenne eine messbare Größe jenseits der Passantenzahl.",
+    "reply": "Das wäre in der Tat ein schiefer Vergleich. Ich schlage vor, wir legen vor dem ersten Freitag gemeinsam fest, was in den Bericht gehört. Die Stadt weist die zusätzliche Fahrt samt Kosten aus, die Marktleitung zählt die tatsächlich besetzten Stände. Dann wissen beide Seiten, woran sie nach vier Wochen gemessen werden.",
+    "reflection": "Wie wird aus der Kritik eine wechselseitige Verpflichtung?"
+  },
+  "C2-16": {
+    "genre": "Abschlussdossier · Archivrat",
+    "audio": "C1-40",
+    "source": "Besucherin über ihre Recherche im Lesesaal",
+    "text": "Für die erste digitale Sammlung des Stadtarchivs stehen Mittel für die Erschließung von sechzig der insgesamt dreihundert Tonbänder zur Verfügung. Der Förderverein hat vorgeschlagen, diejenigen Gespräche vorzuziehen, die im Lesesaal am häufigsten nachgefragt wurden. Das Verfahren, heißt es in seinem Brief, erspare den Mitarbeiterinnen und Mitarbeitern das zweifelhafte Vergnügen, über die Bedeutung einzelner Lebensläufe befinden zu müssen.\n\nDem Brief liegt eine Liste bei. Hinter zwölf Namen steht anstelle einer Zahl ein waagerechter Strich. Eine Legende fehlt. Auf Rückfrage erklärt die Archivarin, bei acht dieser Bestände sei die alte Zählung nicht übernommen worden. Die übrigen vier hätten bis zum Frühjahr keine eigene Signatur besessen. Bestellt werden konnte nur die Schachtel, in der die Bänder lagen.\n\nUnter den Unterzeichnenden findet sich auch die Tochter eines ehemaligen Nachtportiers. Sie hat den Verein inzwischen gebeten, ihren Namen zurückzuziehen. Sie habe seinerzeit für einen Zugang von außerhalb gestimmt. Dass mit „Zugang“ bereits die Möglichkeit gemeint sein könnte, von der Existenz eines Bandes zu erfahren, sei ihr erst bei der Lektüre des jetzigen Vorschlags aufgegangen.\n\nDie Mittel reichen entweder für die vollständige Bearbeitung von sechzig Gesprächen oder für ein vorläufiges Verzeichnis des Gesamtbestands und die vertiefte Erschließung von zwanzig Gesprächen. Für die Veröffentlichung einer Aufnahme ist in beiden Fällen eine gesonderte Prüfung der jeweiligen Vereinbarung vorgesehen.",
+    "phrases": [
+      [
+        "über die Bedeutung einzelner Lebensläufe befinden",
+        "to pass judgment on the importance of individual lives"
+      ],
+      [
+        "von der Existenz eines Bandes zu erfahren",
+        "to learn that a recording exists"
+      ]
+    ],
+    "items": [
+      {
+        "prompt": "Weshalb ist die scheinbar wertungsfreie Reihenfolge des Fördervereins angreifbar?",
+        "options": [
+          "Alle zwölf Striche stehen nach Auskunft der Archivarin für eine nie erfolgte Ausleihe.",
+          "Frühere Entscheidungen über Erfassung und Bestellbarkeit wirken in der Zahl der Anfragen fort.",
+          "Die Tochter des Nachtportiers hat der Digitalisierung von Anfang an widersprochen."
+        ],
+        "correct": 1,
+        "reasons": [
+          "Die Archivarin nennt zwei andere Entstehungsbedingungen und keine Nullwerte.",
+          "Der Strich kann fehlende Erfassung oder fehlende Einzelbestellbarkeit bedeuten. Beides ist von fehlendem Interesse zu unterscheiden.",
+          "Sie plädierte für Zugang von außerhalb. Ihr Widerspruch gilt dessen verkürzter Auslegung."
+        ]
+      },
+      {
+        "prompt": "Welches Zugeständnis begrenzt den eigenen Vorschlag der Sprecherin am deutlichsten?",
+        "options": [
+          "Auch ein geprüftes Verzeichnis hilft entfernten Familien nur bedingt und kann selbst Personen erkennbar machen.",
+          "Eine zufällige Entdeckung im Lesesaal sei durch eine reine Rangliste am besten zu wiederholen.",
+          "Eine Beratung könne die Freigabe sämtlicher Gespräche unabhängig von den ursprünglichen Vereinbarungen ersetzen."
+        ],
+        "correct": 0,
+        "reasons": [
+          "Sie nennt die Beratung als Zwischenlösung und die Kombination aus Beruf und Jahreszahl als Risiko.",
+          "Gerade ihre Zufallsentdeckung begründet die Skepsis gegenüber der Rangliste.",
+          "Die jeweilige Vereinbarung bleibt Gegenstand der Einzelprüfung."
+        ]
+      },
+      {
+        "prompt": "Welche Fassung wahrt die Perspektive?",
+        "options": [
+          "Die Tochter gab zu bedenken, mit einem bloßen Nachweis sei ihr von außerhalb kaum geholfen.",
+          "Wir müssen einräumen, ein Katalog sei für Familien grundsätzlich wertlos.",
+          "Die Tochter sagte wörtlich: „Ich will alle Bänder sofort online hören.“"
+        ],
+        "correct": 0,
+        "reasons": [
+          "Das redeeinleitende Verb und „sei“ machen die sinngemäße Wiedergabe kenntlich.",
+          "„Wir“ verlagert die Position zum Rat und „grundsätzlich wertlos“ verschärft sie.",
+          "Der Satz ist weder belegt noch eine genaue Wiedergabe ihres Anliegens."
+        ]
+      }
+    ],
+    "stem": "Der Archivrat will die Kritik der Tochter wiedergeben. Ihr Einwand darf weder zur Position des Rats noch zu einem wörtlichen Zitat werden.",
+    "craft": "„Zugang“ kann Auffindbarkeit, Einsicht oder Fernnutzung meinen. Schreiben Sie für jede Lesart einen eigenen Satz mit einem konkreten Verb. Welche Zusicherung wäre jeweils nötig?",
+    "writing": "Schreiben Sie eine öffentliche Empfehlung des Archivrats. Wählen Sie eine der beiden finanzierbaren Varianten. Erläutern Sie Ihren Auswahlmaßstab, würdigen Sie die stärkste Gegenposition und legen Sie dar, woran der Rat seine Entscheidung später überprüfen soll. Schließen Sie mit einer direkten Antwort an die Tochter.",
+    "model": "Wir empfehlen, zunächst alle dreihundert Gespräche in einem vorläufigen Verzeichnis zu erfassen und zwanzig davon vertieft zu erschließen. Damit nehmen wir in Kauf, dass vorerst vierzig Gespräche weniger gründlich bearbeitet werden, als es der andere Vorschlag erlaubte. Für Familien, die auf eine bestimmte Aufnahme warten, kann das eine erhebliche Verzögerung bedeuten.\n\nGegen die Auswahl nach Bestellzahlen spricht jedoch gerade die Liste, die uns die Entscheidung erleichtern sollte. Bei acht Beständen fehlen die alten Zählungen. Vier weitere Gespräche ließen sich bis vor Kurzem gar nicht einzeln bestellen. Wer diese Lücken wie ausbleibendes Interesse behandelt, schreibt eine frühere Ungleichheit in den neuen Bestand ein. Wie viel vom Zufall abhängen kann, zeigt der Bericht aus dem Lesesaal. Erst eine Mitarbeiterin brachte die Besucherin auf die Spur der Nachtschicht.\n\nFür die zwanzig vertieft zu erschließenden Gespräche schlagen wir deshalb eine öffentlich erläuterte Auswahl aus unterschiedlich gut dokumentierten Teilen des Bestands vor. Ein Teil der Plätze soll ausdrücklich auf bisher schwer auffindbare Bänder entfallen. Vor der Veröffentlichung prüfen wir mit Ortskundigen zunächst an wenigen Einträgen, welche Angaben in ihrer Kombination bereits Rückschlüsse auf einzelne Personen erlauben.\n\nNach einem halben Jahr soll das Archiv berichten, wie viele Anfragen auf erstmals einzeln verzeichnete Gespräche entfielen, wie oft eine Nutzung von außerhalb möglich war und woran sie gegebenenfalls scheiterte. Auch Fälle, in denen nur eine Beratung zustande kam, sollen gesondert erscheinen.\n\nAn die Tochter des Nachtportiers gewandt möchten wir hinzufügen, dass Sie mit Ihrer Unterscheidung recht haben. Zu wissen, wo die Stimme Ihres Vaters aufbewahrt wird, heißt noch lange nicht, sie hören zu können. Wir bieten Ihnen deshalb als ersten Schritt ein Gespräch von zu Hause aus an. Was wir Ihnen anschließend zugänglich machen dürfen, klären wir anhand der damaligen Vereinbarung.",
+    "insight": "Die Empfehlung beziffert zuerst den Preis der eigenen Wahl. Am Ende wechselt das „wir“ des Rats vom begründenden Bericht zur persönlichen Zusage eines begrenzten nächsten Schritts.",
+    "speak": "Verteidigen Sie die Empfehlung drei Minuten lang vor dem Förderverein. Rekonstruieren Sie zunächst dessen besten Einwand. Reagieren Sie dann ohne Manuskript auf die Zwischenfrage und formulieren Sie ein Kriterium für eine spätere Kursänderung.",
+    "objection": "Sie werfen uns vor, Menschen nach Zahlen zu sortieren. Wer hat Ihnen das Recht gegeben, selbst zwanzig Lebensgeschichten auszuwählen?",
+    "criterion": "Ich belege die Auswahlgrenze, behandle die stärkste Gegenposition fair und verspreche der Familie nur einen nachprüfbaren nächsten Schritt.",
+    "reply": "Sie haben recht, auch unsere Auswahl verlangt ein Urteil. Wenn wir uns allein an Bestellungen halten, überlassen wir dieses Urteil allerdings zum Teil denen, die vor Jahren die Signaturen vergeben haben. Deshalb würde ich die Kriterien vorab veröffentlichen und nach einem halben Jahr prüfen, ob bislang schwer auffindbare Gespräche tatsächlich genutzt werden. Bleibt der Zugang für die Familien aus, müssen wir unser Verfahren ändern.",
+    "reflection": "An welcher Stelle wird aus der Rechtfertigung eine überprüfbare Zusage?"
+  }
+}

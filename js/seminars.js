@@ -81,7 +81,7 @@ function directory(l, items) {
  <section class="paper"><h2>How to study</h2><p>Read the first source. Listen before opening the transcript. Compare the two viewpoints in your own words.</p><p class="fine">Original practice with generated German audio. Reading and listening have answer keys. You assess your writing and speaking against a model.</p>
  <a href="${base}academy/?review=1">Mistake notebook ${arrow}</a>
  <a href="${base}courses/">All course levels ${arrow}</a><a href="${base}planner/">Plan my study time ${arrow}</a>
- ${c ? `<a href="${courseHome("B2")}">Warm up with B2 ${arrow}</a>` : `<a href="${base}certification/advanced/?level=${l}">Timed ${l} exam modules ${arrow}</a><a href="${base}courses/${l}/">All ${l} lessons ${arrow}</a>`}
+ ${c ? `<a href="${base}courses/C2/">Continue to C2 ${arrow}</a><a href="${courseHome("B2")}">Warm up with B2 ${arrow}</a>` : `<a href="${base}certification/advanced/?level=${l}">Timed ${l} exam modules ${arrow}</a><a href="${base}courses/${l}/">All ${l} lessons ${arrow}</a>`}
  </section></aside></div>`,
   );
   const groupsUI = $$(".sem-group");
@@ -421,7 +421,7 @@ function lesson(u, items, unit) {
  <div class="sem-steps" role="group" aria-label="Lesson sections">${steps.map((s, i) => `<button data-step="${i}" aria-controls="sem-panel-${i}"><span>${i + 1}</span>${stepNames[i]}</button>`).join("")}</div>
  <div class="sem-lesson" tabindex="-1">${[understand(unit.questions[0], 0), understand(unit.questions[1], 1), language(u, unit), respond(u, unit)].map((body, i) => `<div hidden id="sem-panel-${i}" data-step-panel="${i}">${body}</div>`).join("")}</div>
  <div class="sem-row sem-bottom"><button id="sem-back">Previous</button><button id="sem-forward" class="primary"></button>
- <a hidden class="button" id="sem-next" href="${next ? next.url : courseHome(l)}">${next ? "Next " + part.toLowerCase() : "Course overview"} ${arrow}</a></div>`,
+ <a hidden class="button" id="sem-next" href="${next ? next.url : l === "C1" ? base + "courses/C2/" : courseHome(l)}">${next ? "Next " + part.toLowerCase() : l === "C1" ? "Continue to C2" : "Course overview"} ${arrow}</a></div>`,
   );
   let cleanup = mountRecorder($("#sem-recorder"), id);
   window.addEventListener("pagehide", () => cleanup());

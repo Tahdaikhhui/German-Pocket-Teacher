@@ -38,8 +38,17 @@ print('Indexed cues',sum(map(len,groups.values())),flush=True)
 for key,v in index('native-word-index').items():
     if v.get('file') and not v.get('external'):
         add('native-word-index','de',key,'native-examples/'+v['file'],source=v['source'])
-for key,v in data('seminars').items():
+seminars = data('seminars')
+for key,v in seminars.items():
     add('seminars','de',v['questions'][1]['text'],'study-audio/'+v['clip'],source=key)
+# Reuse the same cue and transcript. Record the C2 mappings without
+# counting the original recording a second time in the audio totals.
+table('c2-listening', [
+    dict(lesson=key, original=unit['audio'], language='de',
+         asset='assets/study-audio/'+seminars[unit['audio']]['clip'],
+         transcript=seminars[unit['audio']]['questions'][1]['text'])
+    for key,unit in data('c2-v1').items()
+])
 welcome = (root/'js/welcome.js').read_text().split('const greetings = {')[1].split('};')[0]
 for period,lines in re.findall(r'(\w+):\s*\[([^\]]+)\]',welcome):
     add('welcome','de',' '.join(re.findall(r'"([^"]*)"',lines)[:2]),'study-audio/welcome-'+period+'.mp3')

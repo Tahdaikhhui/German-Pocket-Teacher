@@ -293,6 +293,11 @@ async function review(units) {
     if (r) {
       q = { prompt: r.question, options: r.options, correct: r.answer };
       source = link(scene, Number(id.slice(-1)));
+    } else if (id.startsWith("C2-")) {
+      const { loadDossiers } = await import("./c2-data.js?v=1");
+      seminar = (await loadDossiers())[id];
+      q = seminar?.questions[k];
+      source = unitLink(id) + (k === "1" ? "&step=listen" : k === "2" ? "&step=phrases" : "");
     } else if (id.startsWith("C1-") || id.includes("-W")) {
       seminar = (await data("seminars"))[id];
       q = seminar?.questions[k];
@@ -332,7 +337,7 @@ async function review(units) {
         (ok ? "Correct. " : "Try again in ten minutes. ") +
         (r
           ? r.feedback[i]
-          : q.feedback || q.explanation || q.options[q.correct]);
+          : q.reasons?.[i] || q.feedback || q.explanation || q.options[q.correct]);
       for (const b of $$("#scene-options button")) b.disabled = true;
       $("#next").hidden = false;
       $("#next").focus();

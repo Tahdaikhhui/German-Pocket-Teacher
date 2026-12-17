@@ -1,5 +1,6 @@
 // Scheduling policy for the study planner. All targets are built from the
 // current curriculum. Never use a URL, explanation or draft from a backup.
+import { c2Resume } from "./c2-index.js?v=1";
 import { candidates } from "./coach-schedule.js?v=1";
 import { roleProgress } from "./roleplay-state.js?v=1";
 const base = "/German-Pocket-Teacher/";
@@ -51,7 +52,7 @@ export function recommend({plan, standard, materials, read, finished, recall, no
     card.priority = priority - Math.min(3, recent[card.skill] || 0) * 4;
     options.push(card);
   }
-  const pre = level === "Pre-A1", c1 = level === "C1";
+  const pre = level === "Pre-A1", advanced = level === "C1" || level === "C2";
   const units = pre ? foundation : byLevel(guided);
   const done = u => pre ? read("foundation:done:"+u.id)===true : finished(u.id);
   const unitURL = u => pre ? base+"pre-a1/?unit="+u.id : u.url || base+"lessons/"+u.id+"/";
@@ -64,12 +65,12 @@ export function recommend({plan, standard, materials, read, finished, recall, no
       : done(u) ? "Revisit this lesson and try the examples without notes."
       : u.id===last ? "Continue the unfinished lesson you last opened."
       : u.goal || "Continue the next step in your course.";
-    const url=u===dueLesson ? base+"scenarios/?review=1&unit="+encodeURIComponent(u.id) : unitURL(u);
+    const url=u===dueLesson ? base+"scenarios/?review=1&unit="+encodeURIComponent(u.id) : unitURL(u)+(level==="C2" ? c2Resume(u.id,read,done(u)) : "");
     put("unit:"+u.id, "Course", u.title, url, reason);
   }
   const lesson = registry.get("unit:"+(dueLesson || next).id);
 
-  if (pre || c1) {
+  if (pre || advanced) {
     const draft = units.find(u=>!done(u) && nonempty(read((pre?"foundation:draft:":"draft:")+u.id)));
     for (const u of units) {
       if (pre) {
@@ -77,7 +78,7 @@ export function recommend({plan, standard, materials, read, finished, recall, no
         put("draft:"+u.id,"Writing","Continue · "+u.title,unitURL(u)+"#fzDraft","Revisit the writing exercise in this unit.");
       } else {
         for (const [step,name] of [["read","Reading"],["listen","Listening"],["phrases","Vocabulary"],["respond","Writing"]])
-          put(step+":"+u.id,name,u.title,unitURL(u)+"&step="+step,"Practise the "+name.toLowerCase()+" task in this seminar.");
+          put(step+":"+u.id,name,u.title,unitURL(u)+"&step="+step,"Practise the "+name.toLowerCase()+" task in this "+(level==="C2" ? "lesson." : "seminar."));
       }
     }
     if (pre) {
@@ -86,10 +87,14 @@ export function recommend({plan, standard, materials, read, finished, recall, no
       offer(put("number","Numbers","Catch a German number",base+"pre-a1/?lab=numbers",""),"Number practice","Listen to a number and write it down before checking.",42);
       offer(registry.get("voice:"+speech.id),"Self-practice","Use the speaking prompt and compare your own words with the model.",48);
     } else {
+      if (level==="C2") {
+        const target = put("speak:"+next.id,"Speaking",next.title,unitURL(next)+"&step=speak","");
+        offer(target,"Oral defence","Defend a position, then answer an unexpected objection aloud.",50);
+      }
       offer(registry.get("phrases:"+next.id),"Seminar expressions","Reconstruct the expression in its original sentence.",55);
       offer(registry.get("listen:"+next.id),"Seminar audio","Listen for one claim and the evidence that supports it.",48);
-      offer(registry.get("read:"+next.id),"Source analysis","Identify which argument the author qualifies.",40);
-      if (!draft) offer(registry.get("respond:"+next.id),"Independent response","Summarise the position and give your own reason.",46);
+      offer(registry.get("read:"+next.id),"Source analysis",level==="C2"?next.goal:"Identify which argument the author qualifies.",40);
+      if (!draft) offer(registry.get("respond:"+next.id),"Independent response",level==="C2"?"Draw on both sources and revise against a worked response.":"Summarise the position and give your own reason.",46);
     }
     if (draft) offer(registry.get((pre?"draft:":"respond:")+draft.id),"Draft in progress","Your text is saved. Revise one point before comparing it with the model.",99);
   } else {

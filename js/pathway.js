@@ -24,6 +24,7 @@ import {
 } from "./journey.js";
 import { object } from "./objects.js";
 export async function courses() {
+  if (path[1] === "C2") return (await import("./c2.js?v=1")).openC2();
   if (path[1] === "C1" || (["B1","B2"].includes(path[1]) && new URLSearchParams(location.search).has("workshop"))) {
     return (await import("./seminars.js")).openSeminars(path[1]);
   }
@@ -33,7 +34,7 @@ export async function courses() {
   if (!path[1]) {
     el.innerHTML =
       sectionHead(
-        "Pre-A1 – C1",
+        "Pre-A1 – C2",
         "Choose your level",
         "Start with letters and sounds or pick up at a familiar level. Every lesson is open to you.",
       ) +

@@ -21,7 +21,7 @@ import { recall, activity } from "./recall.js?v=academy31";
 import { campus, exams, records } from "./desk.js?v=academy31";
 const root = $("#app"),
   levels = Object.keys(names);
-const href = (l) => l === "C1" ? base+"courses/C1/" : campus + "?level=" + l;
+const href = (l) => l.startsWith("C") ? base+"courses/"+l+"/" : campus + "?level=" + l;
 const lab = (m) => campus + "?lab=" + m.id;
 const key = (m) => "academy:lab:" + m.id;
 const saved = (m) => get(key(m), {});
@@ -47,6 +47,7 @@ export async function academy() {
     get("level"),
     "Pre-A1",
   ].find((l) => levels.includes(l));
+  if(level==="C2") return location.replace(href(level));
   if(level==="C1") return (await import("./seminars.js")).openSeminars(level);
   const stage = study.stages.find((x) => x.l === level),
     group = modules.filter((m) => m.level === level);

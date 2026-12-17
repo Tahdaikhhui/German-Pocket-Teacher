@@ -79,6 +79,11 @@
   --tint: #f1ebfc;
   --bright: #ccafff;
 }
+[data-stage="C2"] {
+  --tone: #963057;
+  --tint: #fce7ed;
+  --bright: #ffabc9;
+}
 [data-stage="C1"] {
   --tone: #095b65;
   --tint: #dcf5f4;
@@ -688,7 +693,10 @@ body:not(:has(.mast)) > main {
 .stages {
   display: grid;
   gap: 12px;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+@media (min-width: 991px) and (max-width: 1199px) {
+  .stages { grid-template-columns: repeat(4, minmax(0,1fr)); }
 }
 .station {
   padding: 17px 20px 20px;

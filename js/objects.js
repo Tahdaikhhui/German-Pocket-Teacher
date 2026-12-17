@@ -1,5 +1,20 @@
 // Layered illustrations for the stages of the journey, kept independent of typography.
 const paths = {
+  C2: `<ellipse cx="50" cy="85" rx="36" ry="6" fill="#502535" opacity=".17"/>
+  <g transform="rotate(12 50 49)">
+    <circle cx="50" cy="13" r="9" fill="none" stroke="#b97030" stroke-width="5"/>
+    <circle cx="50" cy="12" r="9" fill="none" stroke="#ffcb72" stroke-width="3"/>
+    <circle cx="50" cy="54" r="36" fill="url(#shadow)"/>
+    <circle cx="50" cy="49" r="36" fill="url(#lit)"/>
+    <circle cx="50" cy="49" r="31" fill="#ffda90" stroke="#a44a41" stroke-width="1.5"/>
+    <circle cx="50" cy="49" r="26" fill="#183b54"/>
+    <circle cx="50" cy="49" r="22" fill="none" stroke="#fddb97" stroke-width="3.5" stroke-dasharray="1 6.66"/>
+    <path d="M50 24l4 20 18 5-18 4-4 20-4-20-19-4 19-5Z" fill="#68acbd"/>
+    <path d="M34 65L46 44 66 33 54 54Z" fill="#fff7d5"/>
+    <path d="M46 44L66 33 54 54 50 49Z" fill="#ff754e"/>
+    <path d="M50 49L66 33 54 54Z" fill="#c53b42"/>
+    <circle cx="50" cy="49" r="4" fill="#ffc357" stroke="#fff2bc" stroke-width="2"/>
+  </g>`,
   C1: `<ellipse cx="50" cy="83" rx="34" ry="6" fill="#117478" opacity=".2"/>
   <path d="M23 50h38l7 14v13Q46 90 16 77V64Z" fill="url(#shadow)"/>
   <path d="M23 50h38l7 14Q46 75 16 64Z" fill="url(#lit)"/>
@@ -17,6 +32,7 @@ const paths = {
   B2: `<path d="M20 37V64Q48 89 80 63V37Z" fill="url(#shadow)"/><path d="M20 43L50 59 80 43V50L50 66 20 51" fill="#892d2d"/><path d="M3 34L48 13 96 33V39L50 61 3 39Z" fill="url(#shadow)"/><path d="M3 34L48 12 96 33 50 56Z" fill="url(#lit)"/><path d="M48 32L84 45V67" stroke="#ffbd4d" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M84 61Q91 66 90 80H78Q77 66 84 61" fill="#f3a32f"/><ellipse cx="48" cy="32" rx="6" ry="4" fill="#ffe5a6"/>`,
 };
 const colors = {
+  C2: ["#ffce91", "#dc6673", "#85365d"],
   C1: ["#84e4d9", "#20a5ad", "#07576c"],
   "Pre-A1": ["#9ede7c", "#3baa64", "#11634d"],
   A1: ["#ffde72", "#ff9f32", "#bf5119"],

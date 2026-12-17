@@ -78,7 +78,7 @@ export function desk(study) {
           ? "Next unfinished lesson in your plan."
           : "Next unfinished lesson on your path.";
   const l = u.level;
-  return `<section class="desk31 day31" aria-label="Your study day"><div><span class="cap31">Today${mins ? " · " + mins + " min plan" : ""}</span><b>${h(u.title)}</b><small>${reason}</small><a href="${l==="C1"?base+"courses/C1/":campus+"?level="+l}">${l} modules ${arrow}</a></div>
+  return `<section class="desk31 day31" aria-label="Your study day"><div><span class="cap31">Today${mins ? " · " + mins + " min plan" : ""}</span><b>${h(u.title)}</b><small>${reason}</small><a href="${l.startsWith("C")?base+"courses/"+l+"/":campus+"?level="+l}">${l} modules ${arrow}</a></div>
  <div><span class="cap31">Last 7 days</span><b>${days.filter(Boolean).length} active days · ${study.complete} lessons complete</b><div class="week31" aria-hidden="true">${days.map((x) => `<i class="${x ? "active" : ""}"></i>`).join("")} </div><a href="${base}insights/">My progress ${arrow}</a></div>
  <div><span class="cap31">From memory</span><b>${due ? due + " due for review" : "Review and practise"}</b><small>${a.later} correct on a later review</small><a href="${campus}?review=1">Mistake notebook ${arrow}</a><a data-coach-due hidden>${arrow}</a></div></section>`;
 }
