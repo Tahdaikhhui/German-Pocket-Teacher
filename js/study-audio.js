@@ -1,5 +1,7 @@
 import { pagesFetch } from "./pages-data.js";
-import { clips } from "./study-audio-index.js";
+// The two flashcard pages supply compact indexes through their import maps.
+import * as index from "./study-audio-index.js";
+const {clips,pack}=index;
 import { neuralClips } from "./neural-audio-index.js?v=verified-slow-dec13";
 
 // The welcome page uses the small original phrase bank. Other surfaces also load
@@ -478,6 +480,10 @@ export function playNativeClip(file, options = {}) {
 // Multiple page entry modules can share this module graph. Initialize every
 // player binding first, then make the same readiness promise available to all.
 async function loadIndexes() {
+  if(pack){
+    ({scenes,extra,studio}=pack.audio);
+    return;
+  }
   if (
     section &&
     ![

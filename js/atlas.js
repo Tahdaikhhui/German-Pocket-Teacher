@@ -29,7 +29,12 @@ export function intervalFor(prev,grade,t=Date.now()){
  return {interval:days,repetitions:reps,ease:nextEase,due:t+Math.round(days*ONE_DAY),last:t,grade};
 }
 export async function review(){
-  const [{domains},{studio}]=await Promise.all([data("domains-v14"), import("./card-studio.js?v=1")]);
+  const compact=document.body.dataset.cardSource==="topics"
+    ?await import("./card-resources.js?v=1").catch(()=>null):null;
+  const [{domains},{studio}]=await Promise.all([
+    compact?.pack||data("domains-v14"),
+    import("./card-studio.js?v=2").catch(()=>import("./card-studio.js?v=2&retry=1"))
+  ]);
   studio({entries:parseCards(domains),schedule:intervalFor,topic:true});
 }
 

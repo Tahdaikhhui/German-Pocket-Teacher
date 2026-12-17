@@ -4,21 +4,48 @@
  <link rel="preload" href="/German-Pocket-Teacher/assets/type/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
  <script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem('pocket2:dark')??localStorage.getItem('gpt-dark')??'false')?'dark':'light'}catch{}</script>
  <link rel="stylesheet" href="/German-Pocket-Teacher/academy.css?v=cards1">
- <link rel="stylesheet" href="/German-Pocket-Teacher/study.css?v=2"><script type="importmap">{"imports":{"/German-Pocket-Teacher/js/atlas-wordlens.js":"/German-Pocket-Teacher/js/atlas-wordlens.js?v=cards1","/German-Pocket-Teacher/js/study-audio.js":"/German-Pocket-Teacher/js/study-audio.js?v=academy31","/German-Pocket-Teacher/js/core.js":"/German-Pocket-Teacher/js/core.js?v=academy31","/German-Pocket-Teacher/js/voice-v182.js":"/German-Pocket-Teacher/js/voice-v182.js?v=academy31","/German-Pocket-Teacher/js/pages-data.js":"/German-Pocket-Teacher/js/pages-data.js?v=academy31","/German-Pocket-Teacher/js/atlas-shell.js":"/German-Pocket-Teacher/js/atlas-shell.js?v=cards1","/German-Pocket-Teacher/js/shell.js?v=academy31":"/German-Pocket-Teacher/js/shell.js?v=cards1","/German-Pocket-Teacher/js/library.js?v=academy31":"/German-Pocket-Teacher/js/library.js?v=cards1"}}</script><script type="module" src="/German-Pocket-Teacher/js/app.js?v=academy31"></script><link rel="canonical" href="https://tahdaikhhui.github.io/German-Pocket-Teacher/practice/"><meta property="og:url" content="https://tahdaikhhui.github.io/German-Pocket-Teacher/practice/"><meta property="og:type" content="website"><meta property="og:image" content="https://tahdaikhhui.github.io/German-Pocket-Teacher/assets/alpine-express.webp"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/German-Pocket-Teacher/flashcards.css?v=cards1">
+ <link rel="stylesheet" href="/German-Pocket-Teacher/study.css?v=2"><script type="importmap">{"imports":{"/German-Pocket-Teacher/js/atlas-wordlens.js":"/German-Pocket-Teacher/js/atlas-wordlens.js?v=cards1","/German-Pocket-Teacher/js/study-audio.js":"/German-Pocket-Teacher/js/study-audio.js?v=cards2","/German-Pocket-Teacher/js/core.js":"/German-Pocket-Teacher/js/core.js?v=academy31","/German-Pocket-Teacher/js/voice-v182.js":"/German-Pocket-Teacher/js/voice-v182.js?v=academy31","/German-Pocket-Teacher/js/pages-data.js":"/German-Pocket-Teacher/js/pages-data.js?v=cards2","/German-Pocket-Teacher/js/atlas-shell.js":"/German-Pocket-Teacher/js/atlas-shell.js?v=cards1","/German-Pocket-Teacher/js/shell.js?v=academy31":"/German-Pocket-Teacher/js/shell.js?v=cards1","/German-Pocket-Teacher/js/library.js?v=academy31":"/German-Pocket-Teacher/js/library.js?v=cards2","/German-Pocket-Teacher/js/study-audio-index.js":"/German-Pocket-Teacher/js/card-resources.js?v=1","/German-Pocket-Teacher/js/neural-audio-index.js?v=verified-slow-dec13":"/German-Pocket-Teacher/js/card-resources.js?v=1"}}</script><script type="module">
+// Some browsers retain a failed module even after a normal reload.
+const page=new URL(location.href);
+const attempt=page.searchParams.get("_cardsRetry");
+if(attempt){
+  page.searchParams.delete("_cardsRetry");
+  history.replaceState(null,"",page);
+}
+const entry="/German-Pocket-Teacher/js/app.js?v=academy31";
+import(attempt && /^[0-9]{1,16}$/.test(attempt)?entry+"&retry="+attempt:entry).catch(()=>{
+  const notice=document.querySelector("#card-retry");
+  if(!notice)return;
+  document.querySelector(".fc-loading-view")?.remove();
+  notice.hidden=false;
+  notice.querySelector("button").onclick=()=>{
+    page.searchParams.set("_cardsRetry",Date.now());
+    location.replace(page);
+  };
+});
+</script><link rel="canonical" href="https://tahdaikhhui.github.io/German-Pocket-Teacher/practice/"><meta property="og:url" content="https://tahdaikhhui.github.io/German-Pocket-Teacher/practice/"><meta property="og:type" content="website"><meta property="og:image" content="https://tahdaikhhui.github.io/German-Pocket-Teacher/assets/alpine-express.webp"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/German-Pocket-Teacher/flashcards.css?v=cards1">
 <link rel="preload" href="/German-Pocket-Teacher/assets/type/fraunces-570.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="modulepreload" href="/German-Pocket-Teacher/js/academy-clips.js?v=academy31">
-<link rel="modulepreload" href="/German-Pocket-Teacher/js/card-studio.js?v=1">
+<link rel="modulepreload" href="/German-Pocket-Teacher/js/app.js?v=academy31">
+<link rel="modulepreload" href="/German-Pocket-Teacher/js/card-studio.js?v=2">
 <link rel="modulepreload" href="/German-Pocket-Teacher/js/card-pool.js?v=1">
-<link rel="modulepreload" href="/German-Pocket-Teacher/js/library.js?v=cards1">
-<link rel="preload" as="fetch" crossorigin href="/German-Pocket-Teacher/data/speech-map.json.gz?v=academy31">
+<link rel="modulepreload" href="/German-Pocket-Teacher/js/library.js?v=cards2">
 <link rel="preload" as="fetch" crossorigin href="/German-Pocket-Teacher/data/lexicon.v2.json.gz?v=academy31">
 <link rel="preload" as="fetch" crossorigin href="/German-Pocket-Teacher/data/reference.v2.json.gz">
 <link rel="preload" as="fetch" crossorigin href="/German-Pocket-Teacher/data/catalog.v2.json?v=academy31">
 <link rel="preload" as="fetch" crossorigin href="/German-Pocket-Teacher/data/lessons.v2.json.gz?v=academy31">
-<link rel="preload" as="fetch" crossorigin href="/German-Pocket-Teacher/data/usage31.json.gz">
-</head><body><a class="skip" href="#app">Skip to content</a><div data-initial-header style="display:contents"><header class="mast"><div class="top"><a class="wordmark" href="/German-Pocket-Teacher/"><img src="/German-Pocket-Teacher/assets/pocket.svg" alt="" width="48" height="45"><span>German Pocket Teacher</span></a></div></header><nav class="trail" aria-label="Site"><a href="/German-Pocket-Teacher/library/">Vocabulary</a></nav></div><main class="wrap" id="app" tabindex="-1" style="min-height:100vh">
+<link rel="modulepreload" href="/German-Pocket-Teacher/js/study-audio.js?v=cards2">
+<link rel="modulepreload" href="/German-Pocket-Teacher/js/card-resources.js?v=1">
+<link rel="modulepreload" href="/German-Pocket-Teacher/js/pages-data.js?v=cards2">
+<link rel="modulepreload" href="/German-Pocket-Teacher/js/core.js?v=academy31">
+<link rel="modulepreload" href="/German-Pocket-Teacher/js/shell.js?v=cards1">
+<link rel="modulepreload" href="/German-Pocket-Teacher/js/card-state.js?v=1">
+<link rel="modulepreload" href="/German-Pocket-Teacher/js/production.js">
+<link rel="modulepreload" href="/German-Pocket-Teacher/js/card-art.js?v=1">
+<link rel="preload" as="fetch" crossorigin href="/German-Pocket-Teacher/data/word-cues-v1.json.gz">
+</head><body data-card-source="words"><a class="skip" href="#app">Skip to content</a><div data-initial-header style="display:contents"><header class="mast"><div class="top"><a class="wordmark" href="/German-Pocket-Teacher/"><img src="/German-Pocket-Teacher/assets/pocket.svg" alt="" width="48" height="45"><span>German Pocket Teacher</span></a></div></header><nav class="trail" aria-label="Site"><a href="/German-Pocket-Teacher/library/">Vocabulary</a></nav></div><main class="wrap" id="app" tabindex="-1" style="min-height:100vh">
  <div class="fc-studio"><div class="fc-title" style="min-height:48px"><h1>Flashcards</h1></div>
- <div class="fc-layout"><div class="fc-work">
+ <div id="card-retry" role="alert" hidden><p>Flashcards couldn’t load. Check your connection and try again.</p><button type="button">Try again</button></div>
+ <div class="fc-layout fc-loading-view"><div class="fc-work">
    <p role="status" class="fc-bar" style="min-height:44px">Preparing your word cards…</p>
    <div class="fc-progress" aria-hidden="true"><i></i><i></i><i></i></div>
    <div class="fc-card" aria-hidden="true"><div class="fc-front" style="min-height:36vh">

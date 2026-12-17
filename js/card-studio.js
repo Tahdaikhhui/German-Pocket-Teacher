@@ -3,7 +3,11 @@ import {$,$$,get,set,h,icon,level,activeLevel,levels,params,localDay,bindQuestio
 import {speakOnSite,hasOnSiteClip,stopGerman} from "./voice-v182.js";
 import {typeGerman,wordOrder} from "./production.js";
 import {landscape} from "./card-art.js?v=1";
-import {available,alternatives,gap,german,select} from "./card-pool.js?v=1";
+// An unsuccessful module fetch is cached by URL for this document. Retry
+// once with a fresh URL before creating a round or touching its history.
+const {available,alternatives,gap,german,select,wordPool}=await import("./card-pool.js?v=1")
+  .catch(()=>import("./card-pool.js?v=1&retry=1"));
+export {wordPool};
 import {ratings,goal,roundKey,reviewKey,markKey,state,missed,seen,due,today,
   intervalText,markReview,undoReview,snapshot,resume} from "./card-state.js?v=1";
 

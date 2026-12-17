@@ -171,8 +171,9 @@ export async function library(){
  topics();list()
 }
 export async function practice(){
-  const [{lex,ref},lessons,{wordPool},{studio}]=await Promise.all([
-    materials(),data("lessons.v2"),import("./card-pool.js?v=1"),import("./card-studio.js?v=1")
+  const [{lex,ref},lessons,{wordPool,studio}]=await Promise.all([
+    materials(),data("lessons.v2"),
+    import("./card-studio.js?v=2").catch(()=>import("./card-studio.js?v=2&retry=1"))
   ]);
   studio({...wordPool(lex,ref,lessons),schedule:nextRecall});
 }

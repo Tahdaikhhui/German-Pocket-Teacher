@@ -9,6 +9,8 @@ const {chromium}=require('playwright');
    ['','main h1'],
    ['lessons/A1-01/','#saveDraft','.gpt-sentence-pace button[data-speech-pace=normal]','.player[data-phase=playing]'],
    ['library/?q=Haus','main h1'],
+   ['practice/','#reveal','.fc-front [data-fc-audio]','.player[data-phase=playing]'],
+   ['review/','#atlasReveal','.fc-back [data-fc-audio]','.player[data-phase=playing]'],
    ['listening/','details.v10-study summary','[data-play]','.player[data-phase=playing]'],
    ['certification/mock/?level=A1&test=50','#cpBegin','#cpBegin','#cpClock'],
    ['certification/mock/?level=A2&test=50','#cpBegin','#cpBegin','#cpClock'],
@@ -30,6 +32,7 @@ const {chromium}=require('playwright');
     await p.waitForTimeout(450);
     const shifts=await p.evaluate(()=>window.shifts);
     if(url==='listening/')await p.locator(target).first().tap();
+    if(url==='review/'||url==='practice/')await p.locator(target).tap();
     const start=Date.now();
     if(go){
       await p.locator(go).first().tap({timeout:7000});
