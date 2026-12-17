@@ -47,6 +47,16 @@ const fs = require("fs"),
           en: {},
         })),
       );
+      const {retakes} = await import(url("clear-speech"));
+      const revised = {de:{},en:{}};
+      for (const [lang, table] of Object.entries(retakes)) {
+        for (const [key, [reel,start,length,slowAt,slowLength]] of Object.entries(table)) {
+          const cue=(at,len)=>["clear-"+lang+"-"+reel+".mp3",at/1000,len/1000];
+          const normal=cue(start,length);
+          revised[lang][key]=slowLength ? {normal,slow:cue(slowAt,slowLength)} : normal;
+        }
+      }
+      maps.push(revised);
       const { extract, slower } = await import(url("speech-dsp"));
       const levels = [[], []];
       let peakOut = 0,

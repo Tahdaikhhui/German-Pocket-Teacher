@@ -147,6 +147,7 @@ header.innerHTML = `<div class="top">${brand}<nav aria-label="Main" class="mainn
    .map(([name, g]) => `<div><b>${name}</b>${anchors(g)}</div>`)
    .join("")}<div>${anchors(extra)}</div></div>
  <div class="dropdown" hidden id="settings"><b>Study settings</b>
+ <div class="player" hidden role="group" aria-label="Audio player"><span role="status"></span><div class="sound-time" hidden><input type="range" aria-label="Playback position" min="0" max="1000" step="1" value="0"><span></span></div><div class="sound-actions"><button type="button" class="sound-restart" aria-label="Replay from the start">Replay</button><button type="button" class="sound-toggle">Pause</button><button class="v20-voice-stop" aria-label="Stop audio">${icon("stop", 16)} Stop</button></div></div>
  <a href="${base}courses/C1/">Advanced German · C1</a>
  <a href="${base}courses/C2/">Proficient German · C2</a>
  <label>Practice tools · A1–B2<select id="preferred">${Object.keys(names)
@@ -156,7 +157,7 @@ header.innerHTML = `<div class="top">${brand}<nav aria-label="Main" class="mainn
  <label>Daily card goal<select id="goal"><option>3</option><option>5</option><option>10</option></select></label>
  <label>Larger reading text<input id="reading" type="checkbox"></label><label>Slow playback<input id="slow" type="checkbox"></label>
  <a href="${base}resources/#backupPanel">Back up or restore progress</a>
- <p class="fine">Audio includes synthetic speech and recorded examples. Playback uses this site’s files.</p></div>`;
+ <p class="fine">Tap the playing button again to stop a word or pause a longer recording. Replay and seek here during playback. Audio includes synthetic speech and recorded examples.</p></div>`;
 const main = $("main");
 document.body.dataset.page = page;
 if (page === "pre-a1") document.body.dataset.stage = "Pre-A1";
@@ -170,7 +171,7 @@ if (main) {
   document.body.append(footer);
   document.body.insertAdjacentHTML(
     "beforeend",
-    `<nav class="dock" aria-label="Quick navigation">${nav(true)}</nav><div class="player" hidden role="group" aria-label="Audio player"><span role="status"></span><div class="sound-time" hidden><input type="range" aria-label="Playback position" min="0" max="1000" step="1" value="0"><span></span></div><div class="sound-actions"><button type="button" class="sound-restart" aria-label="Replay from the start">Replay</button><button type="button" class="sound-toggle">Pause</button><button class="v20-voice-stop" aria-label="Stop audio">${icon("stop", 16)} Stop</button></div></div>`,
+    `<nav class="dock" aria-label="Quick navigation">${nav(true)}</nav>`,
   );
   if (!$("#status"))
     document.body.insertAdjacentHTML(
@@ -313,6 +314,15 @@ document.addEventListener(
   "click",
   (e) => {
     const b = e.target.closest("button");
+    if (b && b === owner && b.hasAttribute("data-playing")) {
+      // Keep the original touch target. Switching to another speed still
+      // starts the requested take, and the greeting keeps its own controls.
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      if (position()?.duration >= 1.85) pauseOrResume();
+      else stop();
+      return;
+    }
     if (b && !player.contains(b)) control = b;
     if (b?.matches(".rec-start,#recordStart,#cpRecord")) stop();
   },
@@ -326,6 +336,7 @@ const clock = (n) =>
   Math.floor(n / 60) + ":" + String(Math.floor(n % 60)).padStart(2, "0");
 let ticker,
   owner,
+  description,
   inlinePlaying = false,
   scrubbing = false;
 function updatePosition() {
@@ -372,15 +383,28 @@ document.addEventListener("studyplay", (e) => {
   const active = ["loading", "playing", "paused"].includes(status);
   inlinePlaying = active && inline;
   const show = active && !inline;
-  if (show && status === "loading") owner = control;
+  if (show && status === "loading") {
+    owner = control?.isConnected ? control : null;
+    description = owner?.getAttribute("aria-description");
+  }
   clearInterval(ticker);
   $$("[data-playing]").forEach((el) => delete el.dataset.playing);
-  if (show && owner) owner.dataset.playing = status;
+
   const p = position();
+  // The full transport lives inside Study settings. Starting audio never
+  // opens a panel, steals focus, or adds space below the page.
+  if (!show && player.contains(document.activeElement))
+    $("#settings").focus({preventScroll:true});
   player.hidden = !show;
   player.firstElementChild.textContent = show ? text : "";
   player.dataset.phase = status;
   const long = show && p?.duration >= 1.85;
+  if (show && owner) {
+    owner.dataset.playing = status;
+    owner.setAttribute("aria-description", long
+      ? (status === "paused" ? "Paused. Press to resume." : "Playing. Press to pause.")
+      : (status === "loading" ? "Loading. Press to cancel." : "Playing. Press to stop."));
+  }
   bar.hidden = !long;
   pause.hidden = restart.hidden = !long;
   pause.textContent = status === "paused" ? "Resume" : "Pause";
@@ -390,6 +414,10 @@ document.addEventListener("studyplay", (e) => {
   }
   if (!show) {
     scrubbing = false;
+    if (owner) {
+      if (description == null) owner.removeAttribute("aria-description");
+      else owner.setAttribute("aria-description", description);
+    }
     owner = null;
   }
   if (status === "error" || status === "unavailable") message(text);
@@ -407,16 +435,6 @@ document.addEventListener(
   },
   true,
 );
-document.addEventListener("focusin", (e) => {
-  if (player.hidden || player.contains(e.target) || e.target.closest(".dock"))
-    return;
-  const r = e.target.getBoundingClientRect();
-  if (
-    r.bottom > player.getBoundingClientRect().top &&
-    r.height < innerHeight * 0.6
-  )
-    e.target.scrollIntoView({ block: "center", behavior: "instant" });
-});
 document.addEventListener("keydown", (e) => {
   if (
     e.key === "Escape" &&
@@ -453,7 +471,7 @@ document.addEventListener("click", (e) => {
         ? (m) => {
             out.textContent = m;
           }
-        : message,
+        : undefined,
       get("slow", false),
     );
   }

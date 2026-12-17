@@ -25,8 +25,9 @@ const root =
   const click = async (sel) => p.locator(sel).first().click();
   const playing = () => p.waitForSelector('[data-playing="playing"]');
   const stop = async () => {
-    await click(".v20-voice-stop");
-    await p.waitForSelector(".player", { state: "hidden" });
+    assert(await p.isHidden(".player"));
+    await p.keyboard.press("Escape");
+    await p.waitForSelector(".player[hidden]", { state: "attached" });
   };
   const playStop = async (sel) => {
     await click(sel);
@@ -170,6 +171,12 @@ const root =
   await click(".v10-study>summary");
   await click("[data-play]");
   await playing();
+  assert(await p.isHidden(".player"));
+  await click("[data-play]");
+  await p.waitForSelector('[data-play][data-playing="paused"]');
+  await click("[data-play]");
+  await playing();
+  await click("#settingsButton");
   await click(".sound-toggle");
   const pos = () =>
     p.evaluate(async () =>
@@ -207,7 +214,7 @@ const root =
   await click("[data-line]");
   await playing();
   await click(".ear>summary");
-  await p.waitForSelector(".player", { state: "hidden" });
+  await p.waitForSelector(".player[hidden]", { state: "attached" });
   await click(".ear>summary");
   await p.fill(".ear-form input", "falsch");
   await click(".ear-form button");
@@ -243,7 +250,7 @@ const root =
     return playStudyClip(key, "de");
   });
   assert(sentence);
-  await p.waitForSelector(".player:not([hidden]) .sound-toggle:visible");
+  await p.waitForSelector(".player[data-phase=playing]",{state:"attached"});
   await stop();
   console.log("UI checks complete", errors);
   await b.close();

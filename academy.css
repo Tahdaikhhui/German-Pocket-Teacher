@@ -624,8 +624,7 @@ body:not(:has(.mast)) > main {
   font-weight: 720;
   letter-spacing: 0.08em;
 }
-#status,
-.player {
+#status {
   position: fixed;
   left: 50%;
   transform: translateX(-50%);
@@ -640,18 +639,6 @@ body:not(:has(.mast)) > main {
   max-width: 94vw;
   font-size: 0.92rem;
   pointer-events: none;
-}
-.player {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 7px 8px 7px 15px;
-}
-.player button {
-  white-space: nowrap;
-  flex: none;
-  pointer-events: auto;
-  padding: 8px 12px;
 }
 [data-playing] {
   outline: 3px solid var(--focus);
@@ -851,7 +838,6 @@ body:not(:has(.mast)) > main {
   html {
     scroll-padding-bottom: 96px;
   }
-  .player,
   #status {
     bottom: calc(78px + env(safe-area-inset-bottom));
   }
@@ -1023,17 +1009,22 @@ body:not(:has(.mast)) > main {
     background: white;
   }
 }
-/* Speech transport and line practice */
-.player{display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-items:center;width:min(570px,94vw);padding:10px 12px 10px 18px;background:var(--deep);color:var(--on);pointer-events:auto;font-size:.84rem;line-height:1.35}
-.player>span{grid-column:1;align-self:center;font-weight:650}
-.player .sound-actions{grid-column:2;grid-row:1/span 2;display:flex;gap:6px;align-items:center}
-.player .sound-time{grid-column:1;display:flex;align-items:center;gap:10px;font-variant-numeric:tabular-nums;white-space:nowrap;font-size:.76rem}
-.player .sound-time input{flex:1;min-width:40px;width:100%;border:0;background:transparent;accent-color:currentColor;height:26px;min-height:26px;color:inherit;padding:0;margin:0;cursor:pointer}
-.player button{border:1px solid color-mix(in srgb,var(--on) 48%,transparent);box-shadow:none;color:inherit;background:transparent;padding:8px 11px;font-size:.82rem;min-height:40px}
-.player button:not(:disabled):hover,.player .sound-toggle{background:var(--on);color:var(--deep)}
-.player :focus-visible{outline-color:var(--on)}
-body:has(.player:not([hidden])){padding-bottom:96px}
-html:has(.player:not([hidden])){scroll-padding-bottom:170px}
+/* Playback is controlled on the original button. The full set of controls
+   is available only inside the existing Study settings menu. */
+#settings .player {
+  display:grid;grid-template-columns:minmax(0,1fr);gap:6px;
+  background:var(--soft);color:var(--ink);margin:12px 0;
+  border-radius:12px;padding:12px;font-size:.85rem;
+}
+.player > span {font-weight:650;line-height:1.35}
+.player .sound-actions {display:flex;gap:6px;flex-wrap:wrap}
+.player .sound-time {display:flex;align-items:center;gap:8px;white-space:nowrap;
+  font-variant-numeric:tabular-nums;font-size:.8rem}
+.player .sound-time input {flex:1;min-width:40px;height:42px;margin:0;padding:0;
+  border:none;cursor:pointer;background:transparent;accent-color:var(--brand)}
+.player button {min-height:44px;padding:7px 9px;flex:1 1 auto;font-size:.84rem}
+.player .sound-toggle {background:var(--brand);color:var(--on)}
+[data-playing="paused"] {outline-style:dashed}
 .ear{--ear-color:var(--tone,var(--brand));background:var(--paper);border:1px solid var(--line);border-radius:16px;margin:18px 0;padding:0;overflow:visible;min-width:0}
 .ear>summary{display:flex;gap:12px;align-items:center;flex-wrap:wrap;color:var(--ink);font-size:1rem;background:var(--soft);border-radius:16px;padding:16px 18px;line-height:1.4}
 .ear[open]>summary{border-radius:16px 16px 0 0}
@@ -1063,32 +1054,15 @@ html:has(.player:not([hidden])){scroll-padding-bottom:170px}
 .repeat-check,.hear-evidence{margin:5px 0 10px;min-height:42px}
 .listen-board [data-study-playback-status]:empty{display:none}
 @media(max-width:620px){
- .player{grid-template-columns:1fr auto;width:min(96vw,440px);padding:10px 12px;gap:5px 8px}
- .player>span{font-size:.78rem;line-height:1.3}
- .player .sound-actions{grid-row:1;gap:5px}
- .player .sound-time{grid-column:1/-1;grid-row:2}
- .player button{padding:7px 8px;min-height:44px;font-size:.78rem}
- .player button svg{display:none}
- .player:has(.sound-time:not([hidden]))>span{font-size:0}
- .player:has(.sound-time:not([hidden]))>span:before{content:"Playing";font-size:.79rem}
- .player:has(.sound-time:not([hidden])) .sound-actions{justify-content:flex-end}
  .ear>summary{padding:12px;gap:6px;font-size:.95rem}
  .ear>summary span{gap:6px}
  .ear-buttons button{flex:auto;padding:8px}
  .ear-form{padding:12px}
  .ear-form button{flex:1 0 100%}
- html:has(.player:not([hidden])){scroll-padding-bottom:210px}
 }
 
 @media(max-width:620px){
- .player[data-phase=paused]:has(.sound-time:not([hidden]))>span:before{content:"Paused"}
- .player:has(.sound-time:not([hidden]))>span{min-width:0}
- .player .sound-actions button{line-height:1.2}
  .ear-form input{scroll-margin-bottom:190px}
-}
-@media(max-width:350px){
- .player:has(.sound-time:not([hidden]))>span:before{font-size:.72rem}
- .player .sound-actions button{padding-inline:7px}
 }
 
 .practice-invite,.lesson-plan {margin: 1rem auto; padding: 1rem 1.25rem; background:var(--paper); border:1px solid var(--line);border-radius:16px;overflow-wrap:anywhere}
@@ -1192,7 +1166,6 @@ body.study-focus {padding-bottom:30px}
   border-bottom:1px solid var(--line);margin-bottom:14px;min-height:54px;z-index:16;
 }
 .study-focus .trail #study-focus {margin-left:auto;}
-.study-focus .player {bottom:max(9px,env(safe-area-inset-bottom))}
 .study-focus main :is(h1,h2,h3,[id],:focus){scroll-margin-top:75px}
 .study-focus main {max-width:1070px;}
 @media(max-width:620px) {

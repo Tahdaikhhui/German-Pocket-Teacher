@@ -18,20 +18,25 @@ export function balance(input, rate) {
     }
   }
   if (start < 0) throw Error("No speech signal");
-  start = Math.max(0, start - Math.round(0.085 * rate));
-  end = Math.min(input.length, end + Math.round(0.14 * rate));
+  // Reserve the same short margins even for cues whose speech begins at
+  // sample zero. Never take padding from the neighbouring word in a reel.
+  const before = Math.round(0.1 * rate), after = Math.round(0.155 * rate);
+  const lead = Math.max(0, before - start);
+  const tail = Math.max(0, end + after - input.length);
+  start = Math.max(0, start - before);
+  end = Math.min(input.length, end + after);
   const gain = Math.min(
     2.82,
     Math.max(0.33, 0.116 / Math.sqrt(total / active)),
   );
   const n = end - start,
-    out = new Float32Array(n);
-  const fade = Math.max(1, Math.round(0.004 * rate));
+    out = new Float32Array(n + lead + tail);
+  const fade = Math.max(1, Math.round(0.0015 * rate));
   for (let j = 0; j < n; j++) {
     let x = input[start + j] * gain;
     if (Math.abs(x) > 0.63)
       x = Math.sign(x) * (0.63 + 0.25 * Math.tanh((Math.abs(x) - 0.63) * 4));
-    out[j] = x * Math.min(1, j / fade, (n - 1 - j) / fade);
+    out[j + lead] = x * Math.min(1, j / fade, (n - 1 - j) / fade);
   }
   return out;
 }
@@ -96,11 +101,26 @@ export function slower(samples, hz, tempo = 0.8) {
   }
   return out;
 }
+// Only ease dense study prompts. Preserve the supplied rate for dedicated
+// slow takes, timed tests and clips without a matching transcript.
+export function practiceTempo(text, language, seconds) {
+  if (!text || text.startsWith("@") || seconds <= 0) return 1;
+  const words = text.match(/[\p{L}\p{M}\d]+/gu) || [];
+  const letters = words.join("").length;
+  const target = Math.max(
+    language === "de" ? 0.43 : 0.37,
+    letters / (language === "de" ? 16 : 15.5),
+    words.length >= 3 ? words.length / 3.05 : 0
+  );
+  const tempo = seconds / target;
+  return tempo >= .975 ? 1 : Math.max(.88, tempo);
+}
 export function extract(
   buffer,
   start = 0,
   length = buffer.duration,
   slow = false,
+  prompt = null,
 ) {
   const hz = buffer.sampleRate;
   if (
@@ -117,7 +137,11 @@ export function extract(
       .subarray(Math.round(start * hz), Math.round((start + length) * hz)),
     hz,
   );
-  return slow ? slower(clean, hz) : clean;
+  const measured = (clean.length - Math.round(.1 * hz) - Math.round(.155 * hz)) / hz;
+  const pace = prompt ? practiceTempo(prompt.text, prompt.language, measured) : 1;
+  // Both rates start from the original samples. Never stretch twice.
+  const tempo = slow ? Math.max(.755, pace * .8) : pace;
+  return tempo === 1 ? clean : slower(clean, hz, tempo);
 }
 export function joinClips(parts, hz, pause = 0.115) {
   if (parts.length === 1) return parts[0];

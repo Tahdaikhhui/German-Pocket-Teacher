@@ -32,3 +32,13 @@ credits are unchanged. Independent pronunciation review remains pending.
 
 Homepage greetings (welcome-*.mp3). These five original German greetings
 and encouragements use the same synthetic Kerstin voice credited above.
+
+Clear speech update, 17 December 2026. The clear-de-* and clear-en-* files
+contain newly generated female speech for selected words, letter names and
+short phrases. The Piper voices are de_DE-kerstin-medium and
+en_US-ljspeech-high as credited above. No model files or learner voices
+are distributed. See tools/retakes-v1.json for the exact text and phoneme
+inputs and tools/speech-retakes.py for model checksums and rendering steps.
+A separate slow recording is used where available. Otherwise the player
+reduces tempo while preserving pitch. The automated checks cannot certify
+pronunciation or naturalness. Independent linguistic review remains open.

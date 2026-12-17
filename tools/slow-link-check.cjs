@@ -7,11 +7,11 @@ const {chromium}=require('playwright');
  try{
   for (const [url,target,go,ready] of [
    ['','main h1'],
-   ['lessons/A1-01/','#saveDraft','.gpt-sentence-pace button[data-speech-pace=normal]','.player[data-phase=playing]'],
+   ['lessons/A1-01/','#saveDraft','.gpt-sentence-pace button[data-speech-pace=normal]','button[data-playing=playing]'],
    ['library/?q=Haus','main h1'],
-   ['practice/','#reveal','.fc-front [data-fc-audio]','.player[data-phase=playing]'],
-   ['review/','#atlasReveal','.fc-back [data-fc-audio]','.player[data-phase=playing]'],
-   ['listening/','details.v10-study summary','[data-play]','.player[data-phase=playing]'],
+   ['practice/','#reveal','.fc-front [data-fc-audio]','button[data-playing=playing]'],
+   ['review/','#atlasReveal','.fc-back [data-fc-audio]','button[data-playing=playing]'],
+   ['listening/','details.v10-study summary','[data-play]','button[data-playing=playing]'],
    ['certification/mock/?level=A1&test=50','#cpBegin','#cpBegin','#cpClock'],
    ['certification/mock/?level=A2&test=50','#cpBegin','#cpBegin','#cpClock'],
    ['certification/advanced/session/?level=B2&set=4&module=listening','#advStart','#advStart','#advClock']

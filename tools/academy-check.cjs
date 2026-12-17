@@ -20,7 +20,8 @@ const modules = require("../data/academy.json").modules;
     const click = (sel) => p.locator(sel).first().click();
     const play = async (sel) => {
       await click(sel);
-      await p.waitForSelector(".player[data-phase=playing]");
+      await p.waitForSelector(".player[data-phase=playing]",{state:"attached"});
+    assert.ok(await p.isHidden(".player"));
     };
     await go("academy/?start=1");
     await click('[data-can="0"]');

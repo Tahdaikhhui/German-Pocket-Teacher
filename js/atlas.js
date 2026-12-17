@@ -33,7 +33,7 @@ export async function review(){
     ?await import("./card-resources.js?v=1").catch(()=>null):null;
   const [{domains},{studio}]=await Promise.all([
     compact?.pack||data("domains-v14"),
-    import("./card-studio.js?v=2").catch(()=>import("./card-studio.js?v=2&retry=1"))
+    import("./card-studio.js?v=3").catch(()=>import("./card-studio.js?v=3&retry=1"))
   ]);
   studio({entries:parseCards(domains),schedule:intervalFor,topic:true});
 }

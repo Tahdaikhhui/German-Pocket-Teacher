@@ -13,7 +13,8 @@ const save=(p,k,v)=>p.evaluate(([k,v])=>localStorage.setItem("pocket2:"+k,JSON.s
 const listen=async(p,sel)=>{
   await p.click(sel);
   await p.waitForSelector(".player[data-phase=playing]",{state:"attached"});
-  await p.waitForSelector(".player[hidden]",{state:"attached"});
+  assert(await p.isHidden(".player"));
+  await p.waitForSelector(".player[data-phase=done]",{state:"attached"});
 };
 const go=async(p,s,sel=".fc-prompt")=>{
   await p.goto(root+s,{waitUntil:"domcontentloaded"});

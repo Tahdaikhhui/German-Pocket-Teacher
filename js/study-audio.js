@@ -6,7 +6,8 @@ import { neuralClips } from "./neural-audio-index.js?v=verified-slow-dec13";
 
 // The welcome page uses the small original phrase bank. Other surfaces also load
 // the expanded lookup index. Only the first welcome can play automatically.
-import { extract, joinClips, wavURL } from "./speech-dsp.js?v=academy31";
+import { extract, joinClips, wavURL } from "./speech-dsp.js?v=clear1";
+let retakes;
 let scenes = {},
   extra = {},
   studio = {};
@@ -25,6 +26,13 @@ const Context = () => globalThis.AudioContext || globalThis.webkitAudioContext;
 const lookup = (obj, k) => (obj && Object.hasOwn(obj, k) ? obj[k] : null);
 const neuralFor = (k, l) => lookup(neuralClips[l], k);
 function direct(key, lang, slow) {
+  const replacement = lookup(retakes?.[lang], key);
+  if (replacement) {
+    const [reel, start, length, slowAt, slowLength] = replacement;
+    const alternate = slow && slowLength > 0;
+    return [`clear-${lang}-${reel}.mp3`, (alternate ? slowAt : start) / 1000,
+      (alternate ? slowLength : length) / 1000, slow && !alternate];
+  }
   // Letter names have independent, previously reviewed Normal and Slow takes.
   // Keep the bundled alphabet as the fallback when a pair is not available.
   if (lang === "de" && key.startsWith("@letter/")) {
@@ -408,11 +416,14 @@ function play(cues, lang, options, human = false) {
     for (const [f] of cues)
       if (!files.has(f)) files.set(f, readFile(f, s, options.prepared));
     const raw = Promise.all(
-      cues.map(async ([f, start, len, stretch]) => {
+      cues.map(async ([f, start, len, stretch], i) => {
         const buf = await files.get(f);
         if (active !== s) return;
+        const text = options.prompts?.[i];
+        const prompt = text && (!options.slow || stretch) && !f.startsWith("clear-")
+          ? {text, language: lang} : null;
         return {
-          samples: extract(buf, start, len, stretch),
+          samples: extract(buf, start, len, stretch, prompt),
           hz: buf.sampleRate,
         };
       }),
@@ -451,8 +462,11 @@ export function playStudyClip(text, lang = "de", options = {}) {
     if (normal?.every(([f]) => options.prepared.has(f)))
       cues = normal.map(([file, start, len]) => [file, start, len, true]);
   }
+  const prompts = section === "certification" || section === "exams"
+    ? null : (cues?.length === 1 ? [text] : text.split(/(?<=[.!?]) +/u));
   return play(cues, lang, {
     ...options,
+    prompts: prompts?.length === cues?.length ? prompts : null,
     separate: /[.!?] /.test(text),
   });
 }
@@ -555,5 +569,15 @@ async function loadIndexes() {
     }
   }
 }
-export const audioReady = loadIndexes();
+// The original indexes remain usable when the supplemental file is absent
+// from an older offline cache. The homepage welcome has its own audio.
+async function loadRetakes() {
+  if (!section || ["index.html","resources","privacy","terms","about","contact","planner","insights","sitemap"].includes(section)) return;
+  try {
+    retakes = (await import("./clear-speech.js?v=1")).retakes;
+  } catch {
+    console.warn("Using the original speech indexes for this visit.");
+  }
+}
+export const audioReady = Promise.all([loadIndexes(),loadRetakes()]);
 await audioReady;

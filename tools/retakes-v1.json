@@ -1,0 +1,6600 @@
+[
+ {
+  "text": "Hallo",
+  "language": "de",
+  "reason": "phrase",
+  "old": 0.26,
+  "paired": false,
+  "phonemes": "halˈoː."
+ },
+ {
+  "text": "Danke",
+  "language": "de",
+  "reason": "phrase",
+  "old": 0.34,
+  "paired": false,
+  "phonemes": "dˈaŋkə."
+ },
+ {
+  "text": "Bitte",
+  "language": "de",
+  "reason": "phrase",
+  "old": 0.3,
+  "paired": false,
+  "phonemes": "bˈɪtə."
+ },
+ {
+  "text": "Ja",
+  "language": "de",
+  "reason": "phrase",
+  "old": 0.22,
+  "paired": true,
+  "phonemes": "jˈaː.",
+  "careful": true
+ },
+ {
+  "text": "Nein",
+  "language": "de",
+  "reason": "phrase",
+  "old": 0.36,
+  "paired": false,
+  "phonemes": "nˈaɪn."
+ },
+ {
+  "text": "Guten Morgen",
+  "language": "de",
+  "reason": "phrase",
+  "old": 0.66,
+  "paired": true,
+  "phonemes": "ɡˈuːtən mˈɔɾɡən."
+ },
+ {
+  "text": "Guten Tag",
+  "language": "de",
+  "reason": "phrase",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "ɡˈuːtən tˈɑːk."
+ },
+ {
+  "text": "Entschuldigung",
+  "language": "de",
+  "reason": "phrase",
+  "old": 0.56,
+  "paired": true,
+  "phonemes": "ɛntʃˈʊldɪɡʊŋ."
+ },
+ {
+  "text": "Tschüss",
+  "language": "de",
+  "reason": "phrase",
+  "old": 0.38,
+  "paired": true,
+  "phonemes": "tʃˈʏs."
+ },
+ {
+  "text": "Guten Abend",
+  "language": "de",
+  "reason": "phrase",
+  "old": 0.54,
+  "paired": true,
+  "phonemes": "ɡˈuːtən ˈɑːbənt."
+ },
+ {
+  "text": "Auf Wiedersehen",
+  "language": "de",
+  "reason": "phrase",
+  "old": 0.7,
+  "paired": true,
+  "phonemes": "aʊf viːdɜzˈeːən."
+ },
+ {
+  "text": "vielleicht",
+  "language": "de",
+  "reason": "phrase",
+  "old": 0.38,
+  "paired": false,
+  "phonemes": "filˈaɪçt."
+ },
+ {
+  "text": "hello",
+  "language": "en",
+  "reason": "phrase",
+  "old": 0.4,
+  "paired": false,
+  "phonemes": "həlˈoʊ."
+ },
+ {
+  "text": "thank you",
+  "language": "en",
+  "reason": "phrase",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "θˈæŋk juː."
+ },
+ {
+  "text": "please",
+  "language": "en",
+  "reason": "phrase",
+  "old": 0.74,
+  "paired": true,
+  "phonemes": "plˈiːz."
+ },
+ {
+  "text": "yes",
+  "language": "en",
+  "reason": "phrase",
+  "old": 0.38,
+  "paired": true,
+  "phonemes": "jˈɛs."
+ },
+ {
+  "text": "no",
+  "language": "en",
+  "reason": "phrase",
+  "old": 0.4,
+  "paired": false,
+  "phonemes": "nˈoʊ."
+ },
+ {
+  "text": "good morning",
+  "language": "en",
+  "reason": "phrase",
+  "old": 0.48,
+  "paired": true,
+  "phonemes": "ɡˈʊd mˈɔːɹnɪŋ."
+ },
+ {
+  "text": "good day",
+  "language": "en",
+  "reason": "phrase",
+  "old": 0.46,
+  "paired": true,
+  "phonemes": "ɡˈʊd dˈeɪ."
+ },
+ {
+  "text": "excuse me",
+  "language": "en",
+  "reason": "phrase",
+  "old": 0.62,
+  "paired": true,
+  "phonemes": "ɛkskjˈuːs mˌiː."
+ },
+ {
+  "text": "bye",
+  "language": "en",
+  "reason": "phrase",
+  "old": 0.38,
+  "paired": false,
+  "phonemes": ", bˈaɪ."
+ },
+ {
+  "text": "goodbye",
+  "language": "en",
+  "reason": "phrase",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "ɡʊdbˈaɪ."
+ },
+ {
+  "text": "perhaps",
+  "language": "en",
+  "reason": "brief",
+  "old": 0.52,
+  "paired": true,
+  "phonemes": "pɚhˈæps."
+ },
+ {
+  "text": "@letter/A",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.22,
+  "paired": false,
+  "phonemes": "ˈaː.",
+  "careful": true
+ },
+ {
+  "text": "@letter/B",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.22,
+  "paired": false,
+  "phonemes": "bˈeː."
+ },
+ {
+  "text": "@letter/C",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.22,
+  "paired": true,
+  "phonemes": "tsˈeː."
+ },
+ {
+  "text": "@letter/D",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.2,
+  "paired": true,
+  "phonemes": "dˈeː.",
+  "careful": true
+ },
+ {
+  "text": "@letter/E",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.18,
+  "paired": true,
+  "phonemes": "ˈeː."
+ },
+ {
+  "text": "@letter/F",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.32,
+  "paired": true,
+  "phonemes": "ˈɛf."
+ },
+ {
+  "text": "@letter/G",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.23,
+  "paired": false,
+  "phonemes": "ɡˈeː.",
+  "careful": true
+ },
+ {
+  "text": "@letter/H",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.3,
+  "paired": true,
+  "phonemes": "hˈaː."
+ },
+ {
+  "text": "@letter/J",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.28,
+  "paired": true,
+  "phonemes": "jˈɔt."
+ },
+ {
+  "text": "@letter/K",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.26,
+  "paired": true,
+  "phonemes": "kˈaː.",
+  "careful": true
+ },
+ {
+  "text": "@letter/L",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.3,
+  "paired": true,
+  "phonemes": "ˈɛl."
+ },
+ {
+  "text": "@letter/M",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.34,
+  "paired": true,
+  "phonemes": "ˈɛm."
+ },
+ {
+  "text": "@letter/N",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.28,
+  "paired": true,
+  "phonemes": "ˈɛn."
+ },
+ {
+  "text": "@letter/O",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.28,
+  "paired": false,
+  "phonemes": "ˈoː.",
+  "careful": true
+ },
+ {
+  "text": "@letter/P",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.3,
+  "paired": true,
+  "phonemes": "pˈeː.",
+  "careful": true
+ },
+ {
+  "text": "@letter/Q",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.24,
+  "paired": false,
+  "phonemes": "kˈuː.",
+  "careful": true
+ },
+ {
+  "text": "@letter/S",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.32,
+  "paired": true,
+  "phonemes": "ˈɛs."
+ },
+ {
+  "text": "@letter/T",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.26,
+  "paired": true,
+  "phonemes": "tˈeː."
+ },
+ {
+  "text": "@letter/U",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.16,
+  "paired": true,
+  "phonemes": "ˈuː.",
+  "careful": true
+ },
+ {
+  "text": "@letter/V",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.32,
+  "paired": false,
+  "phonemes": "fˈaʊ.",
+  "careful": true
+ },
+ {
+  "text": "@letter/W",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.3,
+  "paired": true,
+  "phonemes": "vˈeː."
+ },
+ {
+  "text": "@letter/X",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.34,
+  "paired": true,
+  "phonemes": "ˈɪks."
+ },
+ {
+  "text": "@letter/Z",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.34,
+  "paired": false,
+  "phonemes": "tsˈɛt."
+ },
+ {
+  "text": "@letter/Ö",
+  "language": "de",
+  "reason": "letter",
+  "old": 0.3,
+  "paired": false,
+  "phonemes": "ˈøː.",
+  "careful": true
+ },
+ {
+  "text": "Uhr",
+  "language": "de",
+  "reason": "short",
+  "old": 0.42,
+  "paired": false,
+  "phonemes": "ˈuːɐ.",
+  "careful": true
+ },
+ {
+  "text": "kosten",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "kˈɔstən."
+ },
+ {
+  "text": "der Fisch",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "dɛɾ fˈɪʃ."
+ },
+ {
+  "text": "die Katze",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "diː kˈatsə."
+ },
+ {
+  "text": "die Lampe",
+  "language": "de",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "diː lˈampə."
+ },
+ {
+  "text": "die Nase",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "diː nˈɑːzə."
+ },
+ {
+  "text": "die Orange",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.66,
+  "paired": false,
+  "phonemes": "diː oɾˈɑ̃ːʒə."
+ },
+ {
+  "text": "die Quelle",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "diː kvˈɛlə."
+ },
+ {
+  "text": "die Sonne",
+  "language": "de",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "diː zˈɔnə."
+ },
+ {
+  "text": "der Zug",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "dɛɾ tsˈuːk."
+ },
+ {
+  "text": "die Übung",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "diː ˈyːbʊŋ."
+ },
+ {
+  "text": "die Äpfel",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "diː ˈɛpfəl."
+ },
+ {
+  "text": "die Liebe",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "diː lˈiːbə."
+ },
+ {
+  "text": "die Schule",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "diː ʃˈuːlə."
+ },
+ {
+  "text": "der Bach",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "dɛɾ bˈax."
+ },
+ {
+  "text": "die Nummer",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "diː nˈʊmɜ.",
+  "careful": true
+ },
+ {
+  "text": "bitte",
+  "language": "de",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "bˈɪtə."
+ },
+ {
+  "text": "nein",
+  "language": "de",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "nˈaɪn."
+ },
+ {
+  "text": "heißen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "hˈaɪsən."
+ },
+ {
+  "text": "kommen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.38,
+  "paired": false,
+  "phonemes": "kˈɔmən."
+ },
+ {
+  "text": "aus",
+  "language": "de",
+  "reason": "short",
+  "old": 0.36,
+  "paired": false,
+  "phonemes": "ˈaʊs."
+ },
+ {
+  "text": "wohnen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "vˈoːnən."
+ },
+ {
+  "text": "Hamburg",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "hˈambʊɐk."
+ },
+ {
+  "text": "die Stadt",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "diː ʃtˈat."
+ },
+ {
+  "text": "der Stuhl",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "dɛɾ ʃtˈuːl."
+ },
+ {
+  "text": "die Frau",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "diː frˈaʊ.",
+  "careful": true
+ },
+ {
+  "text": "der Reis",
+  "language": "de",
+  "reason": "short",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "dɛɾ rˈaɪs."
+ },
+ {
+  "text": "du",
+  "language": "de",
+  "reason": "short",
+  "old": 0.4,
+  "paired": false,
+  "phonemes": "dˈuː.",
+  "careful": true
+ },
+ {
+  "text": "Sie",
+  "language": "de",
+  "reason": "short",
+  "old": 0.32,
+  "paired": false,
+  "phonemes": "zˈiː.",
+  "careful": true
+ },
+ {
+  "text": "sein",
+  "language": "de",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "zˈaɪn."
+ },
+ {
+  "text": "machen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "mˈaxən."
+ },
+ {
+  "text": "gehen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.42,
+  "paired": false,
+  "phonemes": "ɡˈeːən."
+ },
+ {
+  "text": "was",
+  "language": "de",
+  "reason": "short",
+  "old": 0.34,
+  "paired": true,
+  "phonemes": "vˈas."
+ },
+ {
+  "text": "wie",
+  "language": "de",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "vˈiː.",
+  "careful": true
+ },
+ {
+  "text": "warum",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "vɑːrˈʊm."
+ },
+ {
+  "text": "auch",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "ˈaʊx."
+ },
+ {
+  "text": "gut",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "ɡˈuːt."
+ },
+ {
+  "text": "nicht",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "nˈɪçt."
+ },
+ {
+  "text": "ich lerne",
+  "language": "de",
+  "reason": "short",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "ɪç lˈɛɾnə."
+ },
+ {
+  "text": "das Ohr",
+  "language": "de",
+  "reason": "short",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "das ˈoːɐ."
+ },
+ {
+  "text": "der Fehler",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "dɛɾ fˈeːlɜ."
+ },
+ {
+  "text": "der Schirm",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "dɛɾ ʃˈɪɾm."
+ },
+ {
+  "text": "das Ladekabel",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.9,
+  "paired": false,
+  "phonemes": "das lˌɑdeːkˈɑːbəl."
+ },
+ {
+  "text": "veröffentlichen",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.9,
+  "paired": false,
+  "phonemes": "fɛɾˈœfəntlɪçən."
+ },
+ {
+  "text": "beide",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "bˈaɪdə."
+ },
+ {
+  "text": "Entschuldigen Sie",
+  "language": "de",
+  "reason": "density",
+  "old": 0.92,
+  "paired": false,
+  "phonemes": "ɛntʃˈʊldɪɡən zˈiː."
+ },
+ {
+  "text": "ich suche",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "ɪç zˈuːxə."
+ },
+ {
+  "text": "der Raum",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "dɛɾ rˈaʊm."
+ },
+ {
+  "text": "wie oft",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "vˈiː ˈɔft."
+ },
+ {
+  "text": "die Standortdaten",
+  "language": "de",
+  "reason": "density",
+  "old": 0.92,
+  "paired": false,
+  "phonemes": "diː ʃtˌandɔɾtdˈɑːtən."
+ },
+ {
+  "text": "die Teilnahme",
+  "language": "de",
+  "reason": "density",
+  "old": 0.7,
+  "paired": false,
+  "phonemes": "diː tˈaɪlnɑːmə."
+ },
+ {
+  "text": "der Name",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "dɛɾ nˈɑːmə."
+ },
+ {
+  "text": "der Vorname",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.7,
+  "paired": false,
+  "phonemes": "dɛɾ fˈɔɾnɑːmə."
+ },
+ {
+  "text": "der Nachname",
+  "language": "de",
+  "reason": "density",
+  "old": 0.64,
+  "paired": false,
+  "phonemes": "dɛɾ nˈaːxnˌaːmə."
+ },
+ {
+  "text": "sie",
+  "language": "de",
+  "reason": "short",
+  "old": 0.32,
+  "paired": true,
+  "phonemes": "zˈiː.",
+  "careful": true
+ },
+ {
+  "text": "ihr",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "ˈiːɐ."
+ },
+ {
+  "text": "der Mensch",
+  "language": "de",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "dɛɾ mˈɛnʃ."
+ },
+ {
+  "text": "wach",
+  "language": "de",
+  "reason": "short",
+  "old": 0.42,
+  "paired": false,
+  "phonemes": "vˈax.",
+  "careful": true
+ },
+ {
+  "text": "die Telefonnummer",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.98,
+  "paired": false,
+  "phonemes": "diː tˌeːleːfˈɔnʊmɜ."
+ },
+ {
+  "text": "der Schrank",
+  "language": "de",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "dɛɾ ʃrˈaŋk."
+ },
+ {
+  "text": "kochen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.42,
+  "paired": false,
+  "phonemes": "kˈɔxən."
+ },
+ {
+  "text": "der Sohn",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "dɛɾ zˈoːn."
+ },
+ {
+  "text": "der Gehweg",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "dɛɾ ɡˈeːvˌeːk."
+ },
+ {
+  "text": "der Chor",
+  "language": "de",
+  "reason": "short",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "dɛɾ kˈoːɐ."
+ },
+ {
+  "text": "die Suppe",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "diː zˈʊpə."
+ },
+ {
+  "text": "das Obst",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "das ˈoːpst."
+ },
+ {
+  "text": "der Saft",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "dɛɾ zˈaft."
+ },
+ {
+  "text": "die Kasse",
+  "language": "de",
+  "reason": "short",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "diː kˈasə."
+ },
+ {
+  "text": "kein",
+  "language": "de",
+  "reason": "short",
+  "old": 0.36,
+  "paired": false,
+  "phonemes": "kˈaɪn."
+ },
+ {
+  "text": "keine",
+  "language": "de",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "kˈaɪnə."
+ },
+ {
+  "text": "nie",
+  "language": "de",
+  "reason": "short",
+  "old": 0.3,
+  "paired": false,
+  "phonemes": "nˈiː.",
+  "careful": true
+ },
+ {
+  "text": "früh",
+  "language": "de",
+  "reason": "short",
+  "old": 0.4,
+  "paired": false,
+  "phonemes": "frˈyː."
+ },
+ {
+  "text": "der Mittwoch",
+  "language": "de",
+  "reason": "density",
+  "old": 0.64,
+  "paired": false,
+  "phonemes": "dɛɾ mˈɪtvɔx."
+ },
+ {
+  "text": "das Jahr",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "das jˈaːɐ."
+ },
+ {
+  "text": "der Sommer",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "dɛɾ zˈɔmɜ."
+ },
+ {
+  "text": "wollen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.42,
+  "paired": false,
+  "phonemes": "vˈɔlən."
+ },
+ {
+  "text": "dürfen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "dˈʏɾfən."
+ },
+ {
+  "text": "die Ampel",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "diː ˈampəl."
+ },
+ {
+  "text": "mit",
+  "language": "de",
+  "reason": "short",
+  "old": 0.4,
+  "paired": false,
+  "phonemes": "mˈɪt."
+ },
+ {
+  "text": "bei",
+  "language": "de",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "bˈaɪ.",
+  "careful": true
+ },
+ {
+  "text": "nach",
+  "language": "de",
+  "reason": "short",
+  "old": 0.38,
+  "paired": false,
+  "phonemes": "nˈaːx."
+ },
+ {
+  "text": "zu",
+  "language": "de",
+  "reason": "short",
+  "old": 0.36,
+  "paired": false,
+  "phonemes": "tsˈuː.",
+  "careful": true
+ },
+ {
+  "text": "der Bus",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "dɛɾ bˈʊs."
+ },
+ {
+  "text": "die Verbindung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.74,
+  "paired": false,
+  "phonemes": "diː fɛɾbˈɪndʊŋ."
+ },
+ {
+  "text": "der Schnee",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "dɛɾ ʃnˈeː."
+ },
+ {
+  "text": "der Wind",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "dɛɾ vˈɪnt."
+ },
+ {
+  "text": "die Jacke",
+  "language": "de",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "diː jˈakə."
+ },
+ {
+  "text": "der Arzt",
+  "language": "de",
+  "reason": "short",
+  "old": 0.4,
+  "paired": false,
+  "phonemes": "dɛɾ ˈaːɐtst."
+ },
+ {
+  "text": "krank",
+  "language": "de",
+  "reason": "short",
+  "old": 0.42,
+  "paired": false,
+  "phonemes": "krˈaŋk."
+ },
+ {
+  "text": "überarbeiten",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.88,
+  "paired": false,
+  "phonemes": "ˌyːbɜˈaɾbaɪtən."
+ },
+ {
+  "text": "umformulieren",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.9,
+  "paired": false,
+  "phonemes": "ˈʊmfˌɔɾmuːlˌiːrən."
+ },
+ {
+  "text": "die Bestellung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.76,
+  "paired": false,
+  "phonemes": "diː bəʃtˈɛlʊŋ."
+ },
+ {
+  "text": "der Förderbedarf",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.9,
+  "paired": false,
+  "phonemes": "dɛɾ fˈœɾdɜbˌeːdaɾf."
+ },
+ {
+  "text": "die Beschwichtigung",
+  "language": "de",
+  "reason": "density",
+  "old": 1.0,
+  "paired": false,
+  "phonemes": "diː bəʃvˈɪçtɪɡˌʊŋ."
+ },
+ {
+  "text": "sich verdoppeln",
+  "language": "de",
+  "reason": "density",
+  "old": 0.82,
+  "paired": false,
+  "phonemes": "zɪç fɛɾdˈɔpəln."
+ },
+ {
+  "text": "die Wechselwirkung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.94,
+  "paired": false,
+  "phonemes": "diː vˈɛksəlvˌɪɾkʊŋ."
+ },
+ {
+  "text": "die Stellungnahme",
+  "language": "de",
+  "reason": "density",
+  "old": 0.94,
+  "paired": false,
+  "phonemes": "diː ʃtˈɛlʊŋnˌɑːmə."
+ },
+ {
+  "text": "die Beschaffung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.82,
+  "paired": false,
+  "phonemes": "diː bəʃˈafʊŋ."
+ },
+ {
+  "text": "die Rückerstattung",
+  "language": "de",
+  "reason": "density",
+  "old": 1.0,
+  "paired": false,
+  "phonemes": "diː rˈʏkɜstˌatʊŋ."
+ },
+ {
+  "text": "bewältigen",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.7,
+  "paired": false,
+  "phonemes": "bəvˈɛltɪɡən."
+ },
+ {
+  "text": "beruhen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "bərˈuːən."
+ },
+ {
+  "text": "demnach",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "dˈeːmnˌaːx."
+ },
+ {
+  "text": "die Erläuterung",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.9,
+  "paired": false,
+  "phonemes": "diː ɛɾlˈɔøtərˌʊŋ."
+ },
+ {
+  "text": "die Überwachung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.82,
+  "paired": false,
+  "phonemes": "diː ˌyːbɜvˈaxʊŋ."
+ },
+ {
+  "text": "die Vermittlung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.78,
+  "paired": false,
+  "phonemes": "diː fɛɾmˈɪtlʊŋ."
+ },
+ {
+  "text": "die Rücksichtnahme",
+  "language": "de",
+  "reason": "density",
+  "old": 0.98,
+  "paired": false,
+  "phonemes": "diː rˈʏksɪçtnˌɑːmə."
+ },
+ {
+  "text": "der Mittelwert",
+  "language": "de",
+  "reason": "density",
+  "old": 0.68,
+  "paired": false,
+  "phonemes": "dɛɾ mˈɪtəlvˌeːɾt."
+ },
+ {
+  "text": "die Entwicklung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.76,
+  "paired": false,
+  "phonemes": "diː ɛntvˈɪklʊŋ."
+ },
+ {
+  "text": "die Ursache",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.7,
+  "paired": false,
+  "phonemes": "diː ˈʊɐzaxə."
+ },
+ {
+  "text": "die Weiterbildung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.9,
+  "paired": false,
+  "phonemes": "diː vˈaɪtɜbˌɪldʊŋ."
+ },
+ {
+  "text": "der Wettbewerb",
+  "language": "de",
+  "reason": "density",
+  "old": 0.76,
+  "paired": false,
+  "phonemes": "dɛɾ vˈɛtbəvˌɛɾp."
+ },
+ {
+  "text": "der Fortschritt",
+  "language": "de",
+  "reason": "density",
+  "old": 0.8,
+  "paired": false,
+  "phonemes": "dɛɾ fˈɔɾtʃrɪt."
+ },
+ {
+  "text": "während",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "vˌɛːrənt."
+ },
+ {
+  "text": "geschieden",
+  "language": "de",
+  "reason": "density",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "ɡəʃˈiːdən."
+ },
+ {
+  "text": "der Enkel",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "dɛɾ ˈɛnkəl."
+ },
+ {
+  "text": "der März",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "dɛɾ mˈɛɾts."
+ },
+ {
+  "text": "der Juli",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "dɛɾ jˈuːliː."
+ },
+ {
+  "text": "der Herbst",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "dɛɾ hˈɛɾpst."
+ },
+ {
+  "text": "die Schere",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "diː ʃˈeːrə."
+ },
+ {
+  "text": "leer",
+  "language": "de",
+  "reason": "short",
+  "old": 0.42,
+  "paired": false,
+  "phonemes": "lˈeːɐ."
+ },
+ {
+  "text": "vorne",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "fˈɔɾnə."
+ },
+ {
+  "text": "voll",
+  "language": "de",
+  "reason": "short",
+  "old": 0.36,
+  "paired": true,
+  "phonemes": "fˈɔl."
+ },
+ {
+  "text": "der Flur",
+  "language": "de",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "dɛɾ flˈuːɐ."
+ },
+ {
+  "text": "der Haken",
+  "language": "de",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "dɛɾ hˈɑːkən."
+ },
+ {
+  "text": "die Badewanne",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.78,
+  "paired": false,
+  "phonemes": "diː bˈɑdeːvˌanə."
+ },
+ {
+  "text": "der Eimer",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "dɛɾ ˈaɪmɜ."
+ },
+ {
+  "text": "das Dach",
+  "language": "de",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "das dˈax."
+ },
+ {
+  "text": "braun",
+  "language": "de",
+  "reason": "short",
+  "old": 0.42,
+  "paired": false,
+  "phonemes": "brˈaʊn."
+ },
+ {
+  "text": "der Stock",
+  "language": "de",
+  "reason": "short",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "dɛɾ ʃtˈɔk."
+ },
+ {
+  "text": "grau",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "ɡrˈaʊ."
+ },
+ {
+  "text": "die Krawatte",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.72,
+  "paired": false,
+  "phonemes": "diː kravˈatə."
+ },
+ {
+  "text": "der Tunnel",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "dɛɾ tˈʊnəl."
+ },
+ {
+  "text": "die Salbe",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "diː zˈalbə."
+ },
+ {
+  "text": "die Behandlung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.7,
+  "paired": false,
+  "phonemes": "diː bəhˈandlʊŋ."
+ },
+ {
+  "text": "die Haut",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "diː hˈaʊt."
+ },
+ {
+  "text": "der Rücken",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "dɛɾ rˈʏkən."
+ },
+ {
+  "text": "der Bauch",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "dɛɾ bˈaʊx."
+ },
+ {
+  "text": "der Kopf",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "dɛɾ kˈɔpf."
+ },
+ {
+  "text": "der Hals",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "dɛɾ hˈals."
+ },
+ {
+  "text": "der Zahn",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "dɛɾ tsˈɑːn."
+ },
+ {
+  "text": "das Bein",
+  "language": "de",
+  "reason": "short",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "das bˈaɪn."
+ },
+ {
+  "text": "der Arm",
+  "language": "de",
+  "reason": "short",
+  "old": 0.42,
+  "paired": false,
+  "phonemes": "dɛɾ ˈaɾm."
+ },
+ {
+  "text": "die Überstunde",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.86,
+  "paired": false,
+  "phonemes": "diː ˌyːbɜʃtˈʊndə."
+ },
+ {
+  "text": "der Lohn",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "dɛɾ lˈoːn."
+ },
+ {
+  "text": "der Akku",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "dɛɾ ˈakuː."
+ },
+ {
+  "text": "die App",
+  "language": "de",
+  "reason": "short",
+  "old": 0.32,
+  "paired": false,
+  "phonemes": "diː ˈɛp."
+ },
+ {
+  "text": "die Unterschrift",
+  "language": "de",
+  "reason": "density",
+  "old": 0.88,
+  "paired": false,
+  "phonemes": "diː ˈʊntɜʃrˌɪft."
+ },
+ {
+  "text": "die Bescheinigung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.86,
+  "paired": false,
+  "phonemes": "diː bəʃˈaɪnɪɡˌʊŋ."
+ },
+ {
+  "text": "die Warteschlange",
+  "language": "de",
+  "reason": "density",
+  "old": 0.9,
+  "paired": false,
+  "phonemes": "diː vˈaɾtɛʃlˌaŋə."
+ },
+ {
+  "text": "der Mitarbeiter",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.9,
+  "paired": false,
+  "phonemes": "dɛɾ mˈɪtˌaɾbaɪtɜ."
+ },
+ {
+  "text": "die Wanderung",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.72,
+  "paired": false,
+  "phonemes": "diː vˈandərˌʊŋ."
+ },
+ {
+  "text": "der Verein",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "dɛɾ fɛɐˈaɪn."
+ },
+ {
+  "text": "die Verabredung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.82,
+  "paired": false,
+  "phonemes": "diː fɛɾˈaprˌeːdʊŋ."
+ },
+ {
+  "text": "die Gegendarstellung",
+  "language": "de",
+  "reason": "density",
+  "old": 1.0,
+  "paired": false,
+  "phonemes": "diː ɡeːɡəndˈaɾʃtɛlˌʊŋ."
+ },
+ {
+  "text": "die Wärmewende",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.82,
+  "paired": false,
+  "phonemes": "diː vˈɛɾmeːvəndə."
+ },
+ {
+  "text": "die Versiegelung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.86,
+  "paired": false,
+  "phonemes": "diː vˈɛɾziːɡˌɛlʊŋ."
+ },
+ {
+  "text": "der Stellenabbau",
+  "language": "de",
+  "reason": "density",
+  "old": 0.82,
+  "paired": false,
+  "phonemes": "dɛɾ ʃtˈɛlənˌabaʊ."
+ },
+ {
+  "text": "der Schichtwechsel",
+  "language": "de",
+  "reason": "density",
+  "old": 0.9,
+  "paired": false,
+  "phonemes": "dɛɾ ʃˈɪçtvɛksəl."
+ },
+ {
+  "text": "die Erschließung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.88,
+  "paired": false,
+  "phonemes": "diː ɛɾʃlˈiːsʊŋ."
+ },
+ {
+  "text": "der Bestandsschutz",
+  "language": "de",
+  "reason": "density",
+  "old": 0.96,
+  "paired": false,
+  "phonemes": "dɛɾ bəʃtˈantsçʊts."
+ },
+ {
+  "text": "die Zersiedelung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.88,
+  "paired": false,
+  "phonemes": "diː tsɛɾzˈiːdəlˌʊŋ."
+ },
+ {
+  "text": "die Überleitung",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.88,
+  "paired": false,
+  "phonemes": "diː ˌyːbɜlˈaɪtʊŋ."
+ },
+ {
+  "text": "der Abend",
+  "language": "de",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "dɛɾ ˈɑːbənt."
+ },
+ {
+  "text": "die Nacht",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "diː nˈaxt."
+ },
+ {
+  "text": "das Wochenende",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.9,
+  "paired": false,
+  "phonemes": "das vˈɔxənəndə."
+ },
+ {
+  "text": "gleich",
+  "language": "de",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "ɡlˈaɪç."
+ },
+ {
+  "text": "dann",
+  "language": "de",
+  "reason": "short",
+  "old": 0.38,
+  "paired": false,
+  "phonemes": "dˈan."
+ },
+ {
+  "text": "noch",
+  "language": "de",
+  "reason": "short",
+  "old": 0.42,
+  "paired": false,
+  "phonemes": "nˈɔx."
+ },
+ {
+  "text": "das Haar",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "das hˈɑːɾ."
+ },
+ {
+  "text": "die Hand",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "diː hˈant."
+ },
+ {
+  "text": "nett",
+  "language": "de",
+  "reason": "short",
+  "old": 0.42,
+  "paired": false,
+  "phonemes": "nˈɛt."
+ },
+ {
+  "text": "der Liter",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "dɛɾ lˈiːtɜ."
+ },
+ {
+  "text": "das Gramm",
+  "language": "de",
+  "reason": "short",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "das ɡrˈam."
+ },
+ {
+  "text": "der Platz",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "dɛɾ plˈats."
+ },
+ {
+  "text": "die Gasse",
+  "language": "de",
+  "reason": "short",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "diː ɡˈasə."
+ },
+ {
+  "text": "drinnen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "drˈɪnən."
+ },
+ {
+  "text": "der Ball",
+  "language": "de",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "dɛɾ bˈal."
+ },
+ {
+  "text": "das Lied",
+  "language": "de",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "das lˈiːt."
+ },
+ {
+  "text": "lachen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "lˈaxən."
+ },
+ {
+  "text": "teilen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "tˈaɪlən."
+ },
+ {
+  "text": "satt",
+  "language": "de",
+  "reason": "short",
+  "old": 0.42,
+  "paired": false,
+  "phonemes": "zˈat."
+ },
+ {
+  "text": "der Kamm",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "dɛɾ kˈam."
+ },
+ {
+  "text": "das Shampoo",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "das ʃˈampu."
+ },
+ {
+  "text": "der Föhn",
+  "language": "de",
+  "reason": "short",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "dɛɾ fˈøːn."
+ },
+ {
+  "text": "der Wecker",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "dɛɾ vˈɛkɜ."
+ },
+ {
+  "text": "der Quark",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "dɛɾ kvˈaɾk."
+ },
+ {
+  "text": "der Lachs",
+  "language": "de",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "dɛɾ lˈaks."
+ },
+ {
+  "text": "bar",
+  "language": "de",
+  "reason": "short",
+  "old": 0.36,
+  "paired": true,
+  "phonemes": "bˈaːɐ."
+ },
+ {
+  "text": "die Rücksendung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.74,
+  "paired": false,
+  "phonemes": "diː rˈʏkzˌɛndʊŋ."
+ },
+ {
+  "text": "sodass",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "zoːdˌas."
+ },
+ {
+  "text": "der Mietvertrag",
+  "language": "de",
+  "reason": "density",
+  "old": 0.8,
+  "paired": false,
+  "phonemes": "dɛɾ mˈiːtfɛɾtrˌɑːk."
+ },
+ {
+  "text": "der Ersatzschlüssel",
+  "language": "de",
+  "reason": "density",
+  "old": 0.96,
+  "paired": false,
+  "phonemes": "dɛɾ ɛɾzˈatsʃlʏsəl."
+ },
+ {
+  "text": "die Warteliste",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.84,
+  "paired": false,
+  "phonemes": "diː vˌaɾtəlˈɪstə."
+ },
+ {
+  "text": "der Sperrmüll",
+  "language": "de",
+  "reason": "density",
+  "old": 0.7,
+  "paired": false,
+  "phonemes": "dɛɾ ʃpˈɛɾmʏl."
+ },
+ {
+  "text": "der Knopf",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "dɛɾ knˈɔpf."
+ },
+ {
+  "text": "die Sandale",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.7,
+  "paired": false,
+  "phonemes": "diː zandˈaːlə."
+ },
+ {
+  "text": "der Turnschuh",
+  "language": "de",
+  "reason": "density",
+  "old": 0.7,
+  "paired": false,
+  "phonemes": "dɛɾ tˈʊɐnʃuː."
+ },
+ {
+  "text": "der Reißverschluss",
+  "language": "de",
+  "reason": "density",
+  "old": 0.98,
+  "paired": false,
+  "phonemes": "dɛɾ rˈaɪsfɜʃlˌʊs."
+ },
+ {
+  "text": "dünn",
+  "language": "de",
+  "reason": "short",
+  "old": 0.34,
+  "paired": true,
+  "phonemes": "dˈʏn."
+ },
+ {
+  "text": "die Sonnenbrille",
+  "language": "de",
+  "reason": "density",
+  "old": 0.86,
+  "paired": false,
+  "phonemes": "diː zˈɔnənbrˌɪlə."
+ },
+ {
+  "text": "der Ring",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "dɛɾ rˈɪŋ."
+ },
+ {
+  "text": "der Turm",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "dɛɾ tˈʊɐm."
+ },
+ {
+  "text": "kaum",
+  "language": "de",
+  "reason": "short",
+  "old": 0.4,
+  "paired": false,
+  "phonemes": "kˈaʊm."
+ },
+ {
+  "text": "der Schneemann",
+  "language": "de",
+  "reason": "density",
+  "old": 0.74,
+  "paired": false,
+  "phonemes": "dɛɾ ʃnˈeːman."
+ },
+ {
+  "text": "klar",
+  "language": "de",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "klˈɑːɾ."
+ },
+ {
+  "text": "wandern",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "vˈandɜn."
+ },
+ {
+  "text": "der Hügel",
+  "language": "de",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "dɛɾ hˈyːɡəl."
+ },
+ {
+  "text": "malen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.4,
+  "paired": false,
+  "phonemes": "mˈɑːlən."
+ },
+ {
+  "text": "das Schwimmbad",
+  "language": "de",
+  "reason": "density",
+  "old": 0.74,
+  "paired": false,
+  "phonemes": "das ʃvˈɪmbɑːt."
+ },
+ {
+  "text": "Hunger haben",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.7,
+  "paired": false,
+  "phonemes": "hˈʊŋɜ hˈɑːbən."
+ },
+ {
+  "text": "Wie bitte?",
+  "language": "de",
+  "reason": "phrase",
+  "old": 0.58,
+  "paired": true,
+  "phonemes": "viː bˈɪtə?"
+ },
+ {
+  "text": "da",
+  "language": "de",
+  "reason": "short",
+  "old": 0.28,
+  "paired": false,
+  "phonemes": "dˈɑː."
+ },
+ {
+  "text": "zwischen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "tsvˈɪʃən."
+ },
+ {
+  "text": "für",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "fˈyːɐ."
+ },
+ {
+  "text": "durch",
+  "language": "de",
+  "reason": "short",
+  "old": 0.38,
+  "paired": false,
+  "phonemes": "dˈʊɐç."
+ },
+ {
+  "text": "unter",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "ˈʊntɜ."
+ },
+ {
+  "text": "an",
+  "language": "de",
+  "reason": "short",
+  "old": 0.42,
+  "paired": false,
+  "phonemes": "ˈan."
+ },
+ {
+  "text": "vor",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "fˈoːɐ."
+ },
+ {
+  "text": "hoch",
+  "language": "de",
+  "reason": "short",
+  "old": 0.42,
+  "paired": false,
+  "phonemes": "hˈoːx.",
+  "careful": true
+ },
+ {
+  "text": "lieb",
+  "language": "de",
+  "reason": "short",
+  "old": 0.4,
+  "paired": false,
+  "phonemes": "lˈiːp."
+ },
+ {
+  "text": "die Schüssel",
+  "language": "de",
+  "reason": "short",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "diː ʃˈʏsəl."
+ },
+ {
+  "text": "die Kanne",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "diː kˈanə."
+ },
+ {
+  "text": "der Mais",
+  "language": "de",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "dɛɾ mˈaɪs."
+ },
+ {
+  "text": "die Freundschaft",
+  "language": "de",
+  "reason": "density",
+  "old": 0.88,
+  "paired": false,
+  "phonemes": "diː frˈɔøndʃaft."
+ },
+ {
+  "text": "der Witz",
+  "language": "de",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "dɛɾ vˈɪts."
+ },
+ {
+  "text": "die Überraschung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.86,
+  "paired": false,
+  "phonemes": "diː ˌyːbɜrˈaʃʊŋ."
+ },
+ {
+  "text": "die Erinnerung",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.9,
+  "paired": false,
+  "phonemes": "diː ɛɾˈɪnərˌʊŋ."
+ },
+ {
+  "text": "der Schaffner",
+  "language": "de",
+  "reason": "density",
+  "old": 0.68,
+  "paired": false,
+  "phonemes": "dɛɾ ʃˈafnɜ."
+ },
+ {
+  "text": "der Gang",
+  "language": "de",
+  "reason": "short",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "dɛɾ ɡˈaŋ."
+ },
+ {
+  "text": "der Radweg",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "dɛɾ rˈaːtvˌeːk."
+ },
+ {
+  "text": "der Vermieter",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.72,
+  "paired": false,
+  "phonemes": "dɛɾ fɛɾmˈiːtɜ."
+ },
+ {
+  "text": "die Übergabe",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.78,
+  "paired": false,
+  "phonemes": "diː ˌyːbɜɡˈɑːbə."
+ },
+ {
+  "text": "der Mitbewohner",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.86,
+  "paired": false,
+  "phonemes": "dɛɾ mˈɪtbəvˌoːnɜ."
+ },
+ {
+  "text": "der Kinderwagen",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.86,
+  "paired": false,
+  "phonemes": "dɛɾ kˈɪndɜvˌɑːɡən."
+ },
+ {
+  "text": "die Glühbirne",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.72,
+  "paired": false,
+  "phonemes": "diː ɡlˈyːbɪɾnə."
+ },
+ {
+  "text": "lüften",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "lˈʏftən."
+ },
+ {
+  "text": "das Schloss",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "das ʃlˈɔs."
+ },
+ {
+  "text": "der Fuß",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "dɛɾ fˈuːs."
+ },
+ {
+  "text": "geschwollen",
+  "language": "de",
+  "reason": "density",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "ɡəʃvˈɔlən."
+ },
+ {
+  "text": "der Finger",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "dɛɾ fˈɪŋɜ."
+ },
+ {
+  "text": "der Mund",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "dɛɾ mˈʊnt."
+ },
+ {
+  "text": "die Stirn",
+  "language": "de",
+  "reason": "short",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "diː ʃtˈɪɾn."
+ },
+ {
+  "text": "kühl",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "kˈyːl."
+ },
+ {
+  "text": "die Halsschmerzen",
+  "language": "de",
+  "reason": "density",
+  "old": 0.9,
+  "paired": false,
+  "phonemes": "diː hˈalsçmɜtsən."
+ },
+ {
+  "text": "dass",
+  "language": "de",
+  "reason": "short",
+  "old": 0.34,
+  "paired": false,
+  "phonemes": "dˈas."
+ },
+ {
+  "text": "wenn",
+  "language": "de",
+  "reason": "short",
+  "old": 0.36,
+  "paired": false,
+  "phonemes": "vˈɛn."
+ },
+ {
+  "text": "seit",
+  "language": "de",
+  "reason": "short",
+  "old": 0.4,
+  "paired": false,
+  "phonemes": "zaɪt."
+ },
+ {
+  "text": "entlang",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "ɛntlˈaŋ."
+ },
+ {
+  "text": "behalten",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "bəhˈaltən."
+ },
+ {
+  "text": "die Wäsche",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "diː vˈɛʃə."
+ },
+ {
+  "text": "das Waschmittel",
+  "language": "de",
+  "reason": "density",
+  "old": 0.8,
+  "paired": false,
+  "phonemes": "das vˈaʃmˌɪtəl."
+ },
+ {
+  "text": "der Ärmel",
+  "language": "de",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "dɛɾ ˈɛɾməl."
+ },
+ {
+  "text": "die Wolle",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "diː vˈɔlə."
+ },
+ {
+  "text": "der Stoff",
+  "language": "de",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "dɛɾ ʃtˈɔf."
+ },
+ {
+  "text": "nähen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "nˈɛːən."
+ },
+ {
+  "text": "passen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "pˈasən."
+ },
+ {
+  "text": "nass",
+  "language": "de",
+  "reason": "short",
+  "old": 0.34,
+  "paired": false,
+  "phonemes": "nˈas."
+ },
+ {
+  "text": "trocken",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "trˈɔkən."
+ },
+ {
+  "text": "der Empfänger",
+  "language": "de",
+  "reason": "density",
+  "old": 0.68,
+  "paired": false,
+  "phonemes": "dɛɾ ɛmpfˈɛŋɜ."
+ },
+ {
+  "text": "die Waage",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "diː vˈɑːɡə."
+ },
+ {
+  "text": "verschicken",
+  "language": "de",
+  "reason": "density",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "fɛɾʃˈɪkən."
+ },
+ {
+  "text": "das Becken",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "das bˈɛkən."
+ },
+ {
+  "text": "die Schwimmbrille",
+  "language": "de",
+  "reason": "density",
+  "old": 0.78,
+  "paired": false,
+  "phonemes": "diː ʃvˈɪmbrɪlə."
+ },
+ {
+  "text": "der Bademantel",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.84,
+  "paired": false,
+  "phonemes": "dɛɾ bˈɑdeːmˌantəl."
+ },
+ {
+  "text": "die Rutsche",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "diː rˈʊtʃə."
+ },
+ {
+  "text": "tauchen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "tˈaʊxən."
+ },
+ {
+  "text": "flach",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "flˈax."
+ },
+ {
+  "text": "der Lenker",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "dɛɾ lˈɛŋkɜ."
+ },
+ {
+  "text": "platt",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "plˈat."
+ },
+ {
+  "text": "der Anhänger",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.72,
+  "paired": false,
+  "phonemes": "dɛɾ ˈanhˌɛŋɜ."
+ },
+ {
+  "text": "der Teig",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "dɛɾ tˈaɪk."
+ },
+ {
+  "text": "das Sieb",
+  "language": "de",
+  "reason": "short",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "das zˈiːp."
+ },
+ {
+  "text": "braten",
+  "language": "de",
+  "reason": "short",
+  "old": 0.42,
+  "paired": false,
+  "phonemes": "brˈɑːtən."
+ },
+ {
+  "text": "die Freiwillige",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.88,
+  "paired": false,
+  "phonemes": "diː frˈaɪvɪlˌɪɡə."
+ },
+ {
+  "text": "die Anwohnerin",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.9,
+  "paired": false,
+  "phonemes": "diː ˈanvˌoːnərˌɪn."
+ },
+ {
+  "text": "die Nachverdichtung",
+  "language": "de",
+  "reason": "density",
+  "old": 1.0,
+  "paired": false,
+  "phonemes": "diː nˈaxfɜdˌɪçtʊŋ."
+ },
+ {
+  "text": "die Nebenwirkung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.88,
+  "paired": false,
+  "phonemes": "diː nˈeːbənvˌɪɾkʊŋ."
+ },
+ {
+  "text": "die Recherche",
+  "language": "de",
+  "reason": "density",
+  "old": 0.7,
+  "paired": false,
+  "phonemes": "diː reʃˈɛɾʃə."
+ },
+ {
+  "text": "nahelegen",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.66,
+  "paired": false,
+  "phonemes": "nˌɑːəlˈeːɡən."
+ },
+ {
+  "text": "wahrnehmbar",
+  "language": "de",
+  "reason": "phrase",
+  "old": 0.54,
+  "paired": true,
+  "phonemes": "vˈaːɾneːmbˌaːɾ."
+ },
+ {
+  "text": "der Vermerk",
+  "language": "de",
+  "reason": "short",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "dɛɾ fɛɾmˈɛɾk."
+ },
+ {
+  "text": "der Warenkorb",
+  "language": "de",
+  "reason": "density",
+  "old": 0.68,
+  "paired": false,
+  "phonemes": "dɛɾ vˈaːɾənkˌɔɾp."
+ },
+ {
+  "text": "Bis wann?",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "bɪs vˈan?"
+ },
+ {
+  "text": "die Beilage",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.7,
+  "paired": false,
+  "phonemes": "diː bˈaɪlɑːɡə."
+ },
+ {
+  "text": "die Schlange",
+  "language": "de",
+  "reason": "density",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "diː ʃlˈaŋə."
+ },
+ {
+  "text": "die Länge",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "diː lˈɛŋə."
+ },
+ {
+  "text": "der Nachttisch",
+  "language": "de",
+  "reason": "density",
+  "old": 0.7,
+  "paired": false,
+  "phonemes": "dɛɾ nˈaxttˌɪʃ."
+ },
+ {
+  "text": "die Garderobe",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.86,
+  "paired": false,
+  "phonemes": "diː ɡˈaɾdeːrˌoːbə."
+ },
+ {
+  "text": "die Ablage",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.7,
+  "paired": false,
+  "phonemes": "diː ˈaplˌɑːɡə."
+ },
+ {
+  "text": "die Schachtel",
+  "language": "de",
+  "reason": "density",
+  "old": 0.66,
+  "paired": false,
+  "phonemes": "diː ʃˈaxtəl."
+ },
+ {
+  "text": "die Entscheidung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.84,
+  "paired": false,
+  "phonemes": "diː ɛntʃˈaɪdʊŋ."
+ },
+ {
+  "text": "der Schein",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "dɛɾ ʃˈaɪn."
+ },
+ {
+  "text": "der Laden",
+  "language": "de",
+  "reason": "short",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "dɛɾ lˈɑːdən."
+ },
+ {
+  "text": "der Markt",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "dɛɾ mˈaɾkt."
+ },
+ {
+  "text": "das Stück",
+  "language": "de",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "das ʃtˈʏk."
+ },
+ {
+  "text": "der Zucker",
+  "language": "de",
+  "reason": "short",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "dɛɾ tsˈʊkɜ."
+ },
+ {
+  "text": "der Pfeffer",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "dɛɾ pfˈɛfɜ."
+ },
+ {
+  "text": "der Baum",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "dɛɾ bˈaʊm."
+ },
+ {
+  "text": "der Wald",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "dɛɾ vˈalt."
+ },
+ {
+  "text": "der Fluss",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "dɛɾ flˈʊs."
+ },
+ {
+  "text": "der Strand",
+  "language": "de",
+  "reason": "short",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "dɛɾ ʃtrˈant."
+ },
+ {
+  "text": "der Berg",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "dɛɾ bˈɛɾk."
+ },
+ {
+  "text": "der Himmel",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "dɛɾ hˈɪməl."
+ },
+ {
+  "text": "der Stern",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "dɛɾ ʃtˈɛɾn."
+ },
+ {
+  "text": "die Erde",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "diː ˈeːɐdə."
+ },
+ {
+  "text": "die Luft",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "diː lˈʊft."
+ },
+ {
+  "text": "der Hund",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "dɛɾ hˈʊnt."
+ },
+ {
+  "text": "die Kuh",
+  "language": "de",
+  "reason": "short",
+  "old": 0.4,
+  "paired": false,
+  "phonemes": "diː kˈuː."
+ },
+ {
+  "text": "der Satz",
+  "language": "de",
+  "reason": "short",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "dɛɾ zˈats."
+ },
+ {
+  "text": "die Tafel",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "diː tˈaːfəl."
+ },
+ {
+  "text": "der Radiergummi",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.84,
+  "paired": false,
+  "phonemes": "dɛɾ rˌɑdiːɾɡˈʊmiː."
+ },
+ {
+  "text": "der Nachtisch",
+  "language": "de",
+  "reason": "density",
+  "old": 0.7,
+  "paired": false,
+  "phonemes": "dɛɾ nˈaːxtˌɪʃ."
+ },
+ {
+  "text": "die Pflaume",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "diː pflˈaʊmə."
+ },
+ {
+  "text": "der Krug",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "dɛɾ krˈuːk."
+ },
+ {
+  "text": "die Schale",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "diː ʃˈɑːlə."
+ },
+ {
+  "text": "der Ketchup",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "dɛɾ kˈɛtʃʊp."
+ },
+ {
+  "text": "die Linse",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "diː lˈɪnzə."
+ },
+ {
+  "text": "weich",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "vˈaɪç."
+ },
+ {
+  "text": "sauer",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "zˈaʊɜ."
+ },
+ {
+  "text": "der Neffe",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "dɛɾ nˈɛfə."
+ },
+ {
+  "text": "die Lerngruppe",
+  "language": "de",
+  "reason": "density",
+  "old": 0.76,
+  "paired": false,
+  "phonemes": "diː lˈɛɾŋɡrʊpə."
+ },
+ {
+  "text": "die Überweisung",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.9,
+  "paired": false,
+  "phonemes": "diː ˌyːbɜvˈaɪzʊŋ."
+ },
+ {
+  "text": "die Rate",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "diː rˈɑːtə."
+ },
+ {
+  "text": "die Eile",
+  "language": "de",
+  "reason": "short",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "diː ˈaɪlə."
+ },
+ {
+  "text": "die Verständigung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.94,
+  "paired": false,
+  "phonemes": "diː fɛɾʃtˈɛndɪɡˌʊŋ."
+ },
+ {
+  "text": "die Sprachbarriere",
+  "language": "de",
+  "reason": "density",
+  "old": 0.94,
+  "paired": false,
+  "phonemes": "diː ʃprˌɑːxbarɪʲˈeːrə."
+ },
+ {
+  "text": "die Gleichstellung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.84,
+  "paired": false,
+  "phonemes": "diː ɡlˈaɪçʃtɛlˌʊŋ."
+ },
+ {
+  "text": "die Anerkennung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.82,
+  "paired": false,
+  "phonemes": "diː ˈanɛɾkˌɛnʊŋ."
+ },
+ {
+  "text": "die Wiederverwendung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.98,
+  "paired": false,
+  "phonemes": "diː viːdɜfɛɾvˈɛndʊŋ."
+ },
+ {
+  "text": "der Stromverbrauch",
+  "language": "de",
+  "reason": "density",
+  "old": 0.96,
+  "paired": false,
+  "phonemes": "dɛɾ ʃtrˈɔmfɜbrˌaʊx."
+ },
+ {
+  "text": "die Herstellung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.8,
+  "paired": false,
+  "phonemes": "diː hˈɛɾʃtɛlˌʊŋ."
+ },
+ {
+  "text": "die Beförderung",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.88,
+  "paired": false,
+  "phonemes": "diː bəfˈœɾdərˌʊŋ."
+ },
+ {
+  "text": "die Quellenangabe",
+  "language": "de",
+  "reason": "pace",
+  "old": 1.0,
+  "paired": false,
+  "phonemes": "diː kvˈɛlənˌaŋɑːbə."
+ },
+ {
+  "text": "lieben",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "lˈiːbən."
+ },
+ {
+  "text": "das Abendessen",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.84,
+  "paired": false,
+  "phonemes": "das ˈɑːbəndˌɛsən."
+ },
+ {
+  "text": "klein",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "klˈaɪn."
+ },
+ {
+  "text": "alt",
+  "language": "de",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "ˈalt."
+ },
+ {
+  "text": "warm",
+  "language": "de",
+  "reason": "short",
+  "old": 0.42,
+  "paired": false,
+  "phonemes": "vˈaɾm."
+ },
+ {
+  "text": "kalt",
+  "language": "de",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "kˈalt."
+ },
+ {
+  "text": "teuer",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "tˈɔʏɜ."
+ },
+ {
+  "text": "weiß",
+  "language": "de",
+  "reason": "short",
+  "old": 0.38,
+  "paired": false,
+  "phonemes": "vˈaɪs."
+ },
+ {
+  "text": "der Tag",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "dɛɾ tˈɑːk."
+ },
+ {
+  "text": "Ich suche",
+  "language": "de",
+  "reason": "short",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "ɪç zˈuːxə."
+ },
+ {
+  "text": "die Tante",
+  "language": "de",
+  "reason": "short",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "diː tˈantə."
+ },
+ {
+  "text": "der Gast",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "dɛɾ ɡˈast."
+ },
+ {
+  "text": "der Lehrer",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "dɛɾ lˈeːrɜ."
+ },
+ {
+  "text": "der Schüler",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "dɛɾ ʃˈyːlɜ."
+ },
+ {
+  "text": "der Herd",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "dɛɾ hˈeːɾt."
+ },
+ {
+  "text": "der Ofen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "dɛɾ ˈoːfən."
+ },
+ {
+  "text": "der Teller",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "dɛɾ tˈɛlɜ."
+ },
+ {
+  "text": "die Tasse",
+  "language": "de",
+  "reason": "short",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "diː tˈasə."
+ },
+ {
+  "text": "die Gabel",
+  "language": "de",
+  "reason": "short",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "diː ɡˈɑːbəl."
+ },
+ {
+  "text": "der Topf",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "dɛɾ tˈɔpf."
+ },
+ {
+  "text": "die Seife",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "diː zˈaɪfə."
+ },
+ {
+  "text": "die Wand",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "diː vˈant."
+ },
+ {
+  "text": "die Treppe",
+  "language": "de",
+  "reason": "short",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "diː trˈɛpə."
+ },
+ {
+  "text": "die Garage",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.66,
+  "paired": false,
+  "phonemes": "diː ɡarˈɑʒə."
+ },
+ {
+  "text": "der Rock",
+  "language": "de",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "dɛɾ rˈɔk."
+ },
+ {
+  "text": "der Mantel",
+  "language": "de",
+  "reason": "short",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "dɛɾ mˈantəl."
+ },
+ {
+  "text": "der Schuh",
+  "language": "de",
+  "reason": "short",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "dɛɾ ʃˈuː."
+ },
+ {
+  "text": "die Socke",
+  "language": "de",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "diː zˈɔkə."
+ },
+ {
+  "text": "der Hut",
+  "language": "de",
+  "reason": "short",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "dɛɾ hˈuːt."
+ },
+ {
+  "text": "der Handschuh",
+  "language": "de",
+  "reason": "short",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "dɛɾ hˈantʃˌuː."
+ },
+ {
+  "text": "Gern geschehen.",
+  "language": "de",
+  "reason": "phrase",
+  "old": 0.86,
+  "paired": true,
+  "phonemes": "ɡˈɛɾn ɡəʃˈeːən."
+ },
+ {
+  "text": "die Reise",
+  "language": "de",
+  "reason": "short",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "diː rˈaɪzə."
+ },
+ {
+  "text": "der Koffer",
+  "language": "de",
+  "reason": "short",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "dɛɾ kˈɔfɜ."
+ },
+ {
+  "text": "die Nachricht",
+  "language": "de",
+  "reason": "density",
+  "old": 0.68,
+  "paired": false,
+  "phonemes": "diː nˈaːxrɪçt."
+ },
+ {
+  "text": "der Bildschirm",
+  "language": "de",
+  "reason": "density",
+  "old": 0.68,
+  "paired": false,
+  "phonemes": "dɛɾ bˈɪltʃɪɾm."
+ },
+ {
+  "text": "wahrscheinlich",
+  "language": "de",
+  "reason": "density",
+  "old": 0.76,
+  "paired": false,
+  "phonemes": "vɑːɾʃˈaɪnlɪç."
+ },
+ {
+  "text": "unterschiedlich",
+  "language": "de",
+  "reason": "density",
+  "old": 0.88,
+  "paired": false,
+  "phonemes": "ˌʊntɜʃˈiːtlɪç."
+ },
+ {
+  "text": "die Bahn",
+  "language": "de",
+  "reason": "short",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "diː bˈɑːn."
+ },
+ {
+  "text": "ninety",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "nˈaɪnti."
+ },
+ {
+  "text": "to live",
+  "language": "en",
+  "reason": "short",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "tə lˈɪv."
+ },
+ {
+  "text": "we",
+  "language": "en",
+  "reason": "short",
+  "old": 0.26,
+  "paired": false,
+  "phonemes": ", wiː.",
+  "careful": true
+ },
+ {
+  "text": "to have",
+  "language": "en",
+  "reason": "short",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "tə hˈæv."
+ },
+ {
+  "text": "who",
+  "language": "en",
+  "reason": "short",
+  "old": 0.22,
+  "paired": true,
+  "phonemes": ", hˈuː."
+ },
+ {
+  "text": "where",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": true,
+  "phonemes": "wˈɛɹ."
+ },
+ {
+  "text": "when",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": false,
+  "phonemes": ", wˌɛn."
+ },
+ {
+  "text": "why",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": false,
+  "phonemes": ", wˈaɪ."
+ },
+ {
+  "text": "not",
+  "language": "en",
+  "reason": "short",
+  "old": 0.32,
+  "paired": true,
+  "phonemes": "nˈɑːt."
+ },
+ {
+  "text": "my",
+  "language": "en",
+  "reason": "short",
+  "old": 0.32,
+  "paired": false,
+  "phonemes": ", mˈaɪ."
+ },
+ {
+  "text": "I",
+  "language": "en",
+  "reason": "short",
+  "old": 0.26,
+  "paired": false,
+  "phonemes": ", ˈaɪ."
+ },
+ {
+  "text": "one",
+  "language": "en",
+  "reason": "short",
+  "old": 0.24,
+  "paired": false,
+  "phonemes": "wˌʌn.",
+  "careful": true
+ },
+ {
+  "text": "four",
+  "language": "en",
+  "reason": "short",
+  "old": 0.34,
+  "paired": false,
+  "phonemes": "fˈɔːɹ."
+ },
+ {
+  "text": "eight",
+  "language": "en",
+  "reason": "short",
+  "old": 0.28,
+  "paired": true,
+  "phonemes": "ˈeɪt."
+ },
+ {
+  "text": "to help",
+  "language": "en",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "tə hˈɛlp."
+ },
+ {
+  "text": "to",
+  "language": "en",
+  "reason": "short",
+  "old": 0.34,
+  "paired": false,
+  "phonemes": "tuː."
+ },
+ {
+  "text": "bed",
+  "language": "en",
+  "reason": "short",
+  "old": 0.24,
+  "paired": true,
+  "phonemes": ", bˈɛd.",
+  "careful": true
+ },
+ {
+  "text": "cough",
+  "language": "en",
+  "reason": "short",
+  "old": 0.34,
+  "paired": false,
+  "phonemes": ", kˈɔf."
+ },
+ {
+  "text": "family",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "fˈæmɪli.",
+  "careful": true
+ },
+ {
+  "text": "tea",
+  "language": "en",
+  "reason": "short",
+  "old": 0.24,
+  "paired": true,
+  "phonemes": ", tˈiː."
+ },
+ {
+  "text": "egg",
+  "language": "en",
+  "reason": "short",
+  "old": 0.28,
+  "paired": false,
+  "phonemes": "ˈɛɡ."
+ },
+ {
+  "text": "milk",
+  "language": "en",
+  "reason": "short",
+  "old": 0.34,
+  "paired": false,
+  "phonemes": "mˈɪlk."
+ },
+ {
+  "text": "without",
+  "language": "en",
+  "reason": "density",
+  "old": 0.4,
+  "paired": false,
+  "phonemes": "wɪðˈaʊt."
+ },
+ {
+  "text": "unfortunately",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.92,
+  "paired": false,
+  "phonemes": "ʌnfˈɔːɹtʃənətli."
+ },
+ {
+  "text": "hour",
+  "language": "en",
+  "reason": "short",
+  "old": 0.34,
+  "paired": true,
+  "phonemes": ", ˈaʊɚ."
+ },
+ {
+  "text": "late",
+  "language": "en",
+  "reason": "short",
+  "old": 0.34,
+  "paired": false,
+  "phonemes": "lˈeɪt."
+ },
+ {
+  "text": "month",
+  "language": "en",
+  "reason": "short",
+  "old": 0.24,
+  "paired": false,
+  "phonemes": "mˈʌnθ.",
+  "careful": true
+ },
+ {
+  "text": "year",
+  "language": "en",
+  "reason": "short",
+  "old": 0.3,
+  "paired": true,
+  "phonemes": "jˈɪɹ."
+ },
+ {
+  "text": "committee",
+  "language": "en",
+  "reason": "density",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "kəmˈɪɾi."
+ },
+ {
+  "text": "different",
+  "language": "en",
+  "reason": "density",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "dˈɪfɹənt."
+ },
+ {
+  "text": "bill",
+  "language": "en",
+  "reason": "short",
+  "old": 0.28,
+  "paired": true,
+  "phonemes": ", bˈɪl."
+ },
+ {
+  "text": "path",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": true,
+  "phonemes": ", pˈæθ."
+ },
+ {
+  "text": "additional",
+  "language": "en",
+  "reason": "density",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "ɐdˈɪʃənəl."
+ },
+ {
+  "text": "informative",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.76,
+  "paired": false,
+  "phonemes": "ɪnfˈɔːɹmətˌɪv."
+ },
+ {
+  "text": "partial delivery",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.92,
+  "paired": false,
+  "phonemes": "pˈɑːɹʃəl dᵻlˈɪvɚɹi."
+ },
+ {
+  "text": "both",
+  "language": "en",
+  "reason": "short",
+  "old": 0.32,
+  "paired": true,
+  "phonemes": ", bˈoʊθ."
+ },
+ {
+  "text": "medicine",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "mˈɛdəsən."
+ },
+ {
+  "text": "hobby",
+  "language": "en",
+  "reason": "short",
+  "old": 0.24,
+  "paired": true,
+  "phonemes": "hˈɑːbi."
+ },
+ {
+  "text": "name",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": true,
+  "phonemes": "nˈeɪm."
+ },
+ {
+  "text": "he",
+  "language": "en",
+  "reason": "short",
+  "old": 0.24,
+  "paired": false,
+  "phonemes": ", hiː.",
+  "careful": true
+ },
+ {
+  "text": "awake",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "ɐwˈeɪk."
+ },
+ {
+  "text": "phone number",
+  "language": "en",
+  "reason": "density",
+  "old": 0.66,
+  "paired": false,
+  "phonemes": "fˈoʊn nˈʌmbɚ."
+ },
+ {
+  "text": "key",
+  "language": "en",
+  "reason": "short",
+  "old": 0.3,
+  "paired": false,
+  "phonemes": ", kˈiː."
+ },
+ {
+  "text": "bag",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": false,
+  "phonemes": ", bˈæɡ."
+ },
+ {
+  "text": "door",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": true,
+  "phonemes": "dˈɔːɹ."
+ },
+ {
+  "text": "to cook",
+  "language": "en",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "tə kˈʊk."
+ },
+ {
+  "text": "to need",
+  "language": "en",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "tə nˈiːd."
+ },
+ {
+  "text": "to reschedule",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.78,
+  "paired": false,
+  "phonemes": "tə ɹᵻskˈɛdʒuːl."
+ },
+ {
+  "text": "to examine",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.74,
+  "paired": false,
+  "phonemes": "tʊ ɛɡzˈæmɪn."
+ },
+ {
+  "text": "lid",
+  "language": "en",
+  "reason": "short",
+  "old": 0.34,
+  "paired": false,
+  "phonemes": ", lˈɪd."
+ },
+ {
+  "text": "nut",
+  "language": "en",
+  "reason": "short",
+  "old": 0.28,
+  "paired": false,
+  "phonemes": "nˈʌt."
+ },
+ {
+  "text": "hot",
+  "language": "en",
+  "reason": "short",
+  "old": 0.28,
+  "paired": true,
+  "phonemes": "hˈɑːt."
+ },
+ {
+  "text": "to bake",
+  "language": "en",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "tə bˈeɪk."
+ },
+ {
+  "text": "multicoloured",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.8,
+  "paired": false,
+  "phonemes": "mˌʌltɪkˈʌlɚd."
+ },
+ {
+  "text": "then",
+  "language": "en",
+  "reason": "short",
+  "old": 0.3,
+  "paired": false,
+  "phonemes": "ðˈɛn.",
+  "careful": true
+ },
+ {
+  "text": "hair",
+  "language": "en",
+  "reason": "short",
+  "old": 0.34,
+  "paired": true,
+  "phonemes": "hˈɛɹ."
+ },
+ {
+  "text": "hand",
+  "language": "en",
+  "reason": "short",
+  "old": 0.34,
+  "paired": false,
+  "phonemes": "hˈænd."
+ },
+ {
+  "text": "young",
+  "language": "en",
+  "reason": "short",
+  "old": 0.22,
+  "paired": false,
+  "phonemes": "jˈʌŋ."
+ },
+ {
+  "text": "approximately",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.94,
+  "paired": false,
+  "phonemes": "ɐpɹˈɑːksɪmətli."
+ },
+ {
+  "text": "ball",
+  "language": "en",
+  "reason": "short",
+  "old": 0.26,
+  "paired": true,
+  "phonemes": ", bˈɔːl."
+ },
+ {
+  "text": "to meet",
+  "language": "en",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "tə mˈiːt."
+ },
+ {
+  "text": "thick",
+  "language": "en",
+  "reason": "short",
+  "old": 0.16,
+  "paired": false,
+  "phonemes": "θˈɪk."
+ },
+ {
+  "text": "thin",
+  "language": "en",
+  "reason": "short",
+  "old": 0.32,
+  "paired": false,
+  "phonemes": ", θˈɪn."
+ },
+ {
+  "text": "pink",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": false,
+  "phonemes": "pˈɪŋk."
+ },
+ {
+  "text": "barely",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "bˈɛɹli."
+ },
+ {
+  "text": "to hike",
+  "language": "en",
+  "reason": "short",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "tə hˈaɪk."
+ },
+ {
+  "text": "or",
+  "language": "en",
+  "reason": "short",
+  "old": 0.26,
+  "paired": false,
+  "phonemes": "ɔːɹ.",
+  "careful": true
+ },
+ {
+  "text": "but",
+  "language": "en",
+  "reason": "short",
+  "old": 0.22,
+  "paired": true,
+  "phonemes": ", bˌʌt."
+ },
+ {
+  "text": "there",
+  "language": "en",
+  "reason": "short",
+  "old": 0.32,
+  "paired": false,
+  "phonemes": "ðˈɛɹ.",
+  "careful": true
+ },
+ {
+  "text": "for",
+  "language": "en",
+  "reason": "short",
+  "old": 0.16,
+  "paired": true,
+  "phonemes": ", fɔːɹ."
+ },
+ {
+  "text": "all",
+  "language": "en",
+  "reason": "short",
+  "old": 0.24,
+  "paired": false,
+  "phonemes": "ˈɔːl.",
+  "careful": true
+ },
+ {
+  "text": "low",
+  "language": "en",
+  "reason": "short",
+  "old": 0.28,
+  "paired": false,
+  "phonemes": ", lˈoʊ."
+ },
+ {
+  "text": "long",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": false,
+  "phonemes": ", lˈɔŋ."
+ },
+ {
+  "text": "ready",
+  "language": "en",
+  "reason": "short",
+  "old": 0.34,
+  "paired": false,
+  "phonemes": "ɹˈɛdi."
+ },
+ {
+  "text": "sad",
+  "language": "en",
+  "reason": "short",
+  "old": 0.34,
+  "paired": false,
+  "phonemes": "sˈæd."
+ },
+ {
+  "text": "to look",
+  "language": "en",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "tə lˈʊk."
+ },
+ {
+  "text": "bowl",
+  "language": "en",
+  "reason": "short",
+  "old": 0.28,
+  "paired": false,
+  "phonemes": ", bˈoʊl."
+ },
+ {
+  "text": "to determine",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.72,
+  "paired": false,
+  "phonemes": "tə dɪtˈɜːmɪn."
+ },
+ {
+  "text": "to develop",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "tə dɪvˈɛləp."
+ },
+ {
+  "text": "fundamentally",
+  "language": "en",
+  "reason": "density",
+  "old": 0.78,
+  "paired": false,
+  "phonemes": "fˌʌndəmˈɛntəli."
+ },
+ {
+  "text": "therefore",
+  "language": "en",
+  "reason": "density",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "ðˈɛɹfɔːɹ."
+ },
+ {
+  "text": "although",
+  "language": "en",
+  "reason": "density",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "ɔːlðˈoʊ."
+ },
+ {
+  "text": "commitment",
+  "language": "en",
+  "reason": "density",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "kəmˈɪtmənt."
+ },
+ {
+  "text": "initiative",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.7,
+  "paired": false,
+  "phonemes": "ɪnˈɪʃiətˌɪv."
+ },
+ {
+  "text": "hat",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": true,
+  "phonemes": "hˈæt."
+ },
+ {
+  "text": "glove",
+  "language": "en",
+  "reason": "short",
+  "old": 0.28,
+  "paired": false,
+  "phonemes": "ɡlˈʌv."
+ },
+ {
+  "text": "belt",
+  "language": "en",
+  "reason": "short",
+  "old": 0.34,
+  "paired": true,
+  "phonemes": "bˈɛlt."
+ },
+ {
+  "text": "money",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": false,
+  "phonemes": "mˈʌni."
+ },
+ {
+  "text": "meat",
+  "language": "en",
+  "reason": "short",
+  "old": 0.32,
+  "paired": false,
+  "phonemes": "mˈiːt."
+ },
+ {
+  "text": "fish",
+  "language": "en",
+  "reason": "short",
+  "old": 0.2,
+  "paired": true,
+  "phonemes": ", fˈɪʃ."
+ },
+ {
+  "text": "oil",
+  "language": "en",
+  "reason": "short",
+  "old": 0.28,
+  "paired": false,
+  "phonemes": ", ˈɔɪl."
+ },
+ {
+  "text": "butter",
+  "language": "en",
+  "reason": "short",
+  "old": 0.34,
+  "paired": true,
+  "phonemes": ", bˈʌɾɚ."
+ },
+ {
+  "text": "honey",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": false,
+  "phonemes": "hˈʌni."
+ },
+ {
+  "text": "lemonade",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "lˌɛmənˈeɪd."
+ },
+ {
+  "text": "tip",
+  "language": "en",
+  "reason": "short",
+  "old": 0.28,
+  "paired": true,
+  "phonemes": ", tˈɪp."
+ },
+ {
+  "text": "tree",
+  "language": "en",
+  "reason": "short",
+  "old": 0.32,
+  "paired": false,
+  "phonemes": "tɹˈiː."
+ },
+ {
+  "text": "sea",
+  "language": "en",
+  "reason": "short",
+  "old": 0.26,
+  "paired": true,
+  "phonemes": ", sˈiː."
+ },
+ {
+  "text": "air",
+  "language": "en",
+  "reason": "short",
+  "old": 0.24,
+  "paired": false,
+  "phonemes": "ˈɛɹ."
+ },
+ {
+  "text": "dog",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": true,
+  "phonemes": "dˈɑːɡ."
+ },
+ {
+  "text": "cat",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": true,
+  "phonemes": ", kˈæt."
+ },
+ {
+  "text": "bird",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": true,
+  "phonemes": "bˈɜːd."
+ },
+ {
+  "text": "word",
+  "language": "en",
+  "reason": "short",
+  "old": 0.32,
+  "paired": true,
+  "phonemes": "wˈɜːd."
+ },
+ {
+  "text": "dictionary",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.64,
+  "paired": false,
+  "phonemes": "dˈɪkʃənˌɛɹi."
+ },
+ {
+  "text": "pea",
+  "language": "en",
+  "reason": "short",
+  "old": 0.32,
+  "paired": true,
+  "phonemes": ", pˈiː.",
+  "careful": true
+ },
+ {
+  "text": "filling",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": false,
+  "phonemes": "fˈɪlɪŋ."
+ },
+ {
+  "text": "availability",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.9,
+  "paired": false,
+  "phonemes": "ɐvˌeɪləbˈɪlᵻɾi."
+ },
+ {
+  "text": "ultimately",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.72,
+  "paired": false,
+  "phonemes": "ˈʌltᵻmətli."
+ },
+ {
+  "text": "to tolerate",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.78,
+  "paired": false,
+  "phonemes": "tə tˈɑːlɚɹˌeɪt."
+ },
+ {
+  "text": "feasibility",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.78,
+  "paired": false,
+  "phonemes": "fˌiːzᵻbˈɪlᵻɾi."
+ },
+ {
+  "text": "infallibility",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.92,
+  "paired": false,
+  "phonemes": "ɪnfˌæləbˈɪlᵻɾi."
+ },
+ {
+  "text": "commute",
+  "language": "en",
+  "reason": "density",
+  "old": 0.42,
+  "paired": false,
+  "phonemes": "kəmjˈuːt."
+ },
+ {
+  "text": "man",
+  "language": "en",
+  "reason": "short",
+  "old": 0.32,
+  "paired": false,
+  "phonemes": ", mˈæn.",
+  "careful": true
+ },
+ {
+  "text": "to read",
+  "language": "en",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "tə ɹˈiːd."
+ },
+ {
+  "text": "to eat",
+  "language": "en",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "tʊ ˈiːt."
+ },
+ {
+  "text": "to pay",
+  "language": "en",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "tə pˈeɪ."
+ },
+ {
+  "text": "to see",
+  "language": "en",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "tə sˈiː."
+ },
+ {
+  "text": "to sit",
+  "language": "en",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "tə sˈɪt."
+ },
+ {
+  "text": "dinner",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": false,
+  "phonemes": ", dˈɪnɚ."
+ },
+ {
+  "text": "old",
+  "language": "en",
+  "reason": "short",
+  "old": 0.32,
+  "paired": false,
+  "phonemes": "ˈoʊld."
+ },
+ {
+  "text": "blue",
+  "language": "en",
+  "reason": "short",
+  "old": 0.28,
+  "paired": false,
+  "phonemes": "blˈuː."
+ },
+ {
+  "text": "girl",
+  "language": "en",
+  "reason": "short",
+  "old": 0.34,
+  "paired": false,
+  "phonemes": "ɡˈɜːl."
+ },
+ {
+  "text": "cup",
+  "language": "en",
+  "reason": "short",
+  "old": 0.28,
+  "paired": false,
+  "phonemes": ", kˈʌp."
+ },
+ {
+  "text": "knife",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": true,
+  "phonemes": "nˈaɪf."
+ },
+ {
+  "text": "fork",
+  "language": "en",
+  "reason": "short",
+  "old": 0.28,
+  "paired": true,
+  "phonemes": "fˈɔːɹk."
+ },
+ {
+  "text": "pot",
+  "language": "en",
+  "reason": "short",
+  "old": 0.3,
+  "paired": false,
+  "phonemes": "pˈɑːt."
+ },
+ {
+  "text": "floor",
+  "language": "en",
+  "reason": "short",
+  "old": 0.34,
+  "paired": true,
+  "phonemes": "flˈɔːɹ."
+ },
+ {
+  "text": "wall",
+  "language": "en",
+  "reason": "short",
+  "old": 0.24,
+  "paired": false,
+  "phonemes": ", wˈɔːl."
+ },
+ {
+  "text": "coat",
+  "language": "en",
+  "reason": "short",
+  "old": 0.32,
+  "paired": false,
+  "phonemes": "kˈoʊt."
+ },
+ {
+  "text": "whether",
+  "language": "en",
+  "reason": "density",
+  "old": 0.38,
+  "paired": false,
+  "phonemes": "wˈɛðɚ."
+ },
+ {
+  "text": "to win",
+  "language": "en",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "tə wˈɪn."
+ },
+ {
+  "text": "to keep",
+  "language": "en",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "tə kˈiːp."
+ },
+ {
+  "text": "wool",
+  "language": "en",
+  "reason": "short",
+  "old": 0.24,
+  "paired": false,
+  "phonemes": ", wˈʊl.",
+  "careful": true
+ },
+ {
+  "text": "wet",
+  "language": "en",
+  "reason": "short",
+  "old": 0.24,
+  "paired": false,
+  "phonemes": "wˈɛt."
+ },
+ {
+  "text": "envelope",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "ˈɑːnvəlˌoʊp."
+ },
+ {
+  "text": "adhesive tape",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.94,
+  "paired": false,
+  "phonemes": "ɐdhˈiːsɪv tˈeɪp."
+ },
+ {
+  "text": "to weigh",
+  "language": "en",
+  "reason": "short",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "tə wˈeɪ."
+ },
+ {
+  "text": "to jump",
+  "language": "en",
+  "reason": "short",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "tə dʒˈʌmp."
+ },
+ {
+  "text": "to lock",
+  "language": "en",
+  "reason": "short",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "tə lˈɑːk."
+ },
+ {
+  "text": "deep",
+  "language": "en",
+  "reason": "short",
+  "old": 0.3,
+  "paired": false,
+  "phonemes": "dˈiːp.",
+  "careful": true
+ },
+ {
+  "text": "wallet",
+  "language": "en",
+  "reason": "short",
+  "old": 0.32,
+  "paired": false,
+  "phonemes": "wˈɔlɪt."
+ },
+ {
+  "text": "raw",
+  "language": "en",
+  "reason": "short",
+  "old": 0.26,
+  "paired": true,
+  "phonemes": "ɹˈɔː."
+ },
+ {
+  "text": "width",
+  "language": "en",
+  "reason": "short",
+  "old": 0.34,
+  "paired": false,
+  "phonemes": "wˈɪtθ."
+ },
+ {
+  "text": "height",
+  "language": "en",
+  "reason": "short",
+  "old": 0.34,
+  "paired": false,
+  "phonemes": "hˈaɪt."
+ },
+ {
+  "text": "length",
+  "language": "en",
+  "reason": "short",
+  "old": 0.28,
+  "paired": false,
+  "phonemes": "lˈɛŋθ."
+ },
+ {
+  "text": "to measure",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "tə mˈɛʒɚ."
+ },
+ {
+  "text": "chocolate",
+  "language": "en",
+  "reason": "density",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "tʃˈɑːklət."
+ },
+ {
+  "text": "You're welcome.",
+  "language": "en",
+  "reason": "density",
+  "old": 0.64,
+  "paired": false,
+  "phonemes": "jʊɹ wˈɛlkʌm."
+ },
+ {
+  "text": "rent",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": true,
+  "phonemes": "ɹˈɛnt."
+ },
+ {
+  "text": "neighbourhood",
+  "language": "en",
+  "reason": "density",
+  "old": 0.7,
+  "paired": false,
+  "phonemes": "nˈeɪbɚhˌʊd."
+ },
+ {
+  "text": "gift",
+  "language": "en",
+  "reason": "short",
+  "old": 0.28,
+  "paired": true,
+  "phonemes": "ɡˈɪft."
+ },
+ {
+  "text": "lane",
+  "language": "en",
+  "reason": "short",
+  "old": 0.32,
+  "paired": true,
+  "phonemes": "lˈeɪn."
+ },
+ {
+  "text": "treatment",
+  "language": "en",
+  "reason": "density",
+  "old": 0.52,
+  "paired": false,
+  "phonemes": "tɹˈiːtmənt."
+ },
+ {
+  "text": "weight",
+  "language": "en",
+  "reason": "short",
+  "old": 0.26,
+  "paired": true,
+  "phonemes": "wˈeɪt."
+ },
+ {
+  "text": "head",
+  "language": "en",
+  "reason": "short",
+  "old": 0.28,
+  "paired": false,
+  "phonemes": ", hˈɛd."
+ },
+ {
+  "text": "eye",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": true,
+  "phonemes": ", ˈaɪ."
+ },
+ {
+  "text": "tooth",
+  "language": "en",
+  "reason": "short",
+  "old": 0.34,
+  "paired": false,
+  "phonemes": "tˈuːθ."
+ },
+ {
+  "text": "profile",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "pɹˈoʊfaɪl."
+ },
+ {
+  "text": "app",
+  "language": "en",
+  "reason": "short",
+  "old": 0.3,
+  "paired": false,
+  "phonemes": ", ˈæp.",
+  "careful": true
+ },
+ {
+  "text": "embassy",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "ˈɛmbəsi."
+ },
+ {
+  "text": "fee",
+  "language": "en",
+  "reason": "short",
+  "old": 0.24,
+  "paired": false,
+  "phonemes": ", fˈiː.",
+  "careful": true
+ },
+ {
+  "text": "certificate",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.68,
+  "paired": false,
+  "phonemes": "sɚtˈɪfɪkət."
+ },
+ {
+  "text": "accountability",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.94,
+  "paired": false,
+  "phonemes": "ɐkˌaʊntəbˈɪlᵻɾi."
+ },
+ {
+  "text": "traceability",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.8,
+  "paired": false,
+  "phonemes": "tɹˌeɪsəbˈɪlᵻɾi."
+ },
+ {
+  "text": "representative",
+  "language": "en",
+  "reason": "density",
+  "old": 0.84,
+  "paired": false,
+  "phonemes": "ɹˌɛpɹᵻzˈɛntətˌɪv."
+ },
+ {
+  "text": "granddaughter",
+  "language": "en",
+  "reason": "density",
+  "old": 0.72,
+  "paired": false,
+  "phonemes": "ɡɹˈændɔːɾɚ."
+ },
+ {
+  "text": "picture",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "pˈɪktʃɚ."
+ },
+ {
+  "text": "heading",
+  "language": "en",
+  "reason": "density",
+  "old": 0.42,
+  "paired": false,
+  "phonemes": "hˈɛdɪŋ."
+ },
+ {
+  "text": "group",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": false,
+  "phonemes": "ɡɹˈuːp."
+ },
+ {
+  "text": "full",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": false,
+  "phonemes": ", fˈʊl."
+ },
+ {
+  "text": "dishwasher",
+  "language": "en",
+  "reason": "density",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "dˈɪʃwɑːʃɚ."
+ },
+ {
+  "text": "tap",
+  "language": "en",
+  "reason": "short",
+  "old": 0.34,
+  "paired": false,
+  "phonemes": "tˈæp."
+ },
+ {
+  "text": "roof",
+  "language": "en",
+  "reason": "short",
+  "old": 0.2,
+  "paired": false,
+  "phonemes": ", ɹˈuːf."
+ },
+ {
+  "text": "bell",
+  "language": "en",
+  "reason": "short",
+  "old": 0.3,
+  "paired": false,
+  "phonemes": "bˈɛl.",
+  "careful": true
+ },
+ {
+  "text": "boot",
+  "language": "en",
+  "reason": "short",
+  "old": 0.26,
+  "paired": true,
+  "phonemes": "bˈuːt."
+ },
+ {
+  "text": "membership",
+  "language": "en",
+  "reason": "density",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "mˈɛmbɚʃˌɪp."
+ },
+ {
+  "text": "friendship",
+  "language": "en",
+  "reason": "phrase",
+  "old": 0.4,
+  "paired": false,
+  "phonemes": "fɹˈɛndʃɪp."
+ },
+ {
+  "text": "joke",
+  "language": "en",
+  "reason": "short",
+  "old": 0.32,
+  "paired": false,
+  "phonemes": "dʒˈoʊk."
+ },
+ {
+  "text": "opposite",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "ˈɑːpəzˌɪt."
+ },
+ {
+  "text": "seat",
+  "language": "en",
+  "reason": "short",
+  "old": 0.34,
+  "paired": true,
+  "phonemes": "sˈiːt."
+ },
+ {
+  "text": "knee",
+  "language": "en",
+  "reason": "short",
+  "old": 0.26,
+  "paired": false,
+  "phonemes": "nˈiː.",
+  "careful": true
+ },
+ {
+  "text": "foot",
+  "language": "en",
+  "reason": "short",
+  "old": 0.16,
+  "paired": false,
+  "phonemes": "fˈʊt."
+ },
+ {
+  "text": "to lift",
+  "language": "en",
+  "reason": "short",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "tə lˈɪft."
+ },
+ {
+  "text": "to cut",
+  "language": "en",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "tə kˈʌt."
+ },
+ {
+  "text": "mouth",
+  "language": "en",
+  "reason": "short",
+  "old": 0.3,
+  "paired": true,
+  "phonemes": "mˈaʊθ."
+ },
+ {
+  "text": "windowsill",
+  "language": "en",
+  "reason": "density",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "wˈɪndoʊsˌɪl."
+ },
+ {
+  "text": "everywhere",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "ˈɛvɹɪwˌɛɹ."
+ },
+ {
+  "text": "possibility",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.72,
+  "paired": false,
+  "phonemes": "pˌɑːsəbˈɪlᵻɾi."
+ },
+ {
+  "text": "impression",
+  "language": "en",
+  "reason": "density",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "ɪmpɹˈɛʃən."
+ },
+ {
+  "text": "proof",
+  "language": "en",
+  "reason": "short",
+  "old": 0.34,
+  "paired": true,
+  "phonemes": "pɹˈuːf."
+ },
+ {
+  "text": "goal",
+  "language": "en",
+  "reason": "short",
+  "old": 0.32,
+  "paired": false,
+  "phonemes": "ɡˈoʊl.",
+  "careful": true
+ },
+ {
+  "text": "credibility",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.74,
+  "paired": false,
+  "phonemes": "kɹˌɛdɪbˈɪlᵻɾi."
+ },
+ {
+  "text": "revocable",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.64,
+  "paired": false,
+  "phonemes": "ɹᵻvˈɑːkəbəl."
+ },
+ {
+  "text": "cooperative",
+  "language": "en",
+  "reason": "pace",
+  "old": 0.78,
+  "paired": false,
+  "phonemes": "koʊˈɑːpɚɹətˌɪv."
+ },
+ {
+  "text": "Bis morgen!",
+  "language": "de",
+  "reason": "phrase",
+  "old": 0.52,
+  "paired": true,
+  "phonemes": "bɪs mˈɔɾɡən!"
+ },
+ {
+  "text": "Auf Wiedersehen!",
+  "language": "de",
+  "reason": "density",
+  "old": 0.64,
+  "paired": true,
+  "phonemes": "aʊf viːdɜzˈeːən!"
+ },
+ {
+  "text": "Nase",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": true,
+  "phonemes": "nˈɑːzə."
+ },
+ {
+  "text": "Papa",
+  "language": "de",
+  "reason": "short",
+  "old": 0.34,
+  "paired": true,
+  "phonemes": "pˈɑpɑː."
+ },
+ {
+  "text": "Sonne",
+  "language": "de",
+  "reason": "short",
+  "old": 0.36,
+  "paired": false,
+  "phonemes": "zˈɔnə."
+ },
+ {
+  "text": "Yoga",
+  "language": "de",
+  "reason": "short",
+  "old": 0.4,
+  "paired": true,
+  "phonemes": "jˈoːɡɑː."
+ },
+ {
+  "text": "Zug",
+  "language": "de",
+  "reason": "short",
+  "old": 0.3,
+  "paired": false,
+  "phonemes": "tsˈuːk."
+ },
+ {
+  "text": "Öl",
+  "language": "de",
+  "reason": "short",
+  "old": 0.28,
+  "paired": false,
+  "phonemes": "ˈøːl."
+ },
+ {
+  "text": "Übung",
+  "language": "de",
+  "reason": "short",
+  "old": 0.42,
+  "paired": true,
+  "phonemes": "ˈyːbʊŋ."
+ },
+ {
+  "text": "morgen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "mˈɔɾɡən."
+ },
+ {
+  "text": "gestern",
+  "language": "de",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "ɡˈɛstɜn."
+ },
+ {
+  "text": "jetzt",
+  "language": "de",
+  "reason": "short",
+  "old": 0.34,
+  "paired": true,
+  "phonemes": "jˈɛtst."
+ },
+ {
+  "text": "später",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": true,
+  "phonemes": "ʃpˈɛːtɜ."
+ },
+ {
+  "text": "immer",
+  "language": "de",
+  "reason": "short",
+  "old": 0.38,
+  "paired": true,
+  "phonemes": "ˈɪmɜ."
+ },
+ {
+  "text": "oft",
+  "language": "de",
+  "reason": "short",
+  "old": 0.3,
+  "paired": true,
+  "phonemes": "ˈɔft."
+ },
+ {
+  "text": "Gute Nacht",
+  "language": "de",
+  "reason": "phrase",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "ɡˈuːtə nˈaxt."
+ },
+ {
+  "text": "today",
+  "language": "en",
+  "reason": "brief",
+  "old": 0.4,
+  "paired": true,
+  "phonemes": "tədˈeɪ."
+ },
+ {
+  "text": "tomorrow",
+  "language": "en",
+  "reason": "density",
+  "old": 0.4,
+  "paired": true,
+  "phonemes": "təmˈɑːɹoʊ."
+ },
+ {
+  "text": "yesterday",
+  "language": "en",
+  "reason": "brief",
+  "old": 0.64,
+  "paired": false,
+  "phonemes": "jˈɛstɚdˌeɪ."
+ },
+ {
+  "text": "now",
+  "language": "en",
+  "reason": "short",
+  "old": 0.32,
+  "paired": true,
+  "phonemes": "nˈaʊ."
+ },
+ {
+  "text": "later",
+  "language": "en",
+  "reason": "short",
+  "old": 0.36,
+  "paired": false,
+  "phonemes": "lˈeɪɾɚ."
+ },
+ {
+  "text": "always",
+  "language": "en",
+  "reason": "brief",
+  "old": 0.54,
+  "paired": true,
+  "phonemes": "ˈɔːlweɪz."
+ },
+ {
+  "text": "often",
+  "language": "en",
+  "reason": "brief",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "ˈɔfən."
+ },
+ {
+  "text": "good evening",
+  "language": "en",
+  "reason": "phrase",
+  "old": 0.48,
+  "paired": true,
+  "phonemes": "ɡˈʊd ˈiːvnɪŋ."
+ },
+ {
+  "text": "good night",
+  "language": "en",
+  "reason": "phrase",
+  "old": 0.4,
+  "paired": true,
+  "phonemes": "ɡˈʊd nˈaɪt."
+ },
+ {
+  "text": "Quelle",
+  "language": "de",
+  "reason": "short",
+  "old": 0.42,
+  "paired": true,
+  "phonemes": "kvˈɛlə."
+ },
+ {
+  "text": "Mitte",
+  "language": "de",
+  "reason": "short",
+  "old": 0.36,
+  "paired": true,
+  "phonemes": "mˈɪtə."
+ },
+ {
+  "text": "Bahn",
+  "language": "de",
+  "reason": "short",
+  "old": 0.3,
+  "paired": false,
+  "phonemes": "bˈɑːn."
+ },
+ {
+  "text": "Hände",
+  "language": "de",
+  "reason": "short",
+  "old": 0.38,
+  "paired": true,
+  "phonemes": "hˈɛndə."
+ },
+ {
+  "text": "spät",
+  "language": "de",
+  "reason": "short",
+  "old": 0.38,
+  "paired": true,
+  "phonemes": "ʃpˈɛːt."
+ },
+ {
+  "text": "schön",
+  "language": "de",
+  "reason": "short",
+  "old": 0.4,
+  "paired": false,
+  "phonemes": "ʃˈøːn."
+ },
+ {
+  "text": "schon",
+  "language": "de",
+  "reason": "short",
+  "old": 0.36,
+  "paired": false,
+  "phonemes": "ʃˈoːn."
+ },
+ {
+  "text": "können",
+  "language": "de",
+  "reason": "short",
+  "old": 0.34,
+  "paired": true,
+  "phonemes": "kˈœnən."
+ },
+ {
+  "text": "neu",
+  "language": "de",
+  "reason": "short",
+  "old": 0.38,
+  "paired": false,
+  "phonemes": "nˈɔø."
+ },
+ {
+  "text": "anrufen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "ˈanrˌuːfən."
+ },
+ {
+  "text": "besuchen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "bəzˈuːxən."
+ },
+ {
+  "text": "bezahlen",
+  "language": "de",
+  "reason": "brief",
+  "old": 0.56,
+  "paired": false,
+  "phonemes": "bətsˈɑːlən."
+ },
+ {
+  "text": "heiß",
+  "language": "de",
+  "reason": "short",
+  "old": 0.36,
+  "paired": false,
+  "phonemes": "hˈaɪs."
+ },
+ {
+  "text": "lesen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": true,
+  "phonemes": "lˈeːzən."
+ },
+ {
+  "text": "lang",
+  "language": "de",
+  "reason": "short",
+  "old": 0.36,
+  "paired": true,
+  "phonemes": "lˈaŋ."
+ },
+ {
+  "text": "singen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "zˈɪŋən."
+ },
+ {
+  "text": "Hand",
+  "language": "de",
+  "reason": "short",
+  "old": 0.3,
+  "paired": true,
+  "phonemes": "hˈant."
+ },
+ {
+  "text": "die Kontrollgruppe",
+  "language": "de",
+  "reason": "density",
+  "old": 0.98,
+  "paired": false,
+  "phonemes": "diː kɔntrˈɔlɡrʊpə."
+ },
+ {
+  "text": "das Recht",
+  "language": "de",
+  "reason": "short",
+  "old": 0.6,
+  "paired": false,
+  "phonemes": "das rˈɛçt."
+ },
+ {
+  "text": "packen",
+  "language": "de",
+  "reason": "short",
+  "old": 0.38,
+  "paired": false,
+  "phonemes": "pˈakən."
+ },
+ {
+  "text": "die Abfälle",
+  "language": "de",
+  "reason": "pace",
+  "old": 0.68,
+  "paired": false,
+  "phonemes": "diː ˈapfˌɛlə."
+ },
+ {
+  "text": "wiederverwenden",
+  "language": "de",
+  "reason": "density",
+  "old": 0.88,
+  "paired": false,
+  "phonemes": "viːdɜfɛɾvˈɛndən."
+ },
+ {
+  "text": "die Gemeinde",
+  "language": "de",
+  "reason": "density",
+  "old": 0.64,
+  "paired": false,
+  "phonemes": "diː ɡəmˈaɪndə."
+ },
+ {
+  "text": "die Beteiligung",
+  "language": "de",
+  "reason": "density",
+  "old": 0.82,
+  "paired": false,
+  "phonemes": "diː bətˈaɪlɪɡˌʊŋ."
+ },
+ {
+  "text": "er",
+  "language": "de",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "ɛɾ."
+ },
+ {
+  "text": "Miete",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "mˈiːtə."
+ },
+ {
+  "text": "Tour",
+  "language": "de",
+  "reason": "short",
+  "old": 0.4,
+  "paired": false,
+  "phonemes": "tˈuːɾ."
+ },
+ {
+  "text": "Schuh",
+  "language": "de",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "ʃˈuː."
+ },
+ {
+  "text": "Stein",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "ʃtˈaɪn."
+ },
+ {
+  "text": "Wein",
+  "language": "de",
+  "reason": "short",
+  "old": 0.34,
+  "paired": false,
+  "phonemes": "vˈaɪn."
+ },
+ {
+  "text": "Wien",
+  "language": "de",
+  "reason": "short",
+  "old": 0.46,
+  "paired": false,
+  "phonemes": "vˈiːn."
+ },
+ {
+  "text": "Rad",
+  "language": "de",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "rˈɑːt."
+ },
+ {
+  "text": "Lehrer",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "lˈeːrɜ.",
+  "careful": true
+ },
+ {
+  "text": "Pfanne",
+  "language": "de",
+  "reason": "short",
+  "old": 0.38,
+  "paired": false,
+  "phonemes": "pfˈanə."
+ },
+ {
+  "text": "null",
+  "language": "de",
+  "reason": "short",
+  "old": 0.36,
+  "paired": true,
+  "phonemes": "nˈʊl."
+ },
+ {
+  "text": "eins",
+  "language": "de",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "ˈaɪns."
+ },
+ {
+  "text": "zwei",
+  "language": "de",
+  "reason": "short",
+  "old": 0.48,
+  "paired": false,
+  "phonemes": "tsvˈaɪ."
+ },
+ {
+  "text": "fünf",
+  "language": "de",
+  "reason": "short",
+  "old": 0.44,
+  "paired": false,
+  "phonemes": "fˈʏnf."
+ },
+ {
+  "text": "acht",
+  "language": "de",
+  "reason": "short",
+  "old": 0.5,
+  "paired": false,
+  "phonemes": "ˈaxt."
+ },
+ {
+  "text": "Orange",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 0.68,
+  "paired": false,
+  "phonemes": "oɾˈɑ̃ːʒə."
+ },
+ {
+  "text": "der Nachrichtenbeitrag",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 1.14,
+  "paired": false,
+  "phonemes": "dɛɾ nˈaːxrɪçtənbaɪtɾˌaːk."
+ },
+ {
+  "text": "Nachricht",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 0.54,
+  "paired": false,
+  "phonemes": "nˈaːxrɪçt."
+ },
+ {
+  "text": "Nachttisch",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 0.66,
+  "paired": false,
+  "phonemes": "nˈaxttˌɪʃ."
+ },
+ {
+  "text": "Ist das der Ausgang?",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.96,
+  "paired": false,
+  "phonemes": "ɪst das dɛɾ ˈaʊsɡˌaŋ?"
+ },
+ {
+  "text": "Wem gehört der Hut?",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.0,
+  "paired": false,
+  "phonemes": "vˈeːm ɡəhˈœɾt dɛɾ hˈuːt?"
+ },
+ {
+  "text": "Diese Blume ist für dich.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.08,
+  "paired": false,
+  "phonemes": "dˌiːzə blˈʊmə ɪst fyːɾ dˈɪç."
+ },
+ {
+  "text": "Unsere Mannschaft trainiert jeden Mittwoch.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.86,
+  "paired": false,
+  "phonemes": "ˌʊnzrə mˈanʃaft trɛnˈiːɾt jˈeːdən mˈɪtvɔx."
+ },
+ {
+  "text": "Das Dorf liegt im Tal.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.2,
+  "paired": false,
+  "phonemes": "das dˈɔɾf lˈiːkt ɪm tˈɑːl."
+ },
+ {
+  "text": "Kann ich deinen Radiergummi haben?",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.38,
+  "paired": false,
+  "phonemes": "kˌan ɪç dˌaɪnən rˌɑdiːɾɡˈʊmiː hˈɑːbən?"
+ },
+ {
+  "text": "Mit der Bahn bin ich schneller in der Stadt.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.64,
+  "paired": false,
+  "phonemes": "mɪt dɛɾ bˈɑːn bɪn ɪç ʃnˈɛlɜ ɪn dɛɾ ʃtˈat."
+ },
+ {
+  "text": "Können wir morgen die Schicht tauschen?",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.6,
+  "paired": false,
+  "phonemes": "kˌœnən viːɾ mˈɔɾɡən diː ʃˈɪçt tˈaʊʃən?"
+ },
+ {
+  "text": "Kann ich noch eine Decke haben?",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.14,
+  "paired": false,
+  "phonemes": "kˌan ɪç nɔx ˌaɪnə dˈɛkə hˈɑːbən?"
+ },
+ {
+  "text": "Wir nehmen die Treppe.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.92,
+  "paired": false,
+  "phonemes": "viːɾ nˈeːmən diː trˈɛpə."
+ },
+ {
+  "text": "Es ist acht Uhr.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.94,
+  "paired": false,
+  "phonemes": "ɛsɪst ˈaxt ˈuːɾ."
+ },
+ {
+  "text": "Ich wasche mir die Hände.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.1,
+  "paired": false,
+  "phonemes": "ɪç vˈaʃə miːɾ diː hˈɛndə."
+ },
+ {
+  "text": "Komm bitte her!",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.76,
+  "paired": false,
+  "phonemes": "kˈɔm bˈɪtə hˈeːɾ!"
+ },
+ {
+  "text": "Wie schreibt man Ihren Namen?",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.14,
+  "paired": false,
+  "phonemes": "viː ʃrˈaɪpt man ˌiːrən nˈɑːmən?"
+ },
+ {
+  "text": "Ich suche ein Buch.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.92,
+  "paired": false,
+  "phonemes": "ɪç zˈuːxə aɪn bˈuːx."
+ },
+ {
+  "text": "Wir fahren mit dem Zug.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.0,
+  "paired": false,
+  "phonemes": "viːɾ fˈɑːrən mɪt deːm tsˈuːk."
+ },
+ {
+  "text": "Ich wohne gern in Bonn.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.16,
+  "paired": false,
+  "phonemes": "ɪç vˈoːnə ɡˈɛɾn ɪn bˈɔn."
+ },
+ {
+  "text": "B wie Buch.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.58,
+  "paired": false,
+  "phonemes": "bˈeː viː bˈuːx."
+ },
+ {
+  "text": "D wie Dorf.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.68,
+  "paired": false,
+  "phonemes": "dˈeː viː dˈɔɾf."
+ },
+ {
+  "text": "P wie Papa.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.64,
+  "paired": false,
+  "phonemes": "pˈeː viː pˈɑpɑː."
+ },
+ {
+  "text": "S wie Sonne.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.72,
+  "paired": false,
+  "phonemes": "ˈɛs viː zˈɔnə."
+ },
+ {
+  "text": "Ich wohne in Berlin.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.0,
+  "paired": false,
+  "phonemes": "ɪç vˈoːnə ɪn bɛɾlˈiːn."
+ },
+ {
+  "text": "Wie heißt du?",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.64,
+  "paired": false,
+  "phonemes": "viː hˈaɪst duː?"
+ },
+ {
+  "text": "Das Heft liegt hier.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.0,
+  "paired": false,
+  "phonemes": "das hˈɛft lˈiːkt hˈiːɾ."
+ },
+ {
+  "text": "Der Laptop ist neu.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.0,
+  "paired": false,
+  "phonemes": "dɛɾ lˈaptɒp ɪst nˈɔø."
+ },
+ {
+  "text": "Ich gehe in den Park.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.12,
+  "paired": false,
+  "phonemes": "ɪç ɡˈeːə ɪn deːn pˈaɾk."
+ },
+ {
+  "text": "Ich wohne in Bonn.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.96,
+  "paired": false,
+  "phonemes": "ɪç vˈoːnə ɪn bˈɔn."
+ },
+ {
+  "text": "wie heißt du?",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.62,
+  "paired": false,
+  "phonemes": "viː hˈaɪst duː?"
+ },
+ {
+  "text": "Kommst du mit?",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.72,
+  "paired": false,
+  "phonemes": "kˈɔmst duː mˈɪt?"
+ },
+ {
+  "text": "Wir hatten keinen Schirm.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.06,
+  "paired": false,
+  "phonemes": "viːɾ hˌatən kˈaɪnən ʃˈɪɾm."
+ },
+ {
+  "text": "ich hätte gern",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.76,
+  "paired": false,
+  "phonemes": "ɪç hˌɛtə ɡˈɛɾn."
+ },
+ {
+  "text": "Wie schreibt man das?",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.94,
+  "paired": false,
+  "phonemes": "viː ʃrˈaɪpt man das?"
+ },
+ {
+  "text": "Hast du einen Stift?",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.02,
+  "paired": false,
+  "phonemes": "hast duː ˌaɪnən ʃtˈɪft?"
+ },
+ {
+  "text": "Sie hat den Schlüssel.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.98,
+  "paired": false,
+  "phonemes": "ziː hat deːn ʃlˈʏsəl."
+ },
+ {
+  "text": "Wie alt bist du?",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.86,
+  "paired": false,
+  "phonemes": "viː ˈalt bɪst duː?"
+ },
+ {
+  "text": "Wie geht es Ihnen?",
+  "language": "de",
+  "reason": "phrase",
+  "old": 0.96,
+  "paired": true,
+  "phonemes": "viː ɡˈeːt ɛs ˈiːnən?"
+ },
+ {
+  "text": "Ich bin dran.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.74,
+  "paired": false,
+  "phonemes": "ɪç bɪn drˈɑːn."
+ },
+ {
+  "text": "an der Reihe sein",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.98,
+  "paired": false,
+  "phonemes": "an dɛɾ rˈaɪə zaɪn."
+ },
+ {
+  "text": "Mir ist kalt.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.76,
+  "paired": false,
+  "phonemes": "miːɾ ɪst kˈalt."
+ },
+ {
+  "text": "Ist hier noch frei?",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.72,
+  "paired": false,
+  "phonemes": "ɪst hˈiːɾ nɔx frˈaɪ?"
+ },
+ {
+  "text": "Passt es dir?",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.7,
+  "paired": false,
+  "phonemes": "pˈast ɛs dˈiːɾ?"
+ },
+ {
+  "text": "Passt es Ihnen …?",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.86,
+  "paired": false,
+  "phonemes": "pˈast ɛs ˈiːnən ?"
+ },
+ {
+  "text": "sich nicht ganz sicher sein",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.16,
+  "paired": false,
+  "phonemes": "zɪç nˈɪçt ɡˌants zˈɪçɜ zaɪn."
+ },
+ {
+  "text": "How do you spell that?",
+  "language": "en",
+  "reason": "fast phrase",
+  "old": 0.88,
+  "paired": true,
+  "phonemes": "hˌaʊ dˈuː juː spˈɛl ðˈæt?"
+ },
+ {
+  "text": "Hallo, ich heiße Emir.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.92,
+  "paired": false,
+  "phonemes": "halˈoːɪç hˈaɪsə ˈeːmiːɾ."
+ },
+ {
+  "text": "Mein Name ist Emir.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.84,
+  "paired": false,
+  "phonemes": "maɪn nˈɑːmə ɪst ˈeːmiːɾ."
+ },
+ {
+  "text": "Ich wohne jetzt in Bonn.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.94,
+  "paired": false,
+  "phonemes": "ɪç vˈoːnə jˌɛtst ɪn bˈɔn."
+ },
+ {
+  "text": "Meine neue Stadt heißt Bonn.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.22,
+  "paired": true,
+  "phonemes": "mˌaɪnə nˈɔøə ʃtˈat hˈaɪst bˈɔn."
+ },
+ {
+  "text": "Ich komme aus der Türkei.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.98,
+  "paired": true,
+  "phonemes": "ɪç kˈɔmə ˌaʊs dɛɾ tʏɾkˈaɪ."
+ },
+ {
+  "text": "Hello, my name is Emir.",
+  "language": "en",
+  "reason": "fast phrase",
+  "old": 1.14,
+  "paired": true,
+  "phonemes": "həlˈoʊ, maɪ nˈeɪm ɪz ˈɛmɪɹ."
+ },
+ {
+  "text": "My name is Emir.",
+  "language": "en",
+  "reason": "fast phrase",
+  "old": 0.7,
+  "paired": false,
+  "phonemes": "maɪ nˈeɪm ɪz ˈɛmɪɹ."
+ },
+ {
+  "text": "My new city is called Bonn.",
+  "language": "en",
+  "reason": "fast phrase",
+  "old": 1.28,
+  "paired": true,
+  "phonemes": "maɪ nˈuː sˈɪɾiʲ ɪz kˈɔːld bˈɑːn."
+ },
+ {
+  "text": "I come from Turkey.",
+  "language": "en",
+  "reason": "fast phrase",
+  "old": 0.78,
+  "paired": true,
+  "phonemes": "aɪ kˈʌm fɹʌm tˈɜːki."
+ },
+ {
+  "text": "Ich spiele heute.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.72,
+  "paired": true,
+  "phonemes": "ɪç ʃpˈiːlə hˈɔøtə."
+ },
+ {
+  "text": "Drei Kinder spielen.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.86,
+  "paired": true,
+  "phonemes": "drˈaɪ kˈɪndɜ ʃpˈiːlən."
+ },
+ {
+  "text": "Guten Abend, alle zusammen.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.32,
+  "paired": true,
+  "phonemes": "ɡˈuːtən ˈɑːbənt, ˈalə tsuːzˈamən."
+ },
+ {
+  "text": "Das Wasser ist kalt.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.86,
+  "paired": true,
+  "phonemes": "das vˈasɜ ɪst kˈalt."
+ },
+ {
+  "text": "Ja, ich bin hier.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.74,
+  "paired": true,
+  "phonemes": "jˈɑː, ɪç bɪn hˈiːɾ."
+ },
+ {
+  "text": "Das ist mein Buch.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.701,
+  "paired": true,
+  "phonemes": "das ɪst maɪn bˈuːx."
+ },
+ {
+  "text": "Wir sind fünf Personen.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.0,
+  "paired": true,
+  "phonemes": "viːɾ zɪnt fˈʏnf pɛɾzˈoːnən."
+ },
+ {
+  "text": "Danke für Ihre Hilfe.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.82,
+  "paired": true,
+  "phonemes": "dˈaŋkə fyːɾ ˌiːrə hˈɪlfə."
+ },
+ {
+  "text": "Ich bin zehn Jahre alt.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.96,
+  "paired": true,
+  "phonemes": "ɪç bɪn tsˈeːn jˈɑːrə ˈalt."
+ },
+ {
+  "text": "Guten Tag, Herr Braun.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.94,
+  "paired": true,
+  "phonemes": "ɡˈuːtən tˈɑːk, hˈɛɾ brˈaʊn."
+ },
+ {
+  "text": "Guten Morgen, Frau Weber.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.12,
+  "paired": false,
+  "phonemes": "ɡˈuːtən mˈɔɾɡən, frˈaʊ vˈeːbɜ."
+ },
+ {
+  "text": "Ich heiße Mia.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.68,
+  "paired": true,
+  "phonemes": "ɪç hˈaɪsə mˈiːɑː."
+ },
+ {
+  "text": "That is my book.",
+  "language": "en",
+  "reason": "fast phrase",
+  "old": 0.78,
+  "paired": true,
+  "phonemes": "ðæt ɪz maɪ bˈʊk."
+ },
+ {
+  "text": "Der Vater ist da.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.72,
+  "paired": true,
+  "phonemes": "dɛɾ fˈɑːtɜ ɪst dˈɑː."
+ },
+ {
+  "text": "Wir haben Zeit.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.56,
+  "paired": true,
+  "phonemes": "viːɾ hˌɑːbən tsˈaɪt."
+ },
+ {
+  "text": "Ich habe ein Buch.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.72,
+  "paired": false,
+  "phonemes": "ɪç hɑːbə aɪn bˈuːx."
+ },
+ {
+  "text": "Der Stuhl ist hier.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.74,
+  "paired": false,
+  "phonemes": "dɛɾ ʃtˈuːl ɪst hˈiːɾ."
+ },
+ {
+  "text": "Die Tasche ist blau.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.86,
+  "paired": true,
+  "phonemes": "diː tˈaʃə ɪst blˈaʊ."
+ },
+ {
+  "text": "Der Apfel ist rot.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.68,
+  "paired": false,
+  "phonemes": "dɛɾ ˈapfəl ɪst rˈoːt."
+ },
+ {
+  "text": "Das ist das Buch.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.68,
+  "paired": true,
+  "phonemes": "das ɪst das bˈuːx."
+ },
+ {
+  "text": "Das ist der Tisch.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.74,
+  "paired": true,
+  "phonemes": "das ɪst dɛɾ tˈɪʃ."
+ },
+ {
+  "text": "Die Tür ist zu.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.82,
+  "paired": true,
+  "phonemes": "diː tˈyːɾ ɪst tsˈuː."
+ },
+ {
+  "text": "Das ist die Lampe.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.86,
+  "paired": true,
+  "phonemes": "das ɪst diː lˈampə."
+ },
+ {
+  "text": "Das Fenster ist offen.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.98,
+  "paired": true,
+  "phonemes": "das fˈɛnstɜ ɪst ˈɔfən."
+ },
+ {
+  "text": "Mein Name ist Tom.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.84,
+  "paired": true,
+  "phonemes": "maɪn nˈɑːmə ɪst tˈɔm."
+ },
+ {
+  "text": "I live in Berlin.",
+  "language": "en",
+  "reason": "fast phrase",
+  "old": 0.84,
+  "paired": true,
+  "phonemes": "aɪ lˈɪv ɪn bɜːlˈɪn."
+ },
+ {
+  "text": "Ich wohne in Hamburg.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.86,
+  "paired": true,
+  "phonemes": "ɪç vˈoːnə ɪn hˈambʊɐk."
+ },
+ {
+  "text": "Ich komme aus Deutschland.",
+  "language": "de",
+  "reason": "phrase",
+  "old": 0.88,
+  "paired": true,
+  "phonemes": "ɪç kˈɔmə ˌaʊs dˈɔøtʃlant."
+ },
+ {
+  "text": "Da steht auch ein Bett.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.08,
+  "paired": false,
+  "phonemes": "dɑː ʃtˈeːt ˌaʊx aɪn bˈɛt."
+ },
+ {
+  "text": "Das ist das Bad.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.92,
+  "paired": false,
+  "phonemes": "das ɪst das bˈɑːt."
+ },
+ {
+  "text": "Wir kommen mit dem Bus.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.1,
+  "paired": false,
+  "phonemes": "viːɾ kˈɔmən mɪt deːm bˈʊs."
+ },
+ {
+  "text": "Wie komme ich zur Schule?",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.1,
+  "paired": false,
+  "phonemes": "viː kˈɔmə ɪç tsuːɾ ʃˈuːlə?"
+ },
+ {
+  "text": "Hier ist die Post.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.96,
+  "paired": false,
+  "phonemes": "hˈiːɾ ɪst diː pˈɔst."
+ },
+ {
+  "text": "Wie komme ich zum Park?",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.08,
+  "paired": false,
+  "phonemes": "viː kˈɔmə ɪç tsʊm pˈaɾk?",
+  "careful": true
+ },
+ {
+  "text": "Wir kommen mit der U-Bahn.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.1,
+  "paired": false,
+  "phonemes": "viːɾ kˈɔmən mɪt dɛɾ ˈuːbˈɑːn."
+ },
+ {
+  "text": "Wir kommen mit dem Fahrrad.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.16,
+  "paired": false,
+  "phonemes": "viːɾ kˈɔmən mɪt deːm fˈɑːrɑːt."
+ },
+ {
+  "text": "Wie komme ich zum Kino?",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.06,
+  "paired": false,
+  "phonemes": "viː kˈɔmə ɪç tsʊm kˈiːnoː?"
+ },
+ {
+  "text": "Hier ist das Café.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.02,
+  "paired": false,
+  "phonemes": "hˈiːɾ ɪst das kafˈeː."
+ },
+ {
+  "text": "Mein Name ist Sara.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 0.88,
+  "paired": false,
+  "phonemes": "maɪn nˈɑːmə ɪst zˈɑrɑː."
+ },
+ {
+  "text": "Ich bin gern im Park.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.06,
+  "paired": false,
+  "phonemes": "ɪç bɪn ɡˈɛɾn ɪm pˈaɾk."
+ },
+ {
+  "text": "Mir geht es heute gut.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.16,
+  "paired": false,
+  "phonemes": "miːɾ ɡˈeːt ɛs hˈɔøtə ɡˈuːt."
+ },
+ {
+  "text": "Ich habe eine Nachricht geschrieben.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.5,
+  "paired": false,
+  "phonemes": "ɪç hɑːbə ˌaɪnə nˈaːxrɪçt ɡəʃrˈiːbən."
+ },
+ {
+  "text": "Ich habe eine Frage.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.02,
+  "paired": false,
+  "phonemes": "ɪç hɑːbə ˌaɪnə frˈɑːɡə."
+ },
+ {
+  "text": "Im Garten liegt noch Schnee.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.16,
+  "paired": false,
+  "phonemes": "ɪm ɡˈaɾtən lˈiːkt nɔx ʃnˈeː."
+ },
+ {
+  "text": "Ist in der Dose noch Kaffee?",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.08,
+  "paired": false,
+  "phonemes": "ɪst ɪn dɛɾ dˈoːzə nɔx kˈafeː?"
+ },
+ {
+  "text": "Die Vorwahl steht vor der Telefonnummer.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.66,
+  "paired": false,
+  "phonemes": "diː fˈoːɾvˌɑːl ʃtˈeːt fˌɔɾ dɛɾ tˌeːleːfˈɔnʊmɜ."
+ },
+ {
+  "text": "Können Sie das Wort bitte an die Tafel schreiben?",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 1.98,
+  "paired": false,
+  "phonemes": "kˌœnən ziː das vˈɔɾt bˈɪtə an diː tˈaːfəl ʃrˈaɪbən?"
+ },
+ {
+  "text": "Sie hat sich beim Kochen in den Finger geschnitten.",
+  "language": "de",
+  "reason": "fast phrase",
+  "old": 2.08,
+  "paired": false,
+  "phonemes": "ziː hat zɪç baɪm kˈɔxən ɪn deːn fˈɪŋɜ ɡəʃnˈɪtən."
+ },
+ {
+  "text": "Bei der Recherche stieß ich auf widersprüchliche Angaben.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 2.66,
+  "paired": false,
+  "phonemes": "baɪ dɛɾ reʃˈɛɾʃə ʃtˈiːs ɪç aʊf vˈiːdɜʃprˌʏçlɪçə ˈanɡˌɑːbən."
+ },
+ {
+  "text": "Ich esse eine Orange zum Frühstück.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 2.26,
+  "paired": false,
+  "phonemes": "ɪç ˈɛsə ˌaɪnə oɾˈɑ̃ːʒə tsʊm frˈyːʃtʏk."
+ },
+ {
+  "text": "Mein Hals tut beim Schlucken weh.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 1.84,
+  "paired": false,
+  "phonemes": "mˈaɪn hˈals tˈuːt baɪm ʃlˈʊkən vˈeː."
+ },
+ {
+  "text": "Das Wort steht an der Tafel.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 1.44,
+  "paired": false,
+  "phonemes": "das vˈɔɾt ʃtˈeːt an dɛɾ tˈaːfəl."
+ },
+ {
+  "text": "Der Lehrer schreibt ein Wort an die Tafel.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 1.94,
+  "paired": false,
+  "phonemes": "dɛɾ lˈeːrɜ ʃrˈaɪpt aɪn vˈɔɾt an diː tˈaːfəl."
+ },
+ {
+  "text": "Medienvertrauen entsteht durch überprüfbare Recherche und nachvollziehbare Korrekturen.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 4.94,
+  "paired": false,
+  "phonemes": "mˈeːdiːnfɜtrˌaʊən ɛntʃtˈeːt dʊɐç ˌyːbɜprˈyːfbɑːrə reʃˈɛɾʃə ʊnt nˈaxfɔltsˌiːbɑːrə kˌɔrɛktˈuːrən."
+ },
+ {
+  "text": "O wie Orange.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 1.32,
+  "paired": false,
+  "phonemes": "ˈoː viː oɾˈɑ̃ːʒə."
+ },
+ {
+  "text": "Mein Hals tut weh.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 1.22,
+  "paired": false,
+  "phonemes": "mˈaɪn hˈals tˈuːt vˈeː."
+ },
+ {
+  "text": "Deshalb stehen viele Räder auf dem Gehweg.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 2.44,
+  "paired": false,
+  "phonemes": "dɛshˈalp ʃtˈeːən fˈiːlə rˈɛːdɜ aʊf deːm ɡˈeːvˌeːk."
+ },
+ {
+  "text": "an die Tafel schreiben",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 1.32,
+  "paired": false,
+  "phonemes": "an diː tˈaːfəl ʃrˈaɪbən."
+ },
+ {
+  "text": "und mein Hals tut weh.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 1.4,
+  "paired": false,
+  "phonemes": "ʊnt mˈaɪn hˈals tˈuːt vˈeː."
+ },
+ {
+  "text": "Wo ist die Orange?",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 1.24,
+  "paired": false,
+  "phonemes": "vˌoː ɪst diː oɾˈɑ̃ːʒə?"
+ },
+ {
+  "text": "Wo ist die Tafel?",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 1.06,
+  "paired": false,
+  "phonemes": "vˌoː ɪst diː tˈaːfəl?"
+ },
+ {
+  "text": "Wo ist der Hals?",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 1.08,
+  "paired": false,
+  "phonemes": "vˌoː ɪst dɛɾ hˈals?"
+ },
+ {
+  "text": "Wir sprechen heute über den Wettbewerb.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 2.0,
+  "paired": false,
+  "phonemes": "viːɾ ʃprˈɛçən hˈɔøtə ˌyːbɜ deːn vˈɛtbəvˌɛɾp."
+ },
+ {
+  "text": "Was bedeutet „die Tafel“?",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 1.12,
+  "paired": false,
+  "phonemes": "vˈas bədˈɔøtət diː tˈaːfəl?"
+ },
+ {
+  "text": "Können wir über die Tafel sprechen?",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 1.82,
+  "paired": false,
+  "phonemes": "kˈœnən viːɾ ˌyːbɜ diː tˈaːfəl ʃprˈɛçən?"
+ },
+ {
+  "text": "Ich möchte mehr über die Tafel erfahren.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 2.06,
+  "paired": false,
+  "phonemes": "ɪç mˈœçtə mˈeːɾ ˌyːbɜ diː tˈaːfəl ɛɾfˈɑːrən."
+ },
+ {
+  "text": "Wir sprechen heute über die Tafel.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 1.74,
+  "paired": false,
+  "phonemes": "viːɾ ʃprˈɛçən hˈɔøtə ˌyːbɜ diː tˈaːfəl."
+ },
+ {
+  "text": "Was bedeutet „die Orange“?",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 1.46,
+  "paired": false,
+  "phonemes": "vˈas bədˈɔøtət diː oɾˈɑ̃ːʒə?"
+ },
+ {
+  "text": "Können wir über die Orange sprechen?",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 1.82,
+  "paired": false,
+  "phonemes": "kˈœnən viːɾ ˌyːbɜ diː oɾˈɑ̃ːʒə ʃprˈɛçən?"
+ },
+ {
+  "text": "Ich möchte mehr über die Orange erfahren.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 2.18,
+  "paired": false,
+  "phonemes": "ɪç mˈœçtə mˈeːɾ ˌyːbɜ diː oɾˈɑ̃ːʒə ɛɾfˈɑːrən."
+ },
+ {
+  "text": "Wir sprechen heute über die Orange.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 2.0,
+  "paired": false,
+  "phonemes": "viːɾ ʃprˈɛçən hˈɔøtə ˌyːbɜ diː oɾˈɑ̃ːʒə."
+ },
+ {
+  "text": "Was bedeutet „der Wettbewerb“?",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 1.4,
+  "paired": false,
+  "phonemes": "vˈas bədˈɔøtət dɛɾ vˈɛtbəvˌɛɾp?"
+ },
+ {
+  "text": "Können wir über den Wettbewerb sprechen?",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 1.76,
+  "paired": false,
+  "phonemes": "kˈœnən viːɾ ˌyːbɜ deːn vˈɛtbəvˌɛɾp ʃprˈɛçən?"
+ },
+ {
+  "text": "Ich möchte mehr über den Wettbewerb erfahren.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 2.24,
+  "paired": false,
+  "phonemes": "ɪç mˈœçtə mˈeːɾ ˌyːbɜ deːn vˈɛtbəvˌɛɾp ɛɾfˈɑːrən."
+ },
+ {
+  "text": "Was bedeutet „der Hals“?",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 1.18,
+  "paired": false,
+  "phonemes": "vˈas bədˈɔøtət dɛɾ hˈals?"
+ },
+ {
+  "text": "Können wir über den Hals sprechen?",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 1.44,
+  "paired": false,
+  "phonemes": "kˈœnən viːɾ ˌyːbɜ deːn hˈals ʃprˈɛçən?"
+ },
+ {
+  "text": "Ich möchte mehr über den Hals erfahren.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 2.12,
+  "paired": false,
+  "phonemes": "ɪç mˈœçtə mˈeːɾ ˌyːbɜ deːn hˈals ɛɾfˈɑːrən."
+ },
+ {
+  "text": "Wir sprechen heute über den Hals.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 1.88,
+  "paired": false,
+  "phonemes": "viːɾ ʃprˈɛçən hˈɔøtə ˌyːbɜ deːn hˈals."
+ },
+ {
+  "text": "Er spricht langsam und schreibt neue Wörter an die Tafel.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 3.06,
+  "paired": false,
+  "phonemes": "ɛɾ ʃprˈɪçt lˈaŋzɑːm ʊnt ʃrˈaɪpt nˈɔøə vˈœɾtɜ an diː tˈaːfəl."
+ },
+ {
+  "text": "Die Führungskraft lobt die Leistung des Teams im Wettbewerb.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 3.26,
+  "paired": false,
+  "phonemes": "diː fˈyːrʊŋskrˌaft lˈoːpt diː lˈaɪstʊŋ dɛs tˈiːmz ˈɪm vˈɛtbəvˌɛɾp."
+ },
+ {
+  "text": "Die Lesebrille liegt auf dem Nachttisch.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 2.04,
+  "paired": false,
+  "phonemes": "diː lˈeːzɛbrˌɪlə lˈiːkt aʊf deːm nˈaxttˌɪʃ."
+ },
+ {
+  "text": "Der Gehweg ist für Fahrräder zu schmal.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 2.08,
+  "paired": false,
+  "phonemes": "dɛɾ ɡˈeːvˌeːk ɪst fyːɾ fˈɑːrɛːdɜ tsuː ʃmˈɑːl."
+ },
+ {
+  "text": "Unser Nachname ist kurz und leicht zu schreiben.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 2.4,
+  "paired": false,
+  "phonemes": "ˌʊnzɜ nˈaːxnˌaːmə ɪst kˈʊɐts ʊnt lˈaɪçt tsuː ʃrˈaɪbən."
+ },
+ {
+  "text": "Die Kreide liegt vor der Tafel.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 1.34,
+  "paired": false,
+  "phonemes": "diː krˈaɪdə lˈiːkt fˌɔɾ dɛɾ tˈaːfəl."
+ },
+ {
+  "text": "Eine Portion Pommes mit Ketchup, bitte.",
+  "language": "de",
+  "reason": "pronunciation",
+  "old": 2.32,
+  "paired": false,
+  "phonemes": "ˌaɪnə pɔɾtsjˈoːn pˈɔməs mˈɪt kˈɛtʃʊpbˈɪtə."
+ },
+ {
+  "text": "what",
+  "language": "en",
+  "reason": "short",
+  "old": 0.22,
+  "paired": false,
+  "phonemes": ", wˌʌt.",
+  "careful": true
+ },
+ {
+  "text": "it",
+  "language": "en",
+  "reason": "short",
+  "old": 0.22,
+  "paired": false,
+  "phonemes": ", ɪt.",
+  "careful": true
+ }
+]

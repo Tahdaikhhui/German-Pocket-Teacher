@@ -58,3 +58,23 @@ The greeting uses the same period for its text, inline illustration, colors and 
 The homepage attempts the spoken German welcome once per browser profile. It records the attempt with `pocket2:welcome-seen`, separate from learning progress and backups. If storage or autoplay is denied, learners can still play the current greeting. A hidden tab waits until visible. The five `assets/study-audio/welcome-*.mp3` files use the German Kerstin voice. Each contains both German lines in `js/welcome.js`. Update the paired audio and text together and change the homepage cache versions when replacing either.
 
 See [Audio and exam continuity](AUDIO-CONTINUITY.md) for the December 16 review workflow, test commands and rollback reference.
+
+## Flashcard and course audio · 17 December 2026
+
+Study audio plays from the selected button. Press the same button to stop a short word or to pause and resume a longer recording. Escape stops playback. Open Study settings while listening for replay, seek and stop. Revealing an answer keeps the prompt playing. Advancing a card stops it.
+
+The original source indexes and recordings are retained. The shared player loads the supplemental index in parallel on study pages. Each row in `js/clear-speech.js` specifies a reel number, the cue start and length in milliseconds and optional separate slow cue start and length. Student recordings and browser progress never enter this process. The 819 entries contain 597 German and 222 English prompts. There are 135 additional slow takes. A single pitch-preserving pass provides slow playback for the other prompts. The density adjustment excludes timed examination passages. Unrecorded example lines are still marked as text where applicable.
+
+### Rebuild and check
+
+Use a staging directory outside the repository. The generation run used Python 3.12, piper-tts 1.9.2, onnxruntime 1.32.0, numpy, soundfile and FFmpeg with libmp3lame. Obtain the two ONNX models and matching JSON configurations from the model paths in [the recording notice](../assets/study-audio/NOTICE.txt). The renderer checks the SHA-256 of each download. In the commands below, `models` contains the four input files and `candidate` is a fresh directory.
+
+```sh
+python3 tools/speech-retakes.py tools/retakes-v1.json ../models ../candidate de
+python3 tools/speech-retakes.py tools/retakes-v1.json ../models ../candidate en
+python3 tools/speech-retakes.py tools/retakes-v1.json ../models ../candidate pack
+```
+
+The phonemes in the script are Piper inputs. They include model-specific tokens and phrasing. Treat them as a rendering script. Noise and duration can vary between runs. Listen to the candidates, check the separate slow takes against normal speech and resolve warnings before publishing. Keep the MP3s and index from one pack run together. Bump affected import and asset versions on later replacements. Run `audio-manifest.py` after any change. Its register includes archived and active cues and the separately mapped C2 lessons.
+
+Run `quiet-audio-check.cjs`, `card-loading-check.cjs`, `sound-check.cjs`, `cards-check.cjs` and `browser-check.cjs` as described above. Use all three engines. Test the root export with a custom SITE_ROOT, test the live Pages mount and run `media-check.cjs` for the decoded files and exam preflight. Automated transcription is a way to select samples for listening. Independent pronunciation, accent and naturalness review and physical-device checks remain open.

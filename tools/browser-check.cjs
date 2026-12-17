@@ -232,9 +232,12 @@ const run = async () => {
     assert.deepEqual(earlyStop, ["loading", "stopped", true]);
     assert.equal(await p.locator("[data-playing]").count(), 0);
     await click("[data-play]");
-    await is(".player");
+    await is('[data-play][data-playing="playing"]');
+    assert(await p.isHidden(".player"));
     await click("[data-slow]");
     await is('[data-slow][data-playing="playing"]');
+    assert(await p.isHidden(".player"));
+    await click("#settingsButton");
     await is(".player .sound-time");
     assert.equal(await p.locator("[data-playing]").count(), 1);
     await click(".v20-voice-stop");
@@ -312,7 +315,8 @@ const run = async () => {
     await click(".genesis-qflag input");
     await click('[data-step="1"]');
     await click("[data-device-track]");
-    await is(".player");
+    await p.waitForSelector(".player[data-phase=playing]",{state:"attached"});
+    assert(await p.isHidden(".player"));
     await click("[data-stop-track]");
     await click('[data-step="2"]');
     await p.fill("#draft-0", "Liebe Anna,");

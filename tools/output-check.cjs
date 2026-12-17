@@ -75,7 +75,8 @@ const { firefox, chromium, webkit } = require("playwright"),
   );
   await p.goto(root + "certification/mock/?level=A1&test=46");
   await click("#cpSample");
-  await p.waitForSelector(".player");
+  await p.waitForSelector(".player[data-phase=playing]",{state:"attached"});
+  assert(await p.isHidden(".player"));
   await click("#cpBegin");
   await p.waitForFunction(
     () =>

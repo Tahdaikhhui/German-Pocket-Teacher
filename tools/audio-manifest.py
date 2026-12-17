@@ -35,6 +35,18 @@ for bank in ['study-audio-index','journey-clips','neural-audio-index','scene-cli
             for speed,(file,off,seconds) in (cue if isinstance(cue,dict) else {'normal':cue}).items():
                 add(bank,lang,key,'study-audio/'+file,off,seconds,speed)
 print('Indexed cues',sum(map(len,groups.values())),flush=True)
+revised = index('clear-speech')
+script = json.loads((root/'tools/retakes-v1.json').read_bytes())
+assert {(r["language"],r["text"]) for r in script} == {
+    (lang,key) for lang,entries in revised.items() for key in entries
+}
+for lang,entries in revised.items():
+    for key,(reel,*times) in entries.items():
+        assert len(times) in (2,4)
+        for i in range(0,len(times),2):
+            add('clear-speech',lang,key,f'study-audio/clear-{lang}-{reel}.mp3',
+                times[i]/1000,times[i+1]/1000,'normal' if i==0 else 'slow',
+                'tools/retakes-v1.json')
 for key,v in index('native-word-index').items():
     if v.get('file') and not v.get('external'):
         add('native-word-index','de',key,'native-examples/'+v['file'],source=v['source'])

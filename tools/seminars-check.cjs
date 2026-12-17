@@ -42,8 +42,9 @@ module.exports = async (browser, root, engine) => {
     );
     await click("#sem-forward");
     await click('[data-seminar-play="normal"]');
-    await page.waitForSelector(".player[data-phase=playing]");
-    await click(".v20-voice-stop");
+    await page.waitForSelector(".player[data-phase=playing]",{state:"attached"});
+    assert.ok(await page.isHidden(".player"));
+    await page.keyboard.press("Escape");
     await click('[data-step-panel="1"] [data-opt="' + l.correct + '"]');
     await click("#sem-forward");
     await page.locator(".sem-gap input").first().fill(r.phrase);
@@ -86,14 +87,15 @@ module.exports = async (browser, root, engine) => {
     assert.match(await page.locator("#sem-deck .eyebrow").innerText(), /79/);
     await open("courses/C1/?lesson=40&step=listen");
     await click('[data-seminar-play="slow"]');
-    await page.waitForSelector(".player[data-phase=playing]");
+    await page.waitForSelector(".player[data-phase=playing]",{state:"attached"});
+    assert.ok(await page.isHidden(".player"));
     await click("#transcript summary");
     assert.equal(
       await page.locator("#transcript p").innerText(),
       units["C1-40"].questions[1].text,
     );
     await click('[data-step="3"]');
-    assert.ok(await page.locator(".player").isHidden());
+    await page.waitForSelector(".player[hidden]",{state:"attached"});
     await open("academy/?level=C1");
     for (const level of ["B1", "B2"]) {
       await go("courses/" + level + "/");

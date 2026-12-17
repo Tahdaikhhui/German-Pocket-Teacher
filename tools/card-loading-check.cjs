@@ -76,13 +76,13 @@ async function snapshot(b,topic,legacy){
     window.cardPlayback=[];
     document.addEventListener("studyplay",({detail:{status,text}})=>{
       const player=document.querySelector(".player");
-      window.cardPlayback.push({status,text,phase:player?.dataset.phase,hidden:player?.hidden});
+      window.cardPlayback.push({status,text,phase:player?.dataset.phase,hidden:!player?.getClientRects().length});
     });
   });
   await p.locator(sound).first().click();
   await p.waitForFunction(()=>window.cardPlayback.some(e=>["done","error","unavailable"].includes(e.status)));
   const events=await p.evaluate(()=>window.cardPlayback);
-  assert(events.some(e=>e.status==="playing"&&e.phase==="playing"&&e.hidden===false),JSON.stringify(events));
+  assert(events.some(e=>e.status==="playing"&&e.phase==="playing"&&e.hidden===true),JSON.stringify(events));
   assert.equal(events.at(-1).status,"done",JSON.stringify(events));
   await p.close();
   return report;

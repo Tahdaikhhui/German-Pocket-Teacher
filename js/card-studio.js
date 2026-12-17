@@ -280,7 +280,7 @@ function predict(x,rating,now=Date.now()){
     const wasPlaying=b.hasAttribute("data-playing");
     resetAudio();
     if(wasPlaying)return;
-    speakOnSite(b.dataset.fcAudio,b.dataset.lang,{slow:b.hasAttribute("data-slower"),
+    speakOnSite(b.dataset.fcAudio,b.dataset.lang,{slow:b.hasAttribute("data-slower")||get("slow",false),
       onStatus:(msg,status)=>{
         if(!b.isConnected)return;
         b.toggleAttribute("data-playing",["playing","loading","paused"].includes(status));
@@ -455,7 +455,9 @@ function predict(x,rating,now=Date.now()){
   }
   function reveal(x){
     if(shown||pick()!==x)return;
-    resetAudio();shown=true;
+    // Revealing the other side is still the same card. Let the learner
+    // finish hearing the prompt. Navigation and new playback still cancel it.
+    shown=true;
     const reverse=visibleTask==="reverse";
     const lang=reverse?"de":"en";
     const text=reverse?x.de:x.en;
@@ -513,7 +515,8 @@ function predict(x,rating,now=Date.now()){
     const play=slow=>speakOnSite(german(x),"de",{slow,
       onStatus:(msg,phase)=>{
         if(!status.isConnected)return;
-        status.textContent=["error","unavailable"].includes(phase)?"Recording unavailable. Retry or skip without grading.":msg;
+        if(["error","unavailable"].includes(phase))status.textContent="Recording unavailable. Retry or skip without grading.";
+        else if(phase==="loading")status.textContent=heard?"":"Listen before choosing the meaning.";
       },
       onDone:ok=>{
         if(ok&&!heard&&status.isConnected){

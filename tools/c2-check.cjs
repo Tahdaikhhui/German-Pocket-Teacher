@@ -91,8 +91,9 @@ async function all(browser) {
     assert.ok(await p.isHidden("#transcript p"));
     for(const speed of ["normal","slow"]) {
       await p.click('[data-seminar-play="'+speed+'"]');
-      await p.waitForSelector(".player[data-phase=playing]");
-      await p.click(".v20-voice-stop");
+      await p.waitForSelector(".player[data-phase=playing]",{state:"attached"});
+    assert.ok(await p.isHidden(".player"));
+      await p.keyboard.press("Escape");
     }
     await p.click("#transcript summary");
     assert.equal(await p.innerText("#transcript p"),recordings[row.audio].questions[1].text);
