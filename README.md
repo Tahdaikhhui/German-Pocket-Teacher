@@ -12,7 +12,15 @@ Free to use · No account required · Progress saved in your browser
 
 </div>
 
-## New in C2
+## Flashcards on phones, tablets and computers
+
+[Open a round](https://tahdaikhhui.github.io/German-Pocket-Teacher/practice/) and say the meaning before revealing the answer. Use **Again** for a word you missed. At the end you can retry those words without changing when they’re due. Select the settings above the card to change direction or practise by typing, listening, filling a gap or building a sentence.
+
+- [Find and save a word](https://tahdaikhhui.github.io/German-Pocket-Teacher/library/) or [review your bookmarks](https://tahdaikhhui.github.io/German-Pocket-Teacher/practice/?deck=saved&level=all). All 103 A1–B2 lessons also have a link to practise their own vocabulary.
+- [Topic cards](https://tahdaikhhui.github.io/German-Pocket-Teacher/review/) draw from 36 everyday situations. Word and topic decks keep separate schedules and contribute to the same daily card goal.
+- On a keyboard, use **Space** to reveal, **1–4** to rate and **U** to undo the last rating. Use **Focus** to hide site navigation while studying. Return to Home to pick up a round later that day in the same browser.
+
+## C2 lessons
 
 In [*In aller Bescheidenheit*](https://tahdaikhhui.github.io/German-Pocket-Teacher/courses/C2/?lesson=1), a speaker insists he has prepared nothing “für diesen Fall”. What do those three words leave unsaid? Read the scene, listen to an editor’s interpretation and defend your own reading.
 
@@ -50,11 +58,15 @@ The seven levels contain **175 lessons** as of 17 December 2026. Eight additiona
 
 ## Quality assurance
 
-The [17 December 2026 release](https://github.com/Tahdaikhhui/German-Pocket-Teacher/commit/aea221e8f0a5df942f9b35e8fc2808ef1462fe51) passed the full C2 lesson workflow in Chromium, Firefox and WebKit. The checks covered feedback, both playback speeds, draft recovery, backup import, storage failures and spaced review. The site scan covered 297 routes. Selected automated accessibility checks covered 114 page and theme combinations.
+The [flashcard release](https://github.com/Tahdaikhhui/German-Pocket-Teacher/commit/288c27bbe7efd16d15f6fb319f46a75a8892aea7) passed [study workflow tests](https://github.com/Tahdaikhhui/German-Pocket-Teacher/blob/288c27bbe7efd16d15f6fb319f46a75a8892aea7/tools/cards-check.cjs) in Chromium, Firefox and WebKit. These checks covered nine viewport sizes from 320 × 700 to 1920 × 1080, touch and keyboard controls, all 430 lesson vocabulary pairs, playback, draft preservation and conflicting ratings from two tabs. The tests used emulated screens. Physical Mac, Windows, Android and iOS checks remain open.
+
+[Latest flashcard deployment](https://github.com/Tahdaikhhui/German-Pocket-Teacher/actions/runs/49952963771) · [Accessibility checks](https://github.com/Tahdaikhhui/German-Pocket-Teacher/blob/288c27bbe7efd16d15f6fb319f46a75a8892aea7/tools/accessibility-check.cjs)
+
+The [C2 release of 17 December 2026](https://github.com/Tahdaikhhui/German-Pocket-Teacher/commit/aea221e8f0a5df942f9b35e8fc2808ef1462fe51) passed the full C2 lesson workflow in Chromium, Firefox and WebKit. The checks covered feedback, both playback speeds, draft recovery, backup import, storage failures and spaced review. The site scan covered 297 routes. Selected automated accessibility checks covered 114 page and theme combinations.
 
 The C2 listening tasks reuse 16 generated recordings from the C1 seminars. The browser tests checked playback at normal and slow speeds. Native-speaker review of pronunciation and transcript accuracy, physical device tests and full screen-reader testing remain open. Learners assess their own writing and speech.
 
-[Pages deployment](https://github.com/Tahdaikhhui/German-Pocket-Teacher/actions/runs/49945560406) · [C2 browser checks](https://github.com/Tahdaikhhui/German-Pocket-Teacher/blob/aea221e8f0a5df942f9b35e8fc2808ef1462fe51/tools/c2-check.cjs) · [Audio inventory tool](https://github.com/Tahdaikhhui/German-Pocket-Teacher/blob/aea221e8f0a5df942f9b35e8fc2808ef1462fe51/tools/audio-manifest.py) · [All test instructions](https://github.com/Tahdaikhhui/German-Pocket-Teacher/tree/gh-pages/tools)
+[C2 deployment](https://github.com/Tahdaikhhui/German-Pocket-Teacher/actions/runs/49945560406) · [C2 browser checks](https://github.com/Tahdaikhhui/German-Pocket-Teacher/blob/aea221e8f0a5df942f9b35e8fc2808ef1462fe51/tools/c2-check.cjs) · [Audio inventory tool](https://github.com/Tahdaikhhui/German-Pocket-Teacher/blob/aea221e8f0a5df942f9b35e8fc2808ef1462fe51/tools/audio-manifest.py) · [All test instructions](https://github.com/Tahdaikhhui/German-Pocket-Teacher/tree/gh-pages/tools)
 
 ## Architecture
 
