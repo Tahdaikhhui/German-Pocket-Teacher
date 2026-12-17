@@ -1,5 +1,5 @@
 import {stopGerman} from './voice-v182.js';
-import {h,data,listen,dictionaryForms,dictionaryRank} from './core.js';
+import {h,data,get,set,listen,dictionaryForms,dictionaryRank} from './core.js';
 
 // Open an inline dictionary preview instead of navigating away from a lesson.
 // Only report exact published entry matches; inflections and unknown terms remain unresolved.
@@ -10,7 +10,9 @@ export function initWordLens(){
  const body=layer.querySelector('#lensBody'),closeBtn=layer.querySelector('#lensClose');let lastFocus=null,term='';
  const clean=s=>String(s||'').normalize('NFC').toLocaleLowerCase('de').trim();
  function close(){if(layer.querySelector('[data-playing]'))stopGerman();layer.hidden=true;lastFocus?.focus?.()}
- function card(e){return '<article class="atlas-lens-entry"><div class="atlas-lens-title"><b lang="de">'+h(e.de)+'</b><span>'+h(e.pos||e.kind||'')+' · '+h(e.level||'')+'</span></div><p>'+h(e.en)+'</p>'+listen(e.audioText||e.de,'Hear headword')+(e.example?.de?'<blockquote><p lang="de">'+h(e.example.de)+'</p><p>'+h(e.example.en||'')+'</p></blockquote>':'')+'</article>'}
+ function card(e){return '<article class="atlas-lens-entry"><div class="atlas-lens-title"><b lang="de">'+h(e.de)+'</b><span>'+h(e.pos||e.kind||'')+' · '+h(e.level||'')+'</span></div><p>'+h(e.en)+'</p>'+'<div class="actions">'+listen(e.audioText||e.de,'Hear headword')+
+    '<button type="button" data-lens-save="'+h(e.id)+'" aria-pressed="'+get('save:'+e.id,false)+'">'+(get('save:'+e.id,false)?'Saved':'Save')+'</button>'+
+    '<a class="button" href="/German-Pocket-Teacher/practice/?card='+encodeURIComponent(e.id)+'">Practise</a></div>'+(e.example?.de?'<blockquote><p lang="de">'+h(e.example.de)+'</p><p>'+h(e.example.en||'')+'</p></blockquote>':'')+'</article>'}
  async function open(word,from){term=word;lastFocus=from;layer.hidden=false;body.innerHTML='<h2 lang="de">'+h(word)+'</h2><p class="muted">Looking up a dictionary entry…</p>';closeBtn.focus();
   try{const lex=await data('lexicon.v2');if(layer.hidden||term!==word)return;
    const entries=Array.isArray(lex.entries)?lex.entries:[];
@@ -21,6 +23,13 @@ export function initWordLens(){
  }
  document.addEventListener('click',e=>{const a=e.target.closest('a.german-term');if(!a||!a.matches('a[href^="/German-Pocket-Teacher/library/?q="]')||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;
   e.preventDefault();const w=new URL(a.getAttribute('href'),'https://pocket.local').searchParams.get('q')||a.textContent?.trim();if(w)open(w,a)});
+ body.addEventListener('click',e=>{
+   const b=e.target.closest('[data-lens-save]');if(!b)return;
+   const id=b.dataset.lensSave,value=!get('save:'+id,false);
+   if(!set('save:'+id,value)){b.textContent='Save failed. Retry';return}
+   b.setAttribute('aria-pressed',String(value));b.textContent=value?'Saved':'Save';
+   document.dispatchEvent(new CustomEvent('word-bookmark',{detail:{id,value}}));
+ });
  closeBtn.onclick=close;layer.querySelector('[data-close]').onclick=close;
  document.addEventListener('keydown',e=>{if(layer.hidden)return;if(e.key==='Escape'){e.preventDefault();close()}if(e.key==='Tab'){const focusable=[closeBtn,...layer.querySelectorAll('a[href],button:not([disabled])')].filter(x=>x!==closeBtn);
    const all=[closeBtn,...focusable],i=all.indexOf(document.activeElement);if(!e.shiftKey&&i===all.length-1){e.preventDefault();closeBtn.focus()}else if(e.shiftKey&&i===0){e.preventDefault();all.at(-1)?.focus()}}

@@ -16,6 +16,7 @@ import {
 import { position, pauseOrResume, seek } from "./study-audio.js";
 import { stopGerman } from "./voice-v182.js";
 import { speakEnglish } from "./english-voice.js";
+import { studySpace } from "./study-space.js?v=1";
 import { initAtlasShell } from "./atlas-shell.js";
 import { initWordLens } from "./atlas-wordlens.js";
 import { base, journey, recentList, names, routes } from "./journey.js";
@@ -61,13 +62,14 @@ const groups = [
   [
     "Practise",
     [
+      ["Flashcards", "practice"],
+      ["Topic cards", "review"],
       ["Everyday scenarios", "scenarios"],
       ["Four skills", "skills"],
       ["Reading", "reading"],
       ["Listening", "listening"],
       ["Writing", "writing"],
       ["Speaking", "speaking"],
-      ["Flashcards", "practice"],
     ],
   ],
   [
@@ -76,7 +78,7 @@ const groups = [
       ["My study plan", "planner"],
       ["Daily practice", "daily"],
       ["Notebook", "notebook"],
-      ["Spaced review", "review"],
+      ["Saved cards", "practice/?deck=saved&level=all"],
       ["My progress", "insights"],
       ["Backup & restore", "resources/#backupPanel"],
     ],
@@ -120,13 +122,15 @@ const anchors = (links) =>
   links
     .map(
       ([label, to]) =>
-        `<a href="${base + to}${to.includes("#") ? "" : "/"}">${label}</a>`,
+        `<a href="${base + to}${/[#?]/.test(to) ? "" : "/"}">${label}</a>`,
     )
     .join("");
 const brand = `<a class="wordmark" href="${base}"><img src="${base}assets/pocket.svg" alt="" width="48" height="45"><span>German Pocket Teacher</span></a>`;
 const nav = (mobile) =>
   sections
     .map(([key, label, g, to]) => {
+      if (mobile && key === "skills")
+        return `<button id="quick-practice" type="button" aria-haspopup="dialog" aria-controls="quick-practice-panel" ${sub===key?'aria-current="true"':""}>${icon(g,21)}${label}</button>`;
       if (!mobile && key === "skills")
         return `<button class="practice-menu ${sub === key ? "chosen" : ""}" aria-controls="practice-pop" aria-expanded="false">${label}${icon("down", 15)}</button>`;
       return `<a href="${base + to}" ${key === sub ? 'aria-current="' + (key === page && !path[1] ? "page" : "true") + '"' : ""}>${mobile ? icon(g, 21) : ""}${mobile && key === "certification" ? "Exams" : label}</a>`;
@@ -137,7 +141,7 @@ const button = (id, label, g) =>
 const header = document.createElement("header");
 header.className = "mast";
 header.innerHTML = `<div class="top">${brand}<nav aria-label="Main" class="mainnav">${nav(false)}</nav><div class="utilities">${button("atlasSearchButton", "Search academy", "search") + button("theme", "Change theme", "moon") + button("settingsButton", "Study settings", "settings") + button("menu", "All study tools", "menu")}</div></div>
- <div class="dropdown" hidden id="practice-pop"><div>${anchors(groups[1][1])}</div><div>${anchors([["Grammar", "grammar"], ...extra.slice(0, 5)])}</div></div>
+ <div class="dropdown" hidden id="practice-pop"><div>${anchors(groups[1][1])}</div><div>${anchors([["Saved cards", "practice/?deck=saved&level=all"], ["My study plan", "planner"], ["Grammar", "grammar"], ...extra.slice(0, 5)])}</div></div>
  <div class="dropdown" hidden id="tools-pop">${groups
    .slice(0, 4)
    .map(([name, g]) => `<div><b>${name}</b>${anchors(g)}</div>`)
@@ -203,7 +207,7 @@ if (main) {
     const line = document.createElement("nav");
     line.className = "trail";
     line.setAttribute("aria-label", "Breadcrumb");
-    line.innerHTML = `<a href="${base + back}">${icon("back", 17)} ${label}</a><span>/</span><span>${h(document.title.split(/[|·]/)[0].trim())}</span><button id="recent-btn" aria-expanded="false" aria-controls="recent-pop">${icon("clock", 16)} Recent lessons</button><div id="recent-pop" class="dropdown" hidden></div>`;
+    line.innerHTML = `<a href="${base + back}">${icon("back", 17)} ${label}</a><span>/</span><span>${h(document.title.split(/[|·]/)[0].trim())}</span><button id="recent-btn" aria-expanded="false" aria-controls="recent-pop">${icon("clock", 16)} Recent<span> lessons</span></button><div id="recent-pop" class="dropdown" hidden></div>`;
     main.before(line);
   }
 }
@@ -230,8 +234,8 @@ for (const k of ["reading", "slow"])
     sync();
   };
 $("#goal").onchange = (e) => {
-  set("goal", +e.target.value);
-  message("Daily goal saved.");
+  if(set("goal", +e.target.value)) message("Daily goal saved.");
+  else sync();
 };
 $("#preferred").onchange = (e) => {
   set("level", level(e.target.value));
@@ -297,9 +301,10 @@ window.addEventListener("storage", (e) => {
     sync();
 });
 window.addEventListener("pageshow", (e) => {
-  if (e.persisted && ["home", "courses", "insights", "academy"].includes(page))
+  if (e.persisted && ["home", "courses", "insights", "academy", "practice", "review"].includes(page))
     location.reload();
 });
+if (main) studySpace(page,main);
 initAtlasShell();
 initWordLens();
 const player = $(".player");

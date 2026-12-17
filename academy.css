@@ -410,7 +410,7 @@ main {
 }
 .mainnav a,
 .mainnav button,
-.dock a {
+.dock :is(a,button) {
   display: flex;
   align-items: center;
   position: relative;
@@ -831,8 +831,8 @@ body:not(:has(.mast)) > main {
     z-index: 18;
     box-shadow: 0 -3px 18px #102b2510;
   }
-  .dock a:focus-visible { outline-offset:-4px }
-  .dock a {
+  .dock :is(a,button):focus-visible { outline-offset:-4px }
+  .dock :is(a,button) {
     flex: 1 0 auto;
     white-space: nowrap;
     min-width: 44px;
@@ -843,7 +843,7 @@ body:not(:has(.mast)) > main {
     letter-spacing: -0.02em;
     gap: 6px;
   }
-  .dock a[aria-current] {
+  .dock :is(a,button)[aria-current] {
     font-weight: 810;
     background: var(--pale);
     border-radius: 14px;
@@ -952,7 +952,7 @@ body:not(:has(.mast)) > main {
     grid-row: 3;
     margin: 0;
   }
-  .dock a {
+  .dock :is(a,button) {
     font-size: clamp(0.61rem, 2.65vw, 0.73rem);
   }
   .dock a:nth-child(4) {
@@ -979,7 +979,7 @@ body:not(:has(.mast)) > main {
   .top {
     gap: 0;
   }
-  .dock a {
+  .dock :is(a,button) {
     font-size: 0.6rem;
   }
   .heading a svg {
@@ -996,6 +996,8 @@ body:not(:has(.mast)) > main {
     scroll-behavior: auto !important;
     animation: none !important;
     transition: none !important;
+  }
+  *:not(svg *) {
     transform: none;
   }
   .skip:not(:focus) {
@@ -1177,4 +1179,99 @@ html:has(.player:not([hidden])){scroll-padding-bottom:170px}
 @media (max-width:990px) {
  .wordmark img{flex:none}
  .heading{flex-wrap:wrap;gap:8px}
+}
+/* Study controls shared by the course, practice areas and word bank. */
+#study-focus {margin-left:0;color:var(--accent);gap:7px;}
+#study-focus:hover,#recent-btn:hover {background:var(--soft);}
+#recent-btn>span {margin-left:-.24em;}
+#study-jump {width:min(240px,37%);margin-left:auto;min-width:0;}
+body.study-focus {padding-bottom:30px}
+.study-focus :is(.mast,.dock,.end,#recent-btn,.trail>span){display:none}
+.study-focus .trail {
+  position:sticky;top:0;background:var(--bg);box-shadow:0 0 0 1px var(--bg);
+  border-bottom:1px solid var(--line);margin-bottom:14px;min-height:54px;z-index:16;
+}
+.study-focus .trail #study-focus {margin-left:auto;}
+.study-focus .player {bottom:max(9px,env(safe-area-inset-bottom))}
+.study-focus main :is(h1,h2,h3,[id],:focus){scroll-margin-top:75px}
+.study-focus main {max-width:1070px;}
+@media(max-width:620px) {
+  .trail:has(#study-focus) #recent-btn>span {display:none;}
+  #study-focus {margin-left:7px}
+  .study-focus .trail:has(select:not([hidden]))>a{display:none}
+  #study-jump {width:min(60%,240px);margin-left:0;}
+}
+@media(max-width:370px) {
+  .trail:has(#study-focus) #recent-btn svg {display:none}
+  #study-focus {margin-left:1px}
+}
+.study-start {display:grid;grid-template-columns:minmax(275px,30%) minmax(0,1fr);gap:16px;margin-top:17px;}
+.study-start .desk31 {margin:0;flex-wrap:wrap;padding:14px 20px;gap:5px 18px;}
+.study-start .actions {flex-wrap:wrap;gap:4px 16px;}
+.study-start .start31>div>svg {display:none}
+.study-strip,.desk31 a.study-strip{
+  display:flex;align-items:center;gap:13px;justify-content:flex-start;
+  padding:14px 18px;background:var(--paper);border:1px solid var(--line);
+  text-decoration:none;color:var(--ink);border-radius:var(--radius);line-height:1.4;
+}
+.study-strip strong,.study-strip small{display:block;}
+.study-strip strong{font-weight:725;font-size:1.05rem;color:var(--deep);}
+.study-strip small,.desk31 a.study-strip small {font-size:.89rem;color:var(--sub);font-weight:470;}
+.study-strip>svg{margin-left:auto;flex:none;color:var(--accent)}
+.strip-ring {
+  flex:none;display:grid;place-items:center;
+  width:48px;height:48px;border-radius:50%;
+  background:conic-gradient(var(--brand) var(--portion),var(--line) 0);
+}
+.strip-ring svg {box-sizing:content-box;background:var(--paper);padding:9px;border-radius:50%;color:var(--accent);}
+.desk31 a.study-strip{margin-top:0;padding:8px 12px;border-radius:15px;background:var(--soft);width:100%}
+.study-strip:hover,.desk31 a.study-strip:hover{background:var(--pale);border-color:var(--accent)}
+[data-page=insights] main>.study-strip{margin-bottom:20px}
+.study-strip>span:nth-child(2) {min-width:0}
+@media(max-width:810px) {
+  .study-start{display:grid;grid-template-columns:1fr;margin-top:14px;gap:11px}
+  .day31:has(.study-return) {display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .day31 .study-return {order:-1;padding:0;margin:0;border:0;}
+  .day31 .study-return+div,.day31 .study-return~div,.day31:has(.study-return)>div:first-child{padding-top:12px;border-top:1px solid var(--line)}
+}
+.practice-sheet {
+  color:var(--ink);width:min(480px,100%);max-width:100%;padding:0;
+  max-height:90dvh;margin:auto auto 0;border:0;background:var(--bg);
+  border-radius:24px 24px 0 0;overscroll-behavior:contain;
+}
+.practice-sheet::backdrop {background:#071d1bc2;}
+.practice-sheet>div{padding:14px clamp(14px,4vw,24px) calc(20px + env(safe-area-inset-bottom))}
+.practice-sheet .sheet-top {display:flex;align-items:center;justify-content:space-between;margin-bottom:13px}
+.practice-sheet .sheet-top button {font-size:1.7rem}
+.practice-sheet h2{font-size:1.7rem;}
+.practice-sheet nav {display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:14px;}
+.practice-sheet nav a {
+  display:flex;gap:9px;align-items:center;line-height:1.2;
+  padding:12px;min-height:52px;background:var(--paper);
+  text-decoration:none;border:1px solid var(--line);border-radius:13px;
+  font-size:.95rem;color:var(--ink);font-weight:620;
+}
+.practice-sheet nav svg {flex:none;color:var(--accent);}
+.practice-sheet nav a:hover {background:var(--soft)}
+html:has(:is(.practice-sheet,#fc-settings)[open]) {overflow:hidden}
+@media(max-width:360px) {.practice-sheet nav a {padding:9px;gap:6px;font-size:.86rem;}}
+@media(min-width:640px) {.practice-sheet {margin:auto;border-radius:24px;}}
+.atlas-lens-entry [data-lens-save][aria-pressed=true]{background:var(--pale);color:var(--brand)}
+/* Give ordinary tool pages a compact title. Keep level colours and full course covers. */
+body:is([data-page=writing],[data-page=speaking],[data-page=patterns],[data-page=sentences]) {--study-color:#a67bcb}
+body:is([data-page=insights],[data-page=notebook],[data-page=planner],[data-page=daily]) {--study-color:#e3a14b}
+body:is([data-page=reading],[data-page=listening],[data-page=grammar],[data-page=domains]) {--study-color:#709ed6}
+body:not(:is([data-page=certification],[data-page=exams])) #app>.pagehead:has(>.eyebrow+h1):not(:has(> :not(.eyebrow,h1,.lead))) {
+  background:none;border:0;padding:5px 0 6px clamp(15px,2vw,26px);border-radius:0;
+  border-left:4px solid var(--study-color,var(--tone,var(--brand)));margin:4px 0 24px;
+}
+#app>.pagehead>.eyebrow+h1{font-size:clamp(1.85rem,3.25vw,2.8rem);margin:6px 0 0}
+#app>.pagehead>.lead{font-size:1rem;line-height:1.55;color:var(--sub);margin:9px 0 0;}
+@media(min-width:960px) {
+  #app>.pagehead:has(>.eyebrow+h1+.lead:last-child){
+    display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:0 42px;
+  }
+  #app>.pagehead>.eyebrow+h1+.lead:last-child{
+    align-self:center;grid-area:1/2/3/3;margin:0;max-width:54ch;
+  }
 }

@@ -1,3 +1,5 @@
+import {studyStrip} from "./study-space.js?v=1";
+import {totals} from "./card-state.js?v=1";
 import {practiceLink} from './recall.js?v=academy31';
 import {overview} from './overview.js';
 import {$,h,data,params,level,levels,activeLevel,get,set,sectionHead,localDay} from './core.js';
@@ -16,13 +18,13 @@ function missionsDone(ds){return ds.filter(d=>get('mission:'+d.id,null)?.complet
 export async function insights(){
  const domains=(await data('domains-v14')).domains;let l=level(params.get('level')||activeLevel());
  const actions=activity(localDay()),dailyGoal=Number(get('atlas:activity-goal',3))||3;
- const reviewedAll=(()=>{let n=0;try{for(const k of Object.keys(localStorage))if(k.startsWith('pocket2:atlas:card:'))n++}catch{}return n})();
+ const reviewedAll=totals().seen;
  const totalSections=domains.reduce((s,d)=>s+progress(d),0);
- root.innerHTML=sectionHead('Saved on this device','My progress','Follow your course, review recent practice and pick up where you left off.')+await overview()+
+ root.innerHTML=sectionHead('Saved on this device','My progress','Follow your course, review recent practice and pick up where you left off.')+studyStrip()+await overview()+
  `<h2>Practice history</h2><section class="v13-stat-grid">
  <article class="v13-stat"><span>DOMAIN PRACTICE SECTIONS</span><strong>${totalSections}<small> / ${domains.length*5}</small></strong><p>Five skills tracked per domain</p></article>
  <article class="v13-stat"><span>MISSIONS COMPLETED</span><strong>${missionsDone(domains)}</strong><p>Guided multi-skill sessions</p></article>
- <article class="v13-stat"><span>REVIEW CARDS STARTED</span><strong>${reviewedAll}</strong><p>Distinct scheduled card IDs</p></article>
+ <article class="v13-stat"><span>REVIEW CARDS STARTED</span><strong>${reviewedAll}</strong><p>Word bank and topic cards</p></article>
  <article class="v13-stat"><span>STUDY-ACTIVITY STREAK</span><strong>${streak()}<small> day${streak()===1?'':'s'}</small></strong><p>Based on saved events and review history</p></article></section>
  <div class="v13-insights-grid"><section class="paper v13-insights-panel"><div class="v13-panel-top"><div><span class="v13-overline">YOUR RECENT PATTERN</span><h2>Last 14 days</h2></div><span class="v13-quiet">Activity indicators, not time spent</span></div><div class="v13-activity" id="insightsActivity"></div><p class="fine">A day is marked active if the site has recorded a lesson/practice event, a review card, or a completed mission. Older activity may not have timestamps, so it cannot appear here.</p></section>
  <section class="paper v13-insights-panel"><div class="v13-panel-top"><div><span class="v13-overline">DAILY PRACTICE</span><h2>Today's activity</h2></div><span class="v13-quiet">${actions} recorded actions</span></div><div class="v13-donut" style="--part:${Math.min(100,Math.round(actions/dailyGoal*100))}%"><div><strong>${actions}</strong><small>of ${dailyGoal} goal</small></div></div><label class="field">Daily target (recorded actions)<select id="insightsGoal"><option value="3">3 actions</option><option value="5">5 actions</option><option value="10">10 actions</option></select></label><p class="fine">Some activities produce more than one event. This is a flexible habit reminder, not a formal measure of study quality.</p></section></div>

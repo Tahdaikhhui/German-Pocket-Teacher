@@ -66,6 +66,11 @@ export async function lessons(){
   menu.insertAdjacentHTML('beforeend',`<a href="#${s.id}"><span>${j+1}</span>${titles[j]}</a>`)
  })
  head.after(menu)
+ const cards=document.createElement("a")
+ cards.className="button lesson-cards"
+ cards.href="/German-Pocket-Teacher/practice/?lesson="+u.id
+ cards.innerHTML=icon("cards",18)+" Practise these "+u.vocabulary.length+" cards"
+ sections[1].querySelector("h2").after(cards)
  menu.insertAdjacentHTML("afterend",learningPlan(u))
  earTraining(sections[2],u.id,u.reading);
  const ear=sections[2].querySelector('.ear');
