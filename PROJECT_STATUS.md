@@ -21,3 +21,11 @@ On `engineering/audio-audit-20261218`, audit commit `d072e4fdc26ec1ee07b2c712b2b
 | Vocabulary examples | 2,499 | 1,557 | 1,512 |
 
 `tools/audio-routes.cjs` passed all required lookups, including 350 A1/A2 tracks, 100 speaking models and eight advanced sets. Optional missing usage lines matched the new audit. Next, supply the missing unique scripts, use complete English sentence and quote pairs and check the recorded boundaries and tempo of each selected cue. Re-run both routes and full browser and media checks. Production remains unchanged.
+
+## 18 December • pronunciation and inline playback
+
+Candidate `engineering/audio-audit-20261218` at `643c19f7ae3ad97b477066953096c36c191c9779` includes 22 revised German pronunciation scripts and eight English replacements. Examples include the /ʃ/ in Halsschmerzen and Bestandsschutz, the long vowel in Stromverbrauch and the stress in Garderobe. German Kerstin and English LJSpeech rendered offline. The prior 819-entry bank is intact. The replacement layer excludes exam routes. Quoted and paired prompts now pass their individual scripts to the pacing function. Very dense study speech can slow to 82% of source speed. The Settings transport stays opt-in.
+
+- MP3 pack verification passed for all 30 new cues including rate, sample count, headroom and edge margins. No independent listening sign-off is implied.
+- `tools/inline-playback-check.cjs` passed in Chromium, WebKit and Firefox at 360 and 1280 pixels, using synthetic HTTP 503 and invalid MP3 responses. The test also verifies retry, reveal during playback, keyboard stop, inline errors and absence of dialogs. The additional deck indexes were unavailable during this first run. Repeat on the complete build.
+- Next, finish offline rendering and verification of the missing topic and example cues. Validate each selected recording against the native-rate manifest and run the full site checks before deployment. Pages remains at d347608.
