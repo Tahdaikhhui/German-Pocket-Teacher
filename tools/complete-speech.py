@@ -168,7 +168,8 @@ def pack(rows, dest, bank):
             x, hz = sf.read(dest / (name(row)+'.wav'),dtype='float32')
             if hz != RATE or x.ndim != 1:
                 raise ValueError(row)
-            if size + len(x) > 45 * RATE:
+            # Keep the earlier reels byte-identical when appending a correction set.
+            if row.get('new_reel') or size + len(x) > 45 * RATE:
                 finish()
                 batch, parts, size = [], [], 0
             batch.append((row['text'],size,len(x)))

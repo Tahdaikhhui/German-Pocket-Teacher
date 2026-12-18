@@ -1627,5 +1627,253 @@
     "language": "de",
     "text": "Das ist der Mann, mit dem ich arbeite.",
     "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Wir kommen mit der U-Bahn.",
+    "phonemes": "viːɾ kˈɔmən mɪt dɛɾ ˈuːbˌaːn.",
+    "pace": "deliberate",
+    "new_reel": true
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Nimm die U-Bahn bis zum Rathaus.",
+    "phonemes": "nˈɪm diː ˈuːbˌaːn bɪs tsʊm rˈaːthaʊs."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "die E-Mail-Adresse",
+    "phonemes": "diː ˈiːmˌeɪl adrˈɛsə."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "die E-Mail",
+    "phonemes": "diː ˈiːmˌeɪl."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "die U-Bahn",
+    "phonemes": "diː ˈuːbˌaːn.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "und ich komme mit der U-Bahn in die Stadt.",
+    "phonemes": "ʊnt ɪç kˈɔmə mɪt dɛɾ ˈuːbˌaːn ɪn diː ʃtˈat.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "und wir kommen mit der U-Bahn.",
+    "phonemes": "ʊnt viːɾ kˈɔmən mɪt dɛɾ ˈuːbˌaːn.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "und ich habe eine E-Mail geschrieben.",
+    "phonemes": "ʊnt ɪç hɑːbə ˌaɪnə ˈiːmˌeɪl ɡəʃrˈiːbən.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "und An der Tür hängt jetzt eine E-Mail.",
+    "phonemes": "ʊnt an dɛɾ tˈyːɾ hˈɛŋt jˌɛtst ˌaɪnə ˈiːmˌeɪl.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich brauche noch eine E-Mail.",
+    "phonemes": "ɪç brˈaʊxə nɔx ˌaɪnə ˈiːmˌeɪl."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Heute habe ich eine E-Mail bekommen.",
+    "phonemes": "hˈɔøtə hɑːbə ɪç ˌaɪnə ˈiːmˌeɪl bəkˈɔmən."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich muss meine E-Mail-Adresse angeben.",
+    "phonemes": "ɪç mˈʊs mˌaɪnə ˈiːmˌeɪl adrˈɛsə ˈanɡˌeːbən."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Könnten Sie mir erklären, wo ich meine E-Mail-Adresse eintrage?",
+    "phonemes": "kˈœntən ziː miːɾ ɛɾklˈɛːrən, vˌoː ɪç mˌaɪnə ˈiːmˌeɪl adrˈɛsə ˈaɪntrˌɑːɡə?"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich habe eine E-Mail geschrieben.",
+    "phonemes": "ɪç hɑːbə ˌaɪnə ˈiːmˌeɪl ɡəʃrˈiːbən."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "An der Tür hängt jetzt eine E-Mail.",
+    "phonemes": "an dɛɾ tˈyːɾ hˈɛŋt jˌɛtst ˌaɪnə ˈiːmˌeɪl.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "und ich brauche noch eine E-Mail.",
+    "phonemes": "ʊnt ɪç brˈaʊxə nɔx ˌaɪnə ˈiːmˌeɪl.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "und heute habe ich eine E-Mail bekommen.",
+    "phonemes": "ʊnt hˈɔøtə hɑːbə ɪç ˌaɪnə ˈiːmˌeɪl bəkˈɔmən.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "und ich muss meine E-Mail-Adresse angeben.",
+    "phonemes": "ʊnt ɪç mˈʊs mˌaɪnə ˈiːmˌeɪl adrˈɛsə ˈanɡˌeːbən."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Wo ist die U-Bahn?",
+    "phonemes": "vˌoː ɪst diː ˈuːbˌaːn?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Bitte meldet größere Geräte vorher per E-Mail an.",
+    "phonemes": "bˈɪtə mˈɛldət ɡrˈøːsərə ɡərˈɛːtə foːɾhˈeːɾ pɛɾ ˈiːmˌeɪl ˈan."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Die Unterlagen werden Ihnen im Anschluss per E-Mail zugeschickt.",
+    "phonemes": "diː ˌʊntɜlˈɑːɡən vˌɛɾdən ˌiːnən ɪm ˈanʃlˌʊs pɛɾ ˈiːmˌeɪl tsˈuːɡɛʃˌɪkt."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Was bedeutet „die E-Mail-Adresse“?",
+    "phonemes": "vˈas bədˈɔøtət diː ˈiːmˌeɪl adrˈɛsə?"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Können wir über die E-Mail-Adresse sprechen?",
+    "phonemes": "kˌœnən viːɾ ˌyːbɜ diː ˈiːmˌeɪl adrˈɛsə ʃprˈɛçən?"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich möchte mehr über die E-Mail-Adresse erfahren.",
+    "phonemes": "ɪç mˈœçtə mˈeːɾ ˌyːbɜ diː ˈiːmˌeɪl adrˈɛsə ɛɾfˈɑːrən."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Wir sprechen heute über die E-Mail-Adresse.",
+    "phonemes": "viːɾ ʃprˈɛçən hˈɔøtə ˌyːbɜ diː ˈiːmˌeɪl adrˈɛsə."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Was bedeutet „die U-Bahn“?",
+    "phonemes": "vˈas bədˈɔøtət diː ˈuːbˌaːn?"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Können wir über die U-Bahn sprechen?",
+    "phonemes": "kˌœnən viːɾ ˌyːbɜ diː ˈuːbˌaːn ʃprˈɛçən?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich möchte mehr über die U-Bahn erfahren.",
+    "phonemes": "ɪç mˈœçtə mˈeːɾ ˌyːbɜ diː ˈuːbˌaːn ɛɾfˈɑːrən."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Wir sprechen heute über die U-Bahn.",
+    "phonemes": "viːɾ ʃprˈɛçən hˈɔøtə ˌyːbɜ diː ˈuːbˌaːn.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Was bedeutet „die E-Mail“?",
+    "phonemes": "vˈas bədˈɔøtət diː ˈiːmˌeɪl?"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Können wir über die E-Mail sprechen?",
+    "phonemes": "kˌœnən viːɾ ˌyːbɜ diː ˈiːmˌeɪl ʃprˈɛçən?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich möchte mehr über die E-Mail erfahren.",
+    "phonemes": "ɪç mˈœçtə mˈeːɾ ˌyːbɜ diː ˈiːmˌeɪl ɛɾfˈɑːrən."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Wir sprechen heute über die E-Mail.",
+    "phonemes": "viːɾ ʃprˈɛçən hˈɔøtə ˌyːbɜ diː ˈiːmˌeɪl."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Zuerst öffne ich meine E-Mails.",
+    "phonemes": "tsuːˈeːɾst ˈœfnə ɪç mˌaɪnə ˈiːmˌeɪls."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ein formloser Antrag per E-Mail genügt.",
+    "phonemes": "aɪn fˈɔɾmloːzɜ ˈantrˌɑːk pɛɾ ˈiːmˌeɪl ɡənˈyːkt."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Für die Anmeldung brauche ich Ihre E-Mail-Adresse.",
+    "phonemes": "fyːɾ diː ˈanmˌɛldʊŋ brˈaʊxə ɪç ˌiːrə ˈiːmˌeɪl adrˈɛsə."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Die S-Bahn fährt bis zum Flughafen; die U-Bahn endet in der Innenstadt.",
+    "phonemes": "diː ˈɛsbˌaːn fˈɛːɾt bɪs tsʊm flˈuːkhˌaːfən; diː ˈuːbˌaːn ˈɛndət ɪn dɛɾ ˈɪnənstˌat."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Auf dem Formular stehen mein Alter, meine Adresse und meine E-Mail-Adresse.",
+    "phonemes": "aʊf deːm fˌɔɾmuːlˈɑːɾ ʃtˈeːən maɪn ˈaltɜ, mˌaɪnə adrˈɛsə ʊnt mˌaɪnə ˈiːmˌeɪl adrˈɛsə."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Für die Anmeldung lege ich ein Konto mit meiner E-Mail-Adresse an.",
+    "phonemes": "fyːɾ diː ˈanmˌɛldʊŋ lˈeːɡə ɪç aɪn kˈɔntoː mɪt mˌaɪnɜ ˈiːmˌeɪl adrˈɛsə ˈan."
   }
 ]

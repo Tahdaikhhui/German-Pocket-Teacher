@@ -618,7 +618,7 @@ async function loadSupplement() {
 async function loadFixes() {
   if (!section || ["index.html","certification","exams","resources","privacy","terms","about","contact","planner","insights","sitemap"].includes(section)) return;
   try {
-    ({fixes} = await import("./speech-fixes.js?v=3"));
+    ({fixes} = await import("./speech-fixes.js?v=4"));
   } catch {
     console.warn("Using the previous pronunciation recordings for this visit.");
   }

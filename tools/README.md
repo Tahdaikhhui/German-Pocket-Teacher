@@ -123,6 +123,7 @@ python3 "$T/check-selected-audio.py" .
 python3 "$T/learning-audit.py" .
 python3 "$T/review-sheet.py" .
 node "$T/media-check.cjs"
+node "$T/correction-playback-check.cjs"
 for ENGINE in chromium webkit firefox; do
   export ENGINE
   node "$T/inline-playback-check.cjs"
@@ -152,3 +153,18 @@ first to last speech frame. The thresholds are screening heuristics. Scripts
 marked `deliberate` use a longer duration and a slower synthesis target. New
 recordings share the same pitch-preserving Slow control. Retain alternate takes
 and original assets in the earlier banks for rollback.
+
+
+The browser media scan runs at 24 kHz, the higher of the two MP3 sample rates
+in this release. The native manifest also checks each file at its original rate.
+Exam preflight and interactive playback retain the browser's output rate.
+The correction check decodes every replacement at 44.1 kHz and verifies the
+player's selected filename, timestamps, clean edges, peak and Slow duration.
+The development machine can take several minutes to process the whole library.
+Run long media jobs separately from time-sensitive UI tests on small machines.
+
+When adding a set of corrections, mark the first new script for each affected
+language with `"new_reel": true` to preserve previously packed MP3s. The current
+German set includes long /iː/ for E-Mail and compound stress for U-Bahn.
+Retry belongs to the player. Preloading the two additional gzip files in HTML
+can cause a redundant third request on WebKit when the initial request fails.

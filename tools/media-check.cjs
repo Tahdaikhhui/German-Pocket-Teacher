@@ -14,6 +14,7 @@ const fs = require("fs"),
       .filter((n) => n.endsWith(".mp3"))
       .map((n) => dir + "/" + n),
   );
+  await p.exposeFunction("scanProgress", (n) => console.log("Decoded",n,"of",files.length));
   const report = await p.evaluate(
     async ({ root, files }) => {
       const url = (s) => root + "js/" + s + ".js";
@@ -31,7 +32,11 @@ const fs = require("fs"),
         durationMinutes,
         secondsRemaining,
       } = await import(root + "certification/mock/exam-model.js");
-      const ctx = new AudioContext(),
+      // The source banks are 22.05 and 24 kHz. Scan at the higher source
+      // rate, avoiding billions of upsampled values. The exam preflight
+      // below and interactive playback tests still use the device rate.
+      const ctx = new AudioContext({sampleRate:24000}),
+        frame = Math.round(.02 * ctx.sampleRate),
         faults = [],
         cues = {};
       let ncues = 0,
@@ -70,10 +75,10 @@ const fs = require("fs"),
         let total = 0,
           n = 0,
           peak = 0;
-        for (let j = 0; j < data.length; j += 882) {
+        for (let j = 0; j < data.length; j += frame) {
           let power = 0,
             k = j;
-          for (; k < Math.min(j + 882, data.length); k += 3) {
+          for (; k < Math.min(j + frame, data.length); k += 3) {
             const v = data[k];
             power += v * v;
             peak = Math.max(peak, Math.abs(v));
@@ -111,6 +116,7 @@ const fs = require("fs"),
         const r = await fetch(root + "assets/" + file);
         const buffer = await ctx.decodeAudioData(await r.arrayBuffer());
         nfiles++;
+        if (nfiles % 100 === 0) await window.scanProgress(nfiles);
         const audio = buffer.getChannelData(0);
         for (const [off, len, key] of cues[file.split("/")[1]] || [
           [0, buffer.duration, file],
@@ -279,6 +285,7 @@ const fs = require("fs"),
         if (got !== want) faults.push(["coverage", name]);
       return {
         ncues,
+        scanHz:ctx.sampleRate,
         nfiles,
         papers,
         tracks,
