@@ -138,3 +138,17 @@ high source word rates and short alternate takes. These are screening measures
 before tempo adjustment. A matching script and an intact waveform still require
 a listener to assess pronunciation, pace and meaning. Follow the independent
 review and exam instructions in [Audio continuity](AUDIO-CONTINUITY.md).
+
+For a release comparison keep the previous browser export under a separate name,
+then run `python3 "$T/check-selected-audio.py" . --baseline-routes baseline-routes.json`.
+The check rejects changes to the assessment, advanced, speaking model or mock rows.
+The expanded course export covers both speeds, all 8,000 gym variants, translated
+lesson lines, listening evidence and the four skills exercises.
+
+The pace pass counts spoken words and excludes standalone punctuation, separators
+and ellipses. Review phrases with at least four words above 4.2 words per second
+and clips with less than 280 ms of detected activity. The interval runs from
+first to last speech frame. The thresholds are screening heuristics. Scripts
+marked `deliberate` use a longer duration and a slower synthesis target. New
+recordings share the same pitch-preserving Slow control. Retain alternate takes
+and original assets in the earlier banks for rollback.

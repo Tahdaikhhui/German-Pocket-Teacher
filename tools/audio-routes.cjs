@@ -19,28 +19,66 @@ for (const l of f.letters) {
 for (const n of f.numbers) add('pre-a1','number',n.de,n.de);
 for (const u of f.units) {
   add('pre-a1','foundation',u.id,u.listening.de);
+  for (const x of [u.listening,...u.vocab,...u.examples]) add('pre-a1','foundation English',u.id,x.en,'en');
   for (const v of [...u.vocab,...u.examples]) add('pre-a1','foundation phrase',u.id,v.de);
 }
 for (const r of read('pronunciation.v2').rules) for(const x of r.examples) add('sounds','contrast',r.id,x.de);
 for (const u of read('lessons.v2').units) {
   add('lessons/A1-01','lesson',u.id,u.reading.map(x=>x.de).join(' '));
-  for(const x of u.reading) add('lessons/A1-01','line',u.id,x.de);
-  for(const x of u.vocabulary) add('lessons/A1-01','lesson vocabulary',u.id,x.de,'de',true);
+  for(const x of u.reading) {
+    add('lessons/A1-01','line',u.id,x.de);
+    add('lessons/A1-01','lesson English',u.id,x.en,'en');
+  }
+  for(const x of u.vocabulary) {
+    add('lessons/A1-01','lesson vocabulary',u.id,x.de);
+    add('lessons/A1-01','vocabulary English',u.id,x.en,'en');
+  }
+  for(const x of [u.example,u.extra].filter(Boolean)) {
+    add('lessons/A1-01','lesson example',u.id,x.de);
+    add('lessons/A1-01','example English',u.id,x.en,'en');
+  }
 }
 for (const l of read('lexicon.v2').entries) {
   add('library','word',l.id,l.audioText||l.de);
   add('library','translation',l.id,l.en,'en');
-  for(const lang of ['de','en'])add('library','usage '+lang,l.id,l.example[lang],lang,true);
+  for(const lang of ['de','en'])add('library','usage '+lang,l.id,l.example[lang],lang);
 }
 for (const x of read('reference.v2').grammar) add('grammar','grammar',x.id,x.example);
 for (const x of read('reference.v2').sentences) add('sentences','sentence',x.id,x.de);
+for (const d of read('domains-v14').domains) {
+  add('domains','topic reading',d.id,d.reading.de);
+  add('domains','topic listening',d.id,d.listening.de);
+}
+for(const level of ['A1','A2','B1','B2']) {
+  for(const q of read('gym-'+level).questions) add('gym','gym',q.id,q.german);
+}
+for(const x of read('deep-skills')) {
+  for(const field of ['reading','listening','writingModel','speakingFrame'])
+    add('skills','skills '+field,x.id,x[field]);
+}
+for(const x of read('writing-v10').items) add('writing','writing model',x.id,x.modelDe);
 for (const x of read('patterns-v10').items) add('patterns','pattern',x.id,x.de);
 for (const type of ['listening','reading','speaking'])
-  for (const x of read(type+'-v10').items) add(type,type,x.id,x.de||x.helpDe);
+  for (const x of read(type+'-v10').items) {
+    add(type,type,x.id,x.de||x.helpDe);
+    add(type,type+' English',x.id,x.en||x.helpEn,'en');
+    if(type==='reading'||type==='listening') {
+      const lines=x.de.split(/(?<=[.!?])\s+/u);
+      const evidence=new Set(x.questions.flatMap(q=>[q.evidence,q.also??q.evidence]));
+      for(const i of evidence) add(type,type+' evidence',x.id,lines[i]);
+    }
+  }
+for(const u of read('academy').modules) {
+  for(const field of ['de','model','en','prompt'])
+    add('academy','academy '+field,u.id,u[field],['en','prompt'].includes(field)?'en':'de');
+}
+for(const x of read('dictation-v13').prompts) add('dictation','dictation English',x.id,x.en,'en');
 for (const x of read('dictation-v13').prompts) add('dictation','dictation',x.id,x.de);
 for (const u of read('scenarios')) for(const r of u.rounds) {
   add('scenarios','scene',u.id,r.de);
   add('scenarios','response',u.id,r.model);
+  add('scenarios','scene English',u.id,r.en,'en');
+  add('scenarios','response English',u.id,r.translation,'en');
 }
 for (const x of read('assessments.v1').assessments) add('exams','assessment',x.id,x.listening.de);
 for (const x of read('advanced-certification-v16_4').sets) add('certification/advanced','advanced',x.id,x.listeningAudio);

@@ -1,19 +1,25 @@
 """Join the two browser exports to the decoded manifest. Run from the reports directory."""
 from collections import Counter, defaultdict
 from pathlib import Path
+import argparse
 import csv
 import hashlib
 import itertools
 import json
 import re
-import sys
 
 root = Path(__file__).resolve().parents[1]
-reports = Path(sys.argv[1])
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('reports', type=Path)
+parser.add_argument('--baseline-routes', type=Path, help='Earlier audio-routes.json to compare exam assignments')
+args = parser.parse_args()
+reports = args.reports
 inventory = defaultdict(list)
 hashes = {}
 with (reports / "audio-manifest.csv").open(encoding="utf-8-sig", newline="") as f:
-    for r in csv.DictReader(f):
+    reader = csv.DictReader(f)
+    columns = reader.fieldnames
+    for r in reader:
         asset = r['asset']
         if asset not in hashes:
             hashes[asset] = hashlib.sha256((root / asset).read_bytes()).hexdigest()
@@ -68,7 +74,9 @@ def check(area, item):
                 active = activity(row)
                 if active < .28:
                     flags.append('brief activity')
-                if active > 0 and len(row['source_text'].split()) >= 4 and len(row['source_text'].split())/active > 4.2:
+                # Separators, standalone dashes and ellipses are pauses, not spoken words.
+                words = re.findall(r"[^\W_]+(?:[’'][^\W_]+)*", row['source_text'])
+                if active > 0 and len(words) >= 4 and len(words) / active > 4.2:
                     flags.append('high word rate')
             if speed == 'slow' and not item[speed][i][3] and activity(row) <= activity(normal[i]):
                 flags.append('slow take no longer than normal')
@@ -89,14 +97,22 @@ for name, deck in cards.items():
                 cache.add(ix)
     print(name, len(deck['rows']), 'placements,', len(cache), 'distinct prompts at both speeds')
 routes = json.loads((reports / 'audio-routes.json').read_bytes())['rows']
+exam_areas = {'mock', 'advanced', 'assessment', 'speaking model'}
+if args.baseline_routes:
+    before = json.loads(args.baseline_routes.read_bytes())['rows']
+    old = [r for r in before if r['area'] in exam_areas]
+    new = [r for r in routes if r['area'] in exam_areas]
+    if not old or old != new:
+        raise ValueError('Exam scripts or selections changed since the baseline')
+    print(len(new), 'exam rows unchanged at both speeds')
 for row in routes:
-    section = 'exam' if row['area'] in {'mock','advanced','assessment','speaking model'} else 'course'
+    section = 'exam' if row['area'] in exam_areas else 'course'
     check(section, row)
 print(len(routes), 'course and exam rows at both speeds')
 print(len(used), 'selected source cues verified against', len(hashes), 'file hashes')
 print('Distinct prompt checks', dict(counts))
 print('Review candidates', Counter(r['reason'] for r in suspicious.values()))
 with (reports / 'selected-review.csv').open('w', encoding='utf-8-sig', newline='') as f:
-    writer = csv.DictWriter(f, fieldnames=['reason', *r.keys()])
+    writer = csv.DictWriter(f, fieldnames=['reason', *columns])
     writer.writeheader()
     writer.writerows(suspicious.values())

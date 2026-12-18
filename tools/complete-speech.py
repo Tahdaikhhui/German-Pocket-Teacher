@@ -38,7 +38,10 @@ def render(rows, models, dest, language):
         elif text[-1] not in '.!?':
             text = text.rstrip(':') + '.'
         scale = (1.12 if language == 'de' else 1.13) if words > 2 else 1.28
-        for attempt in range(3):
+        deliberate = row.get('pace') == 'deliberate'
+        if deliberate:
+            scale = 1.35 if words > 2 else 1.52
+        for attempt in range(4):
             settings = SynthesisConfig(length_scale=scale, noise_scale=.43, noise_w_scale=.10)
             parts = []
             for chunk in voice.synthesize(text, settings):
@@ -53,9 +56,11 @@ def render(rows, models, dest, language):
             a, b = measure(audio)
             duration = (b-a)/RATE
             minimum = max(.44, len(''.join(row['text'].split())) / 19, words / 3.8)
+            if deliberate:
+                minimum = max(minimum, len(row['text'].split()) / 3.45)
             if duration >= minimum:
                 break
-            scale = min(1.58, scale * min(1.2,minimum/duration*1.04))
+            scale = min(1.82 if deliberate else 1.58, scale * min(1.2,minimum/duration*1.04))
         if duration < .88*minimum or duration > max(1.9,minimum*3.2):
             print('review',i,row['text'],duration,minimum,flush=True)
         audio *= .72 / np.max(np.abs(audio))

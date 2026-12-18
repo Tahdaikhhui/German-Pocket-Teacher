@@ -593,14 +593,23 @@ async function loadSupplement() {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 8000);
   try {
-    const response = await pagesFetch("/German-Pocket-Teacher/data/audio-" + bank + "-v1.json", {
-      signal: controller.signal,
-    });
-    if (!response.ok) throw Error();
-    const entries = await response.json();
-    if (!entries?.de || !entries.en) throw Error();
-    supplemental = entries;
-  } catch {
+    // Retry a transient outage or a damaged cached payload once, within
+    // the original time budget. Older exports may legitimately lack a bank.
+    for (const cache of ["default", "reload"]) {
+      try {
+        const response = await pagesFetch("/German-Pocket-Teacher/data/audio-" + bank + "-v1.json", {
+          signal: controller.signal, cache,
+        });
+        if (response.status === 404) break;
+        if (!response.ok) continue;
+        const entries = await response.json();
+        if (!entries?.de || !entries.en) continue;
+        supplemental = entries;
+        return;
+      } catch {
+        if (controller.signal.aborted) break;
+      }
+    }
     console.warn("Additional examples unavailable for this visit.");
   } finally {
     clearTimeout(timer);
@@ -609,7 +618,7 @@ async function loadSupplement() {
 async function loadFixes() {
   if (!section || ["index.html","certification","exams","resources","privacy","terms","about","contact","planner","insights","sitemap"].includes(section)) return;
   try {
-    ({fixes} = await import("./speech-fixes.js?v=2"));
+    ({fixes} = await import("./speech-fixes.js?v=3"));
   } catch {
     console.warn("Using the previous pronunciation recordings for this visit.");
   }

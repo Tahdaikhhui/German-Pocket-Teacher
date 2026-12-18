@@ -88,6 +88,34 @@ async function snapshot(b,topic,legacy){
   return report;
 }
 
+async function supplementalRetry(b,topic) {
+  const {p,url,button}=await open(b,topic);
+  const name=topic?"topics":"words";
+  const prompt=topic?"occupation":"My name is Alex.";
+  const path="**/audio-"+name+"-v1.json.gz";
+  const available=()=>p.evaluate(async({root,prompt})=>{
+    const {resolveAudio}=await import(root+"js/study-audio.js");
+    return [false,true].every(slow=>!!resolveAudio(prompt,"en",slow));
+  },{root,prompt});
+  let hits=0;
+  await p.route(path,route=>++hits===1?unavailable(route):route.continue());
+  await p.goto(url);await p.waitForSelector(button);
+  assert.equal(hits,2);
+  assert(await available());
+  await p.click(button);await p.click("#got");
+  await p.unrouteAll();
+  hits=0;
+  await p.route(path,route=>{hits++;return unavailable(route)});
+  await p.reload();await p.waitForSelector(button);
+  assert.equal(hits,2);
+  assert(!(await available()));
+  assert.match(await p.innerText("#fc-position"),/2 \//);
+  await p.unrouteAll();await p.reload();await p.waitForSelector(button);
+  assert(await available());
+  assert.match(await p.innerText("#fc-position"),/2 \//);
+  await p.close();
+}
+
 async function retry(b,topic) {
   const {p,url,button}=await open(b,topic);
   let outages=0,retries=0;
@@ -123,6 +151,7 @@ async function retry(b,topic) {
       assert.equal(compact.digest,full.digest);
       console.log("PASS",engine,topic?"topics":"words",JSON.stringify(compact.counts),compact.digest,"same cards and cues at both speeds");
       await retry(b,topic);
+      await supplementalRetry(b,topic);
       console.log("PASS",engine,topic?"topics":"words","automatic retry after 503 and recovery of existing progress after persistent outage");
     }
     const {p,url,button}=await open(b,true);

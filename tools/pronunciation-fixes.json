@@ -154,7 +154,8 @@
   {
     "bank": "corrections",
     "language": "en",
-    "text": "Where do you come from and where are you going?"
+    "text": "Where do you come from and where are you going?",
+    "pace": "deliberate"
   },
   {
     "bank": "corrections",
@@ -254,5 +255,1377 @@
     "language": "de",
     "text": "die Stellenausschreibung",
     "phonemes": "diː ʃtˈɛlənˌaʊsʃrˌaɪbʊŋ."
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Ben is at home today.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Am Morgen gehe ich in die Küche.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Am Morgen gehe ich in das Bad.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Heute komme ich mit dem Bus nach Hause.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Am Mittwoch habe ich viel zu tun.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Nach der Arbeit gehe ich joggen.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich stehe um neun Uhr auf.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich komme mit dem Bus in die Stadt.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich komme mit der U-Bahn in die Stadt.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "How do I get to the hospital?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Gehen Sie bitte bis zur Ampel.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich komme mit dem Fahrrad in die Stadt.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich habe um vier Uhr Zeit.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich habe um fünf Uhr Zeit.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Wir treffen uns in der Stadt.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich bin gern in der Stadt.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "I have a headache.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Der Zug fährt um neun Uhr ab.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "I have worked in a hotel for a year.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich helfe meinem Team bei der Arbeit.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Today I would like to go to the dentist.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "An der Tür hängt jetzt eine Bitte.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "In der Gruppe lerne ich oft schneller.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Bitte melden Sie sich in dieser Woche bei mir.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich gehe nie ohne mein Handy aus dem Haus.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Wie ist der Name der Person am Fenster?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "What is the name of the person by the window?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Der Mann trägt das Kind auf dem Arm.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Um acht gehen wir durch den Park.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich frage den Lehrer nach dem Weg.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "to do / make",
+    "pace": "deliberate",
+    "spoken": "to do. make"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "We take a break on the shore.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Do you drink tea or water?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Do you know where the hotel is?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Put the binder and the worksheet on the table.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "The curtain in front of the window is yellow.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Hast du einen Stift für mich?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Do you have a pen for me?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Die Schulter tut mir beim Heben der Tasche weh.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ist in der Dose noch Kaffee?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ist in der Füllung Ei oder Mehl?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "one",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Von eins bis vier fehlen mir nur noch zwei Zahlen.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Die Schale der Mango ist noch grün.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "I get up at seven every day.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "it",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Do you have time for a walk?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Die Lampe hängt über dem Tisch; der Korb steht unter dem Tisch.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "what",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Woher kommt ihr und wohin fahrt ihr?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "no / not a",
+    "pace": "deliberate",
+    "spoken": "no. not a"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Can I call you this evening?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Would you like to come along?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Wann fährt der Zug ab und wann kommt er zurück?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "When does the train leave and when does it come back?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "can / to be able to",
+    "pace": "deliberate",
+    "spoken": "can. to be able to"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "must / to have to",
+    "pace": "deliberate",
+    "spoken": "must. to have to"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Wir müssen die Breite der Tür messen.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "We need to measure the width of the door.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Nach dem Essen gehen wir nach Hause.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "After the meal we go home.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "from / out of",
+    "pace": "deliberate",
+    "spoken": "from. out of"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "I come from a small town.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "to go for a walk",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "We are going for a walk by the river and are inviting you to join us for a meal.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "The boy and the girl show the guest the house.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Die Kartoffeln kochen im Topf und der Fisch liegt in der Pfanne.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "The pillow is soft but the blanket is too thin.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "The rug on the floor is the same colour as the wall.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Der Rock ist länger als mein Mantel.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Trägst du im Winter lieber eine Mütze oder einen Hut?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "The tip is under the plate.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Der Himmel ist klar und hell.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Der Mond ist heute am Himmel gut zu sehen.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "I look it up in the dictionary and write with my pencil.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "The chalk is in front of the blackboard.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "peel or skin of a fruit",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "How old are you?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Whose turn is it?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "to write on the board",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "to take a break",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ist hier noch frei?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Der Korb steht zwischen dem Bett und der Tür.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Dann gehen wir nach Hause.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "to go to bed",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ein Bonbon ist noch in der Tüte.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich schaue mich nur um, danke.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "A man and a woman on foot are waiting at the red light.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Wir gehen den Bach entlang bis zur Brücke.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "My scarf was still on the chair in the waiting room.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "My back hurts when I sit for a long time.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "I have to pay a fee for this permit.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "to stop or come to an end",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "to let or leave",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Pack die Tasse bitte gut ein.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Hätten Sie noch eine Serviette für mich?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "dish of the day",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Your change is on the counter.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Can I take the rest with me?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich bin mir nicht ganz sicher.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Meiner Meinung nach ist das eine gute Idee.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Do you know the source of this report?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "so that or with the result that",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "to have a say",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "to take note of",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "on the one hand … on the other hand",
+    "pace": "deliberate",
+    "spoken": "on the one hand, on the other hand"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "to get a chance to speak",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "to pick up on a point",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "I rest for a bit after work.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "I would like a coffee.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Das ist mein Buch.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Do you have a pen?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Where do you work?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "I am buying an apple.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "She has the key.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "I do not have a car.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Can you help me?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "I would like a ticket to Bonn.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "The lamp is on the table.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Auf dem Herd steht ein Topf.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Hast du ein Messer für das Brot?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Kann ich noch eine Decke haben?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "An der Wand hängt ein Bild.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Wir nehmen die Treppe.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Der Rock ist mir zu lang.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Hast du eine Münze für den Wagen?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Kannst du mir das Salz geben?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Wir gehen heute in den Wald.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Im Sommer schwimmen wir im See.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Mit der Bahn bin ich schneller in der Stadt.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Fahren wir mit der Fähre auf die Insel?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Nach dem Sturz tat mir der Arm weh.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Für die Wanderung nehme ich Wasser mit.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Wollen wir am See ein Picknick machen?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "to live / reside",
+    "pace": "deliberate",
+    "spoken": "to live. reside"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "to hear / listen",
+    "pace": "deliberate",
+    "spoken": "to hear. listen"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "no / not any",
+    "pace": "deliberate",
+    "spoken": "no. not any"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "to show the way",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "to bring a pen",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich habe ein Buch.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Die Tür ist zu.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Wir treffen uns um acht Uhr.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Lea macht den Laden um acht Uhr auf.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich fahre mit dem Zug zu meiner Freundin. Sie wohnt bei ihrer Mutter.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich helfe ihr und zeige ihr den Weg.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich lege ihn in die Schublade.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Wenn die Sonne scheint, gehen wir zum See.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Für mich ist das zu teuer.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Dann fing es an zu regnen.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Jetzt fehlt nur noch ein Raum.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich sehe den Mann an der Tür.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich komme aus der Schweiz und wohne in Hamburg.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich sehe ihn und helfe ihm mit dem Koffer.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "In der Stadt gibt es einen Park.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Wir fahren mit dem Zug.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Wir fahren in einer Woche weg.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Der Laden ist bis acht Uhr offen.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Was für ein Buch liest du?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Er ist erst zehn Jahre alt.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Hätte ich mehr Zeit, würde ich mehr lesen.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Können wir über den Mann sprechen?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Können wir über den Tisch sprechen?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Können wir über den Tee sprechen?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Können wir über die Stadt sprechen?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Können wir über den Weg sprechen?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Können wir über die Zeit sprechen?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Können wir über die Zahl sprechen?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Können wir über die Uhr sprechen?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Können wir über die Fahrt sprechen?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Können wir über den Hut sprechen?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Können wir über das Stück sprechen?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Können wir über das Tal sprechen?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Können wir über die Kuh sprechen?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Können wir über das Schaf sprechen?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Können wir über die App sprechen?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "big",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "My name is Mia.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "I am playing today.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "The school is big.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Yes, I am here.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "The father is here.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "I have one book.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "I have two apples.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Thank you for your help.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "My name is Nila.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "My name is Tom.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Where do you come from?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "What is your name?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "That is the table.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "That is the lamp.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "That is the book.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "The chair is here.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "The bag is blue.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "This is my pen.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "My phone is on the table.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "I would like a loaf of bread.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "How much is the tea?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "I am going to the park.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "I have a book.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "what is your name?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Hello, my name is Mia.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "The lamp is next to the book.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Could you please repeat that?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "How often do you exercise?",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "I help her and show her the way.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "The key is on the table.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "I put it into the drawer.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "The bag is on the table.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "We should be in the room at eight and bring a pen.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "If I have time, I will call.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "At first I was nervous.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "In my opinion, that makes sense.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "If I had Fridays off I would sing in the choir.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "When I was little we didn’t have a garden.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "I had to go to the park to play.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich weiß nicht, ob er kommt.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "I do not know whether he is coming.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich habe mich um die Stelle beworben.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "I can only partly agree with this claim.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "That could be down to the handbook.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Es ist nicht von der Hand zu weisen, dass …",
+    "pace": "deliberate",
+    "spoken": "Es ist nicht von der Hand zu weisen, dass."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich komme aus Bonn und wohne in Berlin.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "At two I’ll have a coffee.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Say you got up late on Sunday.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Ask Lea to write to you when she is home.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "en",
+    "text": "Say you take the train to save money.",
+    "pace": "deliberate"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Das ist der Mann, mit dem ich arbeite.",
+    "pace": "deliberate"
   }
 ]
