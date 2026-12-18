@@ -32,6 +32,23 @@ const engine = process.env.ENGINE || "chromium";
       }
       const context = new OfflineAudioContext(1,1,44100);
       let count=0, maxPeak=0, minRatio=Infinity;
+      const maxRate=[0,0], minActivity=[Infinity,Infinity];
+      // Match the native manifest's 20 ms RMS detector after all playback
+      // processing. Include internal pauses, exclude quiet margins.
+      function activeSeconds(samples,rate) {
+        const frame=Math.round(.02*rate);
+        let start=-1, end=0;
+        for (let i=0;i<samples.length;i+=frame) {
+          let power=0;
+          const stop=Math.min(samples.length,i+frame);
+          for(let j=i;j<stop;j++) power+=samples[j]*samples[j];
+          if (power/frame>1e-5) {
+            if(start<0) start=i;
+            end=stop;
+          }
+        }
+        return start<0 ? 0 : (end-start)/rate;
+      }
       for (const [file, entries] of groups) {
         const r = await fetch(root+"assets/study-audio/"+file);
         if (r.status!==200) throw Error(file);
@@ -39,7 +56,13 @@ const engine = process.env.ENGINE || "chromium";
         for (const entry of entries) {
           const outputs = [false,true].map(slow=>
             extract(buffer,entry.at,entry.length,slow,entry));
-          for (const x of outputs) {
+          const words = entry.text.match(/[\p{L}\d]+(?:[’'][\p{L}\d]+)*/gu)?.length||0;
+          for (const [i,x] of outputs.entries()) {
+            const seconds=activeSeconds(x,buffer.sampleRate);
+            minActivity[i]=Math.min(minActivity[i],seconds);
+            if (words>=4) maxRate[i]=Math.max(maxRate[i],words/seconds);
+            if(seconds<.28 || (words>=4 && words/seconds>4.2))
+              throw Error("Review output pace "+entry.text+" at "+seconds+"s");
             let peak=0;
             for (const sample of x) peak=Math.max(peak,Math.abs(sample));
             if (!(peak>.002 && peak<.89) || x[0]!==0 || x[x.length-1]!==0)
@@ -50,7 +73,7 @@ const engine = process.env.ENGINE || "chromium";
           count++;
         }
       }
-      return {count,files:groups.size,maxPeak,minRatio};
+      return {count,files:groups.size,maxPeak,minRatio,maxRate,minActivity};
     },{root,scripts});
     assert.equal(report.count,scripts.length);
     assert(report.minRatio>1.1);
