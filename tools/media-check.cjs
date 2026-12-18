@@ -56,7 +56,7 @@ const fs = require("fs"),
           revised[lang][key]=slowLength ? {normal,slow:cue(slowAt,slowLength)} : normal;
         }
       }
-      maps.push(revised);
+      maps.push(revised, (await import(url("speech-fixes"))).fixes);
       const { extract, slower } = await import(url("speech-dsp"));
       const levels = [[], []];
       let peakOut = 0,

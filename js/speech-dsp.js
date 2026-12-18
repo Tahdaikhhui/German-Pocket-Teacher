@@ -113,7 +113,7 @@ export function practiceTempo(text, language, seconds) {
     words.length >= 3 ? words.length / 3.05 : 0
   );
   const tempo = seconds / target;
-  return tempo >= .975 ? 1 : Math.max(.88, tempo);
+  return tempo >= .975 ? 1 : Math.max(.82, tempo);
 }
 export function extract(
   buffer,
@@ -140,7 +140,7 @@ export function extract(
   const measured = (clean.length - Math.round(.1 * hz) - Math.round(.155 * hz)) / hz;
   const pace = prompt ? practiceTempo(prompt.text, prompt.language, measured) : 1;
   // Both rates start from the original samples. Never stretch twice.
-  const tempo = slow ? Math.max(.755, pace * .8) : pace;
+  const tempo = slow ? Math.max(.70, pace * .8) : pace;
   return tempo === 1 ? clean : slower(clean, hz, tempo);
 }
 export function joinClips(parts, hz, pause = 0.115) {

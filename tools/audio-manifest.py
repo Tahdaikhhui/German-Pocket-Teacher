@@ -25,7 +25,7 @@ def add(bank, lang, key, path, start=0, seconds=None, speed='normal', source='')
     groups['assets/'+path].append((bank,lang,key,start,seconds,speed,source))
 packed = data('speech-map')
 for bank in ['study-audio-index','journey-clips','neural-audio-index','scene-clips','academy-clips',
-             'sound-core','sound-domain','sound-gym','sound-pattern','sound-dialogue','usage31']:
+             'sound-core','sound-domain','sound-gym','sound-pattern','sound-dialogue','speech-fixes','usage31']:
     values = data(bank) if bank=='usage31' else index(bank)
     if bank=='journey-clips': assert values==packed['recordings']
     if bank=='sound-core': assert values==packed['core']

@@ -6,8 +6,8 @@ import { neuralClips } from "./neural-audio-index.js?v=verified-slow-dec13";
 
 // The welcome page uses the small original phrase bank. Other surfaces also load
 // the expanded lookup index. Only the first welcome can play automatically.
-import { extract, joinClips, wavURL } from "./speech-dsp.js?v=clear1";
-let retakes;
+import { extract, joinClips, wavURL } from "./speech-dsp.js?v=clarity2";
+let retakes, fixes;
 let scenes = {},
   extra = {},
   studio = {};
@@ -26,6 +26,8 @@ const Context = () => globalThis.AudioContext || globalThis.webkitAudioContext;
 const lookup = (obj, k) => (obj && Object.hasOwn(obj, k) ? obj[k] : null);
 const neuralFor = (k, l) => lookup(neuralClips[l], k);
 function direct(key, lang, slow) {
+  const correction = lookup(fixes?.[lang], key);
+  if (correction) return [...correction, slow];
   const replacement = lookup(retakes?.[lang], key);
   if (replacement) {
     const [reel, start, length, slowAt, slowLength] = replacement;
@@ -53,34 +55,31 @@ function direct(key, lang, slow) {
   const clip = lookup(extra[lang], key) || lookup(clips[lang], name);
   return clip ? [...clip, slow] : null;
 }
-export function resolveAudio(text, lang = "de", slow = false) {
-  const key = String(text ?? "")
-      .normalize("NFC")
-      .trim(),
-    one = direct(key, lang, slow);
-  if (one) return [one];
-  if (lang !== "de") return null;
-  // Paired recall uses the original, complete sentences and an audible pause.
-  // The older clause format is still supported for saved material.
-  if (
-    ["domains", "sentences", "mission", "review", "daily"].includes(section)
-  ) {
+// Keep the exact words that belong to each cue. The tempo calculation must
+// measure the quoted words and the introductory phrase independently.
+function segments(key, lang) {
+  const quote = lang === "de"
+    ? key.match(/^([^„]+:) „([^“]+)“$/u)
+    : key.match(/^([^“]+:) “([^”]+)”$/u);
+  if (quote) return [quote[1], quote[2]];
+  if (["domains", "sentences", "mission", "review", "daily"].includes(section)) {
     const pair = key.split(/(?<=[.!?]) +/u);
-    if (pair.length === 2) {
-      const cues = pair.map((s) => direct(s, lang, slow));
-      if (cues.every(Boolean)) return cues;
-    }
+    if (pair.length === 2) return pair;
   }
-  let parts;
-  const quote = key.match(/^([^„]+:) „([^“]+)“$/u);
-  if (quote) parts = [quote[1], quote[2]];
-  else if (key.includes(", und ")) {
+  if (lang === "de" && key.includes(", und ")) {
     const w = key.indexOf(", und ");
-    parts = [key.slice(0, w) + ".", key.slice(w + 2)];
+    return [key.slice(0, w) + ".", key.slice(w + 2)];
   }
+  return null;
+}
+export function resolveAudio(text, lang = "de", slow = false) {
+  const key = String(text ?? "").normalize("NFC").trim();
+  const one = direct(key, lang, slow);
+  if (one) return [one];
+  const parts = segments(key, lang);
   if (!parts) return null;
-  const result = parts.map((t) => direct(t, lang, slow));
-  return result.every(Boolean) ? result : null;
+  const cues = parts.map(part => direct(part, lang, slow));
+  return cues.every(Boolean) ? cues : null;
 }
 export function hasNewStudyClip(text, lang = "de") {
   return Boolean(Context() && neuralFor(String(text ?? "").trim(), lang));
@@ -463,7 +462,7 @@ export function playStudyClip(text, lang = "de", options = {}) {
       cues = normal.map(([file, start, len]) => [file, start, len, true]);
   }
   const prompts = section === "certification" || section === "exams"
-    ? null : (cues?.length === 1 ? [text] : text.split(/(?<=[.!?]) +/u));
+    ? null : (cues?.length === 1 ? [text] : segments(text.normalize("NFC").trim(), lang));
   return play(cues, lang, {
     ...options,
     prompts: prompts?.length === cues?.length ? prompts : null,
@@ -579,5 +578,13 @@ async function loadRetakes() {
     console.warn("Using the original speech indexes for this visit.");
   }
 }
-export const audioReady = Promise.all([loadIndexes(),loadRetakes()]);
+async function loadFixes() {
+  if (!section || section === "index.html" || section === "certification" || section === "exams") return;
+  try {
+    ({fixes} = await import("./speech-fixes.js?v=1"));
+  } catch {
+    console.warn("Using the previous pronunciation recordings for this visit.");
+  }
+}
+export const audioReady = Promise.all([loadIndexes(),loadRetakes(),loadFixes()]);
 await audioReady;

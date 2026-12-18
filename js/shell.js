@@ -309,7 +309,7 @@ if (main) studySpace(page,main);
 initAtlasShell();
 initWordLens();
 const player = $(".player");
-let control;
+let control, playbackError;
 document.addEventListener(
   "click",
   (e) => {
@@ -380,6 +380,11 @@ restart.onclick = () => {
 };
 document.addEventListener("studyplay", (e) => {
   const { text, status, inline } = e.detail;
+  const initiator = owner || control;
+  if (status === "loading" || status === "stopped") {
+    playbackError?.remove();
+    playbackError = null;
+  }
   const active = ["loading", "playing", "paused"].includes(status);
   inlinePlaying = active && inline;
   const show = active && !inline;
@@ -420,7 +425,19 @@ document.addEventListener("studyplay", (e) => {
     }
     owner = null;
   }
-  if (status === "error" || status === "unavailable") message(text);
+  // Playback failures stay next to the initiating control. Deck, library
+  // and lesson controls already have their own persistent status text.
+  if ((status === "error" || status === "unavailable") && !inline) {
+    const button = initiator?.isConnected ? initiator : null;
+    if (button?.matches("[data-fc-audio],[data-word-audio],[data-course-english],#reviewPlay,#fc-slow")) return;
+    playbackError?.remove();
+    playbackError = document.createElement("span");
+    playbackError.className = "fine playback-error";
+    playbackError.setAttribute("role","status");
+    playbackError.textContent = text;
+    if (button) button.after(playbackError);
+    else document.querySelector("main")?.prepend(playbackError);
+  }
 });
 document.addEventListener(
   "toggle",

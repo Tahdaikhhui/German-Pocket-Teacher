@@ -42,3 +42,11 @@ inputs and tools/speech-retakes.py for model checksums and rendering steps.
 A separate slow recording is used where available. Otherwise the player
 reduces tempo while preserving pitch. The automated checks cannot certify
 pronunciation or naturalness. Independent linguistic review remains open.
+
+Study corrections, 18 December 2026. The study-corrections-* files use the
+same German Kerstin medium model and the US English Piper LJSpeech medium
+model. The English dataset is public domain according to the model card
+https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD
+The scripts and voice checksums are in tools/pronunciation-fixes.json and
+tools/complete-speech.py. Both voices are synthetic. Independent linguistic
+review is still pending. Original recordings are retained for fallback.
