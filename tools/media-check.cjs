@@ -57,7 +57,12 @@ const fs = require("fs"),
         }
       }
       maps.push(revised, (await import(url("speech-fixes"))).fixes);
-      const { extract, slower } = await import(url("speech-dsp"));
+      for (const group of ["topics","words"]) {
+        const res = await pagesFetch(root+"data/audio-"+group+"-v1.json");
+        if (!res.ok) throw Error("Missing "+group+" index");
+        maps.push(await res.json());
+      }
+      const { extract, fitsCue, slower } = await import(url("speech-dsp"));
       const levels = [[], []];
       let peakOut = 0,
         rawOver = 0;
@@ -110,7 +115,7 @@ const fs = require("fs"),
         for (const [off, len, key] of cues[file.split("/")[1]] || [
           [0, buffer.duration, file],
         ]) {
-          if (off < 0 || len <= 0 || off + len > buffer.duration + 0.12)
+          if (!fitsCue(buffer, off, len))
             faults.push([
               file,
               "bounds",

@@ -42,6 +42,26 @@ const root = process.env.SITE_ROOT || "http://127.0.0.1:8321/German-Pocket-Teach
       assert.match(await p.innerText("#fc-warning"),/retry/i);
       await quiet();
       await p.unroute(request);
+      // Simulate a decoder that accepts an incomplete download. The selected
+      // cue contains most of its speech but its last 80 ms are absent.
+      await p.evaluate(async root=>{
+        const {resolveAudio} = await import(root+"js/study-audio.js");
+        const [[,start,len]] = resolveAudio("die Halsschmerzen");
+        const proto = (window.AudioContext || window.webkitAudioContext).prototype;
+        const decode = proto.decodeAudioData;
+        proto.decodeAudioData = async function(bytes) {
+          proto.decodeAudioData = decode;
+          const real = await decode.call(this,bytes);
+          const cut = this.createBuffer(1, Math.floor((start+len-.08)*real.sampleRate), real.sampleRate);
+          cut.copyToChannel(real.getChannelData(0).subarray(0,cut.length),0);
+          return cut;
+        };
+        events.length = 0;
+      },root);
+      await click(sound.first());
+      await wait("error");
+      assert.deepEqual(await p.evaluate(()=>events.includes("playing")),false);
+      await quiet();
       await click(sound.first());
       await wait("playing");
       await click(p.locator("#reveal"));

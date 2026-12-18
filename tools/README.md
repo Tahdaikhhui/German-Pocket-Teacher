@@ -78,3 +78,63 @@ python3 tools/speech-retakes.py tools/retakes-v1.json ../models ../candidate pac
 The phonemes in the script are Piper inputs. They include model-specific tokens and phrasing. Treat them as a rendering script. Noise and duration can vary between runs. Listen to the candidates, check the separate slow takes against normal speech and resolve warnings before publishing. Keep the MP3s and index from one pack run together. Bump affected import and asset versions on later replacements. Run `audio-manifest.py` after any change. Its register includes archived and active cues and the separately mapped C2 lessons.
 
 Run `quiet-audio-check.cjs`, `card-loading-check.cjs`, `sound-check.cjs`, `cards-check.cjs` and `browser-check.cjs` as described above. Use all three engines. Test the root export with a custom SITE_ROOT, test the live Pages mount and run `media-check.cjs` for the decoded files and exam preflight. Automated transcription is a way to select samples for listening. Independent pronunciation, accent and naturalness review and physical-device checks remain open.
+
+## Bilingual coverage and corrections · 18 December 2026
+
+The compact card packs and existing speech banks remain in place. Topic review loads
+`audio-topics-v1.json.gz` in parallel. Word practice, the library and the gym use
+`audio-words-v1.json.gz`. Both are local, exact-text lookups. The player can join
+two sentences or a quotation and its introduction, measuring each part separately.
+Study pages apply `js/speech-fixes.js` before the previous banks. Exam pages
+retain their existing assignments. If a cue is silent or cut short, the study
+player drops the cached copy and shows a retry message at the control.
+
+From the checkout, use the same dependencies as the previous rendering workflow
+with **de_DE-kerstin-medium** and **en_US-ljspeech-medium**. The English model
+differs from the December 17 build. Use a new staging folder for each release.
+Run only the relevant groups when revising a pronunciation.
+
+```sh
+for group in topics words corrections; do
+  if [ "$group" != topics ]; then
+    python3 tools/complete-speech.py ../models ../staging "$group" de
+  fi
+  python3 tools/complete-speech.py ../models ../staging "$group" en
+  python3 tools/complete-speech.py ../models ../staging "$group" pack
+done
+```
+
+Check warnings and listen to the revised cues. The pack step verifies MP3 decoding,
+sample counts, peak level, speech and quiet margins on each cue. Keep matching
+files from `../staging/distribution` together. Place MP3s under `assets/study-audio`,
+the two compressed indexes under `data` and the corrections module under `js`.
+Refresh affected cache versions. Keep lossless intermediates and reports off Pages.
+
+With the site mounted on port 8321, run the following in an empty report folder
+outside the site. Set T to the absolute path of this tools directory.
+
+```sh
+node "$T/build-card-packs.cjs"
+python3 "$T/academy-audit.py"
+python3 "$T/audio-manifest.py" .
+node "$T/card-audio-audit.cjs"
+node "$T/audio-routes.cjs"
+python3 "$T/check-selected-audio.py" .
+python3 "$T/learning-audit.py" .
+python3 "$T/review-sheet.py" .
+node "$T/media-check.cjs"
+for ENGINE in chromium webkit firefox; do
+  export ENGINE
+  node "$T/inline-playback-check.cjs"
+  node "$T/composed-audio-check.cjs"
+  node "$T/card-loading-check.cjs"
+  node "$T/quiet-audio-check.cjs"
+done
+```
+
+The selection check matches both speeds to the file hash, language, offsets and
+ordered script of each part. Inspect `selected-review.csv` for short activity,
+high source word rates and short alternate takes. These are screening measures
+before tempo adjustment. A matching script and an intact waveform still require
+a listener to assess pronunciation, pace and meaning. Follow the independent
+review and exam instructions in [Audio continuity](AUDIO-CONTINUITY.md).

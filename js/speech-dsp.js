@@ -115,6 +115,13 @@ export function practiceTempo(text, language, seconds) {
   const tempo = seconds / target;
   return tempo >= .975 ? 1 : Math.max(.82, tempo);
 }
+// Allow one 20 ms analysis frame for decoder rounding. A valid MP3 header
+// and a playable prefix do not imply the requested ending was downloaded.
+export function fitsCue(buffer, start, length) {
+  return Number.isFinite(start) && start >= 0 &&
+    Number.isFinite(length) && length > 0 &&
+    start + length <= buffer.duration + .02;
+}
 export function extract(
   buffer,
   start = 0,
@@ -123,14 +130,7 @@ export function extract(
   prompt = null,
 ) {
   const hz = buffer.sampleRate;
-  if (
-    !Number.isFinite(start) ||
-    !Number.isFinite(length) ||
-    start < 0 ||
-    length <= 0 ||
-    start + length > buffer.duration + 0.12
-  )
-    throw Error("Invalid cue");
+  if (!fitsCue(buffer, start, length)) throw Error("Invalid cue");
   const clean = balance(
     buffer
       .getChannelData(0)

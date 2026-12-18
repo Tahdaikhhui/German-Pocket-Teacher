@@ -21,7 +21,7 @@
     "bank": "corrections",
     "language": "de",
     "text": "die Badewanne",
-    "phonemes": "diː bˈaːdəvˌanə."
+    "phonemes": "diː bˈɑːdəvˌanə."
   },
   {
     "bank": "corrections",
@@ -87,7 +87,7 @@
     "bank": "corrections",
     "language": "de",
     "text": "der Bademantel",
-    "phonemes": "dɛɾ bˈaːdəmˌantəl."
+    "phonemes": "dɛɾ bˈɑːdəmˌantəl."
   },
   {
     "bank": "corrections",
@@ -111,7 +111,7 @@
     "bank": "corrections",
     "language": "de",
     "text": "Kann ich deinen Radiergummi haben?",
-    "phonemes": "kan ɪç dˈaɪnən radˈiːɐɡˌʊmi hˈaːbən?"
+    "phonemes": "kan ɪç dˈaɪnən radˈiːɐɡˌʊmi hˈɑːbən?"
   },
   {
     "bank": "corrections",
@@ -170,5 +170,89 @@
     "bank": "corrections",
     "language": "en",
     "text": "What will the weather be like on Thursday?"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Aus Gründen der Nachvollziehbarkeit haben wir jeden Arbeitsschritt protokolliert.",
+    "phonemes": "ˌaʊs ɡrˈʏndən dɛɾ nˈaxfɔltsˌiːbaɾkˌaɪt hˌɑːbən viːɾ jˈeːdən ˈaɾbaɪtsʃrˌɪt proːtˌoːkɔlˈiːɾt."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Bei der Stellensuche lese ich jede Stellenausschreibung und passe mein Anschreiben an.",
+    "phonemes": "baɪ dɛɾ ʃtˈɛlənzˌuːxə lˈeːzə ɪç jˈeːdə ʃtˈɛlənˌaʊsʃrˌaɪbʊŋ ʊnt pˈasə maɪn ˈanʃrˌaɪbən ˈan."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Die Maßnahmen wirken in einkommensschwachen Haushalten unter sehr unterschiedlichen Bedingungen.",
+    "phonemes": "diː mˈɑːsnɑːmən vˈɪɾkən ɪn ˈaɪnkɔmənsʃvˌaxən hˈaʊshˌaltən ˌʊntɜ zˈeːɾ ˌʊntɜʃˈiːtlɪçən bədˈɪŋʊŋən."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Die Ärztin fragt nach Schnupfen und Halsschmerzen.",
+    "phonemes": "diː ˈɛɾtstɪn frˈɑːkt nɑːx ʃnˈʊpfən ʊnt hˈalsʃmˌɛɾtsən."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Gerade in einkommensschwachen Haushalten sollten soziale Nebenfolgen frühzeitig untersucht werden.",
+    "phonemes": "ɡərˈɑːdə ɪn ˈaɪnkɔmənsʃvˌaxən hˈaʊshˌaltən zˌɔltən zˌoːtsiːˈɑːlə nˈeːbənfˌɔlɡən frˈyːtsaɪtˌɪç ˌʊntɜzˈuːxt vˌɛɾdən."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Ich möchte mehr über die Stellenausschreibung erfahren.",
+    "phonemes": "ɪç mˈœçtə mˈeːɾ ˌyːbɜ diː ʃtˈɛlənˌaʊsʃrˌaɪbʊŋ ɛɾfˈɑːrən."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "In der Stellenausschreibung werden gute Deutschkenntnisse verlangt.",
+    "phonemes": "ɪn dɛɾ ʃtˈɛlənˌaʊsʃrˌaɪbʊŋ vˌɛɾdən ɡˈuːtə dˈɔøtʃkəntnˌɪsə fɛɾlˈaŋt."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Können wir über die Stellenausschreibung sprechen?",
+    "phonemes": "kˌœnən viːɾ ˌyːbɜ diː ʃtˈɛlənˌaʊsʃrˌaɪbʊŋ ʃprˈɛçən?"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Letzte Woche hatte ich schon Halsschmerzen.",
+    "phonemes": "lˈɛtstə vˈɔxə hˌatə ɪç ʃˌoːn hˈalsʃmˌɛɾtsən."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Mülltrennung hilft bei der Wiederverwertung; die Wiederverwendung einer Flasche spart einen weiteren Verarbeitungsschritt.",
+    "phonemes": "mˈʏltrənˌʊŋ hˈɪlft baɪ dɛɾ viːdɜfɛɾvˈɛɾtʊŋ, diː viːdɜfɛɾvˈɛndʊŋ ˌaɪnɜ flˈaʃə ʃpˈaɾt ˌaɪnən vˈaɪtərən fɛɾˈaɾbaɪtˌʊŋsʃrˌɪt."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Seit gestern habe ich Halsschmerzen.",
+    "phonemes": "zaɪt ɡˈɛstɜn hɑːbə ɪç hˈalsʃmˌɛɾtsən."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Was bedeutet „die Stellenausschreibung“?",
+    "phonemes": "vˈas bədˈɔøtət diː ʃtˈɛlənˌaʊsʃrˌaɪbʊŋ?"
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "Wir sprechen heute über die Stellenausschreibung.",
+    "phonemes": "viːɾ ʃprˈɛçən hˈɔøtə ˌyːbɜ diː ʃtˈɛlənˌaʊsʃrˌaɪbʊŋ."
+  },
+  {
+    "bank": "corrections",
+    "language": "de",
+    "text": "die Stellenausschreibung",
+    "phonemes": "diː ʃtˈɛlənˌaʊsʃrˌaɪbʊŋ."
   }
 ]

@@ -127,7 +127,12 @@ def encode(group, samples, dest):
     file = tmp.with_name(group + '-' + digest + '.mp3')
     tmp.replace(file)
     audio, rate = sf.read(file,dtype='float32')
-    if rate != RATE or len(audio) != len(pcm) or np.max(np.abs(audio)) >= .98:
+    # MP3 gapless metadata can leave a few extra silent samples at EOF.
+    # Reject missing samples, audible tails and any drift beyond 5 ms.
+    padding = len(audio) - len(pcm)
+    if (rate != RATE or not 0 <= padding <= RATE*.005 or
+            np.max(np.abs(audio[len(pcm):]), initial=0) > .001 or
+            not np.isfinite(audio).all() or np.max(np.abs(audio)) >= .98):
         raise ValueError(file)
     return file.name, audio
 

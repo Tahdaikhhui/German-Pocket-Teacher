@@ -6,8 +6,8 @@ import { neuralClips } from "./neural-audio-index.js?v=verified-slow-dec13";
 
 // The welcome page uses the small original phrase bank. Other surfaces also load
 // the expanded lookup index. Only the first welcome can play automatically.
-import { extract, joinClips, wavURL } from "./speech-dsp.js?v=clarity2";
-let retakes, fixes;
+import { extract, fitsCue, joinClips, wavURL } from "./speech-dsp.js?v=clarity2";
+let retakes, fixes, supplemental;
 let scenes = {},
   extra = {},
   studio = {};
@@ -52,7 +52,8 @@ function direct(key, lang, slow) {
     lang === "de" && ["@letter/I", "@letter/Ä", "@letter/Ü"].includes(key)
       ? key.slice(8)
       : key;
-  const clip = lookup(extra[lang], key) || lookup(clips[lang], name);
+  const clip = lookup(extra[lang], key) || lookup(clips[lang], name)
+    || lookup(supplemental?.[lang], key);
   return clip ? [...clip, slow] : null;
 }
 // Keep the exact words that belong to each cue. The tempo calculation must
@@ -91,8 +92,7 @@ export function hasStudyClip(text, lang = "de") {
 // Check the selected portion, not just a valid MP3 container or another
 // speaking segment in the same file. Match the player's signal threshold.
 function usableCue(buffer, offset, length) {
-  if (!Number.isFinite(offset) || offset < 0 || !Number.isFinite(length) ||
-      length <= 0 || offset + length > buffer.duration + 0.12) return false;
+  if (!fitsCue(buffer, offset, length)) return false;
   const data = buffer.getChannelData(0), hz = buffer.sampleRate;
   const end = Math.min(data.length, Math.round((offset + length) * hz));
   const frame = Math.max(1, Math.round(hz * 0.02));
@@ -128,7 +128,7 @@ export async function prepareStudyClips(
         const response = await fetch(new URL(file, root), {
           signal: controller.signal,
         });
-        if (!response.ok) throw new Error("Study clip not available");
+        if (!response.ok || response.status === 206) throw new Error("Study clip not available");
         return [
           file,
           await checker.decodeAudioData(await response.arrayBuffer()),
@@ -186,7 +186,7 @@ async function readFile(file, session, prepared) {
   if (prepared?.has(file)) return prepared.get(file);
   if (cache.has(file)) return remember(file, cache.get(file));
   const r = await fetch(new URL(file, root), { signal: session.abort.signal });
-  if (!r.ok) throw Error("Unavailable audio");
+  if (!r.ok || r.status === 206) throw Error("Unavailable audio");
   const decoded = await context.decodeAudioData(await r.arrayBuffer());
   return remember(file, decoded);
 }
@@ -421,10 +421,16 @@ function play(cues, lang, options, human = false) {
         const text = options.prompts?.[i];
         const prompt = text && (!options.slow || stretch) && !f.startsWith("clear-")
           ? {text, language: lang} : null;
-        return {
-          samples: extract(buf, start, len, stretch, prompt),
-          hz: buf.sampleRate,
-        };
+        try {
+          return {
+            samples: extract(buf, start, len, stretch, prompt),
+            hz: buf.sampleRate,
+          };
+        } catch (error) {
+          // Retrying a silent or truncated cue must fetch a clean copy.
+          if (cache.get(f) === buf) cache.delete(f);
+          throw error;
+        }
       }),
     );
     Promise.all([unlocked, raw])
@@ -578,13 +584,35 @@ async function loadRetakes() {
     console.warn("Using the original speech indexes for this visit.");
   }
 }
-async function loadFixes() {
-  if (!section || section === "index.html" || section === "certification" || section === "exams") return;
+// Fetch only the relevant additions alongside the deck. The original compact
+// indexes remain usable if the optional bundle is absent in an older cache.
+async function loadSupplement() {
+  const bank = section === "review"
+    ? "topics" : ["practice","library","gym"].includes(section) ? "words" : null;
+  if (!bank) return;
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 8000);
   try {
-    ({fixes} = await import("./speech-fixes.js?v=1"));
+    const response = await pagesFetch("/German-Pocket-Teacher/data/audio-" + bank + "-v1.json", {
+      signal: controller.signal,
+    });
+    if (!response.ok) throw Error();
+    const entries = await response.json();
+    if (!entries?.de || !entries.en) throw Error();
+    supplemental = entries;
+  } catch {
+    console.warn("Additional examples unavailable for this visit.");
+  } finally {
+    clearTimeout(timer);
+  }
+}
+async function loadFixes() {
+  if (!section || ["index.html","certification","exams","resources","privacy","terms","about","contact","planner","insights","sitemap"].includes(section)) return;
+  try {
+    ({fixes} = await import("./speech-fixes.js?v=2"));
   } catch {
     console.warn("Using the previous pronunciation recordings for this visit.");
   }
 }
-export const audioReady = Promise.all([loadIndexes(),loadRetakes(),loadFixes()]);
+export const audioReady = Promise.all([loadIndexes(),loadRetakes(),loadSupplement(),loadFixes()]);
 await audioReady;

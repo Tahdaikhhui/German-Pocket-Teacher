@@ -25,8 +25,8 @@ def add(bank, lang, key, path, start=0, seconds=None, speed='normal', source='')
     groups['assets/'+path].append((bank,lang,key,start,seconds,speed,source))
 packed = data('speech-map')
 for bank in ['study-audio-index','journey-clips','neural-audio-index','scene-clips','academy-clips',
-             'sound-core','sound-domain','sound-gym','sound-pattern','sound-dialogue','speech-fixes','usage31']:
-    values = data(bank) if bank=='usage31' else index(bank)
+             'sound-core','sound-domain','sound-gym','sound-pattern','sound-dialogue','speech-fixes','usage31','audio-topics-v1','audio-words-v1']:
+    values = data(bank) if bank=='usage31' or bank.startswith('audio-') else index(bank)
     if bank=='journey-clips': assert values==packed['recordings']
     if bank=='sound-core': assert values==packed['core']
     if bank.startswith('sound-'): values={'de':values}
@@ -91,7 +91,7 @@ for path in sorted(existing):
         a,b=round(start*rate),round((start+seconds)*rate)
         x=signal[a:b]
         flags=[]
-        if a<0 or seconds<=0 or b>len(signal)+rate*.12 or not len(x): raise ValueError((path,key,start,seconds))
+        if a<0 or seconds<=0 or b>len(signal)+rate*.02 or not len(x): raise ValueError((path,key,start,seconds))
         if bank=='unmapped': flags.append('unmapped')
         frame=round(rate*.02)
         power=np.add.reduceat(x*x,np.arange(0,len(x),frame))/frame
