@@ -1,0 +1,10 @@
+# German Pocket Teacher • development status
+
+## 18 December 2026 • checkpoint recovered
+
+Working branch `engineering/audio-audit-20261218` starts at the published `gh-pages` commit `d34760875604e7aab2d8be2b4af9d2eecaaa82f0`. GitHub Pages reported a successful root build. The live home page returned HTTP 200 and its Git blob matched `be335d279588b13b216c529bd84a771c5a0a0fc0`. The GitHub overview and historical tools live separately on `main` at `6aae527e9caf34e1c0a33b31fba66d1e44bdd72a`.
+
+- Reviewed 106 commits across six heads. Both `engineering/audio-exam-continuity` (8b974dd) and `release/practical-german` (e54f870) are ancestors of the release. No open pull request surfaced.
+- Retain `qa/academy-e529d6a9` (63e7e2c) as historical QA evidence. Preserve the separate `release/academy-excellence` candidate (b117ba0) with its placement, tasks and papers. Its WebKit issue is documented in tools/AUDIO-CONTINUITY.md. Recheck it separately against current exams before any integration.
+- Last published change kept playback through reveal, moved controls into Settings, adjusted study tempo and supplied 819 replacements with 135 additional slow takes. The compact deck builds matched both checked-in data files with `node tools/build-card-packs.cjs`. This establishes source consistency only. No record of a completed linguistic review was found.
+- Next, resolve both speeds for every topic and word card and compare actual selections with decoded cues. Check pace, boundaries, phonemes, omissions and stray UI. Run course, exam, progress, performance and browser regressions on an isolated branch before any Pages update. Preserve all progress keys and existing media.
