@@ -29,3 +29,13 @@ Candidate `engineering/audio-audit-20261218` at `643c19f7ae3ad97b477066953096c36
 - MP3 pack verification passed for all 30 new cues including rate, sample count, headroom and edge margins. No independent listening sign-off is implied.
 - `tools/inline-playback-check.cjs` passed in Chromium, WebKit and Firefox at 360 and 1280 pixels, using synthetic HTTP 503 and invalid MP3 responses. The test also verifies retry, reveal during playback, keyboard stop, inline errors and absence of dialogs. The additional deck indexes were unavailable during this first run. Repeat on the complete build.
 - Next, finish offline rendering and verification of the missing topic and example cues. Validate each selected recording against the native-rate manifest and run the full site checks before deployment. Pages remains at d347608.
+
+## 18 December • bilingual decks and course routing
+
+Implementation on `engineering/audio-audit-20261218` at `2ea051aa17ae224d992ca44a0e8b2c4eb4c69bd9`. Rejoined the 314 MP3s uploaded in batches after a large transfer timed out. Git confirmed identical media trees before the merge. Production remains at d347608.
+
+- Added 1,784 English topic scripts, 851 German examples and 1,379 English word and example scripts. The pronunciation set now covers 36 German and eight English scripts. Published audio banks, exam content and learning records are intact.
+- Both compact packs matched their sources. Chromium resolved German and English in both modes for all 18,360 topic cards, 3,217 word and lesson cards and 2,499 usage examples. The course export resolved 17,598 rows with zero missing examples. All 466 exam selections matched the published baseline in both modes.
+- The manifest decoded all 1,670 MP3s. All 26,076 source entries were bounded and had signal. The script and hash join passed for 19,885 selected source cues. The initial selection screen flagged 173 dense clips and three brief clips for further work. Technical checks alone cannot establish natural pronunciation.
+- The exam review rerun passed all 100 papers, 350 listening tracks and 1,750 highlighted explanations. Chromium also passed upgrade, rollback and re-upgrade with saved progress, timed answers and drafts. The recovered b117ba0 placement candidate passed its standalone WebKit excellence check. There are 18 conflicts against d347608. Keep that independent curriculum candidate isolated until reconciled.
+- Next, review the rate and duration flags, repeat the selected-cue join, repeat browser suites interrupted during upload, complete the media and exam checks and verify a fresh Pages build. No learner data, model weights or private review sheets belong in the public branch.
