@@ -50,3 +50,10 @@ https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/M
 The scripts and voice checksums are in tools/pronunciation-fixes.json and
 tools/complete-speech.py. Both voices are synthetic. Independent linguistic
 review is still pending. Original recordings are retained for fallback.
+
+Bilingual coverage, 18 December 2026. The study-topics-en-*, study-words-en-*
+and study-words-de-* files use the same synthetic LJSpeech medium and
+Kerstin medium voices as the study corrections. Prompts come from the
+academy topic, reference and vocabulary datasets. See tools/complete-speech.py
+for script selection, voice checksums and rendering. No model files or
+learner recordings are included.
