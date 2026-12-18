@@ -301,7 +301,8 @@ html:has(#fc-settings[open]){overflow:hidden;}
 }
 @media(prefers-reduced-motion:no-preference) {
   .fc-card:not(.fc-open),.fc-back {animation:fc-appear .16s ease-out;}
-  @keyframes fc-appear {from {opacity:.75;transform:translateY(3px);}to{opacity:1;transform:translateY(0);}}
+  /* Keep the level badge and answer text at full contrast throughout. */
+  @keyframes fc-appear {from {transform:translateY(3px);}to{transform:translateY(0);}}
 }
 @media(min-width:916px) and (max-height:820px) {
   .fc-studio {margin-top:0}

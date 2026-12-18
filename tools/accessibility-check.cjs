@@ -60,6 +60,11 @@ const { chromium } = require("playwright"),
       while (pages.length) {
         const path = pages.shift();
         await p.goto(root + path);
+        // The shared shell restores its saved theme during startup. Wait for
+        // the actual deck before setting the two themes for the audit.
+        if (/^(review|practice)\//.test(path)) {
+          await p.waitForSelector(path.startsWith("review/") ? "#atlasReveal" : "#reveal");
+        }
         await p.waitForTimeout(230);
         let broken = await p.evaluate(() =>
           [...document.links]
