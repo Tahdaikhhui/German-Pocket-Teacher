@@ -9,13 +9,18 @@ with (out/'audio-manifest.csv').open(encoding='utf-8-sig') as f:
 routes=json.loads((out/'audio-routes.json').read_text())['rows']
 # A partial or stale comparison must never label a different cue.
 pending={}
+unmatched=set()
 comparison=out/'heard-evidence.csv'
-if comparison.exists():
-    with comparison.open(encoding='utf-8-sig',newline='') as f:
+# Coach and mock comparisons share the same fingerprinted cue schema.
+# Older report directories may only have the original mock comparison.
+for report in (comparison,out/'coach-evidence.csv'):
+    if not report.exists():continue
+    with report.open(encoding='utf-8-sig',newline='') as f:
         for item in csv.DictReader(f):
             if item['recognized_evidence']!='False':continue
             cue=(item['asset'],float(item['start_s']),float(item['duration_s']),item['sha256'])
             pending.setdefault(cue,[]).append(item['evidence'])
+            unmatched.add((item['id'],item['evidence']))
 active={}
 for r in routes:
     for mode in ('normal','slow'):
@@ -86,7 +91,10 @@ if offline:
         item[12]=" · ".join(dict.fromkeys(filter(None,[focus.get(key),item[12]])))
         group="studio" if route["area"]=="listening" else "paper50" if "-50-" in key else "exam"
         selected.append(item+[[fast,slow],group])
-    if not set(focus).issubset({r[10] for r in selected}) or not any(r[14]=="exam" for r in selected):
+    by_route={r[10]:r[12] for r in selected}
+    if any(phrase not in by_route.get(key,"") for key,phrase in unmatched):
+        raise ValueError("The priority sheet is missing an unmatched listening clue. Rebuild both comparisons.")
+    if not set(focus).issubset(by_route) or not any(r[14]=="exam" for r in selected):
         raise ValueError("Incomplete priority snapshot")
     data=sorted(selected,key=lambda r:(["studio","paper50","exam"].index(r[14]),r[10]))
     if len(set(r[0] for r in data)) != len(data):
@@ -105,7 +113,7 @@ label{display:block}#msg{color:#923b17;min-height:26px}#tag{font-weight:650;colo
 <body><small>GERMAN POCKET TEACHER &nbsp; / &nbsp; AUDIO REVIEW</small><h1>Listen against the script</h1>
 <p id="intro">Only Play contacts the public academy. The file must match the audit fingerprint. Notes stay in this tab. Export them before closing.</p>
 <details id="guide"><summary>How to review</summary><p>Compare the complete text with the take. Check vowel length, umlauts, word stress, articulation, intonation, pacing, voice consistency, silence and edit points. For letters, assess the name separately from the sound in a word. Mark uncertain cases for another listener.</p><p>These are raw source cuts. The player on the site also applies balancing and can stretch a normal take. A raw peak flag alone cannot establish audible clipping. Use the site for a final comparison. An index entry may be an older alternative.</p></details>
-<label>Filter <select id="filter"><option value="priority">Priority recordings in use</option><option value="exam" id="examOption">Exam phrases to recheck</option><option value="flag">Signal or timing flags</option><option value="de">All German</option><option value="en">All English</option><option value="all">Entire register</option></select></label>
+<label>Filter <select id="filter"><option value="priority">Priority recordings in use</option><option value="exam" id="examOption">Listening phrases to recheck</option><option value="flag">Signal or timing flags</option><option value="de">All German</option><option value="en">All English</option><option value="all">Entire register</option></select></label>
 <label>Find a word, activity or file <input type="search" id="term" placeholder="e.g. a2-50 or König"></label>
 <nav><button id="prev">Previous</button> <span id="count"></span> <button id="next">Next</button></nav>
 <section id="card"><div id="tag"></div><div id="blind" hidden><p>Listen first and write down what you heard. Automatic transcription can mishear words, names or numbers.</p><button id="reveal" aria-expanded="false" aria-controls="script">Reveal script and flagged words</button></div>

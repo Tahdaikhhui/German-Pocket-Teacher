@@ -61,9 +61,13 @@ The feedback test goes through the timer and offline submission in both Mock 50 
 ```sh
 python3 "$T/transcription-queue.py" . --all-papers
 python3 "$T/check-listening-evidence.py" .
+python3 "$T/check-listening-evidence.py" . --coach
 python3 "$T/review-sheet.py" .
+python3 "$T/review-sheet.py" . --priority-offline
+ENGINE=chromium node "$T/offline-review-check.cjs"
 ```
 
+- Include both comparison files to review all flagged clues from mock exams and Listening Studio. The portable sheet also keeps the previous listening priorities. It checks each unmatched phrase against the selected route and rejects stale media. Keep the generated pages and exported decisions outside the published site.
 - The comparison lowercases text, ignores punctuation and expands digits from 0 through 99 to German words. It checks whether each answer phrase occurs in the machine transcript of the normal take. In this snapshot, 140 phrases in 115 tracks need a closer listen. Choose “Exam phrases to recheck” for a first pass with the script hidden, write what you hear, reveal the words and compare. The filter is optional and appears only after an unmatched phrase has been linked to the exact asset and cue. Review the paired slow take on the site too. A match can conceal a pronunciation issue and a mismatch can originate in speech recognition.
 - The original notices name Piper and Supertonic, including F1, F2 and M1 presets, alongside credited human examples. No per-cut proof of exclusively female narration exists. Plan licensed female German and English recordings. Keep model versions, voice rights, attribution and written release evidence privately. Never place consent documents in the published branch.
 - For each new pair use the identical meaning and wording at two natural tempos. Obtain an independent language review. Record lossless mono WAV at 24 kHz or above. The input to stage-narration.py is a private JSON array. Each record includes lookup, language (de or en), source_text, voice, narration (female), provenance, license, rights_verified (boolean), reviewer, review_date, linguistic_review (approved), normal, slow (relative WAV paths), normal_sha256 and slow_sha256. Use SHA-256 of the approved masters. Run python3 German-Pocket-Teacher/tools/stage-narration.py requests.json new-staging-folder with ffmpeg installed. The script validates declarations, hashes, signal, edge timing, duration and level balance. It cannot grant rights or certify a language review.
