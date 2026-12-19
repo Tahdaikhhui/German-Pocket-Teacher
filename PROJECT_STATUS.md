@@ -1,5 +1,17 @@
 # German Pocket Teacher • development status
 
+## 19 December 2026 UTC • release checks passed
+
+Branch `engineering/audio-audit-20261218`, tested application commit `35a3b384119a3058e5d6648dd804f05e9df9aca4`. Deployment target `gh-pages`. See the [current checkpoint on main](https://github.com/Tahdaikhhui/German-Pocket-Teacher/blob/main/PROJECT_STATUS.md) for the published SHA and post-deployment verification. Sections below are historical snapshots.
+
+- Added 4,014 reusable recordings and revised 310 prompts, including E-Mail and U-Bahn. Both speeds resolved in German and English for 18,360 topic cards, 3,217 word and lesson cards and 2,499 examples. Source selection checks covered 27,732 course and exam entries at both speeds. All 1,685 MP3s decoded. The new download timing produced byte-identical card and course routing reports.
+- All 39 test suite and browser combinations passed on their final runs across this release. Chromium, Firefox and WebKit covered inline playback, pop-ups, cue composition, deck failure and retry, and offline review. A Firefox process failed to start in a restricted environment. The clean profile rerun passed. Chromium also covered all 100 A1/A2 papers, 350 tracks, 3,500 keyed answers, 159 lesson and listening pages, timers, backup, interrupted downloads and upgrade, rollback and re-upgrade with saved progress. Exam media and routes stayed unchanged.
+- The final build passed 14 light and dark accessibility checks, a scan of 4,591 local references across 190 HTML pages, and mobile and desktop playback in a root export. No broken links. No layout shift measured on either card deck in the nine-route network test.
+- Both decks request their additional recordings index while loading the compact pack. A blocked-pack test confirmed one shared request in all three engines. In two local cold loads per version at 200 kB/s and 150 ms latency, mean time to Reveal changed from 3.17 s to 3.89 s for topic cards and 5.27 s to 5.83 s for words compared with d347608. The extra bilingual coverage still costs time on a slow connection. These small samples are indicative. Preserve the compact packs and keep tracking cold loads.
+- Next, confirm remote ancestry, fast-forward Pages, verify the matching GitHub build and compare the public pages, scripts, indexes and MP3 samples. Record the result on `main`. Independent listening, physical device checks and integration review of the separate b117ba0 curriculum branch remain open. No paid services used.
+
+## Earlier milestones
+
 ## 18 December 2026 • checkpoint recovered
 
 Working branch `engineering/audio-audit-20261218` starts at the published `gh-pages` commit `d34760875604e7aab2d8be2b4af9d2eecaaa82f0`. GitHub Pages reported a successful root build. The live home page returned HTTP 200 and its Git blob matched `be335d279588b13b216c529bd84a771c5a0a0fc0`. The GitHub overview and historical tools live separately on `main` at `6aae527e9caf34e1c0a33b31fba66d1e44bdd72a`.
