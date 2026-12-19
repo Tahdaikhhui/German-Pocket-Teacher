@@ -166,5 +166,8 @@ Run long media jobs separately from time-sensitive UI tests on small machines.
 When adding a set of corrections, mark the first new script for each affected
 language with `"new_reel": true` to preserve previously packed MP3s. The current
 German set includes long /iː/ for E-Mail and compound stress for U-Bahn.
-Retry belongs to the player. Preloading the two additional gzip files in HTML
+Both deck entry pages start the relevant speech index through the shared
+data module while the main pack downloads. The player reuses the promise.
+The loading test stalls the larger file and checks that just one speech
+request starts. Preloading the two additional gzip files in HTML
 can cause a redundant third request on WebKit when the initial request fails.

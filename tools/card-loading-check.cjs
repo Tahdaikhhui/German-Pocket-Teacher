@@ -88,6 +88,26 @@ async function snapshot(b,topic,legacy){
   return report;
 }
 
+async function parallelDownload(b,topic) {
+  const {p,url,button}=await open(b,topic);
+  const path="**/audio-"+(topic?"topics":"words")+"-v1.json.gz";
+  let release,requests=0;
+  const gate=new Promise(resolve=>{release=resolve});
+  await p.route(/\/(word-cues|topic-cards)-v1\.json\.gz/,async route=>{
+    await gate;
+    await route.continue();
+  });
+  await p.route(path,route=>{requests++;return route.continue()});
+  const requested=p.waitForRequest(path);
+  try{
+    await p.goto(url,{waitUntil:"commit"});
+    await requested;
+  }finally{release()}
+  await p.waitForSelector(button);
+  assert.equal(requests,1,"The initial deck and player should share a single speech index");
+  await p.close();
+}
+
 async function supplementalRetry(b,topic) {
   const {p,url,button}=await open(b,topic);
   const name=topic?"topics":"words";
@@ -151,6 +171,7 @@ async function retry(b,topic) {
       assert.equal(compact.digest,full.digest);
       console.log("PASS",engine,topic?"topics":"words",JSON.stringify(compact.counts),compact.digest,"same cards and cues at both speeds");
       await retry(b,topic);
+      await parallelDownload(b,topic);
       await supplementalRetry(b,topic);
       console.log("PASS",engine,topic?"topics":"words","automatic retry after 503 and recovery of existing progress after persistent outage");
     }

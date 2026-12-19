@@ -1,4 +1,5 @@
-import { pagesFetch } from "./pages-data.js";
+import * as pageData from "./pages-data.js";
+const {pagesFetch} = pageData;
 // The two flashcard pages supply compact indexes through their import maps.
 import * as index from "./study-audio-index.js";
 const {clips,pack}=index;
@@ -584,36 +585,10 @@ async function loadRetakes() {
     console.warn("Using the original speech indexes for this visit.");
   }
 }
-// Fetch only the relevant additions alongside the deck. The original compact
-// indexes remain usable if the optional bundle is absent in an older cache.
 async function loadSupplement() {
   const bank = section === "review"
     ? "topics" : ["practice","library","gym"].includes(section) ? "words" : null;
-  if (!bank) return;
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 8000);
-  try {
-    // Retry a transient outage or a damaged cached payload once, within
-    // the original time budget. Older exports may legitimately lack a bank.
-    for (const cache of ["default", "reload"]) {
-      try {
-        const response = await pagesFetch("/German-Pocket-Teacher/data/audio-" + bank + "-v1.json", {
-          signal: controller.signal, cache,
-        });
-        if (response.status === 404) break;
-        if (!response.ok) continue;
-        const entries = await response.json();
-        if (!entries?.de || !entries.en) continue;
-        supplemental = entries;
-        return;
-      } catch {
-        if (controller.signal.aborted) break;
-      }
-    }
-    console.warn("Additional examples unavailable for this visit.");
-  } finally {
-    clearTimeout(timer);
-  }
+  if (bank) supplemental = await pageData.loadSpeechBank(bank);
 }
 async function loadFixes() {
   if (!section || ["index.html","certification","exams","resources","privacy","terms","about","contact","planner","insights","sitemap"].includes(section)) return;

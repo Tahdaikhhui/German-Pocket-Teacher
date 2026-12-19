@@ -47,3 +47,37 @@ export async function pagesFetch(url, options) {
     headers: { "Content-Type": "application/json" },
   });
 }
+
+// The deck page starts this download while its large card pack is in flight.
+// Share the same result (including a failed attempt) with the player. A
+// separate HTML preload can cause a third request after a failure in WebKit.
+const speechBanks = new Map();
+export function loadSpeechBank(bank) {
+  if (!speechBanks.has(bank)) speechBanks.set(bank, fetchSpeechBank(bank));
+  return speechBanks.get(bank);
+}
+async function fetchSpeechBank(bank) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 8000);
+  try {
+    // Retry a transient outage or a damaged cached payload once, within
+    // the original time budget. Older exports may legitimately lack a bank.
+    for (const cache of ["default", "reload"]) {
+      try {
+        const response = await pagesFetch("/German-Pocket-Teacher/data/audio-" + bank + "-v1.json", {
+          signal: controller.signal, cache,
+        });
+        if (response.status === 404) break;
+        if (!response.ok) continue;
+        const entries = await response.json();
+        if (!entries?.de || !entries.en) continue;
+        return entries;
+      } catch {
+        if (controller.signal.aborted) break;
+      }
+    }
+    console.warn("Additional examples unavailable for this visit.");
+  } finally {
+    clearTimeout(timer);
+  }
+}
